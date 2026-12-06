@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 // Pictarel command line. Exit codes: 0 success, 1 refused or failed check, 2 usage error.
-import { mkdirSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
-import { buildDistribution, distLock, manifestFor } from '../src/build.mjs'
-import { DIST_LOCK, checkRepository } from '../src/check.mjs'
+import { PACKAGES, buildPackages, distLock, lockPath, manifestFor } from '../src/build.mjs'
+import { checkRepository } from '../src/check.mjs'
 import { UsageError, checkDelivery } from '../src/delivery.mjs'
 import { json } from '../src/hash.mjs'
 import { importDelivery } from '../src/import.mjs'
@@ -19,8 +19,11 @@ Commands:
                                 Judge a delivery folder against a registered lot.
   import <dir> --lot <lot> --source <name> --delivery-version <v> [--collection registre]
                                 Strictly validate, then write canonical masters and provenance.
-  manifest                      Regenerate collection manifests and ${DIST_LOCK}.
-  build [--out <dir>]           Write the SVG distribution (default packages/svg/dist).
+  manifest                      Regenerate collection manifests and packages/<pkg>/dist.sha256.
+  build [--package <pkg>] [--out <dir>]
+                                Write distribution packages (${PACKAGES.join(', ')}) to
+                                packages/<pkg>/dist, replacing it; with --out, to an empty
+                                <dir>/<pkg> (or <dir> itself with --package).
   report                        Print the validation report as Markdown.
 
 Options:
@@ -31,7 +34,7 @@ Options:
 Exit codes: 0 success, 1 refused or failed check, 2 usage error.`
 
 const argv = process.argv.slice(2)
-const VALUE_OPTS = new Set(['--lot', '--collection', '--report', '--source', '--delivery-version', '--out', '--root'])
+const VALUE_OPTS = new Set(['--lot', '--collection', '--report', '--source', '--delivery-version', '--out', '--root', '--package'])
 const FLAGS = new Set(['--strict', '--verbose', '--help'])
 const opts = {}
 const positional = []
@@ -61,7 +64,7 @@ function printCheck(result) {
     console.log(`collection ${c.id} (${c.status}): ${c.stats.masters} masters, ${c.lots.length} lots, ${complete} complete, ${c.stats.warnings} master(s) with warnings`)
   }
   console.log(`catalog: ${result.concepts} concepts`)
-  if (result.distribution) console.log(`distribution: ${result.distribution.files} files, reproducible`)
+  if (result.distribution) console.log(`distribution: ${result.distribution.packages.map((p) => `${p.name} ${p.files}`).join(', ')} files, reproducible`)
   console.log(result.errors.length ? `FAILED: ${result.errors.length} error(s)` : 'OK: repository is consistent')
 }
 
@@ -138,20 +141,33 @@ try {
         writeFileSync(join(c.dir, 'manifest.json'), manifestFor(c, registry.catalog))
         console.log(`collections/${c.id}/manifest.json (${c.files.size} masters)`)
       }
-      const outputs = buildDistribution(loadRegistry(root))
-      writeFileSync(join(root, DIST_LOCK), distLock(outputs))
-      console.log(`${DIST_LOCK} (${outputs.size} files)`)
+      for (const [pkg, outputs] of buildPackages(loadRegistry(root))) {
+        writeFileSync(join(root, lockPath(pkg)), distLock(outputs))
+        console.log(`${lockPath(pkg)} (${outputs.size} files)`)
+      }
       process.exit(0)
     }
     case 'build': {
-      const out = resolve(opts.out ?? join(root, 'packages', 'svg', 'dist'))
-      const outputs = buildDistribution(loadRegistry(root))
-      for (const [path, content] of outputs) {
-        const target = join(out, path)
-        mkdirSync(dirname(target), { recursive: true })
-        writeFileSync(target, content)
+      if (opts.package && !PACKAGES.includes(opts.package)) usage(`unknown package ${opts.package} (expected one of: ${PACKAGES.join(', ')})`)
+      const built = buildPackages(loadRegistry(root))
+      for (const [pkg, outputs] of built) {
+        if (opts.package && pkg !== opts.package) continue
+        let out
+        if (opts.out) {
+          out = resolve(opts.package ? opts.out : join(opts.out, pkg))
+          if (existsSync(out) && readdirSync(out).length) throw new Error(`${out} is not empty; --out needs an empty or missing directory`)
+        } else {
+          // packages/<pkg>/dist is generated and ignored by git: replace it so no stale file can be packed.
+          out = join(root, 'packages', pkg, 'dist')
+          rmSync(out, { recursive: true, force: true })
+        }
+        for (const [path, content] of outputs) {
+          const target = join(out, path)
+          mkdirSync(dirname(target), { recursive: true })
+          writeFileSync(target, content)
+        }
+        console.log(`@pictarel/${pkg}: ${outputs.size} files written to ${out}`)
       }
-      console.log(`${outputs.size} files written to ${out}`)
       process.exit(0)
     }
     default:

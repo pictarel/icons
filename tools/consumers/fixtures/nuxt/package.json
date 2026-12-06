@@ -1,0 +1,21 @@
+{
+  "name": "pictarel-consumer-nuxt",
+  "private": true,
+  "type": "module",
+  "pictarel": {
+    "packages": ["vue", "svg"],
+    "description": "Nuxt 4: type check, static generation (SSR at build time)"
+  },
+  "scripts": {
+    "postinstall": "nuxt prepare",
+    "verify": "nuxt typecheck && nuxt generate && node test/html.mjs"
+  },
+  "dependencies": {
+    "nuxt": "4.7.1",
+    "vue": "3.5.47"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3",
+    "vue-tsc": "3.4.0"
+  }
+}

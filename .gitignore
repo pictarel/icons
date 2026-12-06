@@ -7,3 +7,14 @@ Thumbs.db
 .env.*
 coverage/
 .tmp/
+
+# consumer fixtures, if run in place
+.next/
+.nuxt/
+.output/
+.svelte-kit/
+build/
+dist-ssr/
+dist-client/
+tools/consumers/fixtures/*/work/
+tools/consumers/fixtures/*/metrics.json

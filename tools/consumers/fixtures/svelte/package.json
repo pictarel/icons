@@ -1,0 +1,20 @@
+{
+  "name": "pictarel-consumer-svelte",
+  "private": true,
+  "type": "module",
+  "pictarel": {
+    "packages": ["svelte", "svg"],
+    "description": "Svelte 5 + Vite: svelte-check, production build, SSR of every icon, hydration"
+  },
+  "scripts": {
+    "verify": "svelte-check --fail-on-warnings && vite build && vite build --ssr src/entry-server.js --outDir dist-ssr && NODE_ENV=development vite build -c vite.hydrate.config.js && node test/ssr.mjs && node test/hydrate.mjs"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "7.3.3",
+    "jsdom": "31.0.1",
+    "svelte": "5.60.2",
+    "svelte-check": "4.7.9",
+    "typescript": "6.0.3",
+    "vite": "8.4.1"
+  }
+}

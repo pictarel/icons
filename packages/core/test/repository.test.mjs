@@ -17,6 +17,7 @@ const { concepts, policy } = registry.catalog
 test('the repository check passes with no error', () => {
   assert.deepEqual(result.errors, [])
   assert.equal(result.distribution.reproducible, true)
+  assert.deepEqual(result.distribution.packages.map((p) => p.name), ['@pictarel/react', '@pictarel/svelte', '@pictarel/svg', '@pictarel/vue'])
 })
 
 test('Registre holds 1 250 masters for 1 240 concepts in 37 families', () => {
