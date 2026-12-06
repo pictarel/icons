@@ -1,0 +1,1229 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "music",
+  "concepts": [
+    {
+      "id": "accordion",
+      "labels": {
+        "en": "Accordion",
+        "fr": "Accordéon"
+      },
+      "meaning": {
+        "fr": "Identifier un instrument à soufflet."
+      },
+      "usage": {
+        "fr": "Identifier un instrument à soufflet."
+      },
+      "keywords": {
+        "en": [
+          "bellows instrument",
+          "accordion",
+          "musical instrument",
+          "instruments"
+        ],
+        "fr": [
+          "accordéon",
+          "instrument de musique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "bellows instrument",
+          "accordion"
+        ],
+        "fr": [
+          "accordéon"
+        ]
+      },
+      "related": [
+        "music-note",
+        "shipping-container"
+      ],
+      "subcategory": "instruments",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "music-note"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "shipping-container"
+        }
+      ]
+    },
+    {
+      "id": "audio-compressor",
+      "labels": {
+        "en": "Audio compressor",
+        "fr": "Compresseur audio"
+      },
+      "meaning": {
+        "fr": "Ajuster la compression de dynamique."
+      },
+      "usage": {
+        "fr": "Ajuster la compression de dynamique."
+      },
+      "keywords": {
+        "en": [
+          "dynamics compressor",
+          "audio compressor",
+          "studio production",
+          "notation et studio"
+        ],
+        "fr": [
+          "compresseur audio",
+          "production musicale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "dynamics compressor",
+          "audio compressor"
+        ],
+        "fr": [
+          "compresseur audio"
+        ]
+      },
+      "related": [
+        "waveform",
+        "waterfall-chart"
+      ],
+      "subcategory": "notation-et-studio",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "waveform"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "waterfall-chart"
+        }
+      ]
+    },
+    {
+      "id": "audio-crossfade",
+      "labels": {
+        "en": "Audio crossfade",
+        "fr": "Fondu enchaîné"
+      },
+      "meaning": {
+        "fr": "Enchaîner deux sources par un fondu croisé."
+      },
+      "usage": {
+        "fr": "Enchaîner deux sources par un fondu croisé."
+      },
+      "keywords": {
+        "en": [
+          "crossfade",
+          "audio crossfade",
+          "studio production",
+          "notation et studio"
+        ],
+        "fr": [
+          "fondu enchaîné",
+          "production musicale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "crossfade",
+          "audio crossfade"
+        ],
+        "fr": [
+          "fondu enchaîné"
+        ]
+      },
+      "related": [
+        "waveform",
+        "mail-envelope"
+      ],
+      "subcategory": "notation-et-studio",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "waveform"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "mail-envelope"
+        }
+      ]
+    },
+    {
+      "id": "audio-fader",
+      "labels": {
+        "en": "Audio fader",
+        "fr": "Fader de piste"
+      },
+      "meaning": {
+        "fr": "Régler le niveau d’une piste."
+      },
+      "usage": {
+        "fr": "Régler le niveau d’une piste."
+      },
+      "keywords": {
+        "en": [
+          "channel fader",
+          "audio fader",
+          "studio production",
+          "notation et studio"
+        ],
+        "fr": [
+          "fader de piste",
+          "production musicale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "channel fader",
+          "audio fader"
+        ],
+        "fr": [
+          "fader de piste"
+        ]
+      },
+      "related": [
+        "waveform",
+        "population-pyramid"
+      ],
+      "subcategory": "notation-et-studio",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "waveform"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "population-pyramid"
+        }
+      ]
+    },
+    {
+      "id": "audio-gate",
+      "labels": {
+        "en": "Audio gate",
+        "fr": "Porte de bruit"
+      },
+      "meaning": {
+        "fr": "Atténuer un signal sous un seuil."
+      },
+      "usage": {
+        "fr": "Atténuer un signal sous un seuil."
+      },
+      "keywords": {
+        "en": [
+          "noise gate",
+          "audio gate",
+          "studio production",
+          "notation et studio"
+        ],
+        "fr": [
+          "porte de bruit",
+          "production musicale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "noise gate",
+          "audio gate"
+        ],
+        "fr": [
+          "porte de bruit"
+        ]
+      },
+      "related": [
+        "waveform",
+        "acute-angle"
+      ],
+      "subcategory": "notation-et-studio",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "waveform"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "acute-angle"
+        }
+      ]
+    },
+    {
+      "id": "audio-limiter",
+      "labels": {
+        "en": "Audio limiter",
+        "fr": "Limiteur de crête"
+      },
+      "meaning": {
+        "fr": "Limiter les crêtes dépassant un plafond."
+      },
+      "usage": {
+        "fr": "Limiter les crêtes dépassant un plafond."
+      },
+      "keywords": {
+        "en": [
+          "peak limiter",
+          "audio limiter",
+          "studio production",
+          "notation et studio"
+        ],
+        "fr": [
+          "limiteur de crête",
+          "production musicale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "peak limiter",
+          "audio limiter"
+        ],
+        "fr": [
+          "limiteur de crête"
+        ]
+      },
+      "related": [
+        "waveform",
+        "t-account"
+      ],
+      "subcategory": "notation-et-studio",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "waveform"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "t-account"
+        }
+      ]
+    },
+    {
+      "id": "crescendo",
+      "labels": {
+        "en": "Crescendo",
+        "fr": "Crescendo"
+      },
+      "meaning": {
+        "fr": "Marquer une augmentation progressive de l’intensité."
+      },
+      "usage": {
+        "fr": "Marquer une augmentation progressive de l’intensité."
+      },
+      "keywords": {
+        "en": [
+          "dynamic swell",
+          "crescendo",
+          "studio production",
+          "notation et studio"
+        ],
+        "fr": [
+          "crescendo",
+          "production musicale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "dynamic swell",
+          "crescendo"
+        ],
+        "fr": [
+          "crescendo"
+        ]
+      },
+      "related": [
+        "waveform",
+        "share"
+      ],
+      "subcategory": "notation-et-studio",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "waveform"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "share"
+        }
+      ]
+    },
+    {
+      "id": "cymbal",
+      "labels": {
+        "en": "Cymbal",
+        "fr": "Cymbale"
+      },
+      "meaning": {
+        "fr": "Identifier une cymbale sur pied."
+      },
+      "usage": {
+        "fr": "Identifier une cymbale sur pied."
+      },
+      "keywords": {
+        "en": [
+          "cymbal stand",
+          "cymbal",
+          "musical instrument",
+          "instruments"
+        ],
+        "fr": [
+          "cymbale",
+          "instrument de musique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "cymbal stand",
+          "cymbal"
+        ],
+        "fr": [
+          "cymbale"
+        ]
+      },
+      "related": [
+        "music-note",
+        "insurance-cover"
+      ],
+      "subcategory": "instruments",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "music-note"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "insurance-cover"
+        }
+      ]
+    },
+    {
+      "id": "drum",
+      "labels": {
+        "en": "Drum",
+        "fr": "Caisse claire"
+      },
+      "meaning": {
+        "fr": "Identifier les percussions de caisse claire."
+      },
+      "usage": {
+        "fr": "Identifier les percussions de caisse claire."
+      },
+      "keywords": {
+        "en": [
+          "snare drum",
+          "drum",
+          "musical instrument",
+          "instruments"
+        ],
+        "fr": [
+          "caisse claire",
+          "instrument de musique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "snare drum",
+          "drum"
+        ],
+        "fr": [
+          "caisse claire"
+        ]
+      },
+      "related": [
+        "music-note",
+        "status-info--filled"
+      ],
+      "subcategory": "instruments",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "music-note"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-info--filled"
+        }
+      ]
+    },
+    {
+      "id": "fermata",
+      "labels": {
+        "en": "Fermata",
+        "fr": "Point d’orgue"
+      },
+      "meaning": {
+        "fr": "Prolonger une note ou un silence."
+      },
+      "usage": {
+        "fr": "Prolonger une note ou un silence."
+      },
+      "keywords": {
+        "en": [
+          "musical hold",
+          "fermata",
+          "studio production",
+          "notation et studio"
+        ],
+        "fr": [
+          "point d’orgue",
+          "production musicale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "musical hold",
+          "fermata"
+        ],
+        "fr": [
+          "point d’orgue"
+        ]
+      },
+      "related": [
+        "waveform",
+        "limits-gauge"
+      ],
+      "subcategory": "notation-et-studio",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "waveform"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "limits-gauge"
+        }
+      ]
+    },
+    {
+      "id": "guitar",
+      "labels": {
+        "en": "Guitar",
+        "fr": "Guitare"
+      },
+      "meaning": {
+        "fr": "Identifier la piste de guitare."
+      },
+      "usage": {
+        "fr": "Identifier la piste de guitare."
+      },
+      "keywords": {
+        "en": [
+          "six string instrument",
+          "guitar",
+          "musical instrument",
+          "instruments"
+        ],
+        "fr": [
+          "guitare",
+          "instrument de musique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "six string instrument",
+          "guitar"
+        ],
+        "fr": [
+          "guitare"
+        ]
+      },
+      "related": [
+        "music-note",
+        "trowel"
+      ],
+      "subcategory": "instruments",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "music-note"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "trowel"
+        }
+      ]
+    },
+    {
+      "id": "harp",
+      "labels": {
+        "en": "Harp",
+        "fr": "Harpe"
+      },
+      "meaning": {
+        "fr": "Identifier une partie de harpe."
+      },
+      "usage": {
+        "fr": "Identifier une partie de harpe."
+      },
+      "keywords": {
+        "en": [
+          "concert harp",
+          "harp",
+          "musical instrument",
+          "instruments"
+        ],
+        "fr": [
+          "harpe",
+          "instrument de musique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "concert harp",
+          "harp"
+        ],
+        "fr": [
+          "harpe"
+        ]
+      },
+      "related": [
+        "music-note",
+        "status-verified-seal"
+      ],
+      "subcategory": "instruments",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "music-note"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-verified-seal"
+        }
+      ]
+    },
+    {
+      "id": "loop-region",
+      "labels": {
+        "en": "Loop region",
+        "fr": "Boucle de lecture"
+      },
+      "meaning": {
+        "fr": "Répéter une plage de la piste."
+      },
+      "usage": {
+        "fr": "Répéter une plage de la piste."
+      },
+      "keywords": {
+        "en": [
+          "loop playback",
+          "loop region",
+          "studio production",
+          "notation et studio"
+        ],
+        "fr": [
+          "boucle de lecture",
+          "production musicale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "loop playback",
+          "loop region"
+        ],
+        "fr": [
+          "boucle de lecture"
+        ]
+      },
+      "related": [
+        "waveform",
+        "abacus"
+      ],
+      "subcategory": "notation-et-studio",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "waveform"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "abacus"
+        }
+      ]
+    },
+    {
+      "id": "metronome",
+      "labels": {
+        "en": "Metronome",
+        "fr": "Métronome"
+      },
+      "meaning": {
+        "fr": "Régler une pulsation régulière."
+      },
+      "usage": {
+        "fr": "Régler une pulsation régulière."
+      },
+      "keywords": {
+        "en": [
+          "tempo click",
+          "metronome",
+          "musical instrument",
+          "instruments"
+        ],
+        "fr": [
+          "métronome",
+          "instrument de musique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "tempo click",
+          "metronome"
+        ],
+        "fr": [
+          "métronome"
+        ]
+      },
+      "related": [
+        "music-note",
+        "sandbox-test"
+      ],
+      "subcategory": "instruments",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "music-note"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "sandbox-test"
+        }
+      ]
+    },
+    {
+      "id": "multitrack",
+      "labels": {
+        "en": "Multitrack",
+        "fr": "Multipiste"
+      },
+      "meaning": {
+        "fr": "Éditer plusieurs pistes synchrones."
+      },
+      "usage": {
+        "fr": "Éditer plusieurs pistes synchrones."
+      },
+      "keywords": {
+        "en": [
+          "track lanes",
+          "multitrack",
+          "studio production",
+          "notation et studio"
+        ],
+        "fr": [
+          "multipiste",
+          "production musicale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "track lanes",
+          "multitrack"
+        ],
+        "fr": [
+          "multipiste"
+        ]
+      },
+      "related": [
+        "waveform",
+        "whole-rest"
+      ],
+      "subcategory": "notation-et-studio",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "waveform"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "whole-rest"
+        }
+      ]
+    },
+    {
+      "id": "patch-bay",
+      "labels": {
+        "en": "Patch bay",
+        "fr": "Baie de brassage audio"
+      },
+      "meaning": {
+        "fr": "Router des signaux entre entrées et sorties."
+      },
+      "usage": {
+        "fr": "Router des signaux entre entrées et sorties."
+      },
+      "keywords": {
+        "en": [
+          "patch panel",
+          "patch bay",
+          "studio production",
+          "notation et studio"
+        ],
+        "fr": [
+          "baie de brassage audio",
+          "production musicale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "patch panel",
+          "patch bay"
+        ],
+        "fr": [
+          "baie de brassage audio"
+        ]
+      },
+      "related": [
+        "waveform",
+        "terminal"
+      ],
+      "subcategory": "notation-et-studio",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "waveform"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "terminal"
+        }
+      ]
+    },
+    {
+      "id": "piano-keys",
+      "labels": {
+        "en": "Piano keys",
+        "fr": "Clavier de piano"
+      },
+      "meaning": {
+        "fr": "Choisir une partie de clavier."
+      },
+      "usage": {
+        "fr": "Choisir une partie de clavier."
+      },
+      "keywords": {
+        "en": [
+          "piano keyboard",
+          "piano keys",
+          "musical instrument",
+          "instruments"
+        ],
+        "fr": [
+          "clavier de piano",
+          "instrument de musique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "piano keyboard",
+          "piano keys"
+        ],
+        "fr": [
+          "clavier de piano"
+        ]
+      },
+      "related": [
+        "music-note",
+        "unmerge-cells"
+      ],
+      "subcategory": "instruments",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "music-note"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "unmerge-cells"
+        }
+      ]
+    },
+    {
+      "id": "repeat-bar",
+      "labels": {
+        "en": "Repeat bar",
+        "fr": "Barre de reprise"
+      },
+      "meaning": {
+        "fr": "Marquer une reprise dans la partition."
+      },
+      "usage": {
+        "fr": "Marquer une reprise dans la partition."
+      },
+      "keywords": {
+        "en": [
+          "repeat ending",
+          "repeat bar",
+          "studio production",
+          "notation et studio"
+        ],
+        "fr": [
+          "barre de reprise",
+          "production musicale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "repeat ending",
+          "repeat bar"
+        ],
+        "fr": [
+          "barre de reprise"
+        ]
+      },
+      "related": [
+        "waveform",
+        "contrast"
+      ],
+      "subcategory": "notation-et-studio",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "waveform"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "contrast"
+        }
+      ]
+    },
+    {
+      "id": "stereo-pan",
+      "labels": {
+        "en": "Stereo pan",
+        "fr": "Panoramique stéréo"
+      },
+      "meaning": {
+        "fr": "Positionner une piste entre les canaux gauche et droit."
+      },
+      "usage": {
+        "fr": "Positionner une piste entre les canaux gauche et droit."
+      },
+      "keywords": {
+        "en": [
+          "stereo panning",
+          "stereo pan",
+          "studio production",
+          "notation et studio"
+        ],
+        "fr": [
+          "panoramique stéréo",
+          "production musicale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "stereo panning",
+          "stereo pan"
+        ],
+        "fr": [
+          "panoramique stéréo"
+        ]
+      },
+      "related": [
+        "waveform",
+        "match-case"
+      ],
+      "subcategory": "notation-et-studio",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "waveform"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "match-case"
+        }
+      ]
+    },
+    {
+      "id": "studio-monitor",
+      "labels": {
+        "en": "Studio monitor",
+        "fr": "Enceinte de studio"
+      },
+      "meaning": {
+        "fr": "Sélectionner une enceinte de contrôle."
+      },
+      "usage": {
+        "fr": "Sélectionner une enceinte de contrôle."
+      },
+      "keywords": {
+        "en": [
+          "monitor speaker",
+          "studio monitor",
+          "studio production",
+          "notation et studio"
+        ],
+        "fr": [
+          "enceinte de studio",
+          "production musicale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "monitor speaker",
+          "studio monitor"
+        ],
+        "fr": [
+          "enceinte de studio"
+        ]
+      },
+      "related": [
+        "waveform",
+        "calculator"
+      ],
+      "subcategory": "notation-et-studio",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "waveform"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "calculator"
+        }
+      ]
+    },
+    {
+      "id": "tambourine",
+      "labels": {
+        "en": "Tambourine",
+        "fr": "Tambourin"
+      },
+      "meaning": {
+        "fr": "Identifier un percussionniste au tambourin."
+      },
+      "usage": {
+        "fr": "Identifier un percussionniste au tambourin."
+      },
+      "keywords": {
+        "en": [
+          "hand percussion",
+          "tambourine",
+          "musical instrument",
+          "instruments"
+        ],
+        "fr": [
+          "tambourin",
+          "instrument de musique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "hand percussion",
+          "tambourine"
+        ],
+        "fr": [
+          "tambourin"
+        ]
+      },
+      "related": [
+        "music-note",
+        "petri-dish"
+      ],
+      "subcategory": "instruments",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "music-note"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "petri-dish"
+        }
+      ]
+    },
+    {
+      "id": "trumpet",
+      "labels": {
+        "en": "Trumpet",
+        "fr": "Trompette"
+      },
+      "meaning": {
+        "fr": "Identifier une partie de cuivre."
+      },
+      "usage": {
+        "fr": "Identifier une partie de cuivre."
+      },
+      "keywords": {
+        "en": [
+          "brass trumpet",
+          "trumpet",
+          "musical instrument",
+          "instruments"
+        ],
+        "fr": [
+          "trompette",
+          "instrument de musique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "brass trumpet",
+          "trumpet"
+        ],
+        "fr": [
+          "trompette"
+        ]
+      },
+      "related": [
+        "music-note",
+        "status-verified-seal"
+      ],
+      "subcategory": "instruments",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "music-note"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-verified-seal"
+        }
+      ]
+    },
+    {
+      "id": "tuning-fork",
+      "labels": {
+        "en": "Tuning fork",
+        "fr": "Diapason"
+      },
+      "meaning": {
+        "fr": "Afficher une référence d’accordage."
+      },
+      "usage": {
+        "fr": "Afficher une référence d’accordage."
+      },
+      "keywords": {
+        "en": [
+          "pitch reference",
+          "tuning fork",
+          "musical instrument",
+          "instruments"
+        ],
+        "fr": [
+          "diapason",
+          "instrument de musique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "pitch reference",
+          "tuning fork"
+        ],
+        "fr": [
+          "diapason"
+        ]
+      },
+      "related": [
+        "music-note",
+        "wine-glass"
+      ],
+      "subcategory": "instruments",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "music-note"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "wine-glass"
+        }
+      ]
+    },
+    {
+      "id": "violin",
+      "labels": {
+        "en": "Violin",
+        "fr": "Violon"
+      },
+      "meaning": {
+        "fr": "Identifier une partie de violon."
+      },
+      "usage": {
+        "fr": "Identifier une partie de violon."
+      },
+      "keywords": {
+        "en": [
+          "bowed strings",
+          "violin",
+          "musical instrument",
+          "instruments"
+        ],
+        "fr": [
+          "violon",
+          "instrument de musique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "bowed strings",
+          "violin"
+        ],
+        "fr": [
+          "violon"
+        ]
+      },
+      "related": [
+        "music-note",
+        "status-verified-seal"
+      ],
+      "subcategory": "instruments",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "music-note"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-verified-seal"
+        }
+      ]
+    },
+    {
+      "id": "whole-rest",
+      "labels": {
+        "en": "Whole rest",
+        "fr": "Pause musicale"
+      },
+      "meaning": {
+        "fr": "Insérer un silence d’une mesure en notation usuelle."
+      },
+      "usage": {
+        "fr": "Insérer un silence d’une mesure en notation usuelle."
+      },
+      "keywords": {
+        "en": [
+          "whole rest",
+          "studio production",
+          "notation et studio"
+        ],
+        "fr": [
+          "pause musicale",
+          "production musicale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "whole rest"
+        ],
+        "fr": [
+          "pause musicale"
+        ]
+      },
+      "related": [
+        "waveform",
+        "list-view"
+      ],
+      "subcategory": "notation-et-studio",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "waveform"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "list-view"
+        }
+      ]
+    }
+  ]
+}

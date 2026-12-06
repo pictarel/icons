@@ -1,0 +1,1747 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "industry",
+  "concepts": [
+    {
+      "id": "arbor-press",
+      "labels": {
+        "en": "Arbor press",
+        "fr": "Presse d’établi"
+      },
+      "meaning": {
+        "fr": "Préparer une opération d’emmanchement."
+      },
+      "usage": {
+        "fr": "Préparer une opération d’emmanchement."
+      },
+      "keywords": {
+        "en": [
+          "manual press",
+          "arbor press",
+          "workshop tool",
+          "outils atelier"
+        ],
+        "fr": [
+          "presse à crémaillère",
+          "presse d’établi",
+          "outillage d’atelier"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "manual press",
+          "arbor press"
+        ],
+        "fr": [
+          "presse à crémaillère",
+          "presse d’établi"
+        ]
+      },
+      "related": [
+        "factory",
+        "checkerboard"
+      ],
+      "subcategory": "outils-atelier",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "factory"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "checkerboard"
+        }
+      ]
+    },
+    {
+      "id": "ball-bearing",
+      "labels": {
+        "en": "Ball bearing",
+        "fr": "Roulement"
+      },
+      "meaning": {
+        "fr": "Identifier un roulement dans la nomenclature."
+      },
+      "usage": {
+        "fr": "Identifier un roulement dans la nomenclature."
+      },
+      "keywords": {
+        "en": [
+          "roller bearing",
+          "ball bearing"
+        ],
+        "fr": [
+          "roulement à billes",
+          "roulement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "roller bearing",
+          "ball bearing"
+        ],
+        "fr": [
+          "roulement à billes",
+          "roulement"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "bearing-puller",
+      "labels": {
+        "en": "Bearing puller",
+        "fr": "Extracteur de roulement"
+      },
+      "meaning": {
+        "fr": "Prévoir la dépose d’un roulement."
+      },
+      "usage": {
+        "fr": "Prévoir la dépose d’un roulement."
+      },
+      "keywords": {
+        "en": [
+          "bearing extractor",
+          "bearing puller",
+          "workshop tool",
+          "outils atelier"
+        ],
+        "fr": [
+          "arrache-roulement",
+          "extracteur de roulement",
+          "outillage d’atelier"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "bearing extractor",
+          "bearing puller"
+        ],
+        "fr": [
+          "arrache-roulement",
+          "extracteur de roulement"
+        ]
+      },
+      "related": [
+        "factory",
+        "trousers"
+      ],
+      "subcategory": "outils-atelier",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "factory"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "trousers"
+        }
+      ]
+    },
+    {
+      "id": "bench-vise",
+      "labels": {
+        "en": "Bench vise",
+        "fr": "Étau d’établi"
+      },
+      "meaning": {
+        "fr": "Repérer un poste de serrage sur établi."
+      },
+      "usage": {
+        "fr": "Repérer un poste de serrage sur établi."
+      },
+      "keywords": {
+        "en": [
+          "bench vice",
+          "bench vise",
+          "workshop tool",
+          "outils atelier"
+        ],
+        "fr": [
+          "étau de serrage",
+          "étau d’établi",
+          "outillage d’atelier"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "bench vice",
+          "bench vise"
+        ],
+        "fr": [
+          "étau de serrage",
+          "étau d’établi"
+        ]
+      },
+      "related": [
+        "factory",
+        "customs"
+      ],
+      "subcategory": "outils-atelier",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "factory"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "customs"
+        }
+      ]
+    },
+    {
+      "id": "calibration",
+      "labels": {
+        "en": "Calibration",
+        "fr": "Étalonnage"
+      },
+      "meaning": {
+        "fr": "Référencer un étalon pour une mesure."
+      },
+      "usage": {
+        "fr": "Référencer un étalon pour une mesure."
+      },
+      "keywords": {
+        "en": [
+          "calibration standard",
+          "calibration"
+        ],
+        "fr": [
+          "mesure étalon",
+          "étalonnage"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "calibration standard",
+          "calibration"
+        ],
+        "fr": [
+          "mesure étalon",
+          "étalonnage"
+        ]
+      },
+      "related": [
+        "limits-gauge"
+      ]
+    },
+    {
+      "id": "caliper",
+      "labels": {
+        "en": "Caliper",
+        "fr": "Pied à coulisse"
+      },
+      "meaning": {
+        "fr": "Afficher une mesure dimensionnelle de pièce."
+      },
+      "usage": {
+        "fr": "Afficher une mesure dimensionnelle de pièce."
+      },
+      "keywords": {
+        "en": [
+          "vernier",
+          "caliper"
+        ],
+        "fr": [
+          "mesure de précision",
+          "pied à coulisse"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "vernier",
+          "caliper"
+        ],
+        "fr": [
+          "mesure de précision",
+          "pied à coulisse"
+        ]
+      },
+      "related": [
+        "ruler"
+      ]
+    },
+    {
+      "id": "camshaft",
+      "labels": {
+        "en": "Camshaft",
+        "fr": "Arbre à cames"
+      },
+      "meaning": {
+        "fr": "Identifier une transmission à levée périodique."
+      },
+      "usage": {
+        "fr": "Identifier une transmission à levée périodique."
+      },
+      "keywords": {
+        "en": [
+          "cam shaft",
+          "camshaft",
+          "mechanical part",
+          "assemblage mecanique"
+        ],
+        "fr": [
+          "arbre de distribution",
+          "arbre à cames",
+          "assemblage mécanique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "cam shaft",
+          "camshaft"
+        ],
+        "fr": [
+          "arbre de distribution",
+          "arbre à cames"
+        ]
+      },
+      "related": [
+        "factory",
+        "api-key"
+      ],
+      "subcategory": "assemblage-mecanique",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "factory"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "api-key"
+        }
+      ]
+    },
+    {
+      "id": "circuit-board",
+      "labels": {
+        "en": "Circuit board",
+        "fr": "Circuit imprimé"
+      },
+      "meaning": {
+        "fr": "Identifier une carte dans un assemblage."
+      },
+      "usage": {
+        "fr": "Identifier une carte dans un assemblage."
+      },
+      "keywords": {
+        "en": [
+          "PCB",
+          "circuit board"
+        ],
+        "fr": [
+          "carte électronique",
+          "circuit imprimé"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "PCB",
+          "circuit board"
+        ],
+        "fr": [
+          "carte électronique",
+          "circuit imprimé"
+        ]
+      },
+      "related": [
+        "cpu"
+      ]
+    },
+    {
+      "id": "compression-spring",
+      "labels": {
+        "en": "Compression spring",
+        "fr": "Ressort de compression"
+      },
+      "meaning": {
+        "fr": "Identifier un ressort hélicoïdal en compression."
+      },
+      "usage": {
+        "fr": "Identifier un ressort hélicoïdal en compression."
+      },
+      "keywords": {
+        "en": [
+          "coil spring",
+          "compression spring",
+          "mechanical part",
+          "assemblage mecanique"
+        ],
+        "fr": [
+          "ressort hélicoïdal",
+          "ressort de compression",
+          "assemblage mécanique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "coil spring",
+          "compression spring"
+        ],
+        "fr": [
+          "ressort hélicoïdal",
+          "ressort de compression"
+        ]
+      },
+      "related": [
+        "factory",
+        "end-mill"
+      ],
+      "subcategory": "assemblage-mecanique",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "factory"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "end-mill"
+        }
+      ]
+    },
+    {
+      "id": "conveyor",
+      "labels": {
+        "en": "Conveyor",
+        "fr": "Convoyeur"
+      },
+      "meaning": {
+        "fr": "Suivre une ligne de manutention."
+      },
+      "usage": {
+        "fr": "Suivre une ligne de manutention."
+      },
+      "keywords": {
+        "en": [
+          "conveyor belt",
+          "conveyor"
+        ],
+        "fr": [
+          "tapis de convoyage",
+          "convoyeur"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "conveyor belt",
+          "conveyor"
+        ],
+        "fr": [
+          "tapis de convoyage",
+          "convoyeur"
+        ]
+      },
+      "related": [
+        "forklift"
+      ]
+    },
+    {
+      "id": "cotter-pin",
+      "labels": {
+        "en": "Cotter pin",
+        "fr": "Goupille fendue"
+      },
+      "meaning": {
+        "fr": "Identifier une goupille à rabattre dans la nomenclature."
+      },
+      "usage": {
+        "fr": "Identifier une goupille à rabattre dans la nomenclature."
+      },
+      "keywords": {
+        "en": [
+          "split pin",
+          "cotter pin",
+          "mechanical part",
+          "assemblage mecanique"
+        ],
+        "fr": [
+          "goupille à deux branches",
+          "goupille fendue",
+          "assemblage mécanique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "split pin",
+          "cotter pin"
+        ],
+        "fr": [
+          "goupille à deux branches",
+          "goupille fendue"
+        ]
+      },
+      "related": [
+        "factory",
+        "zipper"
+      ],
+      "subcategory": "assemblage-mecanique",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "factory"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "zipper"
+        }
+      ]
+    },
+    {
+      "id": "countersink",
+      "labels": {
+        "en": "Countersink",
+        "fr": "Fraisure"
+      },
+      "meaning": {
+        "fr": "Spécifier un logement de tête de vis fraisée."
+      },
+      "usage": {
+        "fr": "Spécifier un logement de tête de vis fraisée."
+      },
+      "keywords": {
+        "en": [
+          "countersunk bore",
+          "countersink",
+          "workshop tool",
+          "outils atelier"
+        ],
+        "fr": [
+          "fraisage conique",
+          "fraisure",
+          "outillage d’atelier"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "countersunk bore",
+          "countersink"
+        ],
+        "fr": [
+          "fraisage conique",
+          "fraisure"
+        ]
+      },
+      "related": [
+        "factory",
+        "accessibility"
+      ],
+      "subcategory": "outils-atelier",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "factory"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "accessibility"
+        }
+      ]
+    },
+    {
+      "id": "crane",
+      "labels": {
+        "en": "Crane",
+        "fr": "Grue"
+      },
+      "meaning": {
+        "fr": "Identifier un engin de levage sur chantier."
+      },
+      "usage": {
+        "fr": "Identifier un engin de levage sur chantier."
+      },
+      "keywords": {
+        "en": [
+          "tower crane",
+          "crane"
+        ],
+        "fr": [
+          "grue à tour",
+          "grue"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "tower crane",
+          "crane"
+        ],
+        "fr": [
+          "grue à tour",
+          "grue"
+        ]
+      },
+      "related": [
+        "forklift"
+      ]
+    },
+    {
+      "id": "dial-indicator",
+      "labels": {
+        "en": "Dial indicator",
+        "fr": "Comparateur à cadran"
+      },
+      "meaning": {
+        "fr": "Mesurer un faible déplacement à l’aide d’un palpeur."
+      },
+      "usage": {
+        "fr": "Mesurer un faible déplacement à l’aide d’un palpeur."
+      },
+      "keywords": {
+        "en": [
+          "dial gauge",
+          "dial indicator",
+          "dimensional inspection",
+          "controle dimensionnel"
+        ],
+        "fr": [
+          "palpeur à cadran",
+          "comparateur à cadran",
+          "contrôle dimensionnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "dial gauge",
+          "dial indicator"
+        ],
+        "fr": [
+          "palpeur à cadran",
+          "comparateur à cadran"
+        ]
+      },
+      "related": [
+        "caliper",
+        "lightbulb"
+      ],
+      "subcategory": "controle-dimensionnel",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "caliper"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "lightbulb"
+        }
+      ]
+    },
+    {
+      "id": "drill-press",
+      "labels": {
+        "en": "Drill press",
+        "fr": "Perceuse à colonne"
+      },
+      "meaning": {
+        "fr": "Affecter une opération de perçage à une machine fixe."
+      },
+      "usage": {
+        "fr": "Affecter une opération de perçage à une machine fixe."
+      },
+      "keywords": {
+        "en": [
+          "pillar drill",
+          "drill press",
+          "workshop tool",
+          "outils atelier"
+        ],
+        "fr": [
+          "perçage vertical",
+          "perceuse à colonne",
+          "outillage d’atelier"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "pillar drill",
+          "drill press"
+        ],
+        "fr": [
+          "perçage vertical",
+          "perceuse à colonne"
+        ]
+      },
+      "related": [
+        "factory",
+        "endcap-display"
+      ],
+      "subcategory": "outils-atelier",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "factory"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "endcap-display"
+        }
+      ]
+    },
+    {
+      "id": "end-mill",
+      "labels": {
+        "en": "End mill",
+        "fr": "Fraise en bout"
+      },
+      "meaning": {
+        "fr": "Sélectionner un outil de fraisage à bout plat."
+      },
+      "usage": {
+        "fr": "Sélectionner un outil de fraisage à bout plat."
+      },
+      "keywords": {
+        "en": [
+          "milling cutter",
+          "end mill",
+          "workshop tool",
+          "outils atelier"
+        ],
+        "fr": [
+          "outil de fraisage",
+          "fraise en bout",
+          "outillage d’atelier"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "milling cutter",
+          "end mill"
+        ],
+        "fr": [
+          "outil de fraisage",
+          "fraise en bout"
+        ]
+      },
+      "related": [
+        "factory",
+        "necktie"
+      ],
+      "subcategory": "outils-atelier",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "factory"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "necktie"
+        }
+      ]
+    },
+    {
+      "id": "engine-lathe",
+      "labels": {
+        "en": "Engine lathe",
+        "fr": "Tour conventionnel"
+      },
+      "meaning": {
+        "fr": "Planifier le tournage d’une pièce."
+      },
+      "usage": {
+        "fr": "Planifier le tournage d’une pièce."
+      },
+      "keywords": {
+        "en": [
+          "metal lathe",
+          "engine lathe",
+          "workshop tool",
+          "outils atelier"
+        ],
+        "fr": [
+          "tour à métaux",
+          "tour conventionnel",
+          "outillage d’atelier"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "metal lathe",
+          "engine lathe"
+        ],
+        "fr": [
+          "tour à métaux",
+          "tour conventionnel"
+        ]
+      },
+      "related": [
+        "factory",
+        "tile-rack"
+      ],
+      "subcategory": "outils-atelier",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "factory"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "tile-rack"
+        }
+      ]
+    },
+    {
+      "id": "factory",
+      "labels": {
+        "en": "Factory",
+        "fr": "Usine"
+      },
+      "meaning": {
+        "fr": "Localiser une usine de production."
+      },
+      "usage": {
+        "fr": "Localiser une usine de production."
+      },
+      "keywords": {
+        "en": [
+          "plant",
+          "factory"
+        ],
+        "fr": [
+          "site industriel",
+          "usine"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "plant",
+          "factory"
+        ],
+        "fr": [
+          "site industriel",
+          "usine"
+        ]
+      },
+      "related": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "feeler-gauge",
+      "labels": {
+        "en": "Feeler gauge",
+        "fr": "Jeu de cales"
+      },
+      "meaning": {
+        "fr": "Contrôler un jeu mécanique à l’aide de lames."
+      },
+      "usage": {
+        "fr": "Contrôler un jeu mécanique à l’aide de lames."
+      },
+      "keywords": {
+        "en": [
+          "thickness blades",
+          "feeler gauge",
+          "dimensional inspection",
+          "controle dimensionnel"
+        ],
+        "fr": [
+          "jauges d’épaisseur",
+          "jeu de cales",
+          "contrôle dimensionnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "thickness blades",
+          "feeler gauge"
+        ],
+        "fr": [
+          "jauges d’épaisseur",
+          "jeu de cales"
+        ]
+      },
+      "related": [
+        "caliper",
+        "weaving-loom"
+      ],
+      "subcategory": "controle-dimensionnel",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "caliper"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "weaving-loom"
+        }
+      ]
+    },
+    {
+      "id": "gauge-blocks",
+      "labels": {
+        "en": "Gauge blocks",
+        "fr": "Cales étalons"
+      },
+      "meaning": {
+        "fr": "Composer une longueur de référence."
+      },
+      "usage": {
+        "fr": "Composer une longueur de référence."
+      },
+      "keywords": {
+        "en": [
+          "slip gauges",
+          "gauge blocks",
+          "dimensional inspection",
+          "controle dimensionnel"
+        ],
+        "fr": [
+          "blocs étalons",
+          "cales étalons",
+          "contrôle dimensionnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "slip gauges",
+          "gauge blocks"
+        ],
+        "fr": [
+          "blocs étalons",
+          "cales étalons"
+        ]
+      },
+      "related": [
+        "caliper",
+        "paid-reach"
+      ],
+      "subcategory": "controle-dimensionnel",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "caliper"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "paid-reach"
+        }
+      ]
+    },
+    {
+      "id": "hammer",
+      "labels": {
+        "en": "Hammer",
+        "fr": "Marteau"
+      },
+      "meaning": {
+        "fr": "Identifier les travaux de frappe ou de fixation."
+      },
+      "usage": {
+        "fr": "Identifier les travaux de frappe ou de fixation."
+      },
+      "keywords": {
+        "en": [
+          "hammer tool",
+          "hammer"
+        ],
+        "fr": [
+          "frappe",
+          "marteau"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "hammer tool",
+          "hammer"
+        ],
+        "fr": [
+          "frappe",
+          "marteau"
+        ]
+      },
+      "related": [
+        "wrench"
+      ]
+    },
+    {
+      "id": "hard-hat",
+      "labels": {
+        "en": "Hard hat",
+        "fr": "Casque de chantier"
+      },
+      "meaning": {
+        "fr": "Signaler l’équipement de protection de tête."
+      },
+      "usage": {
+        "fr": "Signaler l’équipement de protection de tête."
+      },
+      "keywords": {
+        "en": [
+          "safety helmet",
+          "hard hat"
+        ],
+        "fr": [
+          "casque de protection",
+          "casque de chantier"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "safety helmet",
+          "hard hat"
+        ],
+        "fr": [
+          "casque de protection",
+          "casque de chantier"
+        ]
+      },
+      "related": [
+        "shield-protection"
+      ]
+    },
+    {
+      "id": "outside-micrometer",
+      "labels": {
+        "en": "Outside micrometer",
+        "fr": "Micromètre extérieur"
+      },
+      "meaning": {
+        "fr": "Contrôler une cote extérieure au micromètre."
+      },
+      "usage": {
+        "fr": "Contrôler une cote extérieure au micromètre."
+      },
+      "keywords": {
+        "en": [
+          "outside micrometer",
+          "dimensional inspection",
+          "controle dimensionnel"
+        ],
+        "fr": [
+          "palmer",
+          "micromètre extérieur",
+          "contrôle dimensionnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "outside micrometer"
+        ],
+        "fr": [
+          "palmer",
+          "micromètre extérieur"
+        ]
+      },
+      "related": [
+        "caliper",
+        "frying-pan"
+      ],
+      "subcategory": "controle-dimensionnel",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "caliper"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "frying-pan"
+        }
+      ]
+    },
+    {
+      "id": "pulley-belt",
+      "labels": {
+        "en": "Pulley belt",
+        "fr": "Courroie de transmission"
+      },
+      "meaning": {
+        "fr": "Repérer une transmission par poulies et courroie."
+      },
+      "usage": {
+        "fr": "Repérer une transmission par poulies et courroie."
+      },
+      "keywords": {
+        "en": [
+          "belt drive",
+          "pulley belt",
+          "mechanical part",
+          "assemblage mecanique"
+        ],
+        "fr": [
+          "entraînement par courroie",
+          "courroie de transmission",
+          "assemblage mécanique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "belt drive",
+          "pulley belt"
+        ],
+        "fr": [
+          "entraînement par courroie",
+          "courroie de transmission"
+        ]
+      },
+      "related": [
+        "factory",
+        "status-error--filled"
+      ],
+      "subcategory": "assemblage-mecanique",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "factory"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-error--filled"
+        }
+      ]
+    },
+    {
+      "id": "retaining-ring",
+      "labels": {
+        "en": "Retaining ring",
+        "fr": "Anneau d’arrêt"
+      },
+      "meaning": {
+        "fr": "Sélectionner un anneau d’arrêt pour un axe."
+      },
+      "usage": {
+        "fr": "Sélectionner un anneau d’arrêt pour un axe."
+      },
+      "keywords": {
+        "en": [
+          "snap ring",
+          "retaining ring",
+          "mechanical part",
+          "assemblage mecanique"
+        ],
+        "fr": [
+          "circlip",
+          "anneau d’arrêt",
+          "assemblage mécanique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "snap ring",
+          "retaining ring"
+        ],
+        "fr": [
+          "circlip",
+          "anneau d’arrêt"
+        ]
+      },
+      "related": [
+        "factory",
+        "iris-aperture"
+      ],
+      "subcategory": "assemblage-mecanique",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "factory"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "iris-aperture"
+        }
+      ]
+    },
+    {
+      "id": "robot-arm",
+      "labels": {
+        "en": "Robot arm",
+        "fr": "Bras robotisé"
+      },
+      "meaning": {
+        "fr": "Identifier une cellule robotisée."
+      },
+      "usage": {
+        "fr": "Identifier une cellule robotisée."
+      },
+      "keywords": {
+        "en": [
+          "industrial robot",
+          "robot arm"
+        ],
+        "fr": [
+          "automate industriel",
+          "bras robotisé"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "industrial robot",
+          "robot arm"
+        ],
+        "fr": [
+          "automate industriel",
+          "bras robotisé"
+        ]
+      },
+      "related": [
+        "cpu"
+      ]
+    },
+    {
+      "id": "runout-check",
+      "labels": {
+        "en": "Runout check",
+        "fr": "Contrôle du faux-rond"
+      },
+      "meaning": {
+        "fr": "Vérifier le battement radial d’une pièce en rotation."
+      },
+      "usage": {
+        "fr": "Vérifier le battement radial d’une pièce en rotation."
+      },
+      "keywords": {
+        "en": [
+          "radial runout",
+          "runout check",
+          "dimensional inspection",
+          "controle dimensionnel"
+        ],
+        "fr": [
+          "battement radial",
+          "contrôle du faux-rond",
+          "contrôle dimensionnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "radial runout",
+          "runout check"
+        ],
+        "fr": [
+          "battement radial",
+          "contrôle du faux-rond"
+        ]
+      },
+      "related": [
+        "caliper",
+        "guitar"
+      ],
+      "subcategory": "controle-dimensionnel",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "caliper"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "guitar"
+        }
+      ]
+    },
+    {
+      "id": "screwdriver",
+      "labels": {
+        "en": "Screwdriver",
+        "fr": "Tournevis"
+      },
+      "meaning": {
+        "fr": "Identifier un outil de vissage manuel."
+      },
+      "usage": {
+        "fr": "Identifier un outil de vissage manuel."
+      },
+      "keywords": {
+        "en": [
+          "driver tool",
+          "screwdriver"
+        ],
+        "fr": [
+          "vissage",
+          "tournevis"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "driver tool",
+          "screwdriver"
+        ],
+        "fr": [
+          "vissage",
+          "tournevis"
+        ]
+      },
+      "related": [
+        "wrench"
+      ]
+    },
+    {
+      "id": "shaft-coupling",
+      "labels": {
+        "en": "Shaft coupling",
+        "fr": "Accouplement d’arbres"
+      },
+      "meaning": {
+        "fr": "Relier deux arbres de transmission."
+      },
+      "usage": {
+        "fr": "Relier deux arbres de transmission."
+      },
+      "keywords": {
+        "en": [
+          "shaft coupler",
+          "shaft coupling",
+          "mechanical part",
+          "assemblage mecanique"
+        ],
+        "fr": [
+          "manchon mécanique",
+          "accouplement d’arbres",
+          "assemblage mécanique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "shaft coupler",
+          "shaft coupling"
+        ],
+        "fr": [
+          "manchon mécanique",
+          "accouplement d’arbres"
+        ]
+      },
+      "related": [
+        "factory",
+        "box-plot"
+      ],
+      "subcategory": "assemblage-mecanique",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "factory"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "box-plot"
+        }
+      ]
+    },
+    {
+      "id": "shaft-key",
+      "labels": {
+        "en": "Shaft key",
+        "fr": "Clavette"
+      },
+      "meaning": {
+        "fr": "Spécifier la liaison entre un arbre et son moyeu."
+      },
+      "usage": {
+        "fr": "Spécifier la liaison entre un arbre et son moyeu."
+      },
+      "keywords": {
+        "en": [
+          "machine key",
+          "shaft key",
+          "mechanical part",
+          "assemblage mecanique"
+        ],
+        "fr": [
+          "clavette parallèle",
+          "clavette",
+          "assemblage mécanique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "machine key",
+          "shaft key"
+        ],
+        "fr": [
+          "clavette parallèle",
+          "clavette"
+        ]
+      },
+      "related": [
+        "factory",
+        "status-verified-seal"
+      ],
+      "subcategory": "assemblage-mecanique",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "factory"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-verified-seal"
+        }
+      ]
+    },
+    {
+      "id": "surface-plate",
+      "labels": {
+        "en": "Surface plate",
+        "fr": "Marbre de contrôle"
+      },
+      "meaning": {
+        "fr": "Identifier une surface plane de référence."
+      },
+      "usage": {
+        "fr": "Identifier une surface plane de référence."
+      },
+      "keywords": {
+        "en": [
+          "inspection plate",
+          "surface plate",
+          "dimensional inspection",
+          "controle dimensionnel"
+        ],
+        "fr": [
+          "table de référence",
+          "marbre de contrôle",
+          "contrôle dimensionnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "inspection plate",
+          "surface plate"
+        ],
+        "fr": [
+          "table de référence",
+          "marbre de contrôle"
+        ]
+      },
+      "related": [
+        "caliper",
+        "biometric-iris"
+      ],
+      "subcategory": "controle-dimensionnel",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "caliper"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "biometric-iris"
+        }
+      ]
+    },
+    {
+      "id": "surface-roughness",
+      "labels": {
+        "en": "Surface roughness",
+        "fr": "État de surface"
+      },
+      "meaning": {
+        "fr": "Indiquer la finition attendue d’une surface usinée."
+      },
+      "usage": {
+        "fr": "Indiquer la finition attendue d’une surface usinée."
+      },
+      "keywords": {
+        "en": [
+          "surface finish",
+          "surface roughness",
+          "dimensional inspection",
+          "controle dimensionnel"
+        ],
+        "fr": [
+          "rugosité",
+          "état de surface",
+          "contrôle dimensionnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "surface finish",
+          "surface roughness"
+        ],
+        "fr": [
+          "rugosité",
+          "état de surface"
+        ]
+      },
+      "related": [
+        "caliper",
+        "rover"
+      ],
+      "subcategory": "controle-dimensionnel",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "caliper"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "rover"
+        }
+      ]
+    },
+    {
+      "id": "tap-and-die",
+      "labels": {
+        "en": "Tap and die",
+        "fr": "Taraudage"
+      },
+      "meaning": {
+        "fr": "Planifier la création d’un filetage intérieur."
+      },
+      "usage": {
+        "fr": "Planifier la création d’un filetage intérieur."
+      },
+      "keywords": {
+        "en": [
+          "thread tapping",
+          "tap and die",
+          "workshop tool",
+          "outils atelier"
+        ],
+        "fr": [
+          "taraud manuel",
+          "taraudage",
+          "outillage d’atelier"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "thread tapping",
+          "tap and die"
+        ],
+        "fr": [
+          "taraud manuel",
+          "taraudage"
+        ]
+      },
+      "related": [
+        "factory",
+        "quorum"
+      ],
+      "subcategory": "outils-atelier",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "factory"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "quorum"
+        }
+      ]
+    },
+    {
+      "id": "thread-pitch-gauge",
+      "labels": {
+        "en": "Thread pitch gauge",
+        "fr": "Jauge de filetage"
+      },
+      "meaning": {
+        "fr": "Identifier le pas d’un filetage."
+      },
+      "usage": {
+        "fr": "Identifier le pas d’un filetage."
+      },
+      "keywords": {
+        "en": [
+          "screw pitch gauge",
+          "thread pitch gauge",
+          "dimensional inspection",
+          "controle dimensionnel"
+        ],
+        "fr": [
+          "peigne à filets",
+          "jauge de filetage",
+          "contrôle dimensionnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "screw pitch gauge",
+          "thread pitch gauge"
+        ],
+        "fr": [
+          "peigne à filets",
+          "jauge de filetage"
+        ]
+      },
+      "related": [
+        "caliper",
+        "cloche"
+      ],
+      "subcategory": "controle-dimensionnel",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "caliper"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "cloche"
+        }
+      ]
+    },
+    {
+      "id": "torque-wrench",
+      "labels": {
+        "en": "Torque wrench",
+        "fr": "Clé dynamométrique"
+      },
+      "meaning": {
+        "fr": "Renseigner un serrage au couple contrôlé."
+      },
+      "usage": {
+        "fr": "Renseigner un serrage au couple contrôlé."
+      },
+      "keywords": {
+        "en": [
+          "torque handle",
+          "torque wrench",
+          "workshop tool",
+          "outils atelier"
+        ],
+        "fr": [
+          "clé à couple",
+          "clé dynamométrique",
+          "outillage d’atelier"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "torque handle",
+          "torque wrench"
+        ],
+        "fr": [
+          "clé à couple",
+          "clé dynamométrique"
+        ]
+      },
+      "related": [
+        "factory",
+        "search-replace"
+      ],
+      "subcategory": "outils-atelier",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "factory"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "search-replace"
+        }
+      ]
+    },
+    {
+      "id": "valve",
+      "labels": {
+        "en": "Valve",
+        "fr": "Vanne"
+      },
+      "meaning": {
+        "fr": "Identifier une vanne sur un circuit."
+      },
+      "usage": {
+        "fr": "Identifier une vanne sur un circuit."
+      },
+      "keywords": {
+        "en": [
+          "shutoff valve",
+          "valve"
+        ],
+        "fr": [
+          "robinet d’arrêt",
+          "vanne"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "shutoff valve",
+          "valve"
+        ],
+        "fr": [
+          "robinet d’arrêt",
+          "vanne"
+        ]
+      },
+      "related": [
+        "water-tap"
+      ]
+    },
+    {
+      "id": "worm-gear",
+      "labels": {
+        "en": "Worm gear",
+        "fr": "Vis sans fin"
+      },
+      "meaning": {
+        "fr": "Identifier une transmission à vis sans fin."
+      },
+      "usage": {
+        "fr": "Identifier une transmission à vis sans fin."
+      },
+      "keywords": {
+        "en": [
+          "worm drive",
+          "worm gear",
+          "mechanical part",
+          "assemblage mecanique"
+        ],
+        "fr": [
+          "engrenage à vis",
+          "vis sans fin",
+          "assemblage mécanique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "worm drive",
+          "worm gear"
+        ],
+        "fr": [
+          "engrenage à vis",
+          "vis sans fin"
+        ]
+      },
+      "related": [
+        "factory",
+        "geothermal-loop"
+      ],
+      "subcategory": "assemblage-mecanique",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "factory"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "geothermal-loop"
+        }
+      ]
+    },
+    {
+      "id": "wrench",
+      "labels": {
+        "en": "Wrench",
+        "fr": "Clé plate"
+      },
+      "meaning": {
+        "fr": "Ouvrir une intervention de maintenance mécanique."
+      },
+      "usage": {
+        "fr": "Ouvrir une intervention de maintenance mécanique."
+      },
+      "keywords": {
+        "en": [
+          "spanner",
+          "wrench"
+        ],
+        "fr": [
+          "outil de serrage",
+          "clé plate"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "spanner",
+          "wrench"
+        ],
+        "fr": [
+          "outil de serrage",
+          "clé plate"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    }
+  ]
+}

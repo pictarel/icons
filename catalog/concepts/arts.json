@@ -1,0 +1,1279 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "arts",
+  "concepts": [
+    {
+      "id": "amphora",
+      "labels": {
+        "en": "Amphora",
+        "fr": "Amphore"
+      },
+      "meaning": {
+        "fr": "Identifier une céramique à deux anses."
+      },
+      "usage": {
+        "fr": "Identifier une céramique à deux anses."
+      },
+      "keywords": {
+        "en": [
+          "ancient vessel",
+          "amphora",
+          "arts and crafts",
+          "metiers art"
+        ],
+        "fr": [
+          "vase antique",
+          "amphore",
+          "métiers d’art"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "ancient vessel",
+          "amphora"
+        ],
+        "fr": [
+          "vase antique",
+          "amphore"
+        ]
+      },
+      "related": [
+        "brand-palette",
+        "server-region"
+      ],
+      "subcategory": "metiers-art",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "brand-palette"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "server-region"
+        }
+      ]
+    },
+    {
+      "id": "archaeology-trench",
+      "labels": {
+        "en": "Archaeology trench",
+        "fr": "Sondage archéologique"
+      },
+      "meaning": {
+        "fr": "Documenter une unité de fouille."
+      },
+      "usage": {
+        "fr": "Documenter une unité de fouille."
+      },
+      "keywords": {
+        "en": [
+          "archaeological trench",
+          "archaeology trench",
+          "arts and crafts",
+          "metiers art"
+        ],
+        "fr": [
+          "fouille en coupe",
+          "sondage archéologique",
+          "métiers d’art"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "archaeological trench",
+          "archaeology trench"
+        ],
+        "fr": [
+          "fouille en coupe",
+          "sondage archéologique"
+        ]
+      },
+      "related": [
+        "brand-palette",
+        "supernova"
+      ],
+      "subcategory": "metiers-art",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "brand-palette"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "supernova"
+        }
+      ]
+    },
+    {
+      "id": "artifact-id",
+      "labels": {
+        "en": "Artifact id",
+        "fr": "Numéro d’inventaire d’œuvre"
+      },
+      "meaning": {
+        "fr": "Associer un objet à sa référence d’inventaire."
+      },
+      "usage": {
+        "fr": "Associer un objet à sa référence d’inventaire."
+      },
+      "keywords": {
+        "en": [
+          "accession number",
+          "artifact id",
+          "museum collection",
+          "museographie"
+        ],
+        "fr": [
+          "récolement",
+          "numéro d’inventaire d’œuvre",
+          "médiation culturelle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "accession number",
+          "artifact id"
+        ],
+        "fr": [
+          "récolement",
+          "numéro d’inventaire d’œuvre"
+        ]
+      },
+      "related": [
+        "book-open",
+        "service-bell"
+      ],
+      "subcategory": "museographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "book-open"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "service-bell"
+        }
+      ]
+    },
+    {
+      "id": "audio-guide",
+      "labels": {
+        "en": "Audio guide",
+        "fr": "Audioguide"
+      },
+      "meaning": {
+        "fr": "Écouter le commentaire associé à une œuvre."
+      },
+      "usage": {
+        "fr": "Écouter le commentaire associé à une œuvre."
+      },
+      "keywords": {
+        "en": [
+          "museum audio guide",
+          "audio guide",
+          "museum collection",
+          "museographie"
+        ],
+        "fr": [
+          "visite commentée",
+          "audioguide",
+          "médiation culturelle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "museum audio guide",
+          "audio guide"
+        ],
+        "fr": [
+          "visite commentée",
+          "audioguide"
+        ]
+      },
+      "related": [
+        "book-open",
+        "fuel-pump"
+      ],
+      "subcategory": "museographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "book-open"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "fuel-pump"
+        }
+      ]
+    },
+    {
+      "id": "condition-report",
+      "labels": {
+        "en": "Condition report",
+        "fr": "Constat d’état"
+      },
+      "meaning": {
+        "fr": "Consigner l’état matériel d’une œuvre."
+      },
+      "usage": {
+        "fr": "Consigner l’état matériel d’une œuvre."
+      },
+      "keywords": {
+        "en": [
+          "condition survey",
+          "condition report",
+          "museum collection",
+          "museographie"
+        ],
+        "fr": [
+          "fiche de conservation",
+          "constat d’état",
+          "médiation culturelle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "condition survey",
+          "condition report"
+        ],
+        "fr": [
+          "fiche de conservation",
+          "constat d’état"
+        ]
+      },
+      "related": [
+        "book-open",
+        "expense-report"
+      ],
+      "subcategory": "museographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "book-open"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "expense-report"
+        }
+      ]
+    },
+    {
+      "id": "curator-tour",
+      "labels": {
+        "en": "Curator tour",
+        "fr": "Visite guidée"
+      },
+      "meaning": {
+        "fr": "Rejoindre un parcours accompagné."
+      },
+      "usage": {
+        "fr": "Rejoindre un parcours accompagné."
+      },
+      "keywords": {
+        "en": [
+          "guided tour",
+          "curator tour",
+          "museum collection",
+          "museographie"
+        ],
+        "fr": [
+          "parcours commenté",
+          "visite guidée",
+          "médiation culturelle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "guided tour",
+          "curator tour"
+        ],
+        "fr": [
+          "parcours commenté",
+          "visite guidée"
+        ]
+      },
+      "related": [
+        "book-open",
+        "checkpoint-flag"
+      ],
+      "subcategory": "museographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "book-open"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "checkpoint-flag"
+        }
+      ]
+    },
+    {
+      "id": "display-case",
+      "labels": {
+        "en": "Display case",
+        "fr": "Vitrine de musée"
+      },
+      "meaning": {
+        "fr": "Affecter un objet à une vitrine."
+      },
+      "usage": {
+        "fr": "Affecter un objet à une vitrine."
+      },
+      "keywords": {
+        "en": [
+          "museum showcase",
+          "display case",
+          "museum collection",
+          "museographie"
+        ],
+        "fr": [
+          "vitrine d’exposition",
+          "vitrine de musée",
+          "médiation culturelle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "museum showcase",
+          "display case"
+        ],
+        "fr": [
+          "vitrine d’exposition",
+          "vitrine de musée"
+        ]
+      },
+      "related": [
+        "book-open",
+        "public-notice"
+      ],
+      "subcategory": "museographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "book-open"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "public-notice"
+        }
+      ]
+    },
+    {
+      "id": "exhibit-light",
+      "labels": {
+        "en": "Exhibit light",
+        "fr": "Éclairage d’exposition"
+      },
+      "meaning": {
+        "fr": "Régler l’éclairage ciblé d’une œuvre."
+      },
+      "usage": {
+        "fr": "Régler l’éclairage ciblé d’une œuvre."
+      },
+      "keywords": {
+        "en": [
+          "gallery spotlight",
+          "exhibit light",
+          "museum collection",
+          "museographie"
+        ],
+        "fr": [
+          "spot d’œuvre",
+          "éclairage d’exposition",
+          "médiation culturelle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "gallery spotlight",
+          "exhibit light"
+        ],
+        "fr": [
+          "spot d’œuvre",
+          "éclairage d’exposition"
+        ]
+      },
+      "related": [
+        "book-open",
+        "scroll-to-top"
+      ],
+      "subcategory": "museographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "book-open"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "scroll-to-top"
+        }
+      ]
+    },
+    {
+      "id": "exhibit-loan",
+      "labels": {
+        "en": "Exhibit loan",
+        "fr": "Prêt d’œuvre"
+      },
+      "meaning": {
+        "fr": "Suivre une œuvre prêtée à une institution."
+      },
+      "usage": {
+        "fr": "Suivre une œuvre prêtée à une institution."
+      },
+      "keywords": {
+        "en": [
+          "artwork loan",
+          "exhibit loan",
+          "museum collection",
+          "museographie"
+        ],
+        "fr": [
+          "prêt muséal",
+          "prêt d’œuvre",
+          "médiation culturelle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "artwork loan",
+          "exhibit loan"
+        ],
+        "fr": [
+          "prêt muséal",
+          "prêt d’œuvre"
+        ]
+      },
+      "related": [
+        "book-open",
+        "shape-exclude"
+      ],
+      "subcategory": "museographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "book-open"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "shape-exclude"
+        }
+      ]
+    },
+    {
+      "id": "film-reel",
+      "labels": {
+        "en": "Film reel",
+        "fr": "Bobine de cinéma"
+      },
+      "meaning": {
+        "fr": "Classer un support cinématographique analogique."
+      },
+      "usage": {
+        "fr": "Classer un support cinématographique analogique."
+      },
+      "keywords": {
+        "en": [
+          "cinema reel",
+          "film reel",
+          "arts and crafts",
+          "metiers art"
+        ],
+        "fr": [
+          "bobine de projection",
+          "bobine de cinéma",
+          "métiers d’art"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "cinema reel",
+          "film reel"
+        ],
+        "fr": [
+          "bobine de projection",
+          "bobine de cinéma"
+        ]
+      },
+      "related": [
+        "brand-palette",
+        "status-info--filled"
+      ],
+      "subcategory": "metiers-art",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "brand-palette"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-info--filled"
+        }
+      ]
+    },
+    {
+      "id": "gallery-wall",
+      "labels": {
+        "en": "Gallery wall",
+        "fr": "Accrochage"
+      },
+      "meaning": {
+        "fr": "Organiser plusieurs œuvres sur un mur."
+      },
+      "usage": {
+        "fr": "Organiser plusieurs œuvres sur un mur."
+      },
+      "keywords": {
+        "en": [
+          "gallery hang",
+          "gallery wall",
+          "museum collection",
+          "museographie"
+        ],
+        "fr": [
+          "mur d’exposition",
+          "accrochage",
+          "médiation culturelle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "gallery hang",
+          "gallery wall"
+        ],
+        "fr": [
+          "mur d’exposition",
+          "accrochage"
+        ]
+      },
+      "related": [
+        "book-open",
+        "contrast"
+      ],
+      "subcategory": "museographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "book-open"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "contrast"
+        }
+      ]
+    },
+    {
+      "id": "inkwell",
+      "labels": {
+        "en": "Inkwell",
+        "fr": "Encrier"
+      },
+      "meaning": {
+        "fr": "Identifier une fourniture de calligraphie."
+      },
+      "usage": {
+        "fr": "Identifier une fourniture de calligraphie."
+      },
+      "keywords": {
+        "en": [
+          "ink pot",
+          "inkwell",
+          "arts and crafts",
+          "metiers art"
+        ],
+        "fr": [
+          "flacon d’encre",
+          "encrier",
+          "métiers d’art"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "ink pot",
+          "inkwell"
+        ],
+        "fr": [
+          "flacon d’encre",
+          "encrier"
+        ]
+      },
+      "related": [
+        "brand-palette",
+        "milk-churn"
+      ],
+      "subcategory": "metiers-art",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "brand-palette"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "milk-churn"
+        }
+      ]
+    },
+    {
+      "id": "manuscript-scroll",
+      "labels": {
+        "en": "Manuscript scroll",
+        "fr": "Manuscrit ancien"
+      },
+      "meaning": {
+        "fr": "Classer une œuvre écrite sur rouleau."
+      },
+      "usage": {
+        "fr": "Classer une œuvre écrite sur rouleau."
+      },
+      "keywords": {
+        "en": [
+          "manuscript roll",
+          "manuscript scroll",
+          "arts and crafts",
+          "metiers art"
+        ],
+        "fr": [
+          "rouleau manuscrit",
+          "manuscrit ancien",
+          "métiers d’art"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "manuscript roll",
+          "manuscript scroll"
+        ],
+        "fr": [
+          "rouleau manuscrit",
+          "manuscrit ancien"
+        ]
+      },
+      "related": [
+        "brand-palette",
+        "quest-scroll"
+      ],
+      "subcategory": "metiers-art",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "brand-palette"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "quest-scroll"
+        }
+      ]
+    },
+    {
+      "id": "mosaic",
+      "labels": {
+        "en": "Mosaic",
+        "fr": "Mosaïque"
+      },
+      "meaning": {
+        "fr": "Classer un décor formé de tesselles."
+      },
+      "usage": {
+        "fr": "Classer un décor formé de tesselles."
+      },
+      "keywords": {
+        "en": [
+          "tessera mosaic",
+          "mosaic",
+          "arts and crafts",
+          "metiers art"
+        ],
+        "fr": [
+          "tesselles",
+          "mosaïque",
+          "métiers d’art"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "tessera mosaic",
+          "mosaic"
+        ],
+        "fr": [
+          "tesselles",
+          "mosaïque"
+        ]
+      },
+      "related": [
+        "brand-palette",
+        "map-tiles"
+      ],
+      "subcategory": "metiers-art",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "brand-palette"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "map-tiles"
+        }
+      ]
+    },
+    {
+      "id": "museum-label",
+      "labels": {
+        "en": "Museum label",
+        "fr": "Cartel d’œuvre"
+      },
+      "meaning": {
+        "fr": "Afficher le titre et la provenance d’une œuvre."
+      },
+      "usage": {
+        "fr": "Afficher le titre et la provenance d’une œuvre."
+      },
+      "keywords": {
+        "en": [
+          "object label",
+          "museum label",
+          "museum collection",
+          "museographie"
+        ],
+        "fr": [
+          "étiquette de musée",
+          "cartel d’œuvre",
+          "médiation culturelle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "object label",
+          "museum label"
+        ],
+        "fr": [
+          "étiquette de musée",
+          "cartel d’œuvre"
+        ]
+      },
+      "related": [
+        "book-open",
+        "access-request"
+      ],
+      "subcategory": "museographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "book-open"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "access-request"
+        }
+      ]
+    },
+    {
+      "id": "picture-frame",
+      "labels": {
+        "en": "Picture frame",
+        "fr": "Cadre d’exposition"
+      },
+      "meaning": {
+        "fr": "Identifier l’encadrement matériel d’une œuvre."
+      },
+      "usage": {
+        "fr": "Identifier l’encadrement matériel d’une œuvre."
+      },
+      "keywords": {
+        "en": [
+          "gallery frame",
+          "picture frame",
+          "museum collection",
+          "museographie"
+        ],
+        "fr": [
+          "encadrement",
+          "cadre d’exposition",
+          "médiation culturelle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "gallery frame",
+          "picture frame"
+        ],
+        "fr": [
+          "encadrement",
+          "cadre d’exposition"
+        ]
+      },
+      "related": [
+        "book-open",
+        "virtual-machine"
+      ],
+      "subcategory": "museographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "book-open"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "virtual-machine"
+        }
+      ]
+    },
+    {
+      "id": "pottery-wheel",
+      "labels": {
+        "en": "Pottery wheel",
+        "fr": "Tour de potier"
+      },
+      "meaning": {
+        "fr": "Identifier un poste de tournage céramique."
+      },
+      "usage": {
+        "fr": "Identifier un poste de tournage céramique."
+      },
+      "keywords": {
+        "en": [
+          "potter wheel",
+          "pottery wheel",
+          "arts and crafts",
+          "metiers art"
+        ],
+        "fr": [
+          "tournage céramique",
+          "tour de potier",
+          "métiers d’art"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "potter wheel",
+          "pottery wheel"
+        ],
+        "fr": [
+          "tournage céramique",
+          "tour de potier"
+        ]
+      },
+      "related": [
+        "brand-palette",
+        "tree"
+      ],
+      "subcategory": "metiers-art",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "brand-palette"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "tree"
+        }
+      ]
+    },
+    {
+      "id": "quill",
+      "labels": {
+        "en": "Quill",
+        "fr": "Plume d’écriture"
+      },
+      "meaning": {
+        "fr": "Identifier une activité d’écriture manuscrite."
+      },
+      "usage": {
+        "fr": "Identifier une activité d’écriture manuscrite."
+      },
+      "keywords": {
+        "en": [
+          "writing quill",
+          "quill",
+          "arts and crafts",
+          "metiers art"
+        ],
+        "fr": [
+          "plume manuscrite",
+          "plume d’écriture",
+          "métiers d’art"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "writing quill",
+          "quill"
+        ],
+        "fr": [
+          "plume manuscrite",
+          "plume d’écriture"
+        ]
+      },
+      "related": [
+        "brand-palette",
+        "whisk"
+      ],
+      "subcategory": "metiers-art",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "brand-palette"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "whisk"
+        }
+      ]
+    },
+    {
+      "id": "sculpture-bust",
+      "labels": {
+        "en": "Sculpture bust",
+        "fr": "Buste sculpté"
+      },
+      "meaning": {
+        "fr": "Classer une sculpture en buste."
+      },
+      "usage": {
+        "fr": "Classer une sculpture en buste."
+      },
+      "keywords": {
+        "en": [
+          "portrait bust",
+          "sculpture bust",
+          "museum collection",
+          "museographie"
+        ],
+        "fr": [
+          "portrait en volume",
+          "buste sculpté",
+          "médiation culturelle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "portrait bust",
+          "sculpture bust"
+        ],
+        "fr": [
+          "portrait en volume",
+          "buste sculpté"
+        ]
+      },
+      "related": [
+        "book-open",
+        "metronome"
+      ],
+      "subcategory": "museographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "book-open"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "metronome"
+        }
+      ]
+    },
+    {
+      "id": "stage-curtain",
+      "labels": {
+        "en": "Stage curtain",
+        "fr": "Rideau de scène"
+      },
+      "meaning": {
+        "fr": "Identifier l’espace de représentation."
+      },
+      "usage": {
+        "fr": "Identifier l’espace de représentation."
+      },
+      "keywords": {
+        "en": [
+          "stage drape",
+          "stage curtain",
+          "arts and crafts",
+          "metiers art"
+        ],
+        "fr": [
+          "ouverture du rideau",
+          "rideau de scène",
+          "métiers d’art"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "stage drape",
+          "stage curtain"
+        ],
+        "fr": [
+          "ouverture du rideau",
+          "rideau de scène"
+        ]
+      },
+      "related": [
+        "brand-palette",
+        "maze"
+      ],
+      "subcategory": "metiers-art",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "brand-palette"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "maze"
+        }
+      ]
+    },
+    {
+      "id": "stained-glass",
+      "labels": {
+        "en": "Stained glass",
+        "fr": "Vitrail"
+      },
+      "meaning": {
+        "fr": "Identifier une verrière de patrimoine."
+      },
+      "usage": {
+        "fr": "Identifier une verrière de patrimoine."
+      },
+      "keywords": {
+        "en": [
+          "stained glass window",
+          "stained glass",
+          "arts and crafts",
+          "metiers art"
+        ],
+        "fr": [
+          "verrière figurée",
+          "vitrail",
+          "métiers d’art"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "stained glass window",
+          "stained glass"
+        ],
+        "fr": [
+          "verrière figurée",
+          "vitrail"
+        ]
+      },
+      "related": [
+        "brand-palette",
+        "building-section"
+      ],
+      "subcategory": "metiers-art",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "brand-palette"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "building-section"
+        }
+      ]
+    },
+    {
+      "id": "statue-plinth",
+      "labels": {
+        "en": "Statue plinth",
+        "fr": "Socle de sculpture"
+      },
+      "meaning": {
+        "fr": "Référencer un support de présentation."
+      },
+      "usage": {
+        "fr": "Référencer un support de présentation."
+      },
+      "keywords": {
+        "en": [
+          "exhibit plinth",
+          "statue plinth",
+          "museum collection",
+          "museographie"
+        ],
+        "fr": [
+          "piédestal",
+          "socle de sculpture",
+          "médiation culturelle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "exhibit plinth",
+          "statue plinth"
+        ],
+        "fr": [
+          "piédestal",
+          "socle de sculpture"
+        ]
+      },
+      "related": [
+        "book-open",
+        "lollipop-chart"
+      ],
+      "subcategory": "museographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "book-open"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "lollipop-chart"
+        }
+      ]
+    },
+    {
+      "id": "theatre-masks",
+      "labels": {
+        "en": "Theatre masks",
+        "fr": "Masques de théâtre"
+      },
+      "meaning": {
+        "fr": "Identifier une représentation théâtrale."
+      },
+      "usage": {
+        "fr": "Identifier une représentation théâtrale."
+      },
+      "keywords": {
+        "en": [
+          "theatre masks",
+          "arts and crafts",
+          "metiers art"
+        ],
+        "fr": [
+          "arts dramatiques",
+          "masques de théâtre",
+          "métiers d’art"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "theatre masks"
+        ],
+        "fr": [
+          "arts dramatiques",
+          "masques de théâtre"
+        ]
+      },
+      "related": [
+        "brand-palette",
+        "running-track"
+      ],
+      "subcategory": "metiers-art",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "brand-palette"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "running-track"
+        }
+      ]
+    },
+    {
+      "id": "velvet-rope",
+      "labels": {
+        "en": "Velvet rope",
+        "fr": "Cordon de visite"
+      },
+      "meaning": {
+        "fr": "Matérialiser une limite du parcours de visite."
+      },
+      "usage": {
+        "fr": "Matérialiser une limite du parcours de visite."
+      },
+      "keywords": {
+        "en": [
+          "stanchion rope",
+          "velvet rope",
+          "museum collection",
+          "museographie"
+        ],
+        "fr": [
+          "barrière de musée",
+          "cordon de visite",
+          "médiation culturelle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "stanchion rope",
+          "velvet rope"
+        ],
+        "fr": [
+          "barrière de musée",
+          "cordon de visite"
+        ]
+      },
+      "related": [
+        "book-open",
+        "slope-chart"
+      ],
+      "subcategory": "museographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "book-open"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "slope-chart"
+        }
+      ]
+    },
+    {
+      "id": "weaving-loom",
+      "labels": {
+        "en": "Weaving loom",
+        "fr": "Métier à tisser"
+      },
+      "meaning": {
+        "fr": "Identifier un atelier de tissage."
+      },
+      "usage": {
+        "fr": "Identifier un atelier de tissage."
+      },
+      "keywords": {
+        "en": [
+          "hand loom",
+          "weaving loom",
+          "arts and crafts",
+          "metiers art"
+        ],
+        "fr": [
+          "tissage",
+          "métier à tisser",
+          "métiers d’art"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "hand loom",
+          "weaving loom"
+        ],
+        "fr": [
+          "tissage",
+          "métier à tisser"
+        ]
+      },
+      "related": [
+        "brand-palette",
+        "radiator"
+      ],
+      "subcategory": "metiers-art",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "brand-palette"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "radiator"
+        }
+      ]
+    }
+  ]
+}

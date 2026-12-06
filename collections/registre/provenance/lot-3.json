@@ -1,0 +1,190 @@
+{
+  "schema": "pictarel.provenance/1",
+  "collection": "registre",
+  "lot": "lot-3",
+  "last_import": {
+    "source": "Kadryza-Icons-Registre-Lot-03b.zip",
+    "delivery_version": "remise 3b, référence 1.1.0",
+    "publication": "061ddc0c-cd79-4467-87fe-c54b721081b9",
+    "remise": "lot-3b"
+  },
+  "validated": "contrôle strict de chaque remise : REMISE COMPLÈTE",
+  "remises": {
+    "lot-3a": {
+      "source": "Kadryza-Icons-Registre-Lot-03a.zip",
+      "delivery_version": "remise 3a, référence 1.1.0"
+    },
+    "lot-3b": {
+      "source": "Kadryza-Icons-Registre-Lot-03b.zip",
+      "delivery_version": "remise 3b, référence 1.1.0"
+    }
+  },
+  "count": 14,
+  "recorded_by": "Kadryza Icons 1.2.0 (historical name)",
+  "verified_against": [
+    {
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "sha256": "c6a510090766a4b735191da5ef7285d6ffaf103c5340e1121309d5e246cce232",
+      "result": "masters byte-identical after LF normalization"
+    }
+  ],
+  "files": [
+    {
+      "file": "account-restore.svg",
+      "source": "Kadryza-Icons-Registre-Lot-03a.zip",
+      "delivery_version": "remise 3a, référence 1.1.0",
+      "delivered_sha256": "ea4c713408bdd24fe511580741e6740991ff921cad6812fd291fdda50fe07e59",
+      "master_sha256": "ea4c713408bdd24fe511580741e6740991ff921cad6812fd291fdda50fe07e59",
+      "master_bytes": 606,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "authenticator-app.svg",
+      "source": "Kadryza-Icons-Registre-Lot-03a.zip",
+      "delivery_version": "remise 3a, référence 1.1.0",
+      "delivered_sha256": "a0592aa46bf08339202dc668491aaa07247aaee3d5e739acfacce768b8ce5951",
+      "master_sha256": "a0592aa46bf08339202dc668491aaa07247aaee3d5e739acfacce768b8ce5951",
+      "master_bytes": 635,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "eye-blink.svg",
+      "source": "Kadryza-Icons-Registre-Lot-03b.zip",
+      "delivery_version": "remise 3b, référence 1.1.0",
+      "delivered_sha256": "b8a62c7674b88f4b0117b8d935e9d68ffdcbbd8099213604b1c8bbd5bfea8a8d",
+      "master_sha256": "b8a62c7674b88f4b0117b8d935e9d68ffdcbbd8099213604b1c8bbd5bfea8a8d",
+      "master_bytes": 412,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "face-scan.svg",
+      "source": "Kadryza-Icons-Registre-Lot-03a.zip",
+      "delivery_version": "remise 3a, référence 1.1.0",
+      "delivered_sha256": "c2cc9f7e36d5a6d1062e511d8f412835b51986b7ed5d17d801d11f89e86ff992",
+      "master_sha256": "c2cc9f7e36d5a6d1062e511d8f412835b51986b7ed5d17d801d11f89e86ff992",
+      "master_bytes": 650,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "passkey.svg",
+      "source": "Kadryza-Icons-Registre-Lot-03a.zip",
+      "delivery_version": "remise 3a, référence 1.1.0",
+      "delivered_sha256": "88b3cecde669dbff2d417c3007e4ecb3674c50d4cf870c9325801ca1f21ad2e7",
+      "master_sha256": "88b3cecde669dbff2d417c3007e4ecb3674c50d4cf870c9325801ca1f21ad2e7",
+      "master_bytes": 751,
+      "layers": 4,
+      "accent_layers": 2
+    },
+    {
+      "file": "payment-cancel.svg",
+      "source": "Kadryza-Icons-Registre-Lot-03a.zip",
+      "delivery_version": "remise 3a, référence 1.1.0",
+      "delivered_sha256": "11d9c719087969586c9cdcf29febe690fb5166ddba25d10b063158340435b6a1",
+      "master_sha256": "11d9c719087969586c9cdcf29febe690fb5166ddba25d10b063158340435b6a1",
+      "master_bytes": 599,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "payout-withdraw.svg",
+      "source": "Kadryza-Icons-Registre-Lot-03a.zip",
+      "delivery_version": "remise 3a, référence 1.1.0",
+      "delivered_sha256": "555c62238994a6364d761bacb78db3e541c022310f792f6aa787890ee764050d",
+      "master_sha256": "555c62238994a6364d761bacb78db3e541c022310f792f6aa787890ee764050d",
+      "master_bytes": 766,
+      "layers": 4,
+      "accent_layers": 2
+    },
+    {
+      "file": "recovery-codes.svg",
+      "source": "Kadryza-Icons-Registre-Lot-03a.zip",
+      "delivery_version": "remise 3a, référence 1.1.0",
+      "delivered_sha256": "5f2d4d78129afea48ac2e7758672204589d4b3bdf3a4791d39c29f3751ff88b7",
+      "master_sha256": "5f2d4d78129afea48ac2e7758672204589d4b3bdf3a4791d39c29f3751ff88b7",
+      "master_bytes": 585,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "status-blocked-cancelled--signal.svg",
+      "source": "Kadryza-Icons-Registre-Lot-03b.zip",
+      "delivery_version": "remise 3b, référence 1.1.0",
+      "delivered_sha256": "df3cbc18e2b2bcb2eb02a8878d316f0589283452438017663f773c6f9b30ca06",
+      "master_sha256": "df3cbc18e2b2bcb2eb02a8878d316f0589283452438017663f773c6f9b30ca06",
+      "master_bytes": 199,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "status-error--signal.svg",
+      "source": "Kadryza-Icons-Registre-Lot-03b.zip",
+      "delivery_version": "remise 3b, référence 1.1.0",
+      "delivered_sha256": "f9be115099aee96574481e23c8afbadcefbf67e0b0194b1b56e978bd31ffe9a7",
+      "master_sha256": "f9be115099aee96574481e23c8afbadcefbf67e0b0194b1b56e978bd31ffe9a7",
+      "master_bytes": 334,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "status-info--signal.svg",
+      "source": "Kadryza-Icons-Registre-Lot-03b.zip",
+      "delivery_version": "remise 3b, référence 1.1.0",
+      "delivered_sha256": "28295522291773344436471371eb97df883846b985c903fe8cfa4e15124119b4",
+      "master_sha256": "28295522291773344436471371eb97df883846b985c903fe8cfa4e15124119b4",
+      "master_bytes": 329,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "status-live-pulse--signal.svg",
+      "source": "Kadryza-Icons-Registre-Lot-03b.zip",
+      "delivery_version": "remise 3b, référence 1.1.0",
+      "delivered_sha256": "60c5273d6c3ce8d0dad15c9a4d503cd8a2c8984d100c0409f58f7d11bde07cc4",
+      "master_sha256": "60c5273d6c3ce8d0dad15c9a4d503cd8a2c8984d100c0409f58f7d11bde07cc4",
+      "master_bytes": 244,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "status-pending-review--signal.svg",
+      "source": "Kadryza-Icons-Registre-Lot-03b.zip",
+      "delivery_version": "remise 3b, référence 1.1.0",
+      "delivered_sha256": "2d3317c2eef4f05609831f71e7622091d279f49cfe2bf9b9415a8291dda775bb",
+      "master_sha256": "2d3317c2eef4f05609831f71e7622091d279f49cfe2bf9b9415a8291dda775bb",
+      "master_bytes": 301,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "status-success--signal.svg",
+      "source": "Kadryza-Icons-Registre-Lot-03b.zip",
+      "delivery_version": "remise 3b, référence 1.1.0",
+      "delivered_sha256": "238306c034fc5cbfd60d01edcba910c6549fa327d5cc9bba710c120621e9cdf4",
+      "master_sha256": "238306c034fc5cbfd60d01edcba910c6549fa327d5cc9bba710c120621e9cdf4",
+      "master_bytes": 216,
+      "layers": 1,
+      "accent_layers": 0
+    }
+  ],
+  "revisions": [
+    {
+      "replaced_by": {
+        "source": "Kadryza-Icons-Registre-Lot-03a.zip",
+        "delivery_version": "remise 3a, référence 1.1.0"
+      },
+      "files": [
+        {
+          "file": "payout-withdraw.svg",
+          "source": "Kadryza-Icons-Registre-Lot-01-Refinement.zip",
+          "delivery_version": "0.1.0-rc.1, raffinement de six dessins",
+          "delivered_sha256": "c4cd0bf6c13b8f452a4c8b4b0ede4a70114f37639c01462390bd8338501d429a",
+          "master_sha256": "97473ad1dd58535bacf4bfb6e4c8c758e036390e1794a07e55667407fe81139e"
+        }
+      ]
+    }
+  ]
+}

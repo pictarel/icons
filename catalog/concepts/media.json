@@ -1,0 +1,1749 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "media",
+  "concepts": [
+    {
+      "id": "boom-mic",
+      "labels": {
+        "en": "Boom mic",
+        "fr": "Micro sur perche"
+      },
+      "meaning": {
+        "fr": "Identifier un micro de prise de son sur perche."
+      },
+      "usage": {
+        "fr": "Identifier un micro de prise de son sur perche."
+      },
+      "keywords": {
+        "en": [
+          "boom microphone",
+          "boom mic",
+          "film production",
+          "plateau cinema"
+        ],
+        "fr": [
+          "perche son",
+          "micro sur perche",
+          "plateau de cinéma"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "boom microphone",
+          "boom mic"
+        ],
+        "fr": [
+          "perche son",
+          "micro sur perche"
+        ]
+      },
+      "related": [
+        "film-reel",
+        "screwdriver"
+      ],
+      "subcategory": "plateau-cinema",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "film-reel"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "screwdriver"
+        }
+      ]
+    },
+    {
+      "id": "bounce-reflector",
+      "labels": {
+        "en": "Bounce reflector",
+        "fr": "Réflecteur de plateau"
+      },
+      "meaning": {
+        "fr": "Placer une surface de renvoi de lumière."
+      },
+      "usage": {
+        "fr": "Placer une surface de renvoi de lumière."
+      },
+      "keywords": {
+        "en": [
+          "bounce board",
+          "bounce reflector",
+          "film production",
+          "plateau cinema"
+        ],
+        "fr": [
+          "panneau de renvoi",
+          "réflecteur de plateau",
+          "plateau de cinéma"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "bounce board",
+          "bounce reflector"
+        ],
+        "fr": [
+          "panneau de renvoi",
+          "réflecteur de plateau"
+        ]
+      },
+      "related": [
+        "film-reel",
+        "workflow-diamond"
+      ],
+      "subcategory": "plateau-cinema",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "film-reel"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "workflow-diamond"
+        }
+      ]
+    },
+    {
+      "id": "burst-shooting",
+      "labels": {
+        "en": "Burst shooting",
+        "fr": "Rafale photo"
+      },
+      "meaning": {
+        "fr": "Capturer une série de photos rapprochées."
+      },
+      "usage": {
+        "fr": "Capturer une série de photos rapprochées."
+      },
+      "keywords": {
+        "en": [
+          "continuous capture",
+          "burst shooting",
+          "camera settings",
+          "prise de vue"
+        ],
+        "fr": [
+          "prises consécutives",
+          "rafale photo",
+          "prise de vue"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "continuous capture",
+          "burst shooting"
+        ],
+        "fr": [
+          "prises consécutives",
+          "rafale photo"
+        ]
+      },
+      "related": [
+        "camera-media",
+        "status-error--filled"
+      ],
+      "subcategory": "prise-de-vue",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "camera-media"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-error--filled"
+        }
+      ]
+    },
+    {
+      "id": "camera-dolly",
+      "labels": {
+        "en": "Camera dolly",
+        "fr": "Chariot de caméra"
+      },
+      "meaning": {
+        "fr": "Préparer un déplacement de caméra sur rails."
+      },
+      "usage": {
+        "fr": "Préparer un déplacement de caméra sur rails."
+      },
+      "keywords": {
+        "en": [
+          "camera carriage",
+          "camera dolly",
+          "film production",
+          "plateau cinema"
+        ],
+        "fr": [
+          "dolly",
+          "chariot de caméra",
+          "plateau de cinéma"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "camera carriage",
+          "camera dolly"
+        ],
+        "fr": [
+          "dolly",
+          "chariot de caméra"
+        ]
+      },
+      "related": [
+        "film-reel",
+        "checkerboard"
+      ],
+      "subcategory": "plateau-cinema",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "film-reel"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "checkerboard"
+        }
+      ]
+    },
+    {
+      "id": "camera-flash",
+      "labels": {
+        "en": "Camera flash",
+        "fr": "Flash photo"
+      },
+      "meaning": {
+        "fr": "Régler le flash externe d’un appareil."
+      },
+      "usage": {
+        "fr": "Régler le flash externe d’un appareil."
+      },
+      "keywords": {
+        "en": [
+          "speedlight",
+          "camera flash",
+          "camera settings",
+          "prise de vue"
+        ],
+        "fr": [
+          "flash cobra",
+          "flash photo",
+          "prise de vue"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "speedlight",
+          "camera flash"
+        ],
+        "fr": [
+          "flash cobra",
+          "flash photo"
+        ]
+      },
+      "related": [
+        "camera-media",
+        "artifact-id"
+      ],
+      "subcategory": "prise-de-vue",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "camera-media"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "artifact-id"
+        }
+      ]
+    },
+    {
+      "id": "camera-sensor",
+      "labels": {
+        "en": "Camera sensor",
+        "fr": "Capteur photographique"
+      },
+      "meaning": {
+        "fr": "Consulter le format ou l’état du capteur."
+      },
+      "usage": {
+        "fr": "Consulter le format ou l’état du capteur."
+      },
+      "keywords": {
+        "en": [
+          "imaging sensor",
+          "camera sensor",
+          "camera settings",
+          "prise de vue"
+        ],
+        "fr": [
+          "surface sensible",
+          "capteur photographique",
+          "prise de vue"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "imaging sensor",
+          "camera sensor"
+        ],
+        "fr": [
+          "surface sensible",
+          "capteur photographique"
+        ]
+      },
+      "related": [
+        "camera-media",
+        "status-success--filled"
+      ],
+      "subcategory": "prise-de-vue",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "camera-media"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-success--filled"
+        }
+      ]
+    },
+    {
+      "id": "camera-tripod",
+      "labels": {
+        "en": "Camera tripod",
+        "fr": "Trépied photo"
+      },
+      "meaning": {
+        "fr": "Signaler une prise de vue sur trépied."
+      },
+      "usage": {
+        "fr": "Signaler une prise de vue sur trépied."
+      },
+      "keywords": {
+        "en": [
+          "three leg stand",
+          "camera tripod",
+          "camera settings",
+          "prise de vue"
+        ],
+        "fr": [
+          "pied de caméra",
+          "trépied photo",
+          "prise de vue"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "three leg stand",
+          "camera tripod"
+        ],
+        "fr": [
+          "pied de caméra",
+          "trépied photo"
+        ]
+      },
+      "related": [
+        "camera-media",
+        "survey-tripod"
+      ],
+      "subcategory": "prise-de-vue",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "camera-media"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "survey-tripod"
+        }
+      ]
+    },
+    {
+      "id": "clapperboard",
+      "labels": {
+        "en": "Clapperboard",
+        "fr": "Clap de tournage"
+      },
+      "meaning": {
+        "fr": "Identifier une prise dans le chutier."
+      },
+      "usage": {
+        "fr": "Identifier une prise dans le chutier."
+      },
+      "keywords": {
+        "en": [
+          "slate",
+          "clapperboard"
+        ],
+        "fr": [
+          "prise de vue",
+          "clap de tournage"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "slate",
+          "clapperboard"
+        ],
+        "fr": [
+          "prise de vue",
+          "clap de tournage"
+        ]
+      },
+      "related": [
+        "film-strip"
+      ]
+    },
+    {
+      "id": "color-bars",
+      "labels": {
+        "en": "Color bars",
+        "fr": "Mire de barres"
+      },
+      "meaning": {
+        "fr": "Afficher une mire de référence sur un moniteur."
+      },
+      "usage": {
+        "fr": "Afficher une mire de référence sur un moniteur."
+      },
+      "keywords": {
+        "en": [
+          "broadcast bars",
+          "color bars",
+          "film production",
+          "plateau cinema"
+        ],
+        "fr": [
+          "barres de calibrage",
+          "mire de barres",
+          "plateau de cinéma"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "broadcast bars",
+          "color bars"
+        ],
+        "fr": [
+          "barres de calibrage",
+          "mire de barres"
+        ]
+      },
+      "related": [
+        "film-reel",
+        "shipping-container"
+      ],
+      "subcategory": "plateau-cinema",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "film-reel"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "shipping-container"
+        }
+      ]
+    },
+    {
+      "id": "contact-sheet",
+      "labels": {
+        "en": "Contact sheet",
+        "fr": "Planche-contact"
+      },
+      "meaning": {
+        "fr": "Parcourir les prises d’une séance photo."
+      },
+      "usage": {
+        "fr": "Parcourir les prises d’une séance photo."
+      },
+      "keywords": {
+        "en": [
+          "proof sheet",
+          "contact sheet",
+          "camera settings",
+          "prise de vue"
+        ],
+        "fr": [
+          "tirage d’index",
+          "planche-contact",
+          "prise de vue"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "proof sheet",
+          "contact sheet"
+        ],
+        "fr": [
+          "tirage d’index",
+          "planche-contact"
+        ]
+      },
+      "related": [
+        "camera-media",
+        "checkerboard"
+      ],
+      "subcategory": "prise-de-vue",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "camera-media"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "checkerboard"
+        }
+      ]
+    },
+    {
+      "id": "cross-dissolve",
+      "labels": {
+        "en": "Cross dissolve",
+        "fr": "Fondu enchaîné"
+      },
+      "meaning": {
+        "fr": "Faire se succéder deux plans par un fondu."
+      },
+      "usage": {
+        "fr": "Faire se succéder deux plans par un fondu."
+      },
+      "keywords": {
+        "en": [
+          "crossfade video",
+          "cross dissolve",
+          "video editing",
+          "montage video"
+        ],
+        "fr": [
+          "transition croisée",
+          "fondu enchaîné",
+          "montage vidéo"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "crossfade video",
+          "cross dissolve"
+        ],
+        "fr": [
+          "transition croisée",
+          "fondu enchaîné"
+        ]
+      },
+      "related": [
+        "film-strip",
+        "unsubscribe"
+      ],
+      "subcategory": "montage-video",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "film-strip"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "unsubscribe"
+        }
+      ]
+    },
+    {
+      "id": "equalizer",
+      "labels": {
+        "en": "Equalizer",
+        "fr": "Égaliseur"
+      },
+      "meaning": {
+        "fr": "Répartir le niveau entre bandes audio."
+      },
+      "usage": {
+        "fr": "Répartir le niveau entre bandes audio."
+      },
+      "keywords": {
+        "en": [
+          "audio mixer",
+          "equalizer"
+        ],
+        "fr": [
+          "réglage des fréquences",
+          "égaliseur"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "audio mixer",
+          "equalizer"
+        ],
+        "fr": [
+          "réglage des fréquences",
+          "égaliseur"
+        ]
+      },
+      "related": [
+        "sliders"
+      ]
+    },
+    {
+      "id": "exposure-compensation",
+      "labels": {
+        "en": "Exposure compensation",
+        "fr": "Correction d’exposition"
+      },
+      "meaning": {
+        "fr": "Compenser une scène trop claire ou trop sombre."
+      },
+      "usage": {
+        "fr": "Compenser une scène trop claire ou trop sombre."
+      },
+      "keywords": {
+        "en": [
+          "exposure offset",
+          "exposure compensation",
+          "camera settings",
+          "prise de vue"
+        ],
+        "fr": [
+          "indice de lumination",
+          "correction d’exposition",
+          "prise de vue"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "exposure offset",
+          "exposure compensation"
+        ],
+        "fr": [
+          "indice de lumination",
+          "correction d’exposition"
+        ]
+      },
+      "related": [
+        "camera-media",
+        "diff"
+      ],
+      "subcategory": "prise-de-vue",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "camera-media"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "diff"
+        }
+      ]
+    },
+    {
+      "id": "film-canister",
+      "labels": {
+        "en": "Film canister",
+        "fr": "Cartouche argentique"
+      },
+      "meaning": {
+        "fr": "Classer une pellicule avant développement."
+      },
+      "usage": {
+        "fr": "Classer une pellicule avant développement."
+      },
+      "keywords": {
+        "en": [
+          "film cartridge",
+          "film canister",
+          "film production",
+          "plateau cinema"
+        ],
+        "fr": [
+          "pellicule photo",
+          "cartouche argentique",
+          "plateau de cinéma"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "film cartridge",
+          "film canister"
+        ],
+        "fr": [
+          "pellicule photo",
+          "cartouche argentique"
+        ]
+      },
+      "related": [
+        "film-reel",
+        "audio-guide"
+      ],
+      "subcategory": "plateau-cinema",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "film-reel"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "audio-guide"
+        }
+      ]
+    },
+    {
+      "id": "film-splice",
+      "labels": {
+        "en": "Film splice",
+        "fr": "Raccord de pellicule"
+      },
+      "meaning": {
+        "fr": "Marquer une jonction physique de pellicule."
+      },
+      "usage": {
+        "fr": "Marquer une jonction physique de pellicule."
+      },
+      "keywords": {
+        "en": [
+          "film join",
+          "film splice",
+          "film production",
+          "plateau cinema"
+        ],
+        "fr": [
+          "collure",
+          "raccord de pellicule",
+          "plateau de cinéma"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "film join",
+          "film splice"
+        ],
+        "fr": [
+          "collure",
+          "raccord de pellicule"
+        ]
+      },
+      "related": [
+        "film-reel",
+        "slice-path"
+      ],
+      "subcategory": "plateau-cinema",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "film-reel"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "slice-path"
+        }
+      ]
+    },
+    {
+      "id": "film-strip",
+      "labels": {
+        "en": "Film strip",
+        "fr": "Pellicule"
+      },
+      "meaning": {
+        "fr": "Identifier un élément de montage vidéo."
+      },
+      "usage": {
+        "fr": "Identifier un élément de montage vidéo."
+      },
+      "keywords": {
+        "en": [
+          "film reel",
+          "film strip"
+        ],
+        "fr": [
+          "bande de film",
+          "pellicule"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "film reel",
+          "film strip"
+        ],
+        "fr": [
+          "bande de film",
+          "pellicule"
+        ]
+      },
+      "related": [
+        "video"
+      ]
+    },
+    {
+      "id": "focus-peaking",
+      "labels": {
+        "en": "Focus peaking",
+        "fr": "Repérage de netteté"
+      },
+      "meaning": {
+        "fr": "Afficher les contours nets dans le viseur."
+      },
+      "usage": {
+        "fr": "Afficher les contours nets dans le viseur."
+      },
+      "keywords": {
+        "en": [
+          "edge focus assist",
+          "focus peaking",
+          "camera settings",
+          "prise de vue"
+        ],
+        "fr": [
+          "accentuation des contours",
+          "repérage de netteté",
+          "prise de vue"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "edge focus assist",
+          "focus peaking"
+        ],
+        "fr": [
+          "accentuation des contours",
+          "repérage de netteté"
+        ]
+      },
+      "related": [
+        "camera-media",
+        "quarantine"
+      ],
+      "subcategory": "prise-de-vue",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "camera-media"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "quarantine"
+        }
+      ]
+    },
+    {
+      "id": "iris-aperture",
+      "labels": {
+        "en": "Iris aperture",
+        "fr": "Diaphragme"
+      },
+      "meaning": {
+        "fr": "Ajuster l’ouverture de l’objectif."
+      },
+      "usage": {
+        "fr": "Ajuster l’ouverture de l’objectif."
+      },
+      "keywords": {
+        "en": [
+          "lens iris",
+          "iris aperture",
+          "camera settings",
+          "prise de vue"
+        ],
+        "fr": [
+          "ouverture optique",
+          "diaphragme",
+          "prise de vue"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "lens iris",
+          "iris aperture"
+        ],
+        "fr": [
+          "ouverture optique",
+          "diaphragme"
+        ]
+      },
+      "related": [
+        "camera-media",
+        "polyhedral-die"
+      ],
+      "subcategory": "prise-de-vue",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "camera-media"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "polyhedral-die"
+        }
+      ]
+    },
+    {
+      "id": "lens-hood",
+      "labels": {
+        "en": "Lens hood",
+        "fr": "Pare-soleil d’objectif"
+      },
+      "meaning": {
+        "fr": "Identifier le pare-soleil d’une optique."
+      },
+      "usage": {
+        "fr": "Identifier le pare-soleil d’une optique."
+      },
+      "keywords": {
+        "en": [
+          "lens shade",
+          "lens hood",
+          "camera settings",
+          "prise de vue"
+        ],
+        "fr": [
+          "casquette optique",
+          "pare-soleil d’objectif",
+          "prise de vue"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "lens shade",
+          "lens hood"
+        ],
+        "fr": [
+          "casquette optique",
+          "pare-soleil d’objectif"
+        ]
+      },
+      "related": [
+        "camera-media",
+        "bow-tie"
+      ],
+      "subcategory": "prise-de-vue",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "camera-media"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "bow-tie"
+        }
+      ]
+    },
+    {
+      "id": "letterbox",
+      "labels": {
+        "en": "Letterbox",
+        "fr": "Bandes cinéma"
+      },
+      "meaning": {
+        "fr": "Prévisualiser le cadrage avec bandes horizontales."
+      },
+      "usage": {
+        "fr": "Prévisualiser le cadrage avec bandes horizontales."
+      },
+      "keywords": {
+        "en": [
+          "letterboxed frame",
+          "letterbox",
+          "video editing",
+          "montage video"
+        ],
+        "fr": [
+          "format letterbox",
+          "bandes cinéma",
+          "montage vidéo"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "letterboxed frame",
+          "letterbox"
+        ],
+        "fr": [
+          "format letterbox",
+          "bandes cinéma"
+        ]
+      },
+      "related": [
+        "film-strip",
+        "picture-frame"
+      ],
+      "subcategory": "montage-video",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "film-strip"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "picture-frame"
+        }
+      ]
+    },
+    {
+      "id": "music-note",
+      "labels": {
+        "en": "Music note",
+        "fr": "Note de musique"
+      },
+      "meaning": {
+        "fr": "Identifier une piste musicale."
+      },
+      "usage": {
+        "fr": "Identifier une piste musicale."
+      },
+      "keywords": {
+        "en": [
+          "audio track",
+          "music note"
+        ],
+        "fr": [
+          "piste musicale",
+          "note de musique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "audio track",
+          "music note"
+        ],
+        "fr": [
+          "piste musicale",
+          "note de musique"
+        ]
+      },
+      "related": [
+        "microphone"
+      ]
+    },
+    {
+      "id": "picture-in-picture",
+      "labels": {
+        "en": "Picture in picture",
+        "fr": "Image dans l’image"
+      },
+      "meaning": {
+        "fr": "Conserver un lecteur au-dessus de la page."
+      },
+      "usage": {
+        "fr": "Conserver un lecteur au-dessus de la page."
+      },
+      "keywords": {
+        "en": [
+          "floating player",
+          "picture in picture"
+        ],
+        "fr": [
+          "mini-lecteur",
+          "image dans l’image"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "floating player",
+          "picture in picture"
+        ],
+        "fr": [
+          "mini-lecteur",
+          "image dans l’image"
+        ]
+      },
+      "related": [
+        "modal-dialog"
+      ]
+    },
+    {
+      "id": "podcast",
+      "labels": {
+        "en": "Podcast",
+        "fr": "Balado"
+      },
+      "meaning": {
+        "fr": "Afficher les émissions parlées par abonnement."
+      },
+      "usage": {
+        "fr": "Afficher les émissions parlées par abonnement."
+      },
+      "keywords": {
+        "en": [
+          "podcast show",
+          "podcast"
+        ],
+        "fr": [
+          "émission audio",
+          "balado"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "podcast show",
+          "podcast"
+        ],
+        "fr": [
+          "émission audio",
+          "balado"
+        ]
+      },
+      "related": [
+        "microphone"
+      ]
+    },
+    {
+      "id": "record-audio",
+      "labels": {
+        "en": "Record audio",
+        "fr": "Enregistrer le son"
+      },
+      "meaning": {
+        "fr": "Lancer une capture audio."
+      },
+      "usage": {
+        "fr": "Lancer une capture audio."
+      },
+      "keywords": {
+        "en": [
+          "record button",
+          "record audio"
+        ],
+        "fr": [
+          "prise de son",
+          "enregistrer le son"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "record button",
+          "record audio"
+        ],
+        "fr": [
+          "prise de son",
+          "enregistrer le son"
+        ]
+      },
+      "related": [
+        "pause"
+      ]
+    },
+    {
+      "id": "record-disc",
+      "labels": {
+        "en": "Record disc",
+        "fr": "Disque vinyle"
+      },
+      "meaning": {
+        "fr": "Parcourir les albums sur support analogique."
+      },
+      "usage": {
+        "fr": "Parcourir les albums sur support analogique."
+      },
+      "keywords": {
+        "en": [
+          "vinyl",
+          "record disc"
+        ],
+        "fr": [
+          "microsillon",
+          "disque vinyle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "vinyl",
+          "record disc"
+        ],
+        "fr": [
+          "microsillon",
+          "disque vinyle"
+        ]
+      },
+      "related": [
+        "headphones"
+      ]
+    },
+    {
+      "id": "safe-title",
+      "labels": {
+        "en": "Safe title",
+        "fr": "Zone sûre de titrage"
+      },
+      "meaning": {
+        "fr": "Vérifier les marges de titrage à la diffusion."
+      },
+      "usage": {
+        "fr": "Vérifier les marges de titrage à la diffusion."
+      },
+      "keywords": {
+        "en": [
+          "title safe area",
+          "safe title",
+          "video editing",
+          "montage video"
+        ],
+        "fr": [
+          "marge de titrage",
+          "zone sûre de titrage",
+          "montage vidéo"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "title safe area",
+          "safe title"
+        ],
+        "fr": [
+          "marge de titrage",
+          "zone sûre de titrage"
+        ]
+      },
+      "related": [
+        "film-strip",
+        "focus-ring"
+      ],
+      "subcategory": "montage-video",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "film-strip"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "focus-ring"
+        }
+      ]
+    },
+    {
+      "id": "shuffle",
+      "labels": {
+        "en": "Shuffle",
+        "fr": "Lecture aléatoire"
+      },
+      "meaning": {
+        "fr": "Mélanger la file de lecture."
+      },
+      "usage": {
+        "fr": "Mélanger la file de lecture."
+      },
+      "keywords": {
+        "en": [
+          "random play",
+          "shuffle"
+        ],
+        "fr": [
+          "mélanger les pistes",
+          "lecture aléatoire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "random play",
+          "shuffle"
+        ],
+        "fr": [
+          "mélanger les pistes",
+          "lecture aléatoire"
+        ]
+      },
+      "related": [
+        "flow-lifecycle"
+      ]
+    },
+    {
+      "id": "skip-next",
+      "labels": {
+        "en": "Skip next",
+        "fr": "Piste suivante"
+      },
+      "meaning": {
+        "fr": "Passer à la piste suivante."
+      },
+      "usage": {
+        "fr": "Passer à la piste suivante."
+      },
+      "keywords": {
+        "en": [
+          "next track",
+          "skip next"
+        ],
+        "fr": [
+          "titre suivant",
+          "piste suivante"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "next track",
+          "skip next"
+        ],
+        "fr": [
+          "titre suivant",
+          "piste suivante"
+        ]
+      },
+      "related": [
+        "last-page"
+      ]
+    },
+    {
+      "id": "skip-previous",
+      "labels": {
+        "en": "Skip previous",
+        "fr": "Piste précédente"
+      },
+      "meaning": {
+        "fr": "Revenir à la piste précédente."
+      },
+      "usage": {
+        "fr": "Revenir à la piste précédente."
+      },
+      "keywords": {
+        "en": [
+          "previous track",
+          "skip previous"
+        ],
+        "fr": [
+          "titre précédent",
+          "piste précédente"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "previous track",
+          "skip previous"
+        ],
+        "fr": [
+          "titre précédent",
+          "piste précédente"
+        ]
+      },
+      "related": [
+        "first-page"
+      ]
+    },
+    {
+      "id": "softbox",
+      "labels": {
+        "en": "Softbox",
+        "fr": "Boîte à lumière"
+      },
+      "meaning": {
+        "fr": "Positionner une lumière diffuse sur un plateau."
+      },
+      "usage": {
+        "fr": "Positionner une lumière diffuse sur un plateau."
+      },
+      "keywords": {
+        "en": [
+          "soft light",
+          "softbox",
+          "film production",
+          "plateau cinema"
+        ],
+        "fr": [
+          "diffuseur de studio",
+          "boîte à lumière",
+          "plateau de cinéma"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "soft light",
+          "softbox"
+        ],
+        "fr": [
+          "diffuseur de studio",
+          "boîte à lumière"
+        ]
+      },
+      "related": [
+        "film-reel",
+        "wine-glass"
+      ],
+      "subcategory": "plateau-cinema",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "film-reel"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "wine-glass"
+        }
+      ]
+    },
+    {
+      "id": "speed-ramp",
+      "labels": {
+        "en": "Speed ramp",
+        "fr": "Rampe de vitesse"
+      },
+      "meaning": {
+        "fr": "Modifier progressivement la vitesse de lecture entre deux points."
+      },
+      "usage": {
+        "fr": "Modifier progressivement la vitesse de lecture entre deux points."
+      },
+      "keywords": {
+        "en": [
+          "variable playback speed",
+          "speed ramp",
+          "video editing",
+          "montage video"
+        ],
+        "fr": [
+          "variation progressive de vitesse",
+          "rampe de vitesse",
+          "montage vidéo"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "variable playback speed",
+          "speed ramp"
+        ],
+        "fr": [
+          "variation progressive de vitesse",
+          "rampe de vitesse"
+        ]
+      },
+      "related": [
+        "film-strip",
+        "benchmark"
+      ],
+      "subcategory": "montage-video",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "film-strip"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "benchmark"
+        }
+      ]
+    },
+    {
+      "id": "split-screen",
+      "labels": {
+        "en": "Split screen",
+        "fr": "Écran partagé"
+      },
+      "meaning": {
+        "fr": "Présenter simultanément deux sources vidéo."
+      },
+      "usage": {
+        "fr": "Présenter simultanément deux sources vidéo."
+      },
+      "keywords": {
+        "en": [
+          "split view video",
+          "split screen",
+          "video editing",
+          "montage video"
+        ],
+        "fr": [
+          "images côte à côte",
+          "écran partagé",
+          "montage vidéo"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "split view video",
+          "split screen"
+        ],
+        "fr": [
+          "images côte à côte",
+          "écran partagé"
+        ]
+      },
+      "related": [
+        "film-strip",
+        "unmerge-cells"
+      ],
+      "subcategory": "montage-video",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "film-strip"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "unmerge-cells"
+        }
+      ]
+    },
+    {
+      "id": "teleprompter",
+      "labels": {
+        "en": "Teleprompter",
+        "fr": "Téléprompteur"
+      },
+      "meaning": {
+        "fr": "Préparer la lecture du texte face caméra."
+      },
+      "usage": {
+        "fr": "Préparer la lecture du texte face caméra."
+      },
+      "keywords": {
+        "en": [
+          "autocue",
+          "teleprompter",
+          "film production",
+          "plateau cinema"
+        ],
+        "fr": [
+          "souffleur vidéo",
+          "téléprompteur",
+          "plateau de cinéma"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "autocue",
+          "teleprompter"
+        ],
+        "fr": [
+          "souffleur vidéo",
+          "téléprompteur"
+        ]
+      },
+      "related": [
+        "film-reel",
+        "status-info--filled"
+      ],
+      "subcategory": "plateau-cinema",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "film-reel"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-info--filled"
+        }
+      ]
+    },
+    {
+      "id": "trim-in",
+      "labels": {
+        "en": "Trim in",
+        "fr": "Point d’entrée"
+      },
+      "meaning": {
+        "fr": "Définir la première image retenue."
+      },
+      "usage": {
+        "fr": "Définir la première image retenue."
+      },
+      "keywords": {
+        "en": [
+          "mark in",
+          "trim in",
+          "video editing",
+          "montage video"
+        ],
+        "fr": [
+          "début de sélection",
+          "point d’entrée",
+          "montage vidéo"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "mark in",
+          "trim in"
+        ],
+        "fr": [
+          "début de sélection",
+          "point d’entrée"
+        ]
+      },
+      "related": [
+        "film-strip",
+        "strikethrough"
+      ],
+      "subcategory": "montage-video",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "film-strip"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "strikethrough"
+        }
+      ]
+    },
+    {
+      "id": "trim-out",
+      "labels": {
+        "en": "Trim out",
+        "fr": "Point de sortie"
+      },
+      "meaning": {
+        "fr": "Définir la dernière image retenue."
+      },
+      "usage": {
+        "fr": "Définir la dernière image retenue."
+      },
+      "keywords": {
+        "en": [
+          "mark out",
+          "trim out",
+          "video editing",
+          "montage video"
+        ],
+        "fr": [
+          "fin de sélection",
+          "point de sortie",
+          "montage vidéo"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "mark out",
+          "trim out"
+        ],
+        "fr": [
+          "fin de sélection",
+          "point de sortie"
+        ]
+      },
+      "related": [
+        "film-strip",
+        "mushroom"
+      ],
+      "subcategory": "montage-video",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "film-strip"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "mushroom"
+        }
+      ]
+    },
+    {
+      "id": "volume-muted",
+      "labels": {
+        "en": "Volume muted",
+        "fr": "Son coupé"
+      },
+      "meaning": {
+        "fr": "Couper la sortie audio."
+      },
+      "usage": {
+        "fr": "Couper la sortie audio."
+      },
+      "keywords": {
+        "en": [
+          "mute",
+          "volume muted"
+        ],
+        "fr": [
+          "silence",
+          "son coupé"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "mute",
+          "volume muted"
+        ],
+        "fr": [
+          "silence",
+          "son coupé"
+        ]
+      },
+      "related": [
+        "speaker-volume"
+      ]
+    },
+    {
+      "id": "waveform",
+      "labels": {
+        "en": "Waveform",
+        "fr": "Forme d’onde"
+      },
+      "meaning": {
+        "fr": "Examiner l’enveloppe d’un enregistrement."
+      },
+      "usage": {
+        "fr": "Examiner l’enveloppe d’un enregistrement."
+      },
+      "keywords": {
+        "en": [
+          "audio waveform",
+          "waveform"
+        ],
+        "fr": [
+          "signal audio",
+          "forme d’onde"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "audio waveform",
+          "waveform"
+        ],
+        "fr": [
+          "signal audio",
+          "forme d’onde"
+        ]
+      },
+      "related": [
+        "status-live-pulse"
+      ]
+    },
+    {
+      "id": "white-balance",
+      "labels": {
+        "en": "White balance",
+        "fr": "Balance des blancs"
+      },
+      "meaning": {
+        "fr": "Choisir la référence neutre d’une prise de vue."
+      },
+      "usage": {
+        "fr": "Choisir la référence neutre d’une prise de vue."
+      },
+      "keywords": {
+        "en": [
+          "white point",
+          "white balance",
+          "camera settings",
+          "prise de vue"
+        ],
+        "fr": [
+          "température de couleur",
+          "balance des blancs",
+          "prise de vue"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "white point",
+          "white balance"
+        ],
+        "fr": [
+          "température de couleur",
+          "balance des blancs"
+        ]
+      },
+      "related": [
+        "camera-media",
+        "altitude"
+      ],
+      "subcategory": "prise-de-vue",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "camera-media"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "altitude"
+        }
+      ]
+    }
+  ]
+}

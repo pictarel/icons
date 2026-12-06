@@ -1,0 +1,2796 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "dev",
+  "concepts": [
+    {
+      "id": "api-version",
+      "labels": {
+        "en": "Api version",
+        "fr": "Version d’API"
+      },
+      "meaning": {
+        "fr": "Choisir la révision d’une interface de programmation."
+      },
+      "usage": {
+        "fr": "Choisir la révision d’une interface de programmation."
+      },
+      "keywords": {
+        "en": [
+          "interface version",
+          "revision"
+        ],
+        "fr": [
+          "version",
+          "révision"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "interface version",
+          "revision"
+        ],
+        "fr": [
+          "version",
+          "révision"
+        ]
+      },
+      "related": [
+        "code-api"
+      ]
+    },
+    {
+      "id": "benchmark",
+      "labels": {
+        "en": "Benchmark",
+        "fr": "Banc de performance"
+      },
+      "meaning": {
+        "fr": "Mesurer le temps d’une exécution de référence."
+      },
+      "usage": {
+        "fr": "Mesurer le temps d’une exécution de référence."
+      },
+      "keywords": {
+        "en": [
+          "performance benchmark",
+          "benchmark",
+          "build tooling",
+          "compilation"
+        ],
+        "fr": [
+          "banc de performance",
+          "chaîne de compilation"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "performance benchmark",
+          "benchmark"
+        ],
+        "fr": [
+          "banc de performance"
+        ]
+      },
+      "related": [
+        "code-file",
+        "ramp"
+      ],
+      "subcategory": "compilation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "code-file"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "ramp"
+        }
+      ]
+    },
+    {
+      "id": "binary-file",
+      "labels": {
+        "en": "Binary file",
+        "fr": "Fichier binaire"
+      },
+      "meaning": {
+        "fr": "Identifier une ressource binaire dans un projet."
+      },
+      "usage": {
+        "fr": "Identifier une ressource binaire dans un projet."
+      },
+      "keywords": {
+        "en": [
+          "binary asset",
+          "binary file"
+        ],
+        "fr": [
+          "contenu binaire",
+          "fichier binaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "binary asset",
+          "binary file"
+        ],
+        "fr": [
+          "contenu binaire",
+          "fichier binaire"
+        ]
+      },
+      "related": [
+        "code-file"
+      ]
+    },
+    {
+      "id": "binary-heap",
+      "labels": {
+        "en": "Binary heap",
+        "fr": "Tas binaire"
+      },
+      "meaning": {
+        "fr": "Explorer une file de priorité stockée en tas."
+      },
+      "usage": {
+        "fr": "Explorer une file de priorité stockée en tas."
+      },
+      "keywords": {
+        "en": [
+          "priority heap",
+          "binary heap",
+          "graph algorithms",
+          "structures de graphe"
+        ],
+        "fr": [
+          "tas binaire",
+          "structures de données"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "priority heap",
+          "binary heap"
+        ],
+        "fr": [
+          "tas binaire"
+        ]
+      },
+      "related": [
+        "dependency-graph",
+        "blood-drop"
+      ],
+      "subcategory": "structures-de-graphe",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "dependency-graph"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "blood-drop"
+        }
+      ]
+    },
+    {
+      "id": "bipartite-graph",
+      "labels": {
+        "en": "Bipartite graph",
+        "fr": "Graphe biparti"
+      },
+      "meaning": {
+        "fr": "Montrer les relations entre deux populations."
+      },
+      "usage": {
+        "fr": "Montrer les relations entre deux populations."
+      },
+      "keywords": {
+        "en": [
+          "two-part network",
+          "bipartite graph",
+          "graph algorithms",
+          "structures de graphe"
+        ],
+        "fr": [
+          "graphe biparti",
+          "structures de données"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "two-part network",
+          "bipartite graph"
+        ],
+        "fr": [
+          "graphe biparti"
+        ]
+      },
+      "related": [
+        "dependency-graph",
+        "mesh-topology"
+      ],
+      "subcategory": "structures-de-graphe",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "dependency-graph"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "mesh-topology"
+        }
+      ]
+    },
+    {
+      "id": "breakpoint",
+      "labels": {
+        "en": "Breakpoint",
+        "fr": "Point d’arrêt"
+      },
+      "meaning": {
+        "fr": "Marquer une ligne où suspendre le débogueur."
+      },
+      "usage": {
+        "fr": "Marquer une ligne où suspendre le débogueur."
+      },
+      "keywords": {
+        "en": [
+          "debug pause",
+          "breakpoint"
+        ],
+        "fr": [
+          "arrêt du débogueur",
+          "point d’arrêt"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "debug pause",
+          "breakpoint"
+        ],
+        "fr": [
+          "arrêt du débogueur",
+          "point d’arrêt"
+        ]
+      },
+      "related": [
+        "bug"
+      ]
+    },
+    {
+      "id": "browser-page",
+      "labels": {
+        "en": "Browser page",
+        "fr": "Page web"
+      },
+      "meaning": {
+        "fr": "Identifier une page ouverte dans un navigateur."
+      },
+      "usage": {
+        "fr": "Identifier une page ouverte dans un navigateur."
+      },
+      "keywords": {
+        "en": [
+          "browser",
+          "page"
+        ],
+        "fr": [
+          "navigateur",
+          "page"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "browser",
+          "page"
+        ],
+        "fr": [
+          "navigateur",
+          "page"
+        ]
+      },
+      "related": [
+        "code-api"
+      ]
+    },
+    {
+      "id": "bug",
+      "labels": {
+        "en": "Bug",
+        "fr": "Anomalie logicielle"
+      },
+      "meaning": {
+        "fr": "Signaler un défaut reproductible dans un logiciel."
+      },
+      "usage": {
+        "fr": "Signaler un défaut reproductible dans un logiciel."
+      },
+      "keywords": {
+        "en": [
+          "defect",
+          "issue"
+        ],
+        "fr": [
+          "bogue",
+          "anomalie"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "defect",
+          "issue"
+        ],
+        "fr": [
+          "bogue",
+          "anomalie"
+        ]
+      },
+      "related": [
+        "incident-siren"
+      ]
+    },
+    {
+      "id": "build-artifact",
+      "labels": {
+        "en": "Build artifact",
+        "fr": "Artefact de build"
+      },
+      "meaning": {
+        "fr": "Consulter les fichiers produits par une construction."
+      },
+      "usage": {
+        "fr": "Consulter les fichiers produits par une construction."
+      },
+      "keywords": {
+        "en": [
+          "build output",
+          "build artifact",
+          "build tooling",
+          "compilation"
+        ],
+        "fr": [
+          "artefact de build",
+          "chaîne de compilation"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "build output",
+          "build artifact"
+        ],
+        "fr": [
+          "artefact de build"
+        ]
+      },
+      "related": [
+        "code-file",
+        "air-duct"
+      ],
+      "subcategory": "compilation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "code-file"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "air-duct"
+        }
+      ]
+    },
+    {
+      "id": "call-stack",
+      "labels": {
+        "en": "Call stack",
+        "fr": "Pile d’appels"
+      },
+      "meaning": {
+        "fr": "Inspecter la suite des appels actifs."
+      },
+      "usage": {
+        "fr": "Inspecter la suite des appels actifs."
+      },
+      "keywords": {
+        "en": [
+          "stack trace",
+          "call stack",
+          "build tooling",
+          "compilation"
+        ],
+        "fr": [
+          "pile d’appels",
+          "chaîne de compilation"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "stack trace",
+          "call stack"
+        ],
+        "fr": [
+          "pile d’appels"
+        ]
+      },
+      "related": [
+        "code-file",
+        "brickwork"
+      ],
+      "subcategory": "compilation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "code-file"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "brickwork"
+        }
+      ]
+    },
+    {
+      "id": "code-api",
+      "labels": {
+        "en": "Code api",
+        "fr": "Code et API"
+      },
+      "meaning": {
+        "fr": "Présenter du code ou accéder à la référence d’une API."
+      },
+      "usage": {
+        "fr": "Présenter du code ou accéder à la référence d’une API."
+      },
+      "keywords": {
+        "en": [
+          "source code",
+          "API"
+        ],
+        "fr": [
+          "développement",
+          "code"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "source code",
+          "API"
+        ],
+        "fr": [
+          "développement",
+          "code"
+        ]
+      },
+      "related": [
+        "browser-page"
+      ]
+    },
+    {
+      "id": "code-coverage",
+      "labels": {
+        "en": "Code coverage",
+        "fr": "Couverture de code"
+      },
+      "meaning": {
+        "fr": "Comparer les lignes exercées et non exercées."
+      },
+      "usage": {
+        "fr": "Comparer les lignes exercées et non exercées."
+      },
+      "keywords": {
+        "en": [
+          "line coverage",
+          "code coverage",
+          "build tooling",
+          "compilation"
+        ],
+        "fr": [
+          "couverture de code",
+          "chaîne de compilation"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "line coverage",
+          "code coverage"
+        ],
+        "fr": [
+          "couverture de code"
+        ]
+      },
+      "related": [
+        "code-file",
+        "code-indent"
+      ],
+      "subcategory": "compilation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "code-file"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "code-indent"
+        }
+      ]
+    },
+    {
+      "id": "code-file",
+      "labels": {
+        "en": "Code file",
+        "fr": "Fichier source"
+      },
+      "meaning": {
+        "fr": "Identifier un fichier qui contient du code."
+      },
+      "usage": {
+        "fr": "Identifier un fichier qui contient du code."
+      },
+      "keywords": {
+        "en": [
+          "source file",
+          "script"
+        ],
+        "fr": [
+          "script",
+          "code source"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "source file",
+          "script"
+        ],
+        "fr": [
+          "script",
+          "code source"
+        ]
+      },
+      "related": [
+        "document-file"
+      ]
+    },
+    {
+      "id": "code-fold",
+      "labels": {
+        "en": "Code fold",
+        "fr": "Replier un bloc"
+      },
+      "meaning": {
+        "fr": "Masquer le corps d’un bloc dans l’éditeur."
+      },
+      "usage": {
+        "fr": "Masquer le corps d’un bloc dans l’éditeur."
+      },
+      "keywords": {
+        "en": [
+          "fold code",
+          "code fold",
+          "build tooling",
+          "compilation"
+        ],
+        "fr": [
+          "replier un bloc",
+          "chaîne de compilation"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "fold code",
+          "code fold"
+        ],
+        "fr": [
+          "replier un bloc"
+        ]
+      },
+      "related": [
+        "code-file",
+        "cell-range"
+      ],
+      "subcategory": "compilation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "code-file"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "cell-range"
+        }
+      ]
+    },
+    {
+      "id": "code-fork",
+      "labels": {
+        "en": "Code fork",
+        "fr": "Fourche de dépôt"
+      },
+      "meaning": {
+        "fr": "Créer une copie de développement indépendante."
+      },
+      "usage": {
+        "fr": "Créer une copie de développement indépendante."
+      },
+      "keywords": {
+        "en": [
+          "repository fork",
+          "code fork"
+        ],
+        "fr": [
+          "copie divergente",
+          "fourche de dépôt"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "repository fork",
+          "code fork"
+        ],
+        "fr": [
+          "copie divergente",
+          "fourche de dépôt"
+        ]
+      },
+      "related": [
+        "git-branch"
+      ]
+    },
+    {
+      "id": "code-indent",
+      "labels": {
+        "en": "Code indent",
+        "fr": "Indenter"
+      },
+      "meaning": {
+        "fr": "Augmenter le retrait d’un bloc de code."
+      },
+      "usage": {
+        "fr": "Augmenter le retrait d’un bloc de code."
+      },
+      "keywords": {
+        "en": [
+          "indentation",
+          "code indent"
+        ],
+        "fr": [
+          "retrait de code",
+          "indenter"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "indentation",
+          "code indent"
+        ],
+        "fr": [
+          "retrait de code",
+          "indenter"
+        ]
+      },
+      "related": [
+        "code-file"
+      ]
+    },
+    {
+      "id": "code-library",
+      "labels": {
+        "en": "Code library",
+        "fr": "Bibliothèque logicielle"
+      },
+      "meaning": {
+        "fr": "Parcourir des bibliothèques réutilisables."
+      },
+      "usage": {
+        "fr": "Parcourir des bibliothèques réutilisables."
+      },
+      "keywords": {
+        "en": [
+          "software library",
+          "code library"
+        ],
+        "fr": [
+          "librairie de code",
+          "bibliothèque logicielle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "software library",
+          "code library"
+        ],
+        "fr": [
+          "librairie de code",
+          "bibliothèque logicielle"
+        ]
+      },
+      "related": [
+        "sdk-package"
+      ]
+    },
+    {
+      "id": "code-review",
+      "labels": {
+        "en": "Code review",
+        "fr": "Relecture de code"
+      },
+      "meaning": {
+        "fr": "Examiner une modification avant approbation."
+      },
+      "usage": {
+        "fr": "Examiner une modification avant approbation."
+      },
+      "keywords": {
+        "en": [
+          "review change",
+          "code review",
+          "version control",
+          "gestion de versions"
+        ],
+        "fr": [
+          "relecture de code",
+          "gestion de versions"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "review change",
+          "code review"
+        ],
+        "fr": [
+          "relecture de code"
+        ]
+      },
+      "related": [
+        "git-branch",
+        "screen-reader"
+      ],
+      "subcategory": "gestion-de-versions",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "git-branch"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "screen-reader"
+        }
+      ]
+    },
+    {
+      "id": "compiler",
+      "labels": {
+        "en": "Compiler",
+        "fr": "Compilateur"
+      },
+      "meaning": {
+        "fr": "Transformer une unité source en sortie compilée."
+      },
+      "usage": {
+        "fr": "Transformer une unité source en sortie compilée."
+      },
+      "keywords": {
+        "en": [
+          "source compiler",
+          "compiler",
+          "build tooling",
+          "compilation"
+        ],
+        "fr": [
+          "compilateur",
+          "chaîne de compilation"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "source compiler",
+          "compiler"
+        ],
+        "fr": [
+          "compilateur"
+        ]
+      },
+      "related": [
+        "code-file",
+        "replication"
+      ],
+      "subcategory": "compilation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "code-file"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "replication"
+        }
+      ]
+    },
+    {
+      "id": "dependency-graph",
+      "labels": {
+        "en": "Dependency graph",
+        "fr": "Graphe de dépendances"
+      },
+      "meaning": {
+        "fr": "Repérer les dépendances directes et transitives."
+      },
+      "usage": {
+        "fr": "Repérer les dépendances directes et transitives."
+      },
+      "keywords": {
+        "en": [
+          "dependency tree",
+          "dependency graph"
+        ],
+        "fr": [
+          "dépendances de modules",
+          "graphe de dépendances"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "dependency tree",
+          "dependency graph"
+        ],
+        "fr": [
+          "dépendances de modules",
+          "graphe de dépendances"
+        ]
+      },
+      "related": [
+        "network-topology"
+      ]
+    },
+    {
+      "id": "diff",
+      "labels": {
+        "en": "Diff",
+        "fr": "Différence de versions"
+      },
+      "meaning": {
+        "fr": "Comparer ajouts et suppressions entre deux versions."
+      },
+      "usage": {
+        "fr": "Comparer ajouts et suppressions entre deux versions."
+      },
+      "keywords": {
+        "en": [
+          "patch",
+          "compare changes"
+        ],
+        "fr": [
+          "différence",
+          "comparaison"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "patch",
+          "compare changes"
+        ],
+        "fr": [
+          "différence",
+          "comparaison"
+        ]
+      },
+      "related": [
+        "copy"
+      ]
+    },
+    {
+      "id": "directed-cycle",
+      "labels": {
+        "en": "Directed cycle",
+        "fr": "Cycle orienté"
+      },
+      "meaning": {
+        "fr": "Montrer une dépendance circulaire orientée."
+      },
+      "usage": {
+        "fr": "Montrer une dépendance circulaire orientée."
+      },
+      "keywords": {
+        "en": [
+          "dependency cycle",
+          "directed cycle",
+          "graph algorithms",
+          "structures de graphe"
+        ],
+        "fr": [
+          "cycle orienté",
+          "structures de données"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "dependency cycle",
+          "directed cycle"
+        ],
+        "fr": [
+          "cycle orienté"
+        ]
+      },
+      "related": [
+        "dependency-graph",
+        "status-warning--filled"
+      ],
+      "subcategory": "structures-de-graphe",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "dependency-graph"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-warning--filled"
+        }
+      ]
+    },
+    {
+      "id": "git-bisect",
+      "labels": {
+        "en": "Git bisect",
+        "fr": "Recherche dichotomique Git"
+      },
+      "meaning": {
+        "fr": "Localiser un changement par divisions successives."
+      },
+      "usage": {
+        "fr": "Localiser un changement par divisions successives."
+      },
+      "keywords": {
+        "en": [
+          "bisect history",
+          "git bisect",
+          "version control",
+          "gestion de versions"
+        ],
+        "fr": [
+          "recherche dichotomique git",
+          "gestion de versions"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "bisect history",
+          "git bisect"
+        ],
+        "fr": [
+          "recherche dichotomique git"
+        ]
+      },
+      "related": [
+        "git-branch",
+        "corkscrew"
+      ],
+      "subcategory": "gestion-de-versions",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "git-branch"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "corkscrew"
+        }
+      ]
+    },
+    {
+      "id": "git-blame",
+      "labels": {
+        "en": "Git blame",
+        "fr": "Attribution des lignes"
+      },
+      "meaning": {
+        "fr": "Identifier l’auteur du dernier changement d’une ligne."
+      },
+      "usage": {
+        "fr": "Identifier l’auteur du dernier changement d’une ligne."
+      },
+      "keywords": {
+        "en": [
+          "line authorship",
+          "git blame",
+          "version control",
+          "gestion de versions"
+        ],
+        "fr": [
+          "attribution des lignes",
+          "gestion de versions"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "line authorship",
+          "git blame"
+        ],
+        "fr": [
+          "attribution des lignes"
+        ]
+      },
+      "related": [
+        "git-branch",
+        "status-error--filled"
+      ],
+      "subcategory": "gestion-de-versions",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "git-branch"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-error--filled"
+        }
+      ]
+    },
+    {
+      "id": "git-branch",
+      "labels": {
+        "en": "Git branch",
+        "fr": "Branche Git"
+      },
+      "meaning": {
+        "fr": "Identifier une branche de développement."
+      },
+      "usage": {
+        "fr": "Identifier une branche de développement."
+      },
+      "keywords": {
+        "en": [
+          "branch",
+          "fork"
+        ],
+        "fr": [
+          "branche",
+          "bifurquer"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "branch",
+          "fork"
+        ],
+        "fr": [
+          "branche",
+          "bifurquer"
+        ]
+      },
+      "related": [
+        "network-topology"
+      ]
+    },
+    {
+      "id": "git-cherry-pick",
+      "labels": {
+        "en": "Git cherry pick",
+        "fr": "Sélection de commit"
+      },
+      "meaning": {
+        "fr": "Appliquer un commit choisi sur une autre branche."
+      },
+      "usage": {
+        "fr": "Appliquer un commit choisi sur une autre branche."
+      },
+      "keywords": {
+        "en": [
+          "pick commit",
+          "git cherry pick",
+          "version control",
+          "gestion de versions"
+        ],
+        "fr": [
+          "sélection de commit",
+          "gestion de versions"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "pick commit",
+          "git cherry pick"
+        ],
+        "fr": [
+          "sélection de commit"
+        ]
+      },
+      "related": [
+        "git-branch",
+        "baseline-grid"
+      ],
+      "subcategory": "gestion-de-versions",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "git-branch"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "baseline-grid"
+        }
+      ]
+    },
+    {
+      "id": "git-commit",
+      "labels": {
+        "en": "Git commit",
+        "fr": "Commit Git"
+      },
+      "meaning": {
+        "fr": "Identifier une révision précise dans un historique Git."
+      },
+      "usage": {
+        "fr": "Identifier une révision précise dans un historique Git."
+      },
+      "keywords": {
+        "en": [
+          "revision",
+          "commit"
+        ],
+        "fr": [
+          "instantané",
+          "révision"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "revision",
+          "commit"
+        ],
+        "fr": [
+          "instantané",
+          "révision"
+        ]
+      },
+      "related": [
+        "git-branch",
+        "code-api"
+      ]
+    },
+    {
+      "id": "git-conflict",
+      "labels": {
+        "en": "Git conflict",
+        "fr": "Conflit de fusion"
+      },
+      "meaning": {
+        "fr": "Afficher une divergence à résoudre."
+      },
+      "usage": {
+        "fr": "Afficher une divergence à résoudre."
+      },
+      "keywords": {
+        "en": [
+          "merge conflict",
+          "git conflict",
+          "version control",
+          "gestion de versions"
+        ],
+        "fr": [
+          "conflit de fusion",
+          "gestion de versions"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "merge conflict",
+          "git conflict"
+        ],
+        "fr": [
+          "conflit de fusion"
+        ]
+      },
+      "related": [
+        "git-branch",
+        "close-x"
+      ],
+      "subcategory": "gestion-de-versions",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "git-branch"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "close-x"
+        }
+      ]
+    },
+    {
+      "id": "git-merge",
+      "labels": {
+        "en": "Git merge",
+        "fr": "Fusionner des branches"
+      },
+      "meaning": {
+        "fr": "Réunir deux branches de développement."
+      },
+      "usage": {
+        "fr": "Réunir deux branches de développement."
+      },
+      "keywords": {
+        "en": [
+          "merge",
+          "integrate"
+        ],
+        "fr": [
+          "fusion",
+          "intégrer"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "merge",
+          "integrate"
+        ],
+        "fr": [
+          "fusion",
+          "intégrer"
+        ]
+      },
+      "related": [
+        "git-branch",
+        "code-api"
+      ]
+    },
+    {
+      "id": "git-rebase",
+      "labels": {
+        "en": "Git rebase",
+        "fr": "Rebasage"
+      },
+      "meaning": {
+        "fr": "Rejouer les changements sur une nouvelle base."
+      },
+      "usage": {
+        "fr": "Rejouer les changements sur une nouvelle base."
+      },
+      "keywords": {
+        "en": [
+          "reapply commits",
+          "git rebase",
+          "version control",
+          "gestion de versions"
+        ],
+        "fr": [
+          "rebasage",
+          "gestion de versions"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "reapply commits",
+          "git rebase"
+        ],
+        "fr": [
+          "rebasage"
+        ]
+      },
+      "related": [
+        "git-branch",
+        "flag-golive"
+      ],
+      "subcategory": "gestion-de-versions",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "git-branch"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "flag-golive"
+        }
+      ]
+    },
+    {
+      "id": "git-stash",
+      "labels": {
+        "en": "Git stash",
+        "fr": "Mise en réserve Git"
+      },
+      "meaning": {
+        "fr": "Mettre temporairement de côté un travail local."
+      },
+      "usage": {
+        "fr": "Mettre temporairement de côté un travail local."
+      },
+      "keywords": {
+        "en": [
+          "shelved changes",
+          "git stash",
+          "version control",
+          "gestion de versions"
+        ],
+        "fr": [
+          "mise en réserve git",
+          "gestion de versions"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "shelved changes",
+          "git stash"
+        ],
+        "fr": [
+          "mise en réserve git"
+        ]
+      },
+      "related": [
+        "git-branch",
+        "brickwork"
+      ],
+      "subcategory": "gestion-de-versions",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "git-branch"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "brickwork"
+        }
+      ]
+    },
+    {
+      "id": "git-tag",
+      "labels": {
+        "en": "Git tag",
+        "fr": "Étiquette de version"
+      },
+      "meaning": {
+        "fr": "Rattacher un nom stable à un commit."
+      },
+      "usage": {
+        "fr": "Rattacher un nom stable à un commit."
+      },
+      "keywords": {
+        "en": [
+          "release tag",
+          "git tag",
+          "version control",
+          "gestion de versions"
+        ],
+        "fr": [
+          "étiquette de version",
+          "gestion de versions"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "release tag",
+          "git tag"
+        ],
+        "fr": [
+          "étiquette de version"
+        ]
+      },
+      "related": [
+        "git-branch",
+        "api-key"
+      ],
+      "subcategory": "gestion-de-versions",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "git-branch"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "api-key"
+        }
+      ]
+    },
+    {
+      "id": "graph-path",
+      "labels": {
+        "en": "Graph path",
+        "fr": "Chemin de graphe"
+      },
+      "meaning": {
+        "fr": "Suivre un chemin entre deux sommets."
+      },
+      "usage": {
+        "fr": "Suivre un chemin entre deux sommets."
+      },
+      "keywords": {
+        "en": [
+          "graph traversal",
+          "graph path",
+          "graph algorithms",
+          "structures de graphe"
+        ],
+        "fr": [
+          "chemin de graphe",
+          "structures de données"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "graph traversal",
+          "graph path"
+        ],
+        "fr": [
+          "chemin de graphe"
+        ]
+      },
+      "related": [
+        "dependency-graph",
+        "linked-list"
+      ],
+      "subcategory": "structures-de-graphe",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "dependency-graph"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "linked-list"
+        }
+      ]
+    },
+    {
+      "id": "hash-reference",
+      "labels": {
+        "en": "Hash reference",
+        "fr": "Identifiant"
+      },
+      "meaning": {
+        "fr": "Préfixer l’identifiant lisible d’un objet."
+      },
+      "usage": {
+        "fr": "Préfixer l’identifiant lisible d’un objet."
+      },
+      "keywords": {
+        "en": [
+          "reference",
+          "identifier"
+        ],
+        "fr": [
+          "référence",
+          "numéro"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "reference",
+          "identifier"
+        ],
+        "fr": [
+          "référence",
+          "numéro"
+        ]
+      },
+      "related": [
+        "code-api"
+      ]
+    },
+    {
+      "id": "isolated-node",
+      "labels": {
+        "en": "Isolated node",
+        "fr": "Sommet isolé"
+      },
+      "meaning": {
+        "fr": "Trouver un sommet dépourvu de liaison."
+      },
+      "usage": {
+        "fr": "Trouver un sommet dépourvu de liaison."
+      },
+      "keywords": {
+        "en": [
+          "orphan vertex",
+          "isolated node",
+          "graph algorithms",
+          "structures de graphe"
+        ],
+        "fr": [
+          "sommet isolé",
+          "structures de données"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "orphan vertex",
+          "isolated node"
+        ],
+        "fr": [
+          "sommet isolé"
+        ]
+      },
+      "related": [
+        "dependency-graph",
+        "pull-request"
+      ],
+      "subcategory": "structures-de-graphe",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "dependency-graph"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "pull-request"
+        }
+      ]
+    },
+    {
+      "id": "json-brackets",
+      "labels": {
+        "en": "Json brackets",
+        "fr": "Structure JSON"
+      },
+      "meaning": {
+        "fr": "Identifier une donnée ou un exemple au format JSON."
+      },
+      "usage": {
+        "fr": "Identifier une donnée ou un exemple au format JSON."
+      },
+      "keywords": {
+        "en": [
+          "JSON",
+          "schema"
+        ],
+        "fr": [
+          "schéma",
+          "objet"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "JSON",
+          "schema"
+        ],
+        "fr": [
+          "schéma",
+          "objet"
+        ]
+      },
+      "related": [
+        "code-api"
+      ]
+    },
+    {
+      "id": "layers-stack",
+      "labels": {
+        "en": "Layers stack",
+        "fr": "Couches"
+      },
+      "meaning": {
+        "fr": "Afficher des couches ou des niveaux d’architecture."
+      },
+      "usage": {
+        "fr": "Afficher des couches ou des niveaux d’architecture."
+      },
+      "keywords": {
+        "en": [
+          "layers",
+          "stack"
+        ],
+        "fr": [
+          "pile",
+          "architecture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "layers",
+          "stack"
+        ],
+        "fr": [
+          "pile",
+          "architecture"
+        ]
+      },
+      "related": [
+        "code-api"
+      ]
+    },
+    {
+      "id": "linked-list",
+      "labels": {
+        "en": "Linked list",
+        "fr": "Liste chaînée"
+      },
+      "meaning": {
+        "fr": "Parcourir les maillons ordonnés d’une liste."
+      },
+      "usage": {
+        "fr": "Parcourir les maillons ordonnés d’une liste."
+      },
+      "keywords": {
+        "en": [
+          "linked nodes",
+          "linked list",
+          "graph algorithms",
+          "structures de graphe"
+        ],
+        "fr": [
+          "liste chaînée",
+          "structures de données"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "linked nodes",
+          "linked list"
+        ],
+        "fr": [
+          "liste chaînée"
+        ]
+      },
+      "related": [
+        "dependency-graph",
+        "graph-path"
+      ],
+      "subcategory": "structures-de-graphe",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "dependency-graph"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "graph-path"
+        }
+      ]
+    },
+    {
+      "id": "linker",
+      "labels": {
+        "en": "Linker",
+        "fr": "Éditeur de liens"
+      },
+      "meaning": {
+        "fr": "Assembler des objets en un exécutable."
+      },
+      "usage": {
+        "fr": "Assembler des objets en un exécutable."
+      },
+      "keywords": {
+        "en": [
+          "object linker",
+          "linker",
+          "build tooling",
+          "compilation"
+        ],
+        "fr": [
+          "éditeur de liens",
+          "chaîne de compilation"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "object linker",
+          "linker"
+        ],
+        "fr": [
+          "éditeur de liens"
+        ]
+      },
+      "related": [
+        "code-file",
+        "conditional-format"
+      ],
+      "subcategory": "compilation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "code-file"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "conditional-format"
+        }
+      ]
+    },
+    {
+      "id": "package-lock",
+      "labels": {
+        "en": "Package lock",
+        "fr": "Verrou de dépendances"
+      },
+      "meaning": {
+        "fr": "Consulter les versions résolues et figées."
+      },
+      "usage": {
+        "fr": "Consulter les versions résolues et figées."
+      },
+      "keywords": {
+        "en": [
+          "lockfile",
+          "package lock",
+          "build tooling",
+          "compilation"
+        ],
+        "fr": [
+          "verrou de dépendances",
+          "chaîne de compilation"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "lockfile",
+          "package lock"
+        ],
+        "fr": [
+          "verrou de dépendances"
+        ]
+      },
+      "related": [
+        "code-file"
+      ],
+      "subcategory": "compilation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "code-file"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "code-file"
+        }
+      ]
+    },
+    {
+      "id": "package-registry",
+      "labels": {
+        "en": "Package registry",
+        "fr": "Registre de paquets"
+      },
+      "meaning": {
+        "fr": "Parcourir les versions distribuées de paquets."
+      },
+      "usage": {
+        "fr": "Parcourir les versions distribuées de paquets."
+      },
+      "keywords": {
+        "en": [
+          "artifact registry",
+          "package registry"
+        ],
+        "fr": [
+          "registre d’artefacts",
+          "registre de paquets"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "artifact registry",
+          "package registry"
+        ],
+        "fr": [
+          "registre d’artefacts",
+          "registre de paquets"
+        ]
+      },
+      "related": [
+        "sdk-package"
+      ]
+    },
+    {
+      "id": "pipeline",
+      "labels": {
+        "en": "Pipeline",
+        "fr": "Pipeline de traitement"
+      },
+      "meaning": {
+        "fr": "Afficher les étapes exécutables d’un pipeline."
+      },
+      "usage": {
+        "fr": "Afficher les étapes exécutables d’un pipeline."
+      },
+      "keywords": {
+        "en": [
+          "workflow",
+          "CI pipeline"
+        ],
+        "fr": [
+          "chaîne",
+          "étapes"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "workflow",
+          "CI pipeline"
+        ],
+        "fr": [
+          "chaîne",
+          "étapes"
+        ]
+      },
+      "related": [
+        "flow-lifecycle"
+      ]
+    },
+    {
+      "id": "plugin-extension",
+      "labels": {
+        "en": "Plugin extension",
+        "fr": "Extension"
+      },
+      "meaning": {
+        "fr": "Choisir un module d’extension compatible."
+      },
+      "usage": {
+        "fr": "Choisir un module d’extension compatible."
+      },
+      "keywords": {
+        "en": [
+          "plugin",
+          "extension"
+        ],
+        "fr": [
+          "module",
+          "connecteur"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "plugin",
+          "extension"
+        ],
+        "fr": [
+          "module",
+          "connecteur"
+        ]
+      },
+      "related": [
+        "code-api"
+      ]
+    },
+    {
+      "id": "pull-request",
+      "labels": {
+        "en": "Pull request",
+        "fr": "Demande de fusion"
+      },
+      "meaning": {
+        "fr": "Ouvrir une proposition de changement de branche."
+      },
+      "usage": {
+        "fr": "Ouvrir une proposition de changement de branche."
+      },
+      "keywords": {
+        "en": [
+          "merge request",
+          "pull request"
+        ],
+        "fr": [
+          "revue de contribution",
+          "demande de fusion"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "merge request",
+          "pull request"
+        ],
+        "fr": [
+          "revue de contribution",
+          "demande de fusion"
+        ]
+      },
+      "related": [
+        "git-merge"
+      ]
+    },
+    {
+      "id": "regex",
+      "labels": {
+        "en": "Regex",
+        "fr": "Expression régulière"
+      },
+      "meaning": {
+        "fr": "Activer la recherche par motif dans un éditeur."
+      },
+      "usage": {
+        "fr": "Activer la recherche par motif dans un éditeur."
+      },
+      "keywords": {
+        "en": [
+          "pattern",
+          "regular expression"
+        ],
+        "fr": [
+          "motif",
+          "expression"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "pattern",
+          "regular expression"
+        ],
+        "fr": [
+          "motif",
+          "expression"
+        ]
+      },
+      "related": [
+        "search"
+      ]
+    },
+    {
+      "id": "repository-mirror",
+      "labels": {
+        "en": "Repository mirror",
+        "fr": "Miroir de dépôt"
+      },
+      "meaning": {
+        "fr": "Repérer une copie synchronisée d’un dépôt."
+      },
+      "usage": {
+        "fr": "Repérer une copie synchronisée d’un dépôt."
+      },
+      "keywords": {
+        "en": [
+          "repository mirror",
+          "version control",
+          "gestion de versions"
+        ],
+        "fr": [
+          "miroir de dépôt",
+          "gestion de versions"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "repository mirror"
+        ],
+        "fr": [
+          "miroir de dépôt"
+        ]
+      },
+      "related": [
+        "git-branch",
+        "status-error"
+      ],
+      "subcategory": "gestion-de-versions",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "git-branch"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-error"
+        }
+      ]
+    },
+    {
+      "id": "revert-commit",
+      "labels": {
+        "en": "Revert commit",
+        "fr": "Annuler un commit"
+      },
+      "meaning": {
+        "fr": "Créer un changement qui inverse un commit."
+      },
+      "usage": {
+        "fr": "Créer un changement qui inverse un commit."
+      },
+      "keywords": {
+        "en": [
+          "commit reversal",
+          "revert commit",
+          "version control",
+          "gestion de versions"
+        ],
+        "fr": [
+          "annuler un commit",
+          "gestion de versions"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "commit reversal",
+          "revert commit"
+        ],
+        "fr": [
+          "annuler un commit"
+        ]
+      },
+      "related": [
+        "git-branch",
+        "network-latency"
+      ],
+      "subcategory": "gestion-de-versions",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "git-branch"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "network-latency"
+        }
+      ]
+    },
+    {
+      "id": "rooted-tree",
+      "labels": {
+        "en": "Rooted tree",
+        "fr": "Arborescence enracinée"
+      },
+      "meaning": {
+        "fr": "Indiquer la racine et les descendants d’une hiérarchie."
+      },
+      "usage": {
+        "fr": "Indiquer la racine et les descendants d’une hiérarchie."
+      },
+      "keywords": {
+        "en": [
+          "rooted hierarchy",
+          "rooted tree",
+          "graph algorithms",
+          "structures de graphe"
+        ],
+        "fr": [
+          "arborescence enracinée",
+          "structures de données"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "rooted hierarchy",
+          "rooted tree"
+        ],
+        "fr": [
+          "arborescence enracinée"
+        ]
+      },
+      "related": [
+        "dependency-graph",
+        "network-backbone"
+      ],
+      "subcategory": "structures-de-graphe",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "dependency-graph"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "network-backbone"
+        }
+      ]
+    },
+    {
+      "id": "sandbox-test",
+      "labels": {
+        "en": "Sandbox test",
+        "fr": "Environnement de test"
+      },
+      "meaning": {
+        "fr": "Indiquer qu’une opération se déroule dans un environnement de test."
+      },
+      "usage": {
+        "fr": "Indiquer qu’une opération se déroule dans un environnement de test."
+      },
+      "keywords": {
+        "en": [
+          "sandbox",
+          "test environment"
+        ],
+        "fr": [
+          "bac à sable",
+          "essai"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "sandbox",
+          "test environment"
+        ],
+        "fr": [
+          "bac à sable",
+          "essai"
+        ]
+      },
+      "related": [
+        "code-api"
+      ]
+    },
+    {
+      "id": "sdk-package",
+      "labels": {
+        "en": "Sdk package",
+        "fr": "Paquet logiciel"
+      },
+      "meaning": {
+        "fr": "Présenter un paquet logiciel ou un SDK à intégrer."
+      },
+      "usage": {
+        "fr": "Présenter un paquet logiciel ou un SDK à intégrer."
+      },
+      "keywords": {
+        "en": [
+          "package",
+          "SDK"
+        ],
+        "fr": [
+          "bibliothèque",
+          "paquet"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "package",
+          "SDK"
+        ],
+        "fr": [
+          "bibliothèque",
+          "paquet"
+        ]
+      },
+      "related": [
+        "code-api"
+      ]
+    },
+    {
+      "id": "semantic-version",
+      "labels": {
+        "en": "Semantic version",
+        "fr": "Version sémantique"
+      },
+      "meaning": {
+        "fr": "Distinguer les trois niveaux d’une version."
+      },
+      "usage": {
+        "fr": "Distinguer les trois niveaux d’une version."
+      },
+      "keywords": {
+        "en": [
+          "semver",
+          "semantic version",
+          "build tooling",
+          "compilation"
+        ],
+        "fr": [
+          "version sémantique",
+          "chaîne de compilation"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "semver",
+          "semantic version"
+        ],
+        "fr": [
+          "version sémantique"
+        ]
+      },
+      "related": [
+        "code-file",
+        "blockquote"
+      ],
+      "subcategory": "compilation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "code-file"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "blockquote"
+        }
+      ]
+    },
+    {
+      "id": "snapshot-test",
+      "labels": {
+        "en": "Snapshot test",
+        "fr": "Test instantané"
+      },
+      "meaning": {
+        "fr": "Comparer une sortie sérialisée à une référence."
+      },
+      "usage": {
+        "fr": "Comparer une sortie sérialisée à une référence."
+      },
+      "keywords": {
+        "en": [
+          "snapshot assertion",
+          "snapshot test",
+          "build tooling",
+          "compilation"
+        ],
+        "fr": [
+          "test instantané",
+          "chaîne de compilation"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "snapshot assertion",
+          "snapshot test"
+        ],
+        "fr": [
+          "test instantané"
+        ]
+      },
+      "related": [
+        "code-file",
+        "menu-context"
+      ],
+      "subcategory": "compilation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "code-file"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "menu-context"
+        }
+      ]
+    },
+    {
+      "id": "source-map",
+      "labels": {
+        "en": "Source map",
+        "fr": "Carte de sources"
+      },
+      "meaning": {
+        "fr": "Retrouver la position originale d’un code transformé."
+      },
+      "usage": {
+        "fr": "Retrouver la position originale d’un code transformé."
+      },
+      "keywords": {
+        "en": [
+          "source mapping",
+          "source map",
+          "build tooling",
+          "compilation"
+        ],
+        "fr": [
+          "carte de sources",
+          "chaîne de compilation"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "source mapping",
+          "source map"
+        ],
+        "fr": [
+          "carte de sources"
+        ]
+      },
+      "related": [
+        "code-file",
+        "floor-plan"
+      ],
+      "subcategory": "compilation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "code-file"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "floor-plan"
+        }
+      ]
+    },
+    {
+      "id": "stack-frame",
+      "labels": {
+        "en": "Stack frame",
+        "fr": "Cadre de pile"
+      },
+      "meaning": {
+        "fr": "Sélectionner le contexte local d’un appel."
+      },
+      "usage": {
+        "fr": "Sélectionner le contexte local d’un appel."
+      },
+      "keywords": {
+        "en": [
+          "stack frame",
+          "build tooling",
+          "compilation"
+        ],
+        "fr": [
+          "cadre de pile",
+          "chaîne de compilation"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "stack frame"
+        ],
+        "fr": [
+          "cadre de pile"
+        ]
+      },
+      "related": [
+        "code-file",
+        "trial-balance"
+      ],
+      "subcategory": "compilation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "code-file"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "trial-balance"
+        }
+      ]
+    },
+    {
+      "id": "step-over",
+      "labels": {
+        "en": "Step over",
+        "fr": "Pas à pas principal"
+      },
+      "meaning": {
+        "fr": "Exécuter la ligne courante dans le débogueur."
+      },
+      "usage": {
+        "fr": "Exécuter la ligne courante dans le débogueur."
+      },
+      "keywords": {
+        "en": [
+          "step over"
+        ],
+        "fr": [
+          "passer un appel",
+          "pas à pas principal"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "step over"
+        ],
+        "fr": [
+          "passer un appel",
+          "pas à pas principal"
+        ]
+      },
+      "related": [
+        "breakpoint"
+      ]
+    },
+    {
+      "id": "strong-component",
+      "labels": {
+        "en": "Strong component",
+        "fr": "Composante fortement connexe"
+      },
+      "meaning": {
+        "fr": "Délimiter un cycle connecté à une sortie."
+      },
+      "usage": {
+        "fr": "Délimiter un cycle connecté à une sortie."
+      },
+      "keywords": {
+        "en": [
+          "strongly connected",
+          "strong component",
+          "graph algorithms",
+          "structures de graphe"
+        ],
+        "fr": [
+          "composante fortement connexe",
+          "structures de données"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "strongly connected",
+          "strong component"
+        ],
+        "fr": [
+          "composante fortement connexe"
+        ]
+      },
+      "related": [
+        "dependency-graph",
+        "status-info--filled"
+      ],
+      "subcategory": "structures-de-graphe",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "dependency-graph"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-info--filled"
+        }
+      ]
+    },
+    {
+      "id": "syntax-tree",
+      "labels": {
+        "en": "Syntax tree",
+        "fr": "Arbre syntaxique"
+      },
+      "meaning": {
+        "fr": "Parcourir les sous-expressions analysées."
+      },
+      "usage": {
+        "fr": "Parcourir les sous-expressions analysées."
+      },
+      "keywords": {
+        "en": [
+          "abstract syntax tree",
+          "syntax tree",
+          "build tooling",
+          "compilation"
+        ],
+        "fr": [
+          "arbre syntaxique",
+          "chaîne de compilation"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "abstract syntax tree",
+          "syntax tree"
+        ],
+        "fr": [
+          "arbre syntaxique"
+        ]
+      },
+      "related": [
+        "code-file",
+        "git-merge"
+      ],
+      "subcategory": "compilation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "code-file"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "git-merge"
+        }
+      ]
+    },
+    {
+      "id": "terminal",
+      "labels": {
+        "en": "Terminal",
+        "fr": "Terminal"
+      },
+      "meaning": {
+        "fr": "Ouvrir une console de commande ou représenter une instruction CLI."
+      },
+      "usage": {
+        "fr": "Ouvrir une console de commande ou représenter une instruction CLI."
+      },
+      "keywords": {
+        "en": [
+          "CLI",
+          "command line"
+        ],
+        "fr": [
+          "console",
+          "ligne de commande"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "CLI",
+          "command line"
+        ],
+        "fr": [
+          "console",
+          "ligne de commande"
+        ]
+      },
+      "related": [
+        "code-api"
+      ]
+    },
+    {
+      "id": "test-suite",
+      "labels": {
+        "en": "Test suite",
+        "fr": "Suite de tests"
+      },
+      "meaning": {
+        "fr": "Consulter un groupe de cas de test."
+      },
+      "usage": {
+        "fr": "Consulter un groupe de cas de test."
+      },
+      "keywords": {
+        "en": [
+          "test collection",
+          "test suite",
+          "build tooling",
+          "compilation"
+        ],
+        "fr": [
+          "suite de tests",
+          "chaîne de compilation"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "test collection",
+          "test suite"
+        ],
+        "fr": [
+          "suite de tests"
+        ]
+      },
+      "related": [
+        "code-file",
+        "multitrack"
+      ],
+      "subcategory": "compilation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "code-file"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "multitrack"
+        }
+      ]
+    },
+    {
+      "id": "test-tube",
+      "labels": {
+        "en": "Test tube",
+        "fr": "Test automatisé"
+      },
+      "meaning": {
+        "fr": "Afficher une suite de tests ou son exécution."
+      },
+      "usage": {
+        "fr": "Afficher une suite de tests ou son exécution."
+      },
+      "keywords": {
+        "en": [
+          "test suite",
+          "experiment"
+        ],
+        "fr": [
+          "essai",
+          "test unitaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "test suite",
+          "experiment"
+        ],
+        "fr": [
+          "essai",
+          "test unitaire"
+        ]
+      },
+      "related": [
+        "sandbox-test"
+      ]
+    },
+    {
+      "id": "trie",
+      "labels": {
+        "en": "Trie",
+        "fr": "Arbre préfixe"
+      },
+      "meaning": {
+        "fr": "Partager les préfixes d’un dictionnaire."
+      },
+      "usage": {
+        "fr": "Partager les préfixes d’un dictionnaire."
+      },
+      "keywords": {
+        "en": [
+          "prefix tree",
+          "trie",
+          "graph algorithms",
+          "structures de graphe"
+        ],
+        "fr": [
+          "arbre préfixe",
+          "structures de données"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "prefix tree",
+          "trie"
+        ],
+        "fr": [
+          "arbre préfixe"
+        ]
+      },
+      "related": [
+        "dependency-graph",
+        "multicast"
+      ],
+      "subcategory": "structures-de-graphe",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "dependency-graph"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "multicast"
+        }
+      ]
+    },
+    {
+      "id": "unit-test",
+      "labels": {
+        "en": "Unit test",
+        "fr": "Test unitaire"
+      },
+      "meaning": {
+        "fr": "Identifier un cas de test de composant."
+      },
+      "usage": {
+        "fr": "Identifier un cas de test de composant."
+      },
+      "keywords": {
+        "en": [
+          "unit check",
+          "unit test"
+        ],
+        "fr": [
+          "test isolé",
+          "test unitaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "unit check",
+          "unit test"
+        ],
+        "fr": [
+          "test isolé",
+          "test unitaire"
+        ]
+      },
+      "related": [
+        "test-tube"
+      ]
+    },
+    {
+      "id": "watch-expression",
+      "labels": {
+        "en": "Watch expression",
+        "fr": "Expression surveillée"
+      },
+      "meaning": {
+        "fr": "Suivre la valeur d’une expression pendant le débogage."
+      },
+      "usage": {
+        "fr": "Suivre la valeur d’une expression pendant le débogage."
+      },
+      "keywords": {
+        "en": [
+          "watch variable",
+          "watch expression",
+          "build tooling",
+          "compilation"
+        ],
+        "fr": [
+          "expression surveillée",
+          "chaîne de compilation"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "watch variable",
+          "watch expression"
+        ],
+        "fr": [
+          "expression surveillée"
+        ]
+      },
+      "related": [
+        "code-file",
+        "settings"
+      ],
+      "subcategory": "compilation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "code-file"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "settings"
+        }
+      ]
+    },
+    {
+      "id": "webhook",
+      "labels": {
+        "en": "Webhook",
+        "fr": "Webhook"
+      },
+      "meaning": {
+        "fr": "Configurer la réception ou l’émission d’un événement HTTP."
+      },
+      "usage": {
+        "fr": "Configurer la réception ou l’émission d’un événement HTTP."
+      },
+      "keywords": {
+        "en": [
+          "event hook",
+          "callback"
+        ],
+        "fr": [
+          "rappel",
+          "événement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "event hook",
+          "callback"
+        ],
+        "fr": [
+          "rappel",
+          "événement"
+        ]
+      },
+      "related": [
+        "code-api"
+      ]
+    },
+    {
+      "id": "workflow-diamond",
+      "labels": {
+        "en": "Workflow diamond",
+        "fr": "Branchement et jonction"
+      },
+      "meaning": {
+        "fr": "Rejoindre deux traitements parallèles."
+      },
+      "usage": {
+        "fr": "Rejoindre deux traitements parallèles."
+      },
+      "keywords": {
+        "en": [
+          "fork join",
+          "workflow diamond",
+          "graph algorithms",
+          "structures de graphe"
+        ],
+        "fr": [
+          "branchement et jonction",
+          "structures de données"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "fork join",
+          "workflow diamond"
+        ],
+        "fr": [
+          "branchement et jonction"
+        ]
+      },
+      "related": [
+        "dependency-graph",
+        "active-standby"
+      ],
+      "subcategory": "structures-de-graphe",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "dependency-graph"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "active-standby"
+        }
+      ]
+    }
+  ]
+}

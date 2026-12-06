@@ -1,0 +1,1231 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "electronics",
+  "concepts": [
+    {
+      "id": "ac-source",
+      "labels": {
+        "en": "Ac source",
+        "fr": "Source alternative"
+      },
+      "meaning": {
+        "fr": "Repérer une alimentation alternative."
+      },
+      "usage": {
+        "fr": "Repérer une alimentation alternative."
+      },
+      "keywords": {
+        "en": [
+          "alternating current source",
+          "ac source",
+          "circuit schematic",
+          "composants passifs"
+        ],
+        "fr": [
+          "source alternative",
+          "schéma électrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "alternating current source",
+          "ac source"
+        ],
+        "fr": [
+          "source alternative"
+        ]
+      },
+      "related": [
+        "circuit-board",
+        "dc-source"
+      ],
+      "subcategory": "composants-passifs",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "circuit-board"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "dc-source"
+        }
+      ]
+    },
+    {
+      "id": "ammeter",
+      "labels": {
+        "en": "Ammeter",
+        "fr": "Ampèremètre"
+      },
+      "meaning": {
+        "fr": "Identifier une mesure de courant."
+      },
+      "usage": {
+        "fr": "Identifier une mesure de courant."
+      },
+      "keywords": {
+        "en": [
+          "current meter",
+          "ammeter",
+          "circuit schematic",
+          "composants passifs"
+        ],
+        "fr": [
+          "ampèremètre",
+          "schéma électrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "current meter",
+          "ammeter"
+        ],
+        "fr": [
+          "ampèremètre"
+        ]
+      },
+      "related": [
+        "circuit-board",
+        "voltmeter"
+      ],
+      "subcategory": "composants-passifs",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "circuit-board"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "voltmeter"
+        }
+      ]
+    },
+    {
+      "id": "and-gate",
+      "labels": {
+        "en": "And gate",
+        "fr": "Porte ET"
+      },
+      "meaning": {
+        "fr": "Identifier une conjonction logique."
+      },
+      "usage": {
+        "fr": "Identifier une conjonction logique."
+      },
+      "keywords": {
+        "en": [
+          "conjunction gate",
+          "and gate",
+          "digital logic",
+          "logique numerique"
+        ],
+        "fr": [
+          "porte et",
+          "logique numérique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "conjunction gate",
+          "and gate"
+        ],
+        "fr": [
+          "porte et"
+        ]
+      },
+      "related": [
+        "cpu",
+        "or-gate"
+      ],
+      "subcategory": "logique-numerique",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "cpu"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "or-gate"
+        }
+      ]
+    },
+    {
+      "id": "capacitor",
+      "labels": {
+        "en": "Capacitor",
+        "fr": "Condensateur"
+      },
+      "meaning": {
+        "fr": "Identifier une capacité dans un circuit."
+      },
+      "usage": {
+        "fr": "Identifier une capacité dans un circuit."
+      },
+      "keywords": {
+        "en": [
+          "capacitance",
+          "capacitor",
+          "circuit schematic",
+          "composants passifs"
+        ],
+        "fr": [
+          "condensateur",
+          "schéma électrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "capacitance",
+          "capacitor"
+        ],
+        "fr": [
+          "condensateur"
+        ]
+      },
+      "related": [
+        "circuit-board",
+        "crystal-oscillator"
+      ],
+      "subcategory": "composants-passifs",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "circuit-board"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "crystal-oscillator"
+        }
+      ]
+    },
+    {
+      "id": "chassis-ground",
+      "labels": {
+        "en": "Chassis ground",
+        "fr": "Masse châssis"
+      },
+      "meaning": {
+        "fr": "Distinguer la liaison à la carcasse."
+      },
+      "usage": {
+        "fr": "Distinguer la liaison à la carcasse."
+      },
+      "keywords": {
+        "en": [
+          "frame ground",
+          "chassis ground",
+          "circuit schematic",
+          "composants passifs"
+        ],
+        "fr": [
+          "masse châssis",
+          "schéma électrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "frame ground",
+          "chassis ground"
+        ],
+        "fr": [
+          "masse châssis"
+        ]
+      },
+      "related": [
+        "circuit-board",
+        "plus-add"
+      ],
+      "subcategory": "composants-passifs",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "circuit-board"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "plus-add"
+        }
+      ]
+    },
+    {
+      "id": "crystal-oscillator",
+      "labels": {
+        "en": "Crystal oscillator",
+        "fr": "Quartz"
+      },
+      "meaning": {
+        "fr": "Repérer le résonateur d’une horloge."
+      },
+      "usage": {
+        "fr": "Repérer le résonateur d’une horloge."
+      },
+      "keywords": {
+        "en": [
+          "frequency crystal",
+          "crystal oscillator",
+          "circuit schematic",
+          "composants passifs"
+        ],
+        "fr": [
+          "quartz",
+          "schéma électrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "frequency crystal",
+          "crystal oscillator"
+        ],
+        "fr": [
+          "quartz"
+        ]
+      },
+      "related": [
+        "circuit-board",
+        "dc-source"
+      ],
+      "subcategory": "composants-passifs",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "circuit-board"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "dc-source"
+        }
+      ]
+    },
+    {
+      "id": "dc-source",
+      "labels": {
+        "en": "Dc source",
+        "fr": "Source continue"
+      },
+      "meaning": {
+        "fr": "Repérer une alimentation continue."
+      },
+      "usage": {
+        "fr": "Repérer une alimentation continue."
+      },
+      "keywords": {
+        "en": [
+          "direct current source",
+          "dc source",
+          "circuit schematic",
+          "composants passifs"
+        ],
+        "fr": [
+          "source continue",
+          "schéma électrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "direct current source",
+          "dc source"
+        ],
+        "fr": [
+          "source continue"
+        ]
+      },
+      "related": [
+        "circuit-board",
+        "ac-source"
+      ],
+      "subcategory": "composants-passifs",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "circuit-board"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "ac-source"
+        }
+      ]
+    },
+    {
+      "id": "diode",
+      "labels": {
+        "en": "Diode",
+        "fr": "Diode"
+      },
+      "meaning": {
+        "fr": "Repérer le sens de conduction conventionnel."
+      },
+      "usage": {
+        "fr": "Repérer le sens de conduction conventionnel."
+      },
+      "keywords": {
+        "en": [
+          "rectifier",
+          "diode",
+          "circuit schematic",
+          "composants passifs"
+        ],
+        "fr": [
+          "diode",
+          "schéma électrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "rectifier",
+          "diode"
+        ],
+        "fr": [
+          "diode"
+        ]
+      },
+      "related": [
+        "circuit-board",
+        "not-gate"
+      ],
+      "subcategory": "composants-passifs",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "circuit-board"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "not-gate"
+        }
+      ]
+    },
+    {
+      "id": "flip-flop",
+      "labels": {
+        "en": "Flip flop",
+        "fr": "Bascule synchrone"
+      },
+      "meaning": {
+        "fr": "Identifier un élément de mémoire cadencé."
+      },
+      "usage": {
+        "fr": "Identifier un élément de mémoire cadencé."
+      },
+      "keywords": {
+        "en": [
+          "clocked latch",
+          "flip flop",
+          "digital logic",
+          "logique numerique"
+        ],
+        "fr": [
+          "bascule synchrone",
+          "logique numérique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "clocked latch",
+          "flip flop"
+        ],
+        "fr": [
+          "bascule synchrone"
+        ]
+      },
+      "related": [
+        "cpu",
+        "bank-vault"
+      ],
+      "subcategory": "logique-numerique",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "cpu"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "bank-vault"
+        }
+      ]
+    },
+    {
+      "id": "fuse",
+      "labels": {
+        "en": "Fuse",
+        "fr": "Fusible"
+      },
+      "meaning": {
+        "fr": "Repérer un élément de coupure sacrificiel."
+      },
+      "usage": {
+        "fr": "Repérer un élément de coupure sacrificiel."
+      },
+      "keywords": {
+        "en": [
+          "overcurrent fuse",
+          "fuse",
+          "circuit schematic",
+          "composants passifs"
+        ],
+        "fr": [
+          "fusible",
+          "schéma électrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "overcurrent fuse",
+          "fuse"
+        ],
+        "fr": [
+          "fusible"
+        ]
+      },
+      "related": [
+        "circuit-board",
+        "resistor"
+      ],
+      "subcategory": "composants-passifs",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "circuit-board"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "resistor"
+        }
+      ]
+    },
+    {
+      "id": "ground",
+      "labels": {
+        "en": "Ground",
+        "fr": "Masse électrique"
+      },
+      "meaning": {
+        "fr": "Identifier le potentiel de référence."
+      },
+      "usage": {
+        "fr": "Identifier le potentiel de référence."
+      },
+      "keywords": {
+        "en": [
+          "ground reference",
+          "ground",
+          "circuit schematic",
+          "composants passifs"
+        ],
+        "fr": [
+          "masse électrique",
+          "schéma électrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "ground reference",
+          "ground"
+        ],
+        "fr": [
+          "masse électrique"
+        ]
+      },
+      "related": [
+        "circuit-board",
+        "plus-add"
+      ],
+      "subcategory": "composants-passifs",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "circuit-board"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "plus-add"
+        }
+      ]
+    },
+    {
+      "id": "inductor",
+      "labels": {
+        "en": "Inductor",
+        "fr": "Bobine"
+      },
+      "meaning": {
+        "fr": "Identifier un enroulement inductif."
+      },
+      "usage": {
+        "fr": "Identifier un enroulement inductif."
+      },
+      "keywords": {
+        "en": [
+          "inductance",
+          "inductor",
+          "circuit schematic",
+          "composants passifs"
+        ],
+        "fr": [
+          "bobine",
+          "schéma électrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "inductance",
+          "inductor"
+        ],
+        "fr": [
+          "bobine"
+        ]
+      },
+      "related": [
+        "circuit-board",
+        "range-control"
+      ],
+      "subcategory": "composants-passifs",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "circuit-board"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "range-control"
+        }
+      ]
+    },
+    {
+      "id": "light-emitting-diode",
+      "labels": {
+        "en": "Light emitting diode",
+        "fr": "Diode électroluminescente"
+      },
+      "meaning": {
+        "fr": "Identifier un témoin lumineux sur schéma."
+      },
+      "usage": {
+        "fr": "Identifier un témoin lumineux sur schéma."
+      },
+      "keywords": {
+        "en": [
+          "LED indicator",
+          "light emitting diode",
+          "circuit schematic",
+          "composants passifs"
+        ],
+        "fr": [
+          "diode électroluminescente",
+          "schéma électrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "LED indicator",
+          "light emitting diode"
+        ],
+        "fr": [
+          "diode électroluminescente"
+        ]
+      },
+      "related": [
+        "circuit-board",
+        "status-verified-seal"
+      ],
+      "subcategory": "composants-passifs",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "circuit-board"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-verified-seal"
+        }
+      ]
+    },
+    {
+      "id": "logic-probe",
+      "labels": {
+        "en": "Logic probe",
+        "fr": "Sonde logique"
+      },
+      "meaning": {
+        "fr": "Identifier une sonde d’état numérique."
+      },
+      "usage": {
+        "fr": "Identifier une sonde d’état numérique."
+      },
+      "keywords": {
+        "en": [
+          "digital probe",
+          "logic probe",
+          "digital logic",
+          "logique numerique"
+        ],
+        "fr": [
+          "sonde logique",
+          "logique numérique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "digital probe",
+          "logic probe"
+        ],
+        "fr": [
+          "sonde logique"
+        ]
+      },
+      "related": [
+        "cpu",
+        "syringe"
+      ],
+      "subcategory": "logique-numerique",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "cpu"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "syringe"
+        }
+      ]
+    },
+    {
+      "id": "multiplexer",
+      "labels": {
+        "en": "Multiplexer",
+        "fr": "Multiplexeur"
+      },
+      "meaning": {
+        "fr": "Choisir une entrée parmi plusieurs signaux."
+      },
+      "usage": {
+        "fr": "Choisir une entrée parmi plusieurs signaux."
+      },
+      "keywords": {
+        "en": [
+          "signal selector",
+          "multiplexer",
+          "digital logic",
+          "logique numerique"
+        ],
+        "fr": [
+          "multiplexeur",
+          "logique numérique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "signal selector",
+          "multiplexer"
+        ],
+        "fr": [
+          "multiplexeur"
+        ]
+      },
+      "related": [
+        "cpu",
+        "and-gate"
+      ],
+      "subcategory": "logique-numerique",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "cpu"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "and-gate"
+        }
+      ]
+    },
+    {
+      "id": "not-gate",
+      "labels": {
+        "en": "Not gate",
+        "fr": "Inverseur logique"
+      },
+      "meaning": {
+        "fr": "Identifier l’inversion logique."
+      },
+      "usage": {
+        "fr": "Identifier l’inversion logique."
+      },
+      "keywords": {
+        "en": [
+          "logic inverter",
+          "not gate",
+          "digital logic",
+          "logique numerique"
+        ],
+        "fr": [
+          "inverseur logique",
+          "logique numérique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "logic inverter",
+          "not gate"
+        ],
+        "fr": [
+          "inverseur logique"
+        ]
+      },
+      "related": [
+        "cpu",
+        "diode"
+      ],
+      "subcategory": "logique-numerique",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "cpu"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "diode"
+        }
+      ]
+    },
+    {
+      "id": "or-gate",
+      "labels": {
+        "en": "Or gate",
+        "fr": "Porte OU"
+      },
+      "meaning": {
+        "fr": "Identifier une disjonction logique."
+      },
+      "usage": {
+        "fr": "Identifier une disjonction logique."
+      },
+      "keywords": {
+        "en": [
+          "disjunction gate",
+          "or gate",
+          "digital logic",
+          "logique numerique"
+        ],
+        "fr": [
+          "porte ou",
+          "logique numérique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "disjunction gate",
+          "or gate"
+        ],
+        "fr": [
+          "porte ou"
+        ]
+      },
+      "related": [
+        "cpu",
+        "and-gate"
+      ],
+      "subcategory": "logique-numerique",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "cpu"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "and-gate"
+        }
+      ]
+    },
+    {
+      "id": "potentiometer",
+      "labels": {
+        "en": "Potentiometer",
+        "fr": "Potentiomètre"
+      },
+      "meaning": {
+        "fr": "Régler une résistance par curseur."
+      },
+      "usage": {
+        "fr": "Régler une résistance par curseur."
+      },
+      "keywords": {
+        "en": [
+          "adjustable resistor",
+          "potentiometer",
+          "circuit schematic",
+          "composants passifs"
+        ],
+        "fr": [
+          "potentiomètre",
+          "schéma électrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "adjustable resistor",
+          "potentiometer"
+        ],
+        "fr": [
+          "potentiomètre"
+        ]
+      },
+      "related": [
+        "circuit-board",
+        "cpu"
+      ],
+      "subcategory": "composants-passifs",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "circuit-board"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "cpu"
+        }
+      ]
+    },
+    {
+      "id": "push-button",
+      "labels": {
+        "en": "Push button",
+        "fr": "Bouton poussoir"
+      },
+      "meaning": {
+        "fr": "Identifier un contact momentané."
+      },
+      "usage": {
+        "fr": "Identifier un contact momentané."
+      },
+      "keywords": {
+        "en": [
+          "momentary contact",
+          "push button",
+          "circuit schematic",
+          "composants passifs"
+        ],
+        "fr": [
+          "bouton poussoir",
+          "schéma électrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "momentary contact",
+          "push button"
+        ],
+        "fr": [
+          "bouton poussoir"
+        ]
+      },
+      "related": [
+        "circuit-board",
+        "ground"
+      ],
+      "subcategory": "composants-passifs",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "circuit-board"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "ground"
+        }
+      ]
+    },
+    {
+      "id": "relay",
+      "labels": {
+        "en": "Relay",
+        "fr": "Relais"
+      },
+      "meaning": {
+        "fr": "Identifier un contact commandé par bobine."
+      },
+      "usage": {
+        "fr": "Identifier un contact commandé par bobine."
+      },
+      "keywords": {
+        "en": [
+          "relay contact",
+          "relay",
+          "circuit schematic",
+          "composants passifs"
+        ],
+        "fr": [
+          "relais",
+          "schéma électrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "relay contact",
+          "relay"
+        ],
+        "fr": [
+          "relais"
+        ]
+      },
+      "related": [
+        "circuit-board",
+        "specimen-slide"
+      ],
+      "subcategory": "composants-passifs",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "circuit-board"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "specimen-slide"
+        }
+      ]
+    },
+    {
+      "id": "resistor",
+      "labels": {
+        "en": "Resistor",
+        "fr": "Résistance"
+      },
+      "meaning": {
+        "fr": "Identifier un composant résistif."
+      },
+      "usage": {
+        "fr": "Identifier un composant résistif."
+      },
+      "keywords": {
+        "en": [
+          "resistive load",
+          "resistor",
+          "circuit schematic",
+          "composants passifs"
+        ],
+        "fr": [
+          "résistance",
+          "schéma électrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "resistive load",
+          "resistor"
+        ],
+        "fr": [
+          "résistance"
+        ]
+      },
+      "related": [
+        "circuit-board",
+        "fuse"
+      ],
+      "subcategory": "composants-passifs",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "circuit-board"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "fuse"
+        }
+      ]
+    },
+    {
+      "id": "square-wave",
+      "labels": {
+        "en": "Square wave",
+        "fr": "Signal carré"
+      },
+      "meaning": {
+        "fr": "Représenter une horloge logique."
+      },
+      "usage": {
+        "fr": "Représenter une horloge logique."
+      },
+      "keywords": {
+        "en": [
+          "clock signal",
+          "square wave",
+          "digital logic",
+          "logique numerique"
+        ],
+        "fr": [
+          "signal carré",
+          "logique numérique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "clock signal",
+          "square wave"
+        ],
+        "fr": [
+          "signal carré"
+        ]
+      },
+      "related": [
+        "cpu",
+        "crop"
+      ],
+      "subcategory": "logique-numerique",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "cpu"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "crop"
+        }
+      ]
+    },
+    {
+      "id": "transformer",
+      "labels": {
+        "en": "Transformer",
+        "fr": "Transformateur"
+      },
+      "meaning": {
+        "fr": "Repérer deux enroulements couplés."
+      },
+      "usage": {
+        "fr": "Repérer deux enroulements couplés."
+      },
+      "keywords": {
+        "en": [
+          "coupled windings",
+          "transformer",
+          "circuit schematic",
+          "composants passifs"
+        ],
+        "fr": [
+          "transformateur",
+          "schéma électrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "coupled windings",
+          "transformer"
+        ],
+        "fr": [
+          "transformateur"
+        ]
+      },
+      "related": [
+        "circuit-board",
+        "population-pyramid"
+      ],
+      "subcategory": "composants-passifs",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "circuit-board"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "population-pyramid"
+        }
+      ]
+    },
+    {
+      "id": "voltmeter",
+      "labels": {
+        "en": "Voltmeter",
+        "fr": "Voltmètre"
+      },
+      "meaning": {
+        "fr": "Identifier une mesure de tension."
+      },
+      "usage": {
+        "fr": "Identifier une mesure de tension."
+      },
+      "keywords": {
+        "en": [
+          "voltage meter",
+          "voltmeter",
+          "circuit schematic",
+          "composants passifs"
+        ],
+        "fr": [
+          "voltmètre",
+          "schéma électrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "voltage meter",
+          "voltmeter"
+        ],
+        "fr": [
+          "voltmètre"
+        ]
+      },
+      "related": [
+        "circuit-board",
+        "ammeter"
+      ],
+      "subcategory": "composants-passifs",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "circuit-board"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "ammeter"
+        }
+      ]
+    },
+    {
+      "id": "xor-gate",
+      "labels": {
+        "en": "Xor gate",
+        "fr": "Porte OU exclusif"
+      },
+      "meaning": {
+        "fr": "Identifier une disjonction exclusive."
+      },
+      "usage": {
+        "fr": "Identifier une disjonction exclusive."
+      },
+      "keywords": {
+        "en": [
+          "exclusive or",
+          "xor gate",
+          "digital logic",
+          "logique numerique"
+        ],
+        "fr": [
+          "porte ou exclusif",
+          "logique numérique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "exclusive or",
+          "xor gate"
+        ],
+        "fr": [
+          "porte ou exclusif"
+        ]
+      },
+      "related": [
+        "cpu",
+        "neural-network"
+      ],
+      "subcategory": "logique-numerique",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "cpu"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "neural-network"
+        }
+      ]
+    }
+  ]
+}

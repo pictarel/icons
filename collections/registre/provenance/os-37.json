@@ -1,0 +1,271 @@
+{
+  "schema": "pictarel.provenance/1",
+  "collection": "registre",
+  "lot": "os-37",
+  "last_import": {
+    "source": "Pictarel-Registre-1250-Review.zip",
+    "delivery_version": "1250-review"
+  },
+  "archive": {
+    "name": "Pictarel-Registre-1250-Review.zip",
+    "sha256": "c6a510090766a4b735191da5ef7285d6ffaf103c5340e1121309d5e246cce232"
+  },
+  "lot_archive": {
+    "name": "Pictarel-Registre-OS-37.zip",
+    "sha256": "c7f094c5cca7063a569eed7ae52ee3cf47ec9b05ce0a8b4f6a712fe2b623f752"
+  },
+  "validated": "strict lot validation: LOT COMPLETE (pictarel validate --strict)",
+  "count": 25,
+  "files": [
+    {
+      "file": "apoapsis.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "96e58b464ec4eafc13685405ad140216ed604d2a62fce3f880594ff1688a0815",
+      "master_sha256": "96e58b464ec4eafc13685405ad140216ed604d2a62fce3f880594ff1688a0815",
+      "master_bytes": 507,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "asteroid.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "e56b8e745433a15eb117c9c14fcf50c1c894b36894a39263fba89babc94e53dc",
+      "master_sha256": "e56b8e745433a15eb117c9c14fcf50c1c894b36894a39263fba89babc94e53dc",
+      "master_bytes": 551,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "binary-star.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "a5b1b1ad7f86d47c8f33ef22fff9aa4617aaff4394a6994989ea21cc9dc38041",
+      "master_sha256": "a5b1b1ad7f86d47c8f33ef22fff9aa4617aaff4394a6994989ea21cc9dc38041",
+      "master_bytes": 530,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "celestial-equator.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "71dcb48616a0bbe69af60b12f7872b3c1046b0d321a34a41ed78cc5ba3e4d3be",
+      "master_sha256": "71dcb48616a0bbe69af60b12f7872b3c1046b0d321a34a41ed78cc5ba3e4d3be",
+      "master_bytes": 549,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "comet.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "57e15207190c58ea4e4102a4c8e255b93bc17444910092827c0d86a97dbd2def",
+      "master_sha256": "57e15207190c58ea4e4102a4c8e255b93bc17444910092827c0d86a97dbd2def",
+      "master_bytes": 530,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "constellation.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "1c74310ab089a2e0f2bec0fa487df57da83f3c09d16f345284f4238e91dd8a6a",
+      "master_sha256": "1c74310ab089a2e0f2bec0fa487df57da83f3c09d16f345284f4238e91dd8a6a",
+      "master_bytes": 541,
+      "layers": 4,
+      "accent_layers": 1
+    },
+    {
+      "file": "galaxy.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "54ead4800ad5538b61df69f30a166aa14c06a783d9387c2911a9121ef839044f",
+      "master_sha256": "54ead4800ad5538b61df69f30a166aa14c06a783d9387c2911a9121ef839044f",
+      "master_bytes": 425,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "lander.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "87eda00ec8e8a0dde649cbbce8c5fb8dc76c134455a21164b8af2661f6e5dd5e",
+      "master_sha256": "87eda00ec8e8a0dde649cbbce8c5fb8dc76c134455a21164b8af2661f6e5dd5e",
+      "master_bytes": 432,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "lunar-eclipse.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "407dbc0baf8a432e5cbdd9a0b3077605179753d14efa72e4e746d0e7634bd93d",
+      "master_sha256": "407dbc0baf8a432e5cbdd9a0b3077605179753d14efa72e4e746d0e7634bd93d",
+      "master_bytes": 420,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "meteor-shower.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "5237b2b00da7927f3bf8c3bc56710d15c996d0cc39e447550d90f820af3f50ef",
+      "master_sha256": "5237b2b00da7927f3bf8c3bc56710d15c996d0cc39e447550d90f820af3f50ef",
+      "master_bytes": 560,
+      "layers": 4,
+      "accent_layers": 1
+    },
+    {
+      "file": "mission-capsule.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "b7df9dd88101d7fd5067217fb80732d188097f30fb8067238b70051b1ff23c45",
+      "master_sha256": "b7df9dd88101d7fd5067217fb80732d188097f30fb8067238b70051b1ff23c45",
+      "master_bytes": 486,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "mission-telemetry.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "77d4ef8b1308d735ab1144b5e2503c32f6a6231155b7875608a2752f3777728e",
+      "master_sha256": "77d4ef8b1308d735ab1144b5e2503c32f6a6231155b7875608a2752f3777728e",
+      "master_bytes": 412,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "moon-phases.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "59dbd7acca3f97d105bbce620da5cbccd7640f8c65e1ab290e5cc9aa7e419e33",
+      "master_sha256": "59dbd7acca3f97d105bbce620da5cbccd7640f8c65e1ab290e5cc9aa7e419e33",
+      "master_bytes": 542,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "observatory-dome.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "e24de910e27fbb46013d4b1514451144f906a0a65bc8ee1496791daf3f6dd1e1",
+      "master_sha256": "e24de910e27fbb46013d4b1514451144f906a0a65bc8ee1496791daf3f6dd1e1",
+      "master_bytes": 417,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "orbit-insertion.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "13e0fcdb0dea2016d4adc48bd57ff14094de9901052777e2147ecfdac9260ade",
+      "master_sha256": "13e0fcdb0dea2016d4adc48bd57ff14094de9901052777e2147ecfdac9260ade",
+      "master_bytes": 569,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "periapsis.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "563865e0c3ffaaa46f82243dbedb0d9b4556959f4459ff88096f5c68c5f1427f",
+      "master_sha256": "563865e0c3ffaaa46f82243dbedb0d9b4556959f4459ff88096f5c68c5f1427f",
+      "master_bytes": 505,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "radiotelescope.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "743e26c01a84380861cb82a37986a882c6de4de2a7b71ce792b9a1f54ab97eed",
+      "master_sha256": "743e26c01a84380861cb82a37986a882c6de4de2a7b71ce792b9a1f54ab97eed",
+      "master_bytes": 431,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "rover.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "0be8b3ae86994bcd501ea4f2d33c2307f718dd37ba2206f716b933b6a9e2cd31",
+      "master_sha256": "0be8b3ae86994bcd501ea4f2d33c2307f718dd37ba2206f716b933b6a9e2cd31",
+      "master_bytes": 754,
+      "layers": 4,
+      "accent_layers": 1
+    },
+    {
+      "file": "satellite.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "ea82e149a1b6b39a4a8cd279bfbe0e0cb5c2f5097e3f59d0037c474248f702ca",
+      "master_sha256": "ea82e149a1b6b39a4a8cd279bfbe0e0cb5c2f5097e3f59d0037c474248f702ca",
+      "master_bytes": 455,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "solar-eclipse.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "33787d1bf5f333c1566520889d220dc9606053c20eb9c94d8cf1139695c57f32",
+      "master_sha256": "33787d1bf5f333c1566520889d220dc9606053c20eb9c94d8cf1139695c57f32",
+      "master_bytes": 579,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "space-station.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "82c7af3b8df1736af380dddd6cec5bcc0cf4d16b77ef42a98aead8e51e8d3f38",
+      "master_sha256": "82c7af3b8df1736af380dddd6cec5bcc0cf4d16b77ef42a98aead8e51e8d3f38",
+      "master_bytes": 478,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "star-catalog.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "55e46da79b8f4c65c8cb2bee2545ebb053dc33c78fefd5976c943ea87bce21a2",
+      "master_sha256": "55e46da79b8f4c65c8cb2bee2545ebb053dc33c78fefd5976c943ea87bce21a2",
+      "master_bytes": 418,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "star-trails.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "c0868f30dd1d9e391ab5965c39e5c0d7e88eb11416367b123bdda185f1100baa",
+      "master_sha256": "c0868f30dd1d9e391ab5965c39e5c0d7e88eb11416367b123bdda185f1100baa",
+      "master_bytes": 377,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "star-transit.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "2ce5c476afad19a70897a8834ddce0ac06b68cb46d6cc22857f7c41a9e11cae9",
+      "master_sha256": "2ce5c476afad19a70897a8834ddce0ac06b68cb46d6cc22857f7c41a9e11cae9",
+      "master_bytes": 421,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "supernova.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "3a99c5f64bc2669d324aa64152d460ef41534d73e973fb3fb0115f15c54a7ed3",
+      "master_sha256": "3a99c5f64bc2669d324aa64152d460ef41534d73e973fb3fb0115f15c54a7ed3",
+      "master_bytes": 326,
+      "layers": 1,
+      "accent_layers": 0
+    }
+  ]
+}

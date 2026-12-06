@@ -1,0 +1,402 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "edu",
+  "concepts": [
+    {
+      "id": "abacus",
+      "labels": {
+        "en": "Abacus",
+        "fr": "Boulier"
+      },
+      "meaning": {
+        "fr": "Manipuler des quantités dans un exercice."
+      },
+      "usage": {
+        "fr": "Manipuler des quantités dans un exercice."
+      },
+      "keywords": {
+        "en": [
+          "counting frame",
+          "abacus"
+        ],
+        "fr": [
+          "calcul élémentaire",
+          "boulier"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "counting frame",
+          "abacus"
+        ],
+        "fr": [
+          "calcul élémentaire",
+          "boulier"
+        ]
+      },
+      "related": [
+        "calculator"
+      ]
+    },
+    {
+      "id": "backpack",
+      "labels": {
+        "en": "Backpack",
+        "fr": "Sac à dos"
+      },
+      "meaning": {
+        "fr": "Accéder au matériel d’un apprenant."
+      },
+      "usage": {
+        "fr": "Accéder au matériel d’un apprenant."
+      },
+      "keywords": {
+        "en": [
+          "school bag",
+          "backpack"
+        ],
+        "fr": [
+          "cartable",
+          "sac à dos"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "school bag",
+          "backpack"
+        ],
+        "fr": [
+          "cartable",
+          "sac à dos"
+        ]
+      },
+      "related": [
+        "shopping-bag"
+      ]
+    },
+    {
+      "id": "blackboard",
+      "labels": {
+        "en": "Blackboard",
+        "fr": "Tableau de cours"
+      },
+      "meaning": {
+        "fr": "Ouvrir un support de cours collectif."
+      },
+      "usage": {
+        "fr": "Ouvrir un support de cours collectif."
+      },
+      "keywords": {
+        "en": [
+          "chalkboard",
+          "blackboard"
+        ],
+        "fr": [
+          "tableau noir",
+          "tableau de cours"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "chalkboard",
+          "blackboard"
+        ],
+        "fr": [
+          "tableau noir",
+          "tableau de cours"
+        ]
+      },
+      "related": [
+        "monitor"
+      ]
+    },
+    {
+      "id": "book-open",
+      "labels": {
+        "en": "Book open",
+        "fr": "Livre ouvert"
+      },
+      "meaning": {
+        "fr": "Lire un chapitre dans la liseuse."
+      },
+      "usage": {
+        "fr": "Lire un chapitre dans la liseuse."
+      },
+      "keywords": {
+        "en": [
+          "reading",
+          "book open"
+        ],
+        "fr": [
+          "lecture",
+          "livre ouvert"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "reading",
+          "book open"
+        ],
+        "fr": [
+          "lecture",
+          "livre ouvert"
+        ]
+      },
+      "related": [
+        "book-docs"
+      ]
+    },
+    {
+      "id": "book-stack",
+      "labels": {
+        "en": "Book stack",
+        "fr": "Bibliothèque"
+      },
+      "meaning": {
+        "fr": "Explorer les ouvrages d’un fonds."
+      },
+      "usage": {
+        "fr": "Explorer les ouvrages d’un fonds."
+      },
+      "keywords": {
+        "en": [
+          "reading list",
+          "book stack"
+        ],
+        "fr": [
+          "collection de livres",
+          "bibliothèque"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "reading list",
+          "book stack"
+        ],
+        "fr": [
+          "collection de livres",
+          "bibliothèque"
+        ]
+      },
+      "related": [
+        "book-open"
+      ]
+    },
+    {
+      "id": "exam-paper",
+      "labels": {
+        "en": "Exam paper",
+        "fr": "Feuille d’examen"
+      },
+      "meaning": {
+        "fr": "Afficher une évaluation et ses réponses."
+      },
+      "usage": {
+        "fr": "Afficher une évaluation et ses réponses."
+      },
+      "keywords": {
+        "en": [
+          "test paper",
+          "exam paper"
+        ],
+        "fr": [
+          "épreuve écrite",
+          "feuille d’examen"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "test paper",
+          "exam paper"
+        ],
+        "fr": [
+          "épreuve écrite",
+          "feuille d’examen"
+        ]
+      },
+      "related": [
+        "checklist-verify"
+      ]
+    },
+    {
+      "id": "flashcards",
+      "labels": {
+        "en": "Flashcards",
+        "fr": "Cartes de révision"
+      },
+      "meaning": {
+        "fr": "Réviser une notion par rappel actif."
+      },
+      "usage": {
+        "fr": "Réviser une notion par rappel actif."
+      },
+      "keywords": {
+        "en": [
+          "study cards",
+          "flashcards"
+        ],
+        "fr": [
+          "fiches mémoire",
+          "cartes de révision"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "study cards",
+          "flashcards"
+        ],
+        "fr": [
+          "fiches mémoire",
+          "cartes de révision"
+        ]
+      },
+      "related": [
+        "copy"
+      ]
+    },
+    {
+      "id": "graduation-cap",
+      "labels": {
+        "en": "Graduation cap",
+        "fr": "Diplôme"
+      },
+      "meaning": {
+        "fr": "Présenter une qualification universitaire."
+      },
+      "usage": {
+        "fr": "Présenter une qualification universitaire."
+      },
+      "keywords": {
+        "en": [
+          "degree",
+          "graduation cap"
+        ],
+        "fr": [
+          "obtention du diplôme",
+          "diplôme"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "degree",
+          "graduation cap"
+        ],
+        "fr": [
+          "obtention du diplôme",
+          "diplôme"
+        ]
+      },
+      "related": [
+        "certificate"
+      ]
+    },
+    {
+      "id": "presentation-easel",
+      "labels": {
+        "en": "Presentation easel",
+        "fr": "Chevalet de présentation"
+      },
+      "meaning": {
+        "fr": "Présenter un exposé à un groupe."
+      },
+      "usage": {
+        "fr": "Présenter un exposé à un groupe."
+      },
+      "keywords": {
+        "en": [
+          "lecture slides",
+          "presentation easel"
+        ],
+        "fr": [
+          "diaporama",
+          "chevalet de présentation"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "lecture slides",
+          "presentation easel"
+        ],
+        "fr": [
+          "diaporama",
+          "chevalet de présentation"
+        ]
+      },
+      "related": [
+        "blackboard"
+      ]
+    },
+    {
+      "id": "school",
+      "labels": {
+        "en": "School",
+        "fr": "Établissement scolaire"
+      },
+      "meaning": {
+        "fr": "Localiser un établissement d’enseignement."
+      },
+      "usage": {
+        "fr": "Localiser un établissement d’enseignement."
+      },
+      "keywords": {
+        "en": [
+          "schoolhouse",
+          "school"
+        ],
+        "fr": [
+          "école",
+          "établissement scolaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "schoolhouse",
+          "school"
+        ],
+        "fr": [
+          "école",
+          "établissement scolaire"
+        ]
+      },
+      "related": [
+        "organization-building"
+      ]
+    },
+    {
+      "id": "set-square",
+      "labels": {
+        "en": "Set square",
+        "fr": "Équerre"
+      },
+      "meaning": {
+        "fr": "Construire ou vérifier un angle droit."
+      },
+      "usage": {
+        "fr": "Construire ou vérifier un angle droit."
+      },
+      "keywords": {
+        "en": [
+          "drawing triangle",
+          "set square"
+        ],
+        "fr": [
+          "angle droit",
+          "équerre"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "drawing triangle",
+          "set square"
+        ],
+        "fr": [
+          "angle droit",
+          "équerre"
+        ]
+      },
+      "related": [
+        "ruler"
+      ]
+    }
+  ]
+}

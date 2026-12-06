@@ -1,0 +1,2971 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "data",
+  "concepts": [
+    {
+      "id": "analytics-chart",
+      "labels": {
+        "en": "Analytics chart",
+        "fr": "Statistiques"
+      },
+      "meaning": {
+        "fr": "Ouvrir une synthèse combinant plusieurs indicateurs."
+      },
+      "usage": {
+        "fr": "Ouvrir une synthèse combinant plusieurs indicateurs."
+      },
+      "keywords": {
+        "en": [
+          "analytics",
+          "statistics"
+        ],
+        "fr": [
+          "analyse",
+          "statistiques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "analytics",
+          "statistics"
+        ],
+        "fr": [
+          "analyse",
+          "statistiques"
+        ]
+      },
+      "related": [
+        "click-engagement"
+      ]
+    },
+    {
+      "id": "bell-curve",
+      "labels": {
+        "en": "Bell curve",
+        "fr": "Courbe de distribution"
+      },
+      "meaning": {
+        "fr": "Examiner la forme d’une distribution continue."
+      },
+      "usage": {
+        "fr": "Examiner la forme d’une distribution continue."
+      },
+      "keywords": {
+        "en": [
+          "normal curve",
+          "bell curve"
+        ],
+        "fr": [
+          "courbe en cloche",
+          "courbe de distribution"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "normal curve",
+          "bell curve"
+        ],
+        "fr": [
+          "courbe en cloche",
+          "courbe de distribution"
+        ]
+      },
+      "related": [
+        "histogram"
+      ]
+    },
+    {
+      "id": "box-plot",
+      "labels": {
+        "en": "Box plot",
+        "fr": "Boîte à moustaches"
+      },
+      "meaning": {
+        "fr": "Comparer médiane et dispersion d’une série."
+      },
+      "usage": {
+        "fr": "Comparer médiane et dispersion d’une série."
+      },
+      "keywords": {
+        "en": [
+          "quartile plot",
+          "box plot"
+        ],
+        "fr": [
+          "dispersion par quartiles",
+          "boîte à moustaches"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "quartile plot",
+          "box plot"
+        ],
+        "fr": [
+          "dispersion par quartiles",
+          "boîte à moustaches"
+        ]
+      },
+      "related": [
+        "chart-range"
+      ]
+    },
+    {
+      "id": "bubble-chart",
+      "labels": {
+        "en": "Bubble chart",
+        "fr": "Graphique à bulles"
+      },
+      "meaning": {
+        "fr": "Encoder une troisième dimension par la surface."
+      },
+      "usage": {
+        "fr": "Encoder une troisième dimension par la surface."
+      },
+      "keywords": {
+        "en": [
+          "bubble size",
+          "bubble chart",
+          "statistical chart",
+          "graphiques statistiques"
+        ],
+        "fr": [
+          "graphique à bulles",
+          "visualisation statistique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "bubble size",
+          "bubble chart"
+        ],
+        "fr": [
+          "graphique à bulles"
+        ]
+      },
+      "related": [
+        "chart-line",
+        "waterfall-chart"
+      ],
+      "subcategory": "graphiques-statistiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "chart-line"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "waterfall-chart"
+        }
+      ]
+    },
+    {
+      "id": "candlestick",
+      "labels": {
+        "en": "Candlestick",
+        "fr": "Chandeliers financiers"
+      },
+      "meaning": {
+        "fr": "Afficher ouverture, clôture et extrêmes du cours."
+      },
+      "usage": {
+        "fr": "Afficher ouverture, clôture et extrêmes du cours."
+      },
+      "keywords": {
+        "en": [
+          "OHLC candles",
+          "candlestick",
+          "statistical chart",
+          "graphiques statistiques"
+        ],
+        "fr": [
+          "chandeliers financiers",
+          "visualisation statistique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "OHLC candles",
+          "candlestick"
+        ],
+        "fr": [
+          "chandeliers financiers"
+        ]
+      },
+      "related": [
+        "chart-line",
+        "pause"
+      ],
+      "subcategory": "graphiques-statistiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "chart-line"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "pause"
+        }
+      ]
+    },
+    {
+      "id": "cell-comment",
+      "labels": {
+        "en": "Cell comment",
+        "fr": "Annotation de cellule"
+      },
+      "meaning": {
+        "fr": "Attacher une explication à une valeur."
+      },
+      "usage": {
+        "fr": "Attacher une explication à une valeur."
+      },
+      "keywords": {
+        "en": [
+          "spreadsheet note",
+          "cell comment",
+          "spreadsheet",
+          "operations de tableur"
+        ],
+        "fr": [
+          "annotation de cellule",
+          "feuille de calcul"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "spreadsheet note",
+          "cell comment"
+        ],
+        "fr": [
+          "annotation de cellule"
+        ]
+      },
+      "related": [
+        "table",
+        "picture-in-picture"
+      ],
+      "subcategory": "operations-de-tableur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "table"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "picture-in-picture"
+        }
+      ]
+    },
+    {
+      "id": "cell-range",
+      "labels": {
+        "en": "Cell range",
+        "fr": "Plage de cellules"
+      },
+      "meaning": {
+        "fr": "Référencer une plage contiguë."
+      },
+      "usage": {
+        "fr": "Référencer une plage contiguë."
+      },
+      "keywords": {
+        "en": [
+          "range selection",
+          "cell range",
+          "spreadsheet",
+          "operations de tableur"
+        ],
+        "fr": [
+          "plage de cellules",
+          "feuille de calcul"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "range selection",
+          "cell range"
+        ],
+        "fr": [
+          "plage de cellules"
+        ]
+      },
+      "related": [
+        "table",
+        "conditional-format"
+      ],
+      "subcategory": "operations-de-tableur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "table"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "conditional-format"
+        }
+      ]
+    },
+    {
+      "id": "chart-line",
+      "labels": {
+        "en": "Chart line",
+        "fr": "Courbe de données"
+      },
+      "meaning": {
+        "fr": "Visualiser plusieurs mesures successives sur un axe."
+      },
+      "usage": {
+        "fr": "Visualiser plusieurs mesures successives sur un axe."
+      },
+      "keywords": {
+        "en": [
+          "line chart",
+          "time series"
+        ],
+        "fr": [
+          "courbe",
+          "série temporelle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "line chart",
+          "time series"
+        ],
+        "fr": [
+          "courbe",
+          "série temporelle"
+        ]
+      },
+      "related": [
+        "trend-up"
+      ]
+    },
+    {
+      "id": "chart-pie",
+      "labels": {
+        "en": "Chart pie",
+        "fr": "Diagramme circulaire"
+      },
+      "meaning": {
+        "fr": "Montrer les parts d’un ensemble."
+      },
+      "usage": {
+        "fr": "Montrer les parts d’un ensemble."
+      },
+      "keywords": {
+        "en": [
+          "pie chart",
+          "proportion"
+        ],
+        "fr": [
+          "secteurs",
+          "répartition"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "pie chart",
+          "proportion"
+        ],
+        "fr": [
+          "secteurs",
+          "répartition"
+        ]
+      },
+      "related": [
+        "analytics-chart"
+      ]
+    },
+    {
+      "id": "chart-range",
+      "labels": {
+        "en": "Chart range",
+        "fr": "Intervalle de valeurs"
+      },
+      "meaning": {
+        "fr": "Comparer les intervalles de plusieurs séries sur un même axe."
+      },
+      "usage": {
+        "fr": "Comparer les intervalles de plusieurs séries sur un même axe."
+      },
+      "keywords": {
+        "en": [
+          "range plot",
+          "interval"
+        ],
+        "fr": [
+          "étendue",
+          "intervalle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "range plot",
+          "interval"
+        ],
+        "fr": [
+          "étendue",
+          "intervalle"
+        ]
+      },
+      "related": [
+        "chart-line",
+        "analytics-chart"
+      ]
+    },
+    {
+      "id": "chart-scatter",
+      "labels": {
+        "en": "Chart scatter",
+        "fr": "Nuage de points"
+      },
+      "meaning": {
+        "fr": "Comparer des observations selon deux variables."
+      },
+      "usage": {
+        "fr": "Comparer des observations selon deux variables."
+      },
+      "keywords": {
+        "en": [
+          "scatter plot",
+          "correlation"
+        ],
+        "fr": [
+          "dispersion",
+          "corrélation"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "scatter plot",
+          "correlation"
+        ],
+        "fr": [
+          "dispersion",
+          "corrélation"
+        ]
+      },
+      "related": [
+        "chart-line",
+        "analytics-chart"
+      ]
+    },
+    {
+      "id": "click-engagement",
+      "labels": {
+        "en": "Click engagement",
+        "fr": "Engagement par clic"
+      },
+      "meaning": {
+        "fr": "Présenter les interactions mesurées sous forme de clics."
+      },
+      "usage": {
+        "fr": "Présenter les interactions mesurées sous forme de clics."
+      },
+      "keywords": {
+        "en": [
+          "clicks",
+          "engagement"
+        ],
+        "fr": [
+          "clics",
+          "engagement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "clicks",
+          "engagement"
+        ],
+        "fr": [
+          "clics",
+          "engagement"
+        ]
+      },
+      "related": [
+        "hand-tap"
+      ]
+    },
+    {
+      "id": "column-width",
+      "labels": {
+        "en": "Column width",
+        "fr": "Largeur de colonne"
+      },
+      "meaning": {
+        "fr": "Ajuster la largeur d’une colonne."
+      },
+      "usage": {
+        "fr": "Ajuster la largeur d’une colonne."
+      },
+      "keywords": {
+        "en": [
+          "resize column",
+          "column width",
+          "spreadsheet",
+          "operations de tableur"
+        ],
+        "fr": [
+          "largeur de colonne",
+          "feuille de calcul"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "resize column",
+          "column width"
+        ],
+        "fr": [
+          "largeur de colonne"
+        ]
+      },
+      "related": [
+        "table",
+        "cell-range"
+      ],
+      "subcategory": "operations-de-tableur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "table"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "cell-range"
+        }
+      ]
+    },
+    {
+      "id": "conditional-format",
+      "labels": {
+        "en": "Conditional format",
+        "fr": "Mise en forme conditionnelle"
+      },
+      "meaning": {
+        "fr": "Colorer une cellule selon sa valeur."
+      },
+      "usage": {
+        "fr": "Colorer une cellule selon sa valeur."
+      },
+      "keywords": {
+        "en": [
+          "conditional styling",
+          "conditional format",
+          "spreadsheet",
+          "operations de tableur"
+        ],
+        "fr": [
+          "mise en forme conditionnelle",
+          "feuille de calcul"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "conditional styling",
+          "conditional format"
+        ],
+        "fr": [
+          "mise en forme conditionnelle"
+        ]
+      },
+      "related": [
+        "table",
+        "cell-range"
+      ],
+      "subcategory": "operations-de-tableur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "table"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "cell-range"
+        }
+      ]
+    },
+    {
+      "id": "confidence-band",
+      "labels": {
+        "en": "Confidence band",
+        "fr": "Bande de confiance"
+      },
+      "meaning": {
+        "fr": "Afficher l’incertitude autour d’une tendance."
+      },
+      "usage": {
+        "fr": "Afficher l’incertitude autour d’une tendance."
+      },
+      "keywords": {
+        "en": [
+          "uncertainty band",
+          "confidence band",
+          "statistical chart",
+          "graphiques statistiques"
+        ],
+        "fr": [
+          "bande de confiance",
+          "visualisation statistique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "uncertainty band",
+          "confidence band"
+        ],
+        "fr": [
+          "bande de confiance"
+        ]
+      },
+      "related": [
+        "chart-line",
+        "pen-nib"
+      ],
+      "subcategory": "graphiques-statistiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "chart-line"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "pen-nib"
+        }
+      ]
+    },
+    {
+      "id": "control-chart",
+      "labels": {
+        "en": "Control chart",
+        "fr": "Carte de contrôle"
+      },
+      "meaning": {
+        "fr": "Suivre un procédé entre deux limites de contrôle."
+      },
+      "usage": {
+        "fr": "Suivre un procédé entre deux limites de contrôle."
+      },
+      "keywords": {
+        "en": [
+          "control limits",
+          "control chart",
+          "statistical chart",
+          "graphiques statistiques"
+        ],
+        "fr": [
+          "carte de contrôle",
+          "visualisation statistique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "control limits",
+          "control chart"
+        ],
+        "fr": [
+          "carte de contrôle"
+        ]
+      },
+      "related": [
+        "chart-line",
+        "message-queue"
+      ],
+      "subcategory": "graphiques-statistiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "chart-line"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "message-queue"
+        }
+      ]
+    },
+    {
+      "id": "correlation",
+      "labels": {
+        "en": "Correlation",
+        "fr": "Corrélation"
+      },
+      "meaning": {
+        "fr": "Examiner la relation entre deux mesures."
+      },
+      "usage": {
+        "fr": "Examiner la relation entre deux mesures."
+      },
+      "keywords": {
+        "en": [
+          "linear association",
+          "correlation",
+          "statistical chart",
+          "graphiques statistiques"
+        ],
+        "fr": [
+          "corrélation",
+          "visualisation statistique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "linear association",
+          "correlation"
+        ],
+        "fr": [
+          "corrélation"
+        ]
+      },
+      "related": [
+        "chart-line",
+        "collapse"
+      ],
+      "subcategory": "graphiques-statistiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "chart-line"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "collapse"
+        }
+      ]
+    },
+    {
+      "id": "data-join",
+      "labels": {
+        "en": "Data join",
+        "fr": "Jointure"
+      },
+      "meaning": {
+        "fr": "Relier deux tables sur une clé commune."
+      },
+      "usage": {
+        "fr": "Relier deux tables sur une clé commune."
+      },
+      "keywords": {
+        "en": [
+          "join tables",
+          "data join"
+        ],
+        "fr": [
+          "fusion par clé",
+          "jointure"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "join tables",
+          "data join"
+        ],
+        "fr": [
+          "fusion par clé",
+          "jointure"
+        ]
+      },
+      "related": [
+        "group-by"
+      ]
+    },
+    {
+      "id": "data-lineage",
+      "labels": {
+        "en": "Data lineage",
+        "fr": "Lignage des données"
+      },
+      "meaning": {
+        "fr": "Remonter aux sources d’une donnée dérivée."
+      },
+      "usage": {
+        "fr": "Remonter aux sources d’une donnée dérivée."
+      },
+      "keywords": {
+        "en": [
+          "data provenance",
+          "data lineage"
+        ],
+        "fr": [
+          "traçabilité des données",
+          "lignage des données"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "data provenance",
+          "data lineage"
+        ],
+        "fr": [
+          "traçabilité des données",
+          "lignage des données"
+        ]
+      },
+      "related": [
+        "dependency-graph"
+      ]
+    },
+    {
+      "id": "dot-matrix",
+      "labels": {
+        "en": "Dot matrix",
+        "fr": "Matrice de points"
+      },
+      "meaning": {
+        "fr": "Représenter un ensemble par unités individuelles."
+      },
+      "usage": {
+        "fr": "Représenter un ensemble par unités individuelles."
+      },
+      "keywords": {
+        "en": [
+          "unit chart",
+          "dot matrix",
+          "statistical chart",
+          "graphiques statistiques"
+        ],
+        "fr": [
+          "matrice de points",
+          "visualisation statistique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "unit chart",
+          "dot matrix"
+        ],
+        "fr": [
+          "matrice de points"
+        ]
+      },
+      "related": [
+        "chart-line",
+        "facet-counts"
+      ],
+      "subcategory": "graphiques-statistiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "chart-line"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "facet-counts"
+        }
+      ]
+    },
+    {
+      "id": "error-bars",
+      "labels": {
+        "en": "Error bars",
+        "fr": "Barres d’erreur"
+      },
+      "meaning": {
+        "fr": "Comparer les intervalles autour des estimations."
+      },
+      "usage": {
+        "fr": "Comparer les intervalles autour des estimations."
+      },
+      "keywords": {
+        "en": [
+          "uncertainty whiskers",
+          "error bars",
+          "statistical chart",
+          "graphiques statistiques"
+        ],
+        "fr": [
+          "barres d’erreur",
+          "visualisation statistique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "uncertainty whiskers",
+          "error bars"
+        ],
+        "fr": [
+          "barres d’erreur"
+        ]
+      },
+      "related": [
+        "chart-line",
+        "pause"
+      ],
+      "subcategory": "graphiques-statistiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "chart-line"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "pause"
+        }
+      ]
+    },
+    {
+      "id": "fill-down",
+      "labels": {
+        "en": "Fill down",
+        "fr": "Recopier vers le bas"
+      },
+      "meaning": {
+        "fr": "Propager la valeur initiale sur les lignes suivantes."
+      },
+      "usage": {
+        "fr": "Propager la valeur initiale sur les lignes suivantes."
+      },
+      "keywords": {
+        "en": [
+          "fill handle down",
+          "fill down",
+          "spreadsheet",
+          "operations de tableur"
+        ],
+        "fr": [
+          "recopier vers le bas",
+          "feuille de calcul"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "fill handle down",
+          "fill down"
+        ],
+        "fr": [
+          "recopier vers le bas"
+        ]
+      },
+      "related": [
+        "table",
+        "menu-context"
+      ],
+      "subcategory": "operations-de-tableur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "table"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "menu-context"
+        }
+      ]
+    },
+    {
+      "id": "flow-lifecycle",
+      "labels": {
+        "en": "Flow lifecycle",
+        "fr": "Cycle de vie"
+      },
+      "meaning": {
+        "fr": "Présenter les transitions successives d’un processus."
+      },
+      "usage": {
+        "fr": "Présenter les transitions successives d’un processus."
+      },
+      "keywords": {
+        "en": [
+          "lifecycle",
+          "state flow"
+        ],
+        "fr": [
+          "parcours",
+          "flux"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "lifecycle",
+          "state flow"
+        ],
+        "fr": [
+          "parcours",
+          "flux"
+        ]
+      },
+      "related": [
+        "journal-history"
+      ]
+    },
+    {
+      "id": "formula-bar",
+      "labels": {
+        "en": "Formula bar",
+        "fr": "Barre de formule"
+      },
+      "meaning": {
+        "fr": "Éditer le calcul de la cellule active."
+      },
+      "usage": {
+        "fr": "Éditer le calcul de la cellule active."
+      },
+      "keywords": {
+        "en": [
+          "formula editor",
+          "formula bar",
+          "spreadsheet",
+          "operations de tableur"
+        ],
+        "fr": [
+          "barre de formule",
+          "feuille de calcul"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "formula editor",
+          "formula bar"
+        ],
+        "fr": [
+          "barre de formule"
+        ]
+      },
+      "related": [
+        "table",
+        "password-pin"
+      ],
+      "subcategory": "operations-de-tableur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "table"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "password-pin"
+        }
+      ]
+    },
+    {
+      "id": "freeze-column",
+      "labels": {
+        "en": "Freeze column",
+        "fr": "Figer la colonne d’identification"
+      },
+      "meaning": {
+        "fr": "Maintenir les identifiants lors du défilement horizontal."
+      },
+      "usage": {
+        "fr": "Maintenir les identifiants lors du défilement horizontal."
+      },
+      "keywords": {
+        "en": [
+          "sticky column",
+          "freeze column",
+          "spreadsheet",
+          "operations de tableur"
+        ],
+        "fr": [
+          "figer la colonne d’identification",
+          "feuille de calcul"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "sticky column",
+          "freeze column"
+        ],
+        "fr": [
+          "figer la colonne d’identification"
+        ]
+      },
+      "related": [
+        "table"
+      ],
+      "subcategory": "operations-de-tableur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "table"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "table"
+        }
+      ]
+    },
+    {
+      "id": "freeze-row",
+      "labels": {
+        "en": "Freeze row",
+        "fr": "Figer la ligne d’en-tête"
+      },
+      "meaning": {
+        "fr": "Conserver les entêtes lors du défilement vertical."
+      },
+      "usage": {
+        "fr": "Conserver les entêtes lors du défilement vertical."
+      },
+      "keywords": {
+        "en": [
+          "sticky row",
+          "freeze row",
+          "spreadsheet",
+          "operations de tableur"
+        ],
+        "fr": [
+          "figer la ligne d’en-tête",
+          "feuille de calcul"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "sticky row",
+          "freeze row"
+        ],
+        "fr": [
+          "figer la ligne d’en-tête"
+        ]
+      },
+      "related": [
+        "table",
+        "layout-columns"
+      ],
+      "subcategory": "operations-de-tableur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "table"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "layout-columns"
+        }
+      ]
+    },
+    {
+      "id": "funnel-chart",
+      "labels": {
+        "en": "Funnel chart",
+        "fr": "Entonnoir de conversion"
+      },
+      "meaning": {
+        "fr": "Comparer les volumes de plusieurs étapes successives."
+      },
+      "usage": {
+        "fr": "Comparer les volumes de plusieurs étapes successives."
+      },
+      "keywords": {
+        "en": [
+          "conversion funnel",
+          "funnel chart"
+        ],
+        "fr": [
+          "étapes de conversion",
+          "entonnoir de conversion"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "conversion funnel",
+          "funnel chart"
+        ],
+        "fr": [
+          "étapes de conversion",
+          "entonnoir de conversion"
+        ]
+      },
+      "related": [
+        "filter"
+      ]
+    },
+    {
+      "id": "group-by",
+      "labels": {
+        "en": "Group by",
+        "fr": "Regrouper les données"
+      },
+      "meaning": {
+        "fr": "Créer des groupes de lignes par valeur commune."
+      },
+      "usage": {
+        "fr": "Créer des groupes de lignes par valeur commune."
+      },
+      "keywords": {
+        "en": [
+          "group records",
+          "aggregate"
+        ],
+        "fr": [
+          "regrouper",
+          "agréger"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "group records",
+          "aggregate"
+        ],
+        "fr": [
+          "regrouper",
+          "agréger"
+        ]
+      },
+      "related": [
+        "layers-stack"
+      ]
+    },
+    {
+      "id": "heatmap",
+      "labels": {
+        "en": "Heatmap",
+        "fr": "Carte de chaleur"
+      },
+      "meaning": {
+        "fr": "Visualiser une intensité par cellule."
+      },
+      "usage": {
+        "fr": "Visualiser une intensité par cellule."
+      },
+      "keywords": {
+        "en": [
+          "heat matrix",
+          "heatmap"
+        ],
+        "fr": [
+          "matrice d’intensité",
+          "carte de chaleur"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "heat matrix",
+          "heatmap"
+        ],
+        "fr": [
+          "matrice d’intensité",
+          "carte de chaleur"
+        ]
+      },
+      "related": [
+        "grid-view"
+      ]
+    },
+    {
+      "id": "histogram",
+      "labels": {
+        "en": "Histogram",
+        "fr": "Histogramme"
+      },
+      "meaning": {
+        "fr": "Afficher une distribution par intervalles contigus."
+      },
+      "usage": {
+        "fr": "Afficher une distribution par intervalles contigus."
+      },
+      "keywords": {
+        "en": [
+          "frequency bins",
+          "histogram"
+        ],
+        "fr": [
+          "classes de fréquence",
+          "histogramme"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "frequency bins",
+          "histogram"
+        ],
+        "fr": [
+          "classes de fréquence",
+          "histogramme"
+        ]
+      },
+      "related": [
+        "analytics-chart"
+      ]
+    },
+    {
+      "id": "insert-column",
+      "labels": {
+        "en": "Insert column",
+        "fr": "Insérer une colonne"
+      },
+      "meaning": {
+        "fr": "Intercaler une nouvelle colonne."
+      },
+      "usage": {
+        "fr": "Intercaler une nouvelle colonne."
+      },
+      "keywords": {
+        "en": [
+          "append column",
+          "insert column",
+          "spreadsheet",
+          "operations de tableur"
+        ],
+        "fr": [
+          "insérer une colonne",
+          "feuille de calcul"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "append column",
+          "insert column"
+        ],
+        "fr": [
+          "insérer une colonne"
+        ]
+      },
+      "related": [
+        "table",
+        "embedding-vector"
+      ],
+      "subcategory": "operations-de-tableur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "table"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "embedding-vector"
+        }
+      ]
+    },
+    {
+      "id": "insert-row",
+      "labels": {
+        "en": "Insert row",
+        "fr": "Insérer une ligne"
+      },
+      "meaning": {
+        "fr": "Ajouter une ligne entre deux enregistrements."
+      },
+      "usage": {
+        "fr": "Ajouter une ligne entre deux enregistrements."
+      },
+      "keywords": {
+        "en": [
+          "append row",
+          "insert row",
+          "spreadsheet",
+          "operations de tableur"
+        ],
+        "fr": [
+          "insérer une ligne",
+          "feuille de calcul"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "append row",
+          "insert row"
+        ],
+        "fr": [
+          "insérer une ligne"
+        ]
+      },
+      "related": [
+        "table",
+        "dataset-split"
+      ],
+      "subcategory": "operations-de-tableur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "table"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "dataset-split"
+        }
+      ]
+    },
+    {
+      "id": "journal-history",
+      "labels": {
+        "en": "Journal history",
+        "fr": "Historique"
+      },
+      "meaning": {
+        "fr": "Consulter les événements passés dans leur ordre chronologique."
+      },
+      "usage": {
+        "fr": "Consulter les événements passés dans leur ordre chronologique."
+      },
+      "keywords": {
+        "en": [
+          "history",
+          "timeline"
+        ],
+        "fr": [
+          "journal",
+          "chronologie"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "history",
+          "timeline"
+        ],
+        "fr": [
+          "journal",
+          "chronologie"
+        ]
+      },
+      "related": [
+        "flow-lifecycle"
+      ]
+    },
+    {
+      "id": "limits-gauge",
+      "labels": {
+        "en": "Limits gauge",
+        "fr": "Jauge de capacité"
+      },
+      "meaning": {
+        "fr": "Afficher une consommation par rapport à une limite."
+      },
+      "usage": {
+        "fr": "Afficher une consommation par rapport à une limite."
+      },
+      "keywords": {
+        "en": [
+          "gauge",
+          "capacity"
+        ],
+        "fr": [
+          "limite",
+          "plafond"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "gauge",
+          "capacity"
+        ],
+        "fr": [
+          "limite",
+          "plafond"
+        ]
+      },
+      "related": [
+        "analytics-chart"
+      ]
+    },
+    {
+      "id": "lollipop-chart",
+      "labels": {
+        "en": "Lollipop chart",
+        "fr": "Diagramme en sucettes"
+      },
+      "meaning": {
+        "fr": "Comparer des catégories avec des tiges et des points."
+      },
+      "usage": {
+        "fr": "Comparer des catégories avec des tiges et des points."
+      },
+      "keywords": {
+        "en": [
+          "dot stems",
+          "lollipop chart",
+          "statistical chart",
+          "graphiques statistiques"
+        ],
+        "fr": [
+          "diagramme en sucettes",
+          "visualisation statistique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "dot stems",
+          "lollipop chart"
+        ],
+        "fr": [
+          "diagramme en sucettes"
+        ]
+      },
+      "related": [
+        "chart-line",
+        "analytics-chart"
+      ],
+      "subcategory": "graphiques-statistiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "chart-line"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "analytics-chart"
+        }
+      ]
+    },
+    {
+      "id": "median",
+      "labels": {
+        "en": "Median",
+        "fr": "Médiane"
+      },
+      "meaning": {
+        "fr": "Identifier la valeur centrale d’une série ordonnée."
+      },
+      "usage": {
+        "fr": "Identifier la valeur centrale d’une série ordonnée."
+      },
+      "keywords": {
+        "en": [
+          "middle value",
+          "median"
+        ],
+        "fr": [
+          "valeur centrale",
+          "médiane"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "middle value",
+          "median"
+        ],
+        "fr": [
+          "valeur centrale",
+          "médiane"
+        ]
+      },
+      "related": [
+        "box-plot"
+      ]
+    },
+    {
+      "id": "merge-cells",
+      "labels": {
+        "en": "Merge cells",
+        "fr": "Fusionner les cellules"
+      },
+      "meaning": {
+        "fr": "Réunir plusieurs cellules en une seule."
+      },
+      "usage": {
+        "fr": "Réunir plusieurs cellules en une seule."
+      },
+      "keywords": {
+        "en": [
+          "cell merge",
+          "merge cells",
+          "spreadsheet",
+          "operations de tableur"
+        ],
+        "fr": [
+          "fusionner les cellules",
+          "feuille de calcul"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "cell merge",
+          "merge cells"
+        ],
+        "fr": [
+          "fusionner les cellules"
+        ]
+      },
+      "related": [
+        "table",
+        "kyc-identity"
+      ],
+      "subcategory": "operations-de-tableur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "table"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "kyc-identity"
+        }
+      ]
+    },
+    {
+      "id": "moving-average",
+      "labels": {
+        "en": "Moving average",
+        "fr": "Moyenne mobile"
+      },
+      "meaning": {
+        "fr": "Lisser une série pour faire apparaître sa tendance."
+      },
+      "usage": {
+        "fr": "Lisser une série pour faire apparaître sa tendance."
+      },
+      "keywords": {
+        "en": [
+          "rolling average",
+          "moving average",
+          "statistical chart",
+          "graphiques statistiques"
+        ],
+        "fr": [
+          "moyenne mobile",
+          "visualisation statistique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "rolling average",
+          "moving average"
+        ],
+        "fr": [
+          "moyenne mobile"
+        ]
+      },
+      "related": [
+        "chart-line",
+        "linked-list"
+      ],
+      "subcategory": "graphiques-statistiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "chart-line"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "linked-list"
+        }
+      ]
+    },
+    {
+      "id": "named-range",
+      "labels": {
+        "en": "Named range",
+        "fr": "Plage nommée"
+      },
+      "meaning": {
+        "fr": "Associer un nom réutilisable à une plage."
+      },
+      "usage": {
+        "fr": "Associer un nom réutilisable à une plage."
+      },
+      "keywords": {
+        "en": [
+          "range label",
+          "named range",
+          "spreadsheet",
+          "operations de tableur"
+        ],
+        "fr": [
+          "plage nommée",
+          "feuille de calcul"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "range label",
+          "named range"
+        ],
+        "fr": [
+          "plage nommée"
+        ]
+      },
+      "related": [
+        "table",
+        "server"
+      ],
+      "subcategory": "operations-de-tableur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "table"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "server"
+        }
+      ]
+    },
+    {
+      "id": "outlier",
+      "labels": {
+        "en": "Outlier",
+        "fr": "Valeur aberrante"
+      },
+      "meaning": {
+        "fr": "Repérer une observation éloignée du groupe."
+      },
+      "usage": {
+        "fr": "Repérer une observation éloignée du groupe."
+      },
+      "keywords": {
+        "en": [
+          "anomalous point",
+          "outlier",
+          "statistical chart",
+          "graphiques statistiques"
+        ],
+        "fr": [
+          "valeur aberrante",
+          "visualisation statistique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "anomalous point",
+          "outlier"
+        ],
+        "fr": [
+          "valeur aberrante"
+        ]
+      },
+      "related": [
+        "chart-line",
+        "screwdriver"
+      ],
+      "subcategory": "graphiques-statistiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "chart-line"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "screwdriver"
+        }
+      ]
+    },
+    {
+      "id": "parallel-coordinates",
+      "labels": {
+        "en": "Parallel coordinates",
+        "fr": "Coordonnées parallèles"
+      },
+      "meaning": {
+        "fr": "Comparer des observations sur des axes parallèles."
+      },
+      "usage": {
+        "fr": "Comparer des observations sur des axes parallèles."
+      },
+      "keywords": {
+        "en": [
+          "multivariate axes",
+          "parallel coordinates",
+          "statistical chart",
+          "graphiques statistiques"
+        ],
+        "fr": [
+          "coordonnées parallèles",
+          "visualisation statistique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "multivariate axes",
+          "parallel coordinates"
+        ],
+        "fr": [
+          "coordonnées parallèles"
+        ]
+      },
+      "related": [
+        "chart-line",
+        "embedding-vector"
+      ],
+      "subcategory": "graphiques-statistiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "chart-line"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "embedding-vector"
+        }
+      ]
+    },
+    {
+      "id": "pareto-chart",
+      "labels": {
+        "en": "Pareto chart",
+        "fr": "Diagramme de Pareto"
+      },
+      "meaning": {
+        "fr": "Prioriser les catégories suivant leur poids cumulé."
+      },
+      "usage": {
+        "fr": "Prioriser les catégories suivant leur poids cumulé."
+      },
+      "keywords": {
+        "en": [
+          "cumulative share",
+          "pareto chart",
+          "statistical chart",
+          "graphiques statistiques"
+        ],
+        "fr": [
+          "diagramme de pareto",
+          "visualisation statistique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "cumulative share",
+          "pareto chart"
+        ],
+        "fr": [
+          "diagramme de pareto"
+        ]
+      },
+      "related": [
+        "chart-line",
+        "freeze-column"
+      ],
+      "subcategory": "graphiques-statistiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "chart-line"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "freeze-column"
+        }
+      ]
+    },
+    {
+      "id": "pivot-table",
+      "labels": {
+        "en": "Pivot table",
+        "fr": "Tableau croisé"
+      },
+      "meaning": {
+        "fr": "Croiser deux dimensions de données."
+      },
+      "usage": {
+        "fr": "Croiser deux dimensions de données."
+      },
+      "keywords": {
+        "en": [
+          "pivot table"
+        ],
+        "fr": [
+          "tableau croisé dynamique",
+          "tableau croisé"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "pivot table"
+        ],
+        "fr": [
+          "tableau croisé dynamique",
+          "tableau croisé"
+        ]
+      },
+      "related": [
+        "table"
+      ]
+    },
+    {
+      "id": "polar-area",
+      "labels": {
+        "en": "Polar area",
+        "fr": "Aires polaires"
+      },
+      "meaning": {
+        "fr": "Comparer des quantités par secteur angulaire."
+      },
+      "usage": {
+        "fr": "Comparer des quantités par secteur angulaire."
+      },
+      "keywords": {
+        "en": [
+          "rose diagram",
+          "polar area",
+          "statistical chart",
+          "graphiques statistiques"
+        ],
+        "fr": [
+          "aires polaires",
+          "visualisation statistique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "rose diagram",
+          "polar area"
+        ],
+        "fr": [
+          "aires polaires"
+        ]
+      },
+      "related": [
+        "chart-line",
+        "plus-add"
+      ],
+      "subcategory": "graphiques-statistiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "chart-line"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "plus-add"
+        }
+      ]
+    },
+    {
+      "id": "population-pyramid",
+      "labels": {
+        "en": "Population pyramid",
+        "fr": "Pyramide des âges"
+      },
+      "meaning": {
+        "fr": "Comparer deux populations par tranche d’âge."
+      },
+      "usage": {
+        "fr": "Comparer deux populations par tranche d’âge."
+      },
+      "keywords": {
+        "en": [
+          "age pyramid",
+          "population pyramid",
+          "statistical chart",
+          "graphiques statistiques"
+        ],
+        "fr": [
+          "pyramide des âges",
+          "visualisation statistique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "age pyramid",
+          "population pyramid"
+        ],
+        "fr": [
+          "pyramide des âges"
+        ]
+      },
+      "related": [
+        "chart-line",
+        "tornado-chart"
+      ],
+      "subcategory": "graphiques-statistiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "chart-line"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "tornado-chart"
+        }
+      ]
+    },
+    {
+      "id": "quantile-cut",
+      "labels": {
+        "en": "Quantile cut",
+        "fr": "Seuil de quantile"
+      },
+      "meaning": {
+        "fr": "Positionner un seuil dans une distribution."
+      },
+      "usage": {
+        "fr": "Positionner un seuil dans une distribution."
+      },
+      "keywords": {
+        "en": [
+          "percentile threshold",
+          "quantile cut",
+          "statistical chart",
+          "graphiques statistiques"
+        ],
+        "fr": [
+          "seuil de quantile",
+          "visualisation statistique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "percentile threshold",
+          "quantile cut"
+        ],
+        "fr": [
+          "seuil de quantile"
+        ]
+      },
+      "related": [
+        "chart-line",
+        "status-warning--filled"
+      ],
+      "subcategory": "graphiques-statistiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "chart-line"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-warning--filled"
+        }
+      ]
+    },
+    {
+      "id": "radar-chart",
+      "labels": {
+        "en": "Radar chart",
+        "fr": "Diagramme radar"
+      },
+      "meaning": {
+        "fr": "Comparer un profil sur plusieurs dimensions."
+      },
+      "usage": {
+        "fr": "Comparer un profil sur plusieurs dimensions."
+      },
+      "keywords": {
+        "en": [
+          "spider chart",
+          "radar chart"
+        ],
+        "fr": [
+          "profil multiaxe",
+          "diagramme radar"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "spider chart",
+          "radar chart"
+        ],
+        "fr": [
+          "profil multiaxe",
+          "diagramme radar"
+        ]
+      },
+      "related": [
+        "chart-line"
+      ]
+    },
+    {
+      "id": "ridgeline",
+      "labels": {
+        "en": "Ridgeline",
+        "fr": "Courbes de densité décalées"
+      },
+      "meaning": {
+        "fr": "Comparer les distributions de plusieurs groupes."
+      },
+      "usage": {
+        "fr": "Comparer les distributions de plusieurs groupes."
+      },
+      "keywords": {
+        "en": [
+          "ridge plot",
+          "ridgeline",
+          "statistical chart",
+          "graphiques statistiques"
+        ],
+        "fr": [
+          "courbes de densité décalées",
+          "visualisation statistique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "ridge plot",
+          "ridgeline"
+        ],
+        "fr": [
+          "courbes de densité décalées"
+        ]
+      },
+      "related": [
+        "chart-line",
+        "motorbike"
+      ],
+      "subcategory": "graphiques-statistiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "chart-line"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "motorbike"
+        }
+      ]
+    },
+    {
+      "id": "rolling-window",
+      "labels": {
+        "en": "Rolling window",
+        "fr": "Fenêtre glissante"
+      },
+      "meaning": {
+        "fr": "Choisir l’horizon mobile d’un calcul."
+      },
+      "usage": {
+        "fr": "Choisir l’horizon mobile d’un calcul."
+      },
+      "keywords": {
+        "en": [
+          "lookback window",
+          "rolling window",
+          "statistical chart",
+          "graphiques statistiques"
+        ],
+        "fr": [
+          "fenêtre glissante",
+          "visualisation statistique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "lookback window",
+          "rolling window"
+        ],
+        "fr": [
+          "fenêtre glissante"
+        ]
+      },
+      "related": [
+        "chart-line",
+        "pause"
+      ],
+      "subcategory": "graphiques-statistiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "chart-line"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "pause"
+        }
+      ]
+    },
+    {
+      "id": "row-height",
+      "labels": {
+        "en": "Row height",
+        "fr": "Hauteur de ligne"
+      },
+      "meaning": {
+        "fr": "Modifier la hauteur des lignes."
+      },
+      "usage": {
+        "fr": "Modifier la hauteur des lignes."
+      },
+      "keywords": {
+        "en": [
+          "resize row",
+          "row height",
+          "spreadsheet",
+          "operations de tableur"
+        ],
+        "fr": [
+          "hauteur de ligne",
+          "feuille de calcul"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "resize row",
+          "row height"
+        ],
+        "fr": [
+          "hauteur de ligne"
+        ]
+      },
+      "related": [
+        "table",
+        "dataset-split"
+      ],
+      "subcategory": "operations-de-tableur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "table"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "dataset-split"
+        }
+      ]
+    },
+    {
+      "id": "sample-size",
+      "labels": {
+        "en": "Sample size",
+        "fr": "Taille d’échantillon"
+      },
+      "meaning": {
+        "fr": "Afficher le nombre d’observations retenues."
+      },
+      "usage": {
+        "fr": "Afficher le nombre d’observations retenues."
+      },
+      "keywords": {
+        "en": [
+          "sample count",
+          "sample size",
+          "statistical chart",
+          "graphiques statistiques"
+        ],
+        "fr": [
+          "taille d’échantillon",
+          "visualisation statistique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "sample count",
+          "sample size"
+        ],
+        "fr": [
+          "taille d’échantillon"
+        ]
+      },
+      "related": [
+        "chart-line",
+        "secret-vault"
+      ],
+      "subcategory": "graphiques-statistiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "chart-line"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "secret-vault"
+        }
+      ]
+    },
+    {
+      "id": "sankey",
+      "labels": {
+        "en": "Sankey",
+        "fr": "Flux de Sankey"
+      },
+      "meaning": {
+        "fr": "Comparer la répartition de flux entre destinations."
+      },
+      "usage": {
+        "fr": "Comparer la répartition de flux entre destinations."
+      },
+      "keywords": {
+        "en": [
+          "flow quantities",
+          "sankey"
+        ],
+        "fr": [
+          "diagramme de flux pondéré",
+          "flux de sankey"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "flow quantities",
+          "sankey"
+        ],
+        "fr": [
+          "diagramme de flux pondéré",
+          "flux de sankey"
+        ]
+      },
+      "related": [
+        "flow-lifecycle"
+      ]
+    },
+    {
+      "id": "seasonality",
+      "labels": {
+        "en": "Seasonality",
+        "fr": "Saisonnalité"
+      },
+      "meaning": {
+        "fr": "Identifier une variation récurrente."
+      },
+      "usage": {
+        "fr": "Identifier une variation récurrente."
+      },
+      "keywords": {
+        "en": [
+          "periodic series",
+          "seasonality",
+          "statistical chart",
+          "graphiques statistiques"
+        ],
+        "fr": [
+          "saisonnalité",
+          "visualisation statistique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "periodic series",
+          "seasonality"
+        ],
+        "fr": [
+          "saisonnalité"
+        ]
+      },
+      "related": [
+        "chart-line",
+        "cell-range"
+      ],
+      "subcategory": "graphiques-statistiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "chart-line"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "cell-range"
+        }
+      ]
+    },
+    {
+      "id": "slope-chart",
+      "labels": {
+        "en": "Slope chart",
+        "fr": "Diagramme de pente"
+      },
+      "meaning": {
+        "fr": "Comparer le rang entre deux dates."
+      },
+      "usage": {
+        "fr": "Comparer le rang entre deux dates."
+      },
+      "keywords": {
+        "en": [
+          "two point change",
+          "slope chart",
+          "statistical chart",
+          "graphiques statistiques"
+        ],
+        "fr": [
+          "diagramme de pente",
+          "visualisation statistique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "two point change",
+          "slope chart"
+        ],
+        "fr": [
+          "diagramme de pente"
+        ]
+      },
+      "related": [
+        "chart-line",
+        "skip-next"
+      ],
+      "subcategory": "graphiques-statistiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "chart-line"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "skip-next"
+        }
+      ]
+    },
+    {
+      "id": "stacked-area",
+      "labels": {
+        "en": "Stacked area",
+        "fr": "Aires empilées"
+      },
+      "meaning": {
+        "fr": "Visualiser des contributions cumulées dans le temps."
+      },
+      "usage": {
+        "fr": "Visualiser des contributions cumulées dans le temps."
+      },
+      "keywords": {
+        "en": [
+          "stacked area chart",
+          "stacked area"
+        ],
+        "fr": [
+          "aires cumulées",
+          "aires empilées"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "stacked area chart",
+          "stacked area"
+        ],
+        "fr": [
+          "aires cumulées",
+          "aires empilées"
+        ]
+      },
+      "related": [
+        "chart-line"
+      ]
+    },
+    {
+      "id": "stacked-bars",
+      "labels": {
+        "en": "Stacked bars",
+        "fr": "Barres empilées"
+      },
+      "meaning": {
+        "fr": "Lire la composition de totaux par catégorie."
+      },
+      "usage": {
+        "fr": "Lire la composition de totaux par catégorie."
+      },
+      "keywords": {
+        "en": [
+          "stacked columns",
+          "stacked bars",
+          "statistical chart",
+          "graphiques statistiques"
+        ],
+        "fr": [
+          "barres empilées",
+          "visualisation statistique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "stacked columns",
+          "stacked bars"
+        ],
+        "fr": [
+          "barres empilées"
+        ]
+      },
+      "related": [
+        "chart-line",
+        "status-warning--filled"
+      ],
+      "subcategory": "graphiques-statistiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "chart-line"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-warning--filled"
+        }
+      ]
+    },
+    {
+      "id": "step-chart",
+      "labels": {
+        "en": "Step chart",
+        "fr": "Courbe en escalier"
+      },
+      "meaning": {
+        "fr": "Montrer un niveau constant entre deux mesures."
+      },
+      "usage": {
+        "fr": "Montrer un niveau constant entre deux mesures."
+      },
+      "keywords": {
+        "en": [
+          "step function",
+          "step chart",
+          "statistical chart",
+          "graphiques statistiques"
+        ],
+        "fr": [
+          "courbe en escalier",
+          "visualisation statistique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "step function",
+          "step chart"
+        ],
+        "fr": [
+          "courbe en escalier"
+        ]
+      },
+      "related": [
+        "chart-line"
+      ],
+      "subcategory": "graphiques-statistiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "chart-line"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "chart-line"
+        }
+      ]
+    },
+    {
+      "id": "survival-curve",
+      "labels": {
+        "en": "Survival curve",
+        "fr": "Courbe de survie"
+      },
+      "meaning": {
+        "fr": "Afficher la probabilité cumulée de survie."
+      },
+      "usage": {
+        "fr": "Afficher la probabilité cumulée de survie."
+      },
+      "keywords": {
+        "en": [
+          "Kaplan Meier",
+          "survival curve",
+          "statistical chart",
+          "graphiques statistiques"
+        ],
+        "fr": [
+          "courbe de survie",
+          "visualisation statistique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "Kaplan Meier",
+          "survival curve"
+        ],
+        "fr": [
+          "courbe de survie"
+        ]
+      },
+      "related": [
+        "chart-line",
+        "gantt-chart"
+      ],
+      "subcategory": "graphiques-statistiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "chart-line"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "gantt-chart"
+        }
+      ]
+    },
+    {
+      "id": "table",
+      "labels": {
+        "en": "Table",
+        "fr": "Tableau de données"
+      },
+      "meaning": {
+        "fr": "Présenter des données structurées en colonnes et lignes."
+      },
+      "usage": {
+        "fr": "Présenter des données structurées en colonnes et lignes."
+      },
+      "keywords": {
+        "en": [
+          "data grid",
+          "spreadsheet"
+        ],
+        "fr": [
+          "tableau",
+          "cellules"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "data grid",
+          "spreadsheet"
+        ],
+        "fr": [
+          "tableau",
+          "cellules"
+        ]
+      },
+      "related": [
+        "list-view",
+        "analytics-chart"
+      ]
+    },
+    {
+      "id": "tornado-chart",
+      "labels": {
+        "en": "Tornado chart",
+        "fr": "Diagramme de sensibilité"
+      },
+      "meaning": {
+        "fr": "Comparer l’impact des hypothèses autour d’un point central."
+      },
+      "usage": {
+        "fr": "Comparer l’impact des hypothèses autour d’un point central."
+      },
+      "keywords": {
+        "en": [
+          "tornado diagram",
+          "tornado chart",
+          "statistical chart",
+          "graphiques statistiques"
+        ],
+        "fr": [
+          "diagramme de sensibilité",
+          "visualisation statistique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "tornado diagram",
+          "tornado chart"
+        ],
+        "fr": [
+          "diagramme de sensibilité"
+        ]
+      },
+      "related": [
+        "chart-line",
+        "population-pyramid"
+      ],
+      "subcategory": "graphiques-statistiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "chart-line"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "population-pyramid"
+        }
+      ]
+    },
+    {
+      "id": "transpose-table",
+      "labels": {
+        "en": "Transpose table",
+        "fr": "Transposer un tableau"
+      },
+      "meaning": {
+        "fr": "Échanger les lignes et les colonnes."
+      },
+      "usage": {
+        "fr": "Échanger les lignes et les colonnes."
+      },
+      "keywords": {
+        "en": [
+          "swap axes",
+          "transpose table",
+          "spreadsheet",
+          "operations de tableur"
+        ],
+        "fr": [
+          "transposer un tableau",
+          "feuille de calcul"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "swap axes",
+          "transpose table"
+        ],
+        "fr": [
+          "transposer un tableau"
+        ]
+      },
+      "related": [
+        "table",
+        "transaction-ledger"
+      ],
+      "subcategory": "operations-de-tableur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "table"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "transaction-ledger"
+        }
+      ]
+    },
+    {
+      "id": "treemap",
+      "labels": {
+        "en": "Treemap",
+        "fr": "Carte proportionnelle"
+      },
+      "meaning": {
+        "fr": "Comparer des parts hiérarchisées par leur surface."
+      },
+      "usage": {
+        "fr": "Comparer des parts hiérarchisées par leur surface."
+      },
+      "keywords": {
+        "en": [
+          "tile chart",
+          "treemap"
+        ],
+        "fr": [
+          "carte en rectangles",
+          "carte proportionnelle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "tile chart",
+          "treemap"
+        ],
+        "fr": [
+          "carte en rectangles",
+          "carte proportionnelle"
+        ]
+      },
+      "related": [
+        "chart-pie"
+      ]
+    },
+    {
+      "id": "trend-down",
+      "labels": {
+        "en": "Trend down",
+        "fr": "Tendance en baisse"
+      },
+      "meaning": {
+        "fr": "Indiquer que la valeur comparée diminue."
+      },
+      "usage": {
+        "fr": "Indiquer que la valeur comparée diminue."
+      },
+      "keywords": {
+        "en": [
+          "decline",
+          "falling"
+        ],
+        "fr": [
+          "baisse",
+          "diminution"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "decline",
+          "falling"
+        ],
+        "fr": [
+          "baisse",
+          "diminution"
+        ]
+      },
+      "related": [
+        "trend-up"
+      ]
+    },
+    {
+      "id": "trend-up",
+      "labels": {
+        "en": "Trend up",
+        "fr": "Tendance en hausse"
+      },
+      "meaning": {
+        "fr": "Indiquer que la valeur comparée augmente."
+      },
+      "usage": {
+        "fr": "Indiquer que la valeur comparée augmente."
+      },
+      "keywords": {
+        "en": [
+          "growth",
+          "rising"
+        ],
+        "fr": [
+          "hausse",
+          "croissance"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "growth",
+          "rising"
+        ],
+        "fr": [
+          "hausse",
+          "croissance"
+        ]
+      },
+      "related": [
+        "trend-down"
+      ]
+    },
+    {
+      "id": "unmerge-cells",
+      "labels": {
+        "en": "Unmerge cells",
+        "fr": "Scinder une cellule"
+      },
+      "meaning": {
+        "fr": "Rétablir une subdivision à l’intérieur d’une cellule."
+      },
+      "usage": {
+        "fr": "Rétablir une subdivision à l’intérieur d’une cellule."
+      },
+      "keywords": {
+        "en": [
+          "split cell",
+          "unmerge cells",
+          "spreadsheet",
+          "operations de tableur"
+        ],
+        "fr": [
+          "scinder une cellule",
+          "feuille de calcul"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "split cell",
+          "unmerge cells"
+        ],
+        "fr": [
+          "scinder une cellule"
+        ]
+      },
+      "related": [
+        "table",
+        "captions"
+      ],
+      "subcategory": "operations-de-tableur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "table"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "captions"
+        }
+      ]
+    },
+    {
+      "id": "venn-diagram",
+      "labels": {
+        "en": "Venn diagram",
+        "fr": "Diagramme de Venn"
+      },
+      "meaning": {
+        "fr": "Comparer les intersections de trois ensembles."
+      },
+      "usage": {
+        "fr": "Comparer les intersections de trois ensembles."
+      },
+      "keywords": {
+        "en": [
+          "set overlap",
+          "venn diagram"
+        ],
+        "fr": [
+          "intersection d’ensembles",
+          "diagramme de venn"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "set overlap",
+          "venn diagram"
+        ],
+        "fr": [
+          "intersection d’ensembles",
+          "diagramme de venn"
+        ]
+      },
+      "related": [
+        "data-join"
+      ]
+    },
+    {
+      "id": "violin-plot",
+      "labels": {
+        "en": "Violin plot",
+        "fr": "Diagramme en violon"
+      },
+      "meaning": {
+        "fr": "Comparer des densités de part et d’autre d’un axe."
+      },
+      "usage": {
+        "fr": "Comparer des densités de part et d’autre d’un axe."
+      },
+      "keywords": {
+        "en": [
+          "violin density",
+          "violin plot",
+          "statistical chart",
+          "graphiques statistiques"
+        ],
+        "fr": [
+          "diagramme en violon",
+          "visualisation statistique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "violin density",
+          "violin plot"
+        ],
+        "fr": [
+          "diagramme en violon"
+        ]
+      },
+      "related": [
+        "chart-line",
+        "leader-election"
+      ],
+      "subcategory": "graphiques-statistiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "chart-line"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "leader-election"
+        }
+      ]
+    },
+    {
+      "id": "waterfall-chart",
+      "labels": {
+        "en": "Waterfall chart",
+        "fr": "Graphique en cascade"
+      },
+      "meaning": {
+        "fr": "Décomposer les variations d’un total."
+      },
+      "usage": {
+        "fr": "Décomposer les variations d’un total."
+      },
+      "keywords": {
+        "en": [
+          "waterfall chart"
+        ],
+        "fr": [
+          "variations cumulées",
+          "graphique en cascade"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "waterfall chart"
+        ],
+        "fr": [
+          "variations cumulées",
+          "graphique en cascade"
+        ]
+      },
+      "related": [
+        "analytics-chart"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1891 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "energy",
+  "concepts": [
+    {
+      "id": "aeration-basin",
+      "labels": {
+        "en": "Aeration basin",
+        "fr": "Bassin d’aération"
+      },
+      "meaning": {
+        "fr": "Localiser le traitement par aération en station."
+      },
+      "usage": {
+        "fr": "Localiser le traitement par aération en station."
+      },
+      "keywords": {
+        "en": [
+          "aeration tank",
+          "aeration basin",
+          "wastewater network",
+          "assainissement"
+        ],
+        "fr": [
+          "aération des eaux",
+          "bassin d’aération",
+          "assainissement urbain"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "aeration tank",
+          "aeration basin"
+        ],
+        "fr": [
+          "aération des eaux",
+          "bassin d’aération"
+        ]
+      },
+      "related": [
+        "drain",
+        "dry-dock"
+      ],
+      "subcategory": "assainissement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "drain"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "dry-dock"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "labels": {
+        "en": "Battery",
+        "fr": "Batterie"
+      },
+      "meaning": {
+        "fr": "Afficher une réserve électrique."
+      },
+      "usage": {
+        "fr": "Afficher une réserve électrique."
+      },
+      "keywords": {
+        "en": [
+          "battery charge",
+          "battery"
+        ],
+        "fr": [
+          "niveau de charge",
+          "batterie"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "battery charge",
+          "battery"
+        ],
+        "fr": [
+          "niveau de charge",
+          "batterie"
+        ]
+      },
+      "related": [
+        "power-control"
+      ]
+    },
+    {
+      "id": "battery-rack",
+      "labels": {
+        "en": "Battery rack",
+        "fr": "Baie de batteries"
+      },
+      "meaning": {
+        "fr": "Identifier un stockage électrique stationnaire."
+      },
+      "usage": {
+        "fr": "Identifier un stockage électrique stationnaire."
+      },
+      "keywords": {
+        "en": [
+          "stationary battery bank",
+          "battery rack",
+          "grid infrastructure",
+          "reseaux energetiques"
+        ],
+        "fr": [
+          "stockage stationnaire",
+          "baie de batteries",
+          "réseaux énergétiques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "stationary battery bank",
+          "battery rack"
+        ],
+        "fr": [
+          "stockage stationnaire",
+          "baie de batteries"
+        ]
+      },
+      "related": [
+        "transformer",
+        "weaving-loom"
+      ],
+      "subcategory": "reseaux-energetiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "transformer"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "weaving-loom"
+        }
+      ]
+    },
+    {
+      "id": "biogas-digester",
+      "labels": {
+        "en": "Biogas digester",
+        "fr": "Digesteur de biogaz"
+      },
+      "meaning": {
+        "fr": "Identifier une unité de méthanisation sur la carte."
+      },
+      "usage": {
+        "fr": "Identifier une unité de méthanisation sur la carte."
+      },
+      "keywords": {
+        "en": [
+          "biogas dome",
+          "biogas digester",
+          "grid infrastructure",
+          "reseaux energetiques"
+        ],
+        "fr": [
+          "méthaniseur",
+          "digesteur de biogaz",
+          "réseaux énergétiques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "biogas dome",
+          "biogas digester"
+        ],
+        "fr": [
+          "méthaniseur",
+          "digesteur de biogaz"
+        ]
+      },
+      "related": [
+        "transformer",
+        "bus"
+      ],
+      "subcategory": "reseaux-energetiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "transformer"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "bus"
+        }
+      ]
+    },
+    {
+      "id": "bioswale",
+      "labels": {
+        "en": "Bioswale",
+        "fr": "Noue végétalisée"
+      },
+      "meaning": {
+        "fr": "Identifier une zone paysagère d’infiltration."
+      },
+      "usage": {
+        "fr": "Identifier une zone paysagère d’infiltration."
+      },
+      "keywords": {
+        "en": [
+          "vegetated swale",
+          "bioswale",
+          "wastewater network",
+          "assainissement"
+        ],
+        "fr": [
+          "fossé d’infiltration",
+          "noue végétalisée",
+          "assainissement urbain"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "vegetated swale",
+          "bioswale"
+        ],
+        "fr": [
+          "fossé d’infiltration",
+          "noue végétalisée"
+        ]
+      },
+      "related": [
+        "drain",
+        "lightbulb"
+      ],
+      "subcategory": "assainissement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "drain"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "lightbulb"
+        }
+      ]
+    },
+    {
+      "id": "cable-vault",
+      "labels": {
+        "en": "Cable vault",
+        "fr": "Chambre de tirage"
+      },
+      "meaning": {
+        "fr": "Repérer un accès aux câbles souterrains."
+      },
+      "usage": {
+        "fr": "Repérer un accès aux câbles souterrains."
+      },
+      "keywords": {
+        "en": [
+          "cable access vault",
+          "cable vault",
+          "grid infrastructure",
+          "reseaux energetiques"
+        ],
+        "fr": [
+          "chambre de câbles",
+          "chambre de tirage",
+          "réseaux énergétiques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "cable access vault",
+          "cable vault"
+        ],
+        "fr": [
+          "chambre de câbles",
+          "chambre de tirage"
+        ]
+      },
+      "related": [
+        "transformer",
+        "status-error--filled"
+      ],
+      "subcategory": "reseaux-energetiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "transformer"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-error--filled"
+        }
+      ]
+    },
+    {
+      "id": "charging-station",
+      "labels": {
+        "en": "Charging station",
+        "fr": "Borne de recharge"
+      },
+      "meaning": {
+        "fr": "Repérer un point de recharge de véhicule."
+      },
+      "usage": {
+        "fr": "Repérer un point de recharge de véhicule."
+      },
+      "keywords": {
+        "en": [
+          "EV charging",
+          "charging station"
+        ],
+        "fr": [
+          "recharge électrique",
+          "borne de recharge"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "EV charging",
+          "charging station"
+        ],
+        "fr": [
+          "recharge électrique",
+          "borne de recharge"
+        ]
+      },
+      "related": [
+        "fuel-pump"
+      ]
+    },
+    {
+      "id": "check-valve",
+      "labels": {
+        "en": "Check valve",
+        "fr": "Clapet antiretour"
+      },
+      "meaning": {
+        "fr": "Identifier un organe empêchant le retour de fluide."
+      },
+      "usage": {
+        "fr": "Identifier un organe empêchant le retour de fluide."
+      },
+      "keywords": {
+        "en": [
+          "nonreturn valve",
+          "check valve",
+          "water utility",
+          "distribution eau"
+        ],
+        "fr": [
+          "vanne de non-retour",
+          "clapet antiretour",
+          "réseau d’eau"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "nonreturn valve",
+          "check valve"
+        ],
+        "fr": [
+          "vanne de non-retour",
+          "clapet antiretour"
+        ]
+      },
+      "related": [
+        "water-pipe",
+        "shaft-coupling"
+      ],
+      "subcategory": "distribution-eau",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "water-pipe"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "shaft-coupling"
+        }
+      ]
+    },
+    {
+      "id": "clarifier",
+      "labels": {
+        "en": "Clarifier",
+        "fr": "Décanteur circulaire"
+      },
+      "meaning": {
+        "fr": "Identifier un bassin de décantation en station."
+      },
+      "usage": {
+        "fr": "Identifier un bassin de décantation en station."
+      },
+      "keywords": {
+        "en": [
+          "settling clarifier",
+          "clarifier",
+          "wastewater network",
+          "assainissement"
+        ],
+        "fr": [
+          "bassin de clarification",
+          "décanteur circulaire",
+          "assainissement urbain"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "settling clarifier",
+          "clarifier"
+        ],
+        "fr": [
+          "bassin de clarification",
+          "décanteur circulaire"
+        ]
+      },
+      "related": [
+        "drain",
+        "harvest-crate"
+      ],
+      "subcategory": "assainissement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "drain"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "harvest-crate"
+        }
+      ]
+    },
+    {
+      "id": "cooling-tower",
+      "labels": {
+        "en": "Cooling tower",
+        "fr": "Tour de refroidissement"
+      },
+      "meaning": {
+        "fr": "Repérer un équipement d’évacuation de chaleur."
+      },
+      "usage": {
+        "fr": "Repérer un équipement d’évacuation de chaleur."
+      },
+      "keywords": {
+        "en": [
+          "evaporative cooling tower",
+          "cooling tower",
+          "grid infrastructure",
+          "reseaux energetiques"
+        ],
+        "fr": [
+          "aéroréfrigérant",
+          "tour de refroidissement",
+          "réseaux énergétiques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "evaporative cooling tower",
+          "cooling tower"
+        ],
+        "fr": [
+          "aéroréfrigérant",
+          "tour de refroidissement"
+        ]
+      },
+      "related": [
+        "transformer",
+        "traffic-cone"
+      ],
+      "subcategory": "reseaux-energetiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "transformer"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "traffic-cone"
+        }
+      ]
+    },
+    {
+      "id": "distribution-cabinet",
+      "labels": {
+        "en": "Distribution cabinet",
+        "fr": "Armoire de distribution"
+      },
+      "meaning": {
+        "fr": "Localiser une armoire de départ électrique."
+      },
+      "usage": {
+        "fr": "Localiser une armoire de départ électrique."
+      },
+      "keywords": {
+        "en": [
+          "feeder cabinet",
+          "distribution cabinet",
+          "grid infrastructure",
+          "reseaux energetiques"
+        ],
+        "fr": [
+          "coffret de distribution",
+          "armoire de distribution",
+          "réseaux énergétiques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "feeder cabinet",
+          "distribution cabinet"
+        ],
+        "fr": [
+          "coffret de distribution",
+          "armoire de distribution"
+        ]
+      },
+      "related": [
+        "transformer",
+        "game-cartridge"
+      ],
+      "subcategory": "reseaux-energetiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "transformer"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "game-cartridge"
+        }
+      ]
+    },
+    {
+      "id": "district-heating",
+      "labels": {
+        "en": "District heating",
+        "fr": "Réseau de chaleur"
+      },
+      "meaning": {
+        "fr": "Afficher la desserte en chaleur de plusieurs bâtiments."
+      },
+      "usage": {
+        "fr": "Afficher la desserte en chaleur de plusieurs bâtiments."
+      },
+      "keywords": {
+        "en": [
+          "district heat network",
+          "district heating",
+          "grid infrastructure",
+          "reseaux energetiques"
+        ],
+        "fr": [
+          "chauffage urbain",
+          "réseau de chaleur",
+          "réseaux énergétiques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "district heat network",
+          "district heating"
+        ],
+        "fr": [
+          "chauffage urbain",
+          "réseau de chaleur"
+        ]
+      },
+      "related": [
+        "transformer",
+        "status-success--filled"
+      ],
+      "subcategory": "reseaux-energetiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "transformer"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-success--filled"
+        }
+      ]
+    },
+    {
+      "id": "fire",
+      "labels": {
+        "en": "Fire",
+        "fr": "Flamme"
+      },
+      "meaning": {
+        "fr": "Signaler un foyer sur une carte d’incidents."
+      },
+      "usage": {
+        "fr": "Signaler un foyer sur une carte d’incidents."
+      },
+      "keywords": {
+        "en": [
+          "combustion",
+          "fire"
+        ],
+        "fr": [
+          "feu",
+          "flamme"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "combustion",
+          "fire"
+        ],
+        "fr": [
+          "feu",
+          "flamme"
+        ]
+      },
+      "related": [
+        "thermometer"
+      ]
+    },
+    {
+      "id": "fire-hydrant",
+      "labels": {
+        "en": "Fire hydrant",
+        "fr": "Borne incendie"
+      },
+      "meaning": {
+        "fr": "Repérer une prise d’eau incendie sur un plan."
+      },
+      "usage": {
+        "fr": "Repérer une prise d’eau incendie sur un plan."
+      },
+      "keywords": {
+        "en": [
+          "hydrant",
+          "fire hydrant",
+          "water utility",
+          "distribution eau"
+        ],
+        "fr": [
+          "poteau incendie",
+          "borne incendie",
+          "réseau d’eau"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "hydrant",
+          "fire hydrant"
+        ],
+        "fr": [
+          "poteau incendie",
+          "borne incendie"
+        ]
+      },
+      "related": [
+        "water-pipe",
+        "inkwell"
+      ],
+      "subcategory": "distribution-eau",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "water-pipe"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "inkwell"
+        }
+      ]
+    },
+    {
+      "id": "fog",
+      "labels": {
+        "en": "Fog",
+        "fr": "Brouillard"
+      },
+      "meaning": {
+        "fr": "Consulter les conditions de visibilité."
+      },
+      "usage": {
+        "fr": "Consulter les conditions de visibilité."
+      },
+      "keywords": {
+        "en": [
+          "mist",
+          "fog"
+        ],
+        "fr": [
+          "brume",
+          "brouillard"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "mist",
+          "fog"
+        ],
+        "fr": [
+          "brume",
+          "brouillard"
+        ]
+      },
+      "related": [
+        "rain"
+      ]
+    },
+    {
+      "id": "geothermal-loop",
+      "labels": {
+        "en": "Geothermal loop",
+        "fr": "Boucle géothermique"
+      },
+      "meaning": {
+        "fr": "Localiser une sonde géothermique enterrée."
+      },
+      "usage": {
+        "fr": "Localiser une sonde géothermique enterrée."
+      },
+      "keywords": {
+        "en": [
+          "ground heat loop",
+          "geothermal loop",
+          "grid infrastructure",
+          "reseaux energetiques"
+        ],
+        "fr": [
+          "sonde géothermique",
+          "boucle géothermique",
+          "réseaux énergétiques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "ground heat loop",
+          "geothermal loop"
+        ],
+        "fr": [
+          "sonde géothermique",
+          "boucle géothermique"
+        ]
+      },
+      "related": [
+        "transformer",
+        "status-verified-seal"
+      ],
+      "subcategory": "reseaux-energetiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "transformer"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-verified-seal"
+        }
+      ]
+    },
+    {
+      "id": "heat-exchanger",
+      "labels": {
+        "en": "Heat exchanger",
+        "fr": "Échangeur thermique"
+      },
+      "meaning": {
+        "fr": "Identifier un transfert entre deux circuits thermiques."
+      },
+      "usage": {
+        "fr": "Identifier un transfert entre deux circuits thermiques."
+      },
+      "keywords": {
+        "en": [
+          "plate heat exchanger",
+          "heat exchanger",
+          "grid infrastructure",
+          "reseaux energetiques"
+        ],
+        "fr": [
+          "échangeur à plaques",
+          "échangeur thermique",
+          "réseaux énergétiques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "plate heat exchanger",
+          "heat exchanger"
+        ],
+        "fr": [
+          "échangeur à plaques",
+          "échangeur thermique"
+        ]
+      },
+      "related": [
+        "transformer",
+        "flip-flop"
+      ],
+      "subcategory": "reseaux-energetiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "transformer"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "flip-flop"
+        }
+      ]
+    },
+    {
+      "id": "hydropower",
+      "labels": {
+        "en": "Hydropower",
+        "fr": "Barrage"
+      },
+      "meaning": {
+        "fr": "Identifier un ouvrage hydroélectrique."
+      },
+      "usage": {
+        "fr": "Identifier un ouvrage hydroélectrique."
+      },
+      "keywords": {
+        "en": [
+          "hydroelectric dam",
+          "hydropower"
+        ],
+        "fr": [
+          "hydroélectricité",
+          "barrage"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "hydroelectric dam",
+          "hydropower"
+        ],
+        "fr": [
+          "hydroélectricité",
+          "barrage"
+        ]
+      },
+      "related": [
+        "bridge"
+      ]
+    },
+    {
+      "id": "leaf",
+      "labels": {
+        "en": "Leaf",
+        "fr": "Feuille"
+      },
+      "meaning": {
+        "fr": "Identifier la végétation ou une ressource végétale."
+      },
+      "usage": {
+        "fr": "Identifier la végétation ou une ressource végétale."
+      },
+      "keywords": {
+        "en": [
+          "foliage",
+          "leaf"
+        ],
+        "fr": [
+          "végétation",
+          "feuille"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "foliage",
+          "leaf"
+        ],
+        "fr": [
+          "végétation",
+          "feuille"
+        ]
+      },
+      "related": [
+        "tree"
+      ]
+    },
+    {
+      "id": "line-insulator",
+      "labels": {
+        "en": "Line insulator",
+        "fr": "Isolateur de ligne"
+      },
+      "meaning": {
+        "fr": "Identifier un isolateur de suspension sur une ligne."
+      },
+      "usage": {
+        "fr": "Identifier un isolateur de suspension sur une ligne."
+      },
+      "keywords": {
+        "en": [
+          "line insulator",
+          "grid infrastructure",
+          "reseaux energetiques"
+        ],
+        "fr": [
+          "chaîne d’isolateurs",
+          "isolateur de ligne",
+          "réseaux énergétiques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "line insulator"
+        ],
+        "fr": [
+          "chaîne d’isolateurs",
+          "isolateur de ligne"
+        ]
+      },
+      "related": [
+        "transformer",
+        "play-resume"
+      ],
+      "subcategory": "reseaux-energetiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "transformer"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "play-resume"
+        }
+      ]
+    },
+    {
+      "id": "manhole-cover",
+      "labels": {
+        "en": "Manhole cover",
+        "fr": "Tampon de regard"
+      },
+      "meaning": {
+        "fr": "Recenser un accès d’inspection au réseau enterré."
+      },
+      "usage": {
+        "fr": "Recenser un accès d’inspection au réseau enterré."
+      },
+      "keywords": {
+        "en": [
+          "utility access cover",
+          "manhole cover",
+          "wastewater network",
+          "assainissement"
+        ],
+        "fr": [
+          "plaque de visite",
+          "tampon de regard",
+          "assainissement urbain"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "utility access cover",
+          "manhole cover"
+        ],
+        "fr": [
+          "plaque de visite",
+          "tampon de regard"
+        ]
+      },
+      "related": [
+        "drain",
+        "apoapsis"
+      ],
+      "subcategory": "assainissement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "drain"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "apoapsis"
+        }
+      ]
+    },
+    {
+      "id": "pipe-leak",
+      "labels": {
+        "en": "Pipe leak",
+        "fr": "Fuite de canalisation"
+      },
+      "meaning": {
+        "fr": "Signaler une fuite sur un tronçon de canalisation."
+      },
+      "usage": {
+        "fr": "Signaler une fuite sur un tronçon de canalisation."
+      },
+      "keywords": {
+        "en": [
+          "pipe leakage",
+          "pipe leak",
+          "water utility",
+          "distribution eau"
+        ],
+        "fr": [
+          "fuite réseau",
+          "fuite de canalisation",
+          "réseau d’eau"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "pipe leakage",
+          "pipe leak"
+        ],
+        "fr": [
+          "fuite réseau",
+          "fuite de canalisation"
+        ]
+      },
+      "related": [
+        "water-pipe",
+        "baseline-grid"
+      ],
+      "subcategory": "distribution-eau",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "water-pipe"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "baseline-grid"
+        }
+      ]
+    },
+    {
+      "id": "pressure-reducer",
+      "labels": {
+        "en": "Pressure reducer",
+        "fr": "Réducteur de pression"
+      },
+      "meaning": {
+        "fr": "Identifier une réduction de pression sur une conduite."
+      },
+      "usage": {
+        "fr": "Identifier une réduction de pression sur une conduite."
+      },
+      "keywords": {
+        "en": [
+          "pressure regulator",
+          "pressure reducer",
+          "water utility",
+          "distribution eau"
+        ],
+        "fr": [
+          "détendeur d’eau",
+          "réducteur de pression",
+          "réseau d’eau"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "pressure regulator",
+          "pressure reducer"
+        ],
+        "fr": [
+          "détendeur d’eau",
+          "réducteur de pression"
+        ]
+      },
+      "related": [
+        "water-pipe",
+        "status-verified-seal"
+      ],
+      "subcategory": "distribution-eau",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "water-pipe"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-verified-seal"
+        }
+      ]
+    },
+    {
+      "id": "rain",
+      "labels": {
+        "en": "Rain",
+        "fr": "Pluie"
+      },
+      "meaning": {
+        "fr": "Afficher des précipitations prévues."
+      },
+      "usage": {
+        "fr": "Afficher des précipitations prévues."
+      },
+      "keywords": {
+        "en": [
+          "precipitation",
+          "rain"
+        ],
+        "fr": [
+          "précipitations",
+          "pluie"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "precipitation",
+          "rain"
+        ],
+        "fr": [
+          "précipitations",
+          "pluie"
+        ]
+      },
+      "related": [
+        "cloud-connected"
+      ]
+    },
+    {
+      "id": "rainwater-cistern",
+      "labels": {
+        "en": "Rainwater cistern",
+        "fr": "Citerne pluviale"
+      },
+      "meaning": {
+        "fr": "Repérer un stockage d’eau de pluie."
+      },
+      "usage": {
+        "fr": "Repérer un stockage d’eau de pluie."
+      },
+      "keywords": {
+        "en": [
+          "rainwater storage",
+          "rainwater cistern",
+          "wastewater network",
+          "assainissement"
+        ],
+        "fr": [
+          "cuve de récupération",
+          "citerne pluviale",
+          "assainissement urbain"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "rainwater storage",
+          "rainwater cistern"
+        ],
+        "fr": [
+          "cuve de récupération",
+          "citerne pluviale"
+        ]
+      },
+      "related": [
+        "drain",
+        "exhibition-booth"
+      ],
+      "subcategory": "assainissement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "drain"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "exhibition-booth"
+        }
+      ]
+    },
+    {
+      "id": "recycling",
+      "labels": {
+        "en": "Recycling",
+        "fr": "Recyclage"
+      },
+      "meaning": {
+        "fr": "Identifier une filière de recyclage."
+      },
+      "usage": {
+        "fr": "Identifier une filière de recyclage."
+      },
+      "keywords": {
+        "en": [
+          "recycling loop",
+          "recycling"
+        ],
+        "fr": [
+          "tri des déchets",
+          "recyclage"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "recycling loop",
+          "recycling"
+        ],
+        "fr": [
+          "tri des déchets",
+          "recyclage"
+        ]
+      },
+      "related": [
+        "refresh-sync"
+      ]
+    },
+    {
+      "id": "seedling",
+      "labels": {
+        "en": "Seedling",
+        "fr": "Jeune pousse"
+      },
+      "meaning": {
+        "fr": "Identifier un stade de germination."
+      },
+      "usage": {
+        "fr": "Identifier un stade de germination."
+      },
+      "keywords": {
+        "en": [
+          "seedling growth",
+          "seedling"
+        ],
+        "fr": [
+          "semis",
+          "jeune pousse"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "seedling growth",
+          "seedling"
+        ],
+        "fr": [
+          "semis",
+          "jeune pousse"
+        ]
+      },
+      "related": [
+        "leaf"
+      ]
+    },
+    {
+      "id": "septic-tank",
+      "labels": {
+        "en": "Septic tank",
+        "fr": "Fosse septique"
+      },
+      "meaning": {
+        "fr": "Cartographier un équipement d’assainissement autonome."
+      },
+      "usage": {
+        "fr": "Cartographier un équipement d’assainissement autonome."
+      },
+      "keywords": {
+        "en": [
+          "septic chamber",
+          "septic tank",
+          "wastewater network",
+          "assainissement"
+        ],
+        "fr": [
+          "fosse de décantation",
+          "fosse septique",
+          "assainissement urbain"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "septic chamber",
+          "septic tank"
+        ],
+        "fr": [
+          "fosse de décantation",
+          "fosse septique"
+        ]
+      },
+      "related": [
+        "drain",
+        "cable-vault"
+      ],
+      "subcategory": "assainissement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "drain"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "cable-vault"
+        }
+      ]
+    },
+    {
+      "id": "snowflake",
+      "labels": {
+        "en": "Snowflake",
+        "fr": "Neige"
+      },
+      "meaning": {
+        "fr": "Afficher des conditions neigeuses."
+      },
+      "usage": {
+        "fr": "Afficher des conditions neigeuses."
+      },
+      "keywords": {
+        "en": [
+          "snow",
+          "snowflake"
+        ],
+        "fr": [
+          "enneigement",
+          "neige"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "snow",
+          "snowflake"
+        ],
+        "fr": [
+          "enneigement",
+          "neige"
+        ]
+      },
+      "related": [
+        "thermometer"
+      ]
+    },
+    {
+      "id": "solar-panel",
+      "labels": {
+        "en": "Solar panel",
+        "fr": "Panneau solaire"
+      },
+      "meaning": {
+        "fr": "Suivre une installation solaire."
+      },
+      "usage": {
+        "fr": "Suivre une installation solaire."
+      },
+      "keywords": {
+        "en": [
+          "photovoltaic",
+          "solar panel"
+        ],
+        "fr": [
+          "photovoltaïque",
+          "panneau solaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "photovoltaic",
+          "solar panel"
+        ],
+        "fr": [
+          "photovoltaïque",
+          "panneau solaire"
+        ]
+      },
+      "related": [
+        "bolt-quick-action"
+      ]
+    },
+    {
+      "id": "standpipe",
+      "labels": {
+        "en": "Standpipe",
+        "fr": "Borne-fontaine"
+      },
+      "meaning": {
+        "fr": "Localiser un point de puisage collectif."
+      },
+      "usage": {
+        "fr": "Localiser un point de puisage collectif."
+      },
+      "keywords": {
+        "en": [
+          "public standpipe",
+          "standpipe",
+          "water utility",
+          "distribution eau"
+        ],
+        "fr": [
+          "point d’eau collectif",
+          "borne-fontaine",
+          "réseau d’eau"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "public standpipe",
+          "standpipe"
+        ],
+        "fr": [
+          "point d’eau collectif",
+          "borne-fontaine"
+        ]
+      },
+      "related": [
+        "water-pipe",
+        "feather-flag"
+      ],
+      "subcategory": "distribution-eau",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "water-pipe"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "feather-flag"
+        }
+      ]
+    },
+    {
+      "id": "storm-inlet",
+      "labels": {
+        "en": "Storm inlet",
+        "fr": "Avaloir de voirie"
+      },
+      "meaning": {
+        "fr": "Localiser un point de collecte des eaux pluviales en bordure."
+      },
+      "usage": {
+        "fr": "Localiser un point de collecte des eaux pluviales en bordure."
+      },
+      "keywords": {
+        "en": [
+          "curb inlet",
+          "storm inlet",
+          "wastewater network",
+          "assainissement"
+        ],
+        "fr": [
+          "bouche d’égout pluvial",
+          "avaloir de voirie",
+          "assainissement urbain"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "curb inlet",
+          "storm inlet"
+        ],
+        "fr": [
+          "bouche d’égout pluvial",
+          "avaloir de voirie"
+        ]
+      },
+      "related": [
+        "drain",
+        "lighting-truss"
+      ],
+      "subcategory": "assainissement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "drain"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "lighting-truss"
+        }
+      ]
+    },
+    {
+      "id": "sunrise",
+      "labels": {
+        "en": "Sunrise",
+        "fr": "Lever du soleil"
+      },
+      "meaning": {
+        "fr": "Consulter l’heure du lever du soleil."
+      },
+      "usage": {
+        "fr": "Consulter l’heure du lever du soleil."
+      },
+      "keywords": {
+        "en": [
+          "dawn",
+          "sunrise"
+        ],
+        "fr": [
+          "aube",
+          "lever du soleil"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "dawn",
+          "sunrise"
+        ],
+        "fr": [
+          "aube",
+          "lever du soleil"
+        ]
+      },
+      "related": [
+        "theme-sun"
+      ]
+    },
+    {
+      "id": "transmission-pylon",
+      "labels": {
+        "en": "Transmission pylon",
+        "fr": "Pylône haute tension"
+      },
+      "meaning": {
+        "fr": "Localiser une structure de transport électrique."
+      },
+      "usage": {
+        "fr": "Localiser une structure de transport électrique."
+      },
+      "keywords": {
+        "en": [
+          "power transmission tower",
+          "transmission pylon",
+          "grid infrastructure",
+          "reseaux energetiques"
+        ],
+        "fr": [
+          "pylône de transport",
+          "pylône haute tension",
+          "réseaux énergétiques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "power transmission tower",
+          "transmission pylon"
+        ],
+        "fr": [
+          "pylône de transport",
+          "pylône haute tension"
+        ]
+      },
+      "related": [
+        "transformer",
+        "status-verified-seal"
+      ],
+      "subcategory": "reseaux-energetiques",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "transformer"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-verified-seal"
+        }
+      ]
+    },
+    {
+      "id": "tree",
+      "labels": {
+        "en": "Tree",
+        "fr": "Arbre"
+      },
+      "meaning": {
+        "fr": "Recenser un arbre dans un inventaire."
+      },
+      "usage": {
+        "fr": "Recenser un arbre dans un inventaire."
+      },
+      "keywords": {
+        "en": [
+          "woodland",
+          "tree"
+        ],
+        "fr": [
+          "forêt",
+          "arbre"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "woodland",
+          "tree"
+        ],
+        "fr": [
+          "forêt",
+          "arbre"
+        ]
+      },
+      "related": [
+        "leaf"
+      ]
+    },
+    {
+      "id": "water-meter",
+      "labels": {
+        "en": "Water meter",
+        "fr": "Compteur d’eau"
+      },
+      "meaning": {
+        "fr": "Relever l’index d’un branchement d’eau."
+      },
+      "usage": {
+        "fr": "Relever l’index d’un branchement d’eau."
+      },
+      "keywords": {
+        "en": [
+          "water flow meter",
+          "water meter",
+          "water utility",
+          "distribution eau"
+        ],
+        "fr": [
+          "compteur volumétrique",
+          "compteur d’eau",
+          "réseau d’eau"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "water flow meter",
+          "water meter"
+        ],
+        "fr": [
+          "compteur volumétrique",
+          "compteur d’eau"
+        ]
+      },
+      "related": [
+        "water-pipe",
+        "model-inference"
+      ],
+      "subcategory": "distribution-eau",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "water-pipe"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "model-inference"
+        }
+      ]
+    },
+    {
+      "id": "water-tap",
+      "labels": {
+        "en": "Water tap",
+        "fr": "Robinet"
+      },
+      "meaning": {
+        "fr": "Repérer un point de distribution d’eau."
+      },
+      "usage": {
+        "fr": "Repérer un point de distribution d’eau."
+      },
+      "keywords": {
+        "en": [
+          "water supply",
+          "water tap"
+        ],
+        "fr": [
+          "alimentation en eau",
+          "robinet"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "water supply",
+          "water tap"
+        ],
+        "fr": [
+          "alimentation en eau",
+          "robinet"
+        ]
+      },
+      "related": [
+        "blood-drop"
+      ]
+    },
+    {
+      "id": "water-tower",
+      "labels": {
+        "en": "Water tower",
+        "fr": "Château d’eau"
+      },
+      "meaning": {
+        "fr": "Localiser un réservoir surélevé du réseau."
+      },
+      "usage": {
+        "fr": "Localiser un réservoir surélevé du réseau."
+      },
+      "keywords": {
+        "en": [
+          "elevated tank",
+          "water tower",
+          "water utility",
+          "distribution eau"
+        ],
+        "fr": [
+          "réservoir surélevé",
+          "château d’eau",
+          "réseau d’eau"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "elevated tank",
+          "water tower"
+        ],
+        "fr": [
+          "réservoir surélevé",
+          "château d’eau"
+        ]
+      },
+      "related": [
+        "water-pipe",
+        "transmission-pylon"
+      ],
+      "subcategory": "distribution-eau",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "water-pipe"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "transmission-pylon"
+        }
+      ]
+    },
+    {
+      "id": "waves",
+      "labels": {
+        "en": "Waves",
+        "fr": "Vagues"
+      },
+      "meaning": {
+        "fr": "Afficher les conditions de surface de l’eau."
+      },
+      "usage": {
+        "fr": "Afficher les conditions de surface de l’eau."
+      },
+      "keywords": {
+        "en": [
+          "sea state",
+          "waves"
+        ],
+        "fr": [
+          "houle",
+          "vagues"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "sea state",
+          "waves"
+        ],
+        "fr": [
+          "houle",
+          "vagues"
+        ]
+      },
+      "related": [
+        "wind"
+      ]
+    },
+    {
+      "id": "wellhead",
+      "labels": {
+        "en": "Wellhead",
+        "fr": "Tête de forage"
+      },
+      "meaning": {
+        "fr": "Localiser un forage équipé sur le réseau d’eau."
+      },
+      "usage": {
+        "fr": "Localiser un forage équipé sur le réseau d’eau."
+      },
+      "keywords": {
+        "en": [
+          "water wellhead",
+          "wellhead",
+          "water utility",
+          "distribution eau"
+        ],
+        "fr": [
+          "captage d’eau souterraine",
+          "tête de forage",
+          "réseau d’eau"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "water wellhead",
+          "wellhead"
+        ],
+        "fr": [
+          "captage d’eau souterraine",
+          "tête de forage"
+        ]
+      },
+      "related": [
+        "water-pipe",
+        "fraction"
+      ],
+      "subcategory": "distribution-eau",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "water-pipe"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "fraction"
+        }
+      ]
+    },
+    {
+      "id": "wind",
+      "labels": {
+        "en": "Wind",
+        "fr": "Vent"
+      },
+      "meaning": {
+        "fr": "Afficher une mesure de vent."
+      },
+      "usage": {
+        "fr": "Afficher une mesure de vent."
+      },
+      "keywords": {
+        "en": [
+          "wind speed",
+          "wind"
+        ],
+        "fr": [
+          "vitesse du vent",
+          "vent"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "wind speed",
+          "wind"
+        ],
+        "fr": [
+          "vitesse du vent",
+          "vent"
+        ]
+      },
+      "related": [
+        "wind-turbine"
+      ]
+    },
+    {
+      "id": "wind-turbine",
+      "labels": {
+        "en": "Wind turbine",
+        "fr": "Éolienne"
+      },
+      "meaning": {
+        "fr": "Suivre une installation éolienne."
+      },
+      "usage": {
+        "fr": "Suivre une installation éolienne."
+      },
+      "keywords": {
+        "en": [
+          "wind power",
+          "wind turbine"
+        ],
+        "fr": [
+          "énergie éolienne",
+          "éolienne"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "wind power",
+          "wind turbine"
+        ],
+        "fr": [
+          "énergie éolienne",
+          "éolienne"
+        ]
+      },
+      "related": [
+        "wind"
+      ]
+    }
+  ]
+}

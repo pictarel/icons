@@ -1,0 +1,906 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "health",
+  "concepts": [
+    {
+      "id": "adhesive-bandage",
+      "labels": {
+        "en": "Adhesive bandage",
+        "fr": "Pansement"
+      },
+      "meaning": {
+        "fr": "Identifier un consommable de premiers soins."
+      },
+      "usage": {
+        "fr": "Identifier un consommable de premiers soins."
+      },
+      "keywords": {
+        "en": [
+          "adhesive dressing",
+          "adhesive bandage"
+        ],
+        "fr": [
+          "sparadrap",
+          "pansement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "adhesive dressing",
+          "adhesive bandage"
+        ],
+        "fr": [
+          "sparadrap",
+          "pansement"
+        ]
+      },
+      "related": [
+        "medical-kit"
+      ]
+    },
+    {
+      "id": "ambulance",
+      "labels": {
+        "en": "Ambulance",
+        "fr": "Ambulance"
+      },
+      "meaning": {
+        "fr": "Identifier un véhicule de transport sanitaire."
+      },
+      "usage": {
+        "fr": "Identifier un véhicule de transport sanitaire."
+      },
+      "keywords": {
+        "en": [
+          "emergency vehicle",
+          "ambulance"
+        ],
+        "fr": [
+          "transport sanitaire",
+          "ambulance"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "emergency vehicle",
+          "ambulance"
+        ],
+        "fr": [
+          "transport sanitaire",
+          "ambulance"
+        ]
+      },
+      "related": [
+        "hospital-building"
+      ]
+    },
+    {
+      "id": "blood-drop",
+      "labels": {
+        "en": "Blood drop",
+        "fr": "Goutte de sang"
+      },
+      "meaning": {
+        "fr": "Identifier un prélèvement sanguin."
+      },
+      "usage": {
+        "fr": "Identifier un prélèvement sanguin."
+      },
+      "keywords": {
+        "en": [
+          "blood sample",
+          "blood drop"
+        ],
+        "fr": [
+          "prélèvement sanguin",
+          "goutte de sang"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "blood sample",
+          "blood drop"
+        ],
+        "fr": [
+          "prélèvement sanguin",
+          "goutte de sang"
+        ]
+      },
+      "related": [
+        "test-tube"
+      ]
+    },
+    {
+      "id": "bone",
+      "labels": {
+        "en": "Bone",
+        "fr": "Os"
+      },
+      "meaning": {
+        "fr": "Identifier l’appareil locomoteur."
+      },
+      "usage": {
+        "fr": "Identifier l’appareil locomoteur."
+      },
+      "keywords": {
+        "en": [
+          "orthopedics",
+          "bone"
+        ],
+        "fr": [
+          "orthopédie",
+          "os"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "orthopedics",
+          "bone"
+        ],
+        "fr": [
+          "orthopédie",
+          "os"
+        ]
+      },
+      "related": [
+        "stethoscope"
+      ]
+    },
+    {
+      "id": "crutches",
+      "labels": {
+        "en": "Crutches",
+        "fr": "Béquilles"
+      },
+      "meaning": {
+        "fr": "Identifier le matériel d’aide à la marche."
+      },
+      "usage": {
+        "fr": "Identifier le matériel d’aide à la marche."
+      },
+      "keywords": {
+        "en": [
+          "walking aids",
+          "crutches"
+        ],
+        "fr": [
+          "aides à la marche",
+          "béquilles"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "walking aids",
+          "crutches"
+        ],
+        "fr": [
+          "aides à la marche",
+          "béquilles"
+        ]
+      },
+      "related": [
+        "wheelchair"
+      ]
+    },
+    {
+      "id": "dental-brush",
+      "labels": {
+        "en": "Dental brush",
+        "fr": "Brosse à dents"
+      },
+      "meaning": {
+        "fr": "Identifier le matériel d’hygiène buccale."
+      },
+      "usage": {
+        "fr": "Identifier le matériel d’hygiène buccale."
+      },
+      "keywords": {
+        "en": [
+          "oral hygiene",
+          "dental brush"
+        ],
+        "fr": [
+          "hygiène dentaire",
+          "brosse à dents"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "oral hygiene",
+          "dental brush"
+        ],
+        "fr": [
+          "hygiène dentaire",
+          "brosse à dents"
+        ]
+      },
+      "related": [
+        "tooth"
+      ]
+    },
+    {
+      "id": "ear-hearing",
+      "labels": {
+        "en": "Ear hearing",
+        "fr": "Oreille"
+      },
+      "meaning": {
+        "fr": "Identifier une mesure ou une consultation auditive."
+      },
+      "usage": {
+        "fr": "Identifier une mesure ou une consultation auditive."
+      },
+      "keywords": {
+        "en": [
+          "audiology",
+          "ear hearing"
+        ],
+        "fr": [
+          "audition",
+          "oreille"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "audiology",
+          "ear hearing"
+        ],
+        "fr": [
+          "audition",
+          "oreille"
+        ]
+      },
+      "related": [
+        "headphones"
+      ]
+    },
+    {
+      "id": "hearing-aid",
+      "labels": {
+        "en": "Hearing aid",
+        "fr": "Appareil auditif"
+      },
+      "meaning": {
+        "fr": "Identifier un appareil d’assistance auditive."
+      },
+      "usage": {
+        "fr": "Identifier un appareil d’assistance auditive."
+      },
+      "keywords": {
+        "en": [
+          "hearing device",
+          "hearing aid"
+        ],
+        "fr": [
+          "prothèse auditive",
+          "appareil auditif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "hearing device",
+          "hearing aid"
+        ],
+        "fr": [
+          "prothèse auditive",
+          "appareil auditif"
+        ]
+      },
+      "related": [
+        "ear-hearing"
+      ]
+    },
+    {
+      "id": "heart-organ",
+      "labels": {
+        "en": "Heart organ",
+        "fr": "Cœur"
+      },
+      "meaning": {
+        "fr": "Classer un suivi cardiovasculaire."
+      },
+      "usage": {
+        "fr": "Classer un suivi cardiovasculaire."
+      },
+      "keywords": {
+        "en": [
+          "cardiology",
+          "heart organ"
+        ],
+        "fr": [
+          "cardiologie",
+          "cœur"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "cardiology",
+          "heart organ"
+        ],
+        "fr": [
+          "cardiologie",
+          "cœur"
+        ]
+      },
+      "related": [
+        "diagnostic-health"
+      ]
+    },
+    {
+      "id": "hospital-bed",
+      "labels": {
+        "en": "Hospital bed",
+        "fr": "Lit médicalisé"
+      },
+      "meaning": {
+        "fr": "Consulter les lits disponibles d’un service."
+      },
+      "usage": {
+        "fr": "Consulter les lits disponibles d’un service."
+      },
+      "keywords": {
+        "en": [
+          "inpatient bed",
+          "hospital bed"
+        ],
+        "fr": [
+          "hospitalisation",
+          "lit médicalisé"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "inpatient bed",
+          "hospital bed"
+        ],
+        "fr": [
+          "hospitalisation",
+          "lit médicalisé"
+        ]
+      },
+      "related": [
+        "hospital-building"
+      ]
+    },
+    {
+      "id": "hospital-building",
+      "labels": {
+        "en": "Hospital building",
+        "fr": "Hôpital"
+      },
+      "meaning": {
+        "fr": "Localiser un établissement de soins."
+      },
+      "usage": {
+        "fr": "Localiser un établissement de soins."
+      },
+      "keywords": {
+        "en": [
+          "hospital facility",
+          "hospital building"
+        ],
+        "fr": [
+          "centre hospitalier",
+          "hôpital"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "hospital facility",
+          "hospital building"
+        ],
+        "fr": [
+          "centre hospitalier",
+          "hôpital"
+        ]
+      },
+      "related": [
+        "organization-building"
+      ]
+    },
+    {
+      "id": "iv-drip",
+      "labels": {
+        "en": "Iv drip",
+        "fr": "Poche de perfusion"
+      },
+      "meaning": {
+        "fr": "Identifier un équipement de perfusion."
+      },
+      "usage": {
+        "fr": "Identifier un équipement de perfusion."
+      },
+      "keywords": {
+        "en": [
+          "IV bag",
+          "iv drip"
+        ],
+        "fr": [
+          "perfusion",
+          "poche de perfusion"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "IV bag",
+          "iv drip"
+        ],
+        "fr": [
+          "perfusion",
+          "poche de perfusion"
+        ]
+      },
+      "related": [
+        "medicine-bottle"
+      ]
+    },
+    {
+      "id": "lungs",
+      "labels": {
+        "en": "Lungs",
+        "fr": "Poumons"
+      },
+      "meaning": {
+        "fr": "Identifier les données respiratoires."
+      },
+      "usage": {
+        "fr": "Identifier les données respiratoires."
+      },
+      "keywords": {
+        "en": [
+          "pulmonary",
+          "lungs"
+        ],
+        "fr": [
+          "respiration",
+          "poumons"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "pulmonary",
+          "lungs"
+        ],
+        "fr": [
+          "respiration",
+          "poumons"
+        ]
+      },
+      "related": [
+        "heart-organ"
+      ]
+    },
+    {
+      "id": "medical-kit",
+      "labels": {
+        "en": "Medical kit",
+        "fr": "Trousse de soins"
+      },
+      "meaning": {
+        "fr": "Repérer le matériel de premiers soins."
+      },
+      "usage": {
+        "fr": "Repérer le matériel de premiers soins."
+      },
+      "keywords": {
+        "en": [
+          "first aid kit",
+          "medical kit"
+        ],
+        "fr": [
+          "matériel de soin",
+          "trousse de soins"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "first aid kit",
+          "medical kit"
+        ],
+        "fr": [
+          "matériel de soin",
+          "trousse de soins"
+        ]
+      },
+      "related": [
+        "inventory"
+      ]
+    },
+    {
+      "id": "medical-mask",
+      "labels": {
+        "en": "Medical mask",
+        "fr": "Masque médical"
+      },
+      "meaning": {
+        "fr": "Identifier les équipements de protection du visage."
+      },
+      "usage": {
+        "fr": "Identifier les équipements de protection du visage."
+      },
+      "keywords": {
+        "en": [
+          "face mask",
+          "medical mask"
+        ],
+        "fr": [
+          "masque de soin",
+          "masque médical"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "face mask",
+          "medical mask"
+        ],
+        "fr": [
+          "masque de soin",
+          "masque médical"
+        ]
+      },
+      "related": [
+        "face-scan"
+      ]
+    },
+    {
+      "id": "medicine-bottle",
+      "labels": {
+        "en": "Medicine bottle",
+        "fr": "Flacon de médicament"
+      },
+      "meaning": {
+        "fr": "Ouvrir une fiche de conditionnement."
+      },
+      "usage": {
+        "fr": "Ouvrir une fiche de conditionnement."
+      },
+      "keywords": {
+        "en": [
+          "medication bottle",
+          "medicine bottle"
+        ],
+        "fr": [
+          "flacon pharmaceutique",
+          "flacon de médicament"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "medication bottle",
+          "medicine bottle"
+        ],
+        "fr": [
+          "flacon pharmaceutique",
+          "flacon de médicament"
+        ]
+      },
+      "related": [
+        "pill-capsule"
+      ]
+    },
+    {
+      "id": "patient-chart",
+      "labels": {
+        "en": "Patient chart",
+        "fr": "Dossier patient"
+      },
+      "meaning": {
+        "fr": "Ouvrir la fiche clinique d’un patient."
+      },
+      "usage": {
+        "fr": "Ouvrir la fiche clinique d’un patient."
+      },
+      "keywords": {
+        "en": [
+          "patient record",
+          "patient chart"
+        ],
+        "fr": [
+          "fiche patient",
+          "dossier patient"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "patient record",
+          "patient chart"
+        ],
+        "fr": [
+          "fiche patient",
+          "dossier patient"
+        ]
+      },
+      "related": [
+        "clipboard"
+      ]
+    },
+    {
+      "id": "pill-capsule",
+      "labels": {
+        "en": "Pill capsule",
+        "fr": "Gélule"
+      },
+      "meaning": {
+        "fr": "Identifier une forme de médicament."
+      },
+      "usage": {
+        "fr": "Identifier une forme de médicament."
+      },
+      "keywords": {
+        "en": [
+          "capsule",
+          "pill capsule"
+        ],
+        "fr": [
+          "médicament",
+          "gélule"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "capsule",
+          "pill capsule"
+        ],
+        "fr": [
+          "médicament",
+          "gélule"
+        ]
+      },
+      "related": [
+        "medicine-bottle"
+      ]
+    },
+    {
+      "id": "pulse-oximeter",
+      "labels": {
+        "en": "Pulse oximeter",
+        "fr": "Oxymètre"
+      },
+      "meaning": {
+        "fr": "Identifier un relevé d’oxymétrie."
+      },
+      "usage": {
+        "fr": "Identifier un relevé d’oxymétrie."
+      },
+      "keywords": {
+        "en": [
+          "pulse oximetry",
+          "pulse oximeter"
+        ],
+        "fr": [
+          "saturation en oxygène",
+          "oxymètre"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "pulse oximetry",
+          "pulse oximeter"
+        ],
+        "fr": [
+          "saturation en oxygène",
+          "oxymètre"
+        ]
+      },
+      "related": [
+        "diagnostic-health"
+      ]
+    },
+    {
+      "id": "stethoscope",
+      "labels": {
+        "en": "Stethoscope",
+        "fr": "Stéthoscope"
+      },
+      "meaning": {
+        "fr": "Accéder aux consultations cliniques."
+      },
+      "usage": {
+        "fr": "Accéder aux consultations cliniques."
+      },
+      "keywords": {
+        "en": [
+          "clinical exam",
+          "stethoscope"
+        ],
+        "fr": [
+          "auscultation",
+          "stéthoscope"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "clinical exam",
+          "stethoscope"
+        ],
+        "fr": [
+          "auscultation",
+          "stéthoscope"
+        ]
+      },
+      "related": [
+        "diagnostic-health"
+      ]
+    },
+    {
+      "id": "syringe",
+      "labels": {
+        "en": "Syringe",
+        "fr": "Seringue"
+      },
+      "meaning": {
+        "fr": "Répertorier un instrument d’injection."
+      },
+      "usage": {
+        "fr": "Répertorier un instrument d’injection."
+      },
+      "keywords": {
+        "en": [
+          "injection",
+          "syringe"
+        ],
+        "fr": [
+          "seringue graduée",
+          "seringue"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "injection",
+          "syringe"
+        ],
+        "fr": [
+          "seringue graduée",
+          "seringue"
+        ]
+      },
+      "related": [
+        "pipette-lab"
+      ]
+    },
+    {
+      "id": "tooth",
+      "labels": {
+        "en": "Tooth",
+        "fr": "Dent"
+      },
+      "meaning": {
+        "fr": "Classer une visite dentaire."
+      },
+      "usage": {
+        "fr": "Classer une visite dentaire."
+      },
+      "keywords": {
+        "en": [
+          "dental",
+          "tooth"
+        ],
+        "fr": [
+          "dentisterie",
+          "dent"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "dental",
+          "tooth"
+        ],
+        "fr": [
+          "dentisterie",
+          "dent"
+        ]
+      },
+      "related": [
+        "stethoscope"
+      ]
+    },
+    {
+      "id": "vision-chart",
+      "labels": {
+        "en": "Vision chart",
+        "fr": "Échelle d’acuité"
+      },
+      "meaning": {
+        "fr": "Identifier un examen d’acuité visuelle."
+      },
+      "usage": {
+        "fr": "Identifier un examen d’acuité visuelle."
+      },
+      "keywords": {
+        "en": [
+          "eye chart",
+          "vision chart"
+        ],
+        "fr": [
+          "acuité visuelle",
+          "échelle d’acuité"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "eye chart",
+          "vision chart"
+        ],
+        "fr": [
+          "acuité visuelle",
+          "échelle d’acuité"
+        ]
+      },
+      "related": [
+        "eye-show"
+      ]
+    },
+    {
+      "id": "weight-scale",
+      "labels": {
+        "en": "Weight scale",
+        "fr": "Pèse-personne"
+      },
+      "meaning": {
+        "fr": "Enregistrer une mesure du poids."
+      },
+      "usage": {
+        "fr": "Enregistrer une mesure du poids."
+      },
+      "keywords": {
+        "en": [
+          "body weight",
+          "weight scale"
+        ],
+        "fr": [
+          "poids corporel",
+          "pèse-personne"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "body weight",
+          "weight scale"
+        ],
+        "fr": [
+          "poids corporel",
+          "pèse-personne"
+        ]
+      },
+      "related": [
+        "review-scale"
+      ]
+    },
+    {
+      "id": "wheelchair",
+      "labels": {
+        "en": "Wheelchair",
+        "fr": "Fauteuil roulant"
+      },
+      "meaning": {
+        "fr": "Signaler un accès adapté aux fauteuils roulants."
+      },
+      "usage": {
+        "fr": "Signaler un accès adapté aux fauteuils roulants."
+      },
+      "keywords": {
+        "en": [
+          "wheelchair access",
+          "wheelchair"
+        ],
+        "fr": [
+          "accès PMR",
+          "fauteuil roulant"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "wheelchair access",
+          "wheelchair"
+        ],
+        "fr": [
+          "accès PMR",
+          "fauteuil roulant"
+        ]
+      },
+      "related": [
+        "accessibility"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1565 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "maps",
+  "concepts": [
+    {
+      "id": "altitude",
+      "labels": {
+        "en": "Altitude",
+        "fr": "Altitude"
+      },
+      "meaning": {
+        "fr": "Afficher la hauteur au-dessus du niveau de référence."
+      },
+      "usage": {
+        "fr": "Afficher la hauteur au-dessus du niveau de référence."
+      },
+      "keywords": {
+        "en": [
+          "elevation",
+          "altitude"
+        ],
+        "fr": [
+          "élévation",
+          "altitude"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "elevation",
+          "altitude"
+        ],
+        "fr": [
+          "élévation",
+          "altitude"
+        ]
+      },
+      "related": [
+        "mountain"
+      ]
+    },
+    {
+      "id": "azimuth",
+      "labels": {
+        "en": "Azimuth",
+        "fr": "Azimut"
+      },
+      "meaning": {
+        "fr": "Lire un relèvement par rapport au nord."
+      },
+      "usage": {
+        "fr": "Lire un relèvement par rapport au nord."
+      },
+      "keywords": {
+        "en": [
+          "azimuth bearing",
+          "azimuth",
+          "navigation chart",
+          "navigation"
+        ],
+        "fr": [
+          "angle de relèvement",
+          "azimut",
+          "lecture de carte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "azimuth bearing",
+          "azimuth"
+        ],
+        "fr": [
+          "angle de relèvement",
+          "azimut"
+        ]
+      },
+      "related": [
+        "compass",
+        "ensemble-model"
+      ],
+      "subcategory": "navigation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "compass"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "ensemble-model"
+        }
+      ]
+    },
+    {
+      "id": "coastline",
+      "labels": {
+        "en": "Coastline",
+        "fr": "Littoral"
+      },
+      "meaning": {
+        "fr": "Afficher la limite entre terre et mer."
+      },
+      "usage": {
+        "fr": "Afficher la limite entre terre et mer."
+      },
+      "keywords": {
+        "en": [
+          "coastal outline",
+          "coastline",
+          "navigation chart",
+          "navigation"
+        ],
+        "fr": [
+          "trait de côte",
+          "littoral",
+          "lecture de carte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "coastal outline",
+          "coastline"
+        ],
+        "fr": [
+          "trait de côte",
+          "littoral"
+        ]
+      },
+      "related": [
+        "compass",
+        "user-edit"
+      ],
+      "subcategory": "navigation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "compass"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "user-edit"
+        }
+      ]
+    },
+    {
+      "id": "compass",
+      "labels": {
+        "en": "Compass",
+        "fr": "Boussole"
+      },
+      "meaning": {
+        "fr": "Orienter la carte selon un cap."
+      },
+      "usage": {
+        "fr": "Orienter la carte selon un cap."
+      },
+      "keywords": {
+        "en": [
+          "bearing",
+          "compass"
+        ],
+        "fr": [
+          "orientation",
+          "boussole"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "bearing",
+          "compass"
+        ],
+        "fr": [
+          "orientation",
+          "boussole"
+        ]
+      },
+      "related": [
+        "signpost"
+      ]
+    },
+    {
+      "id": "contour-interval",
+      "labels": {
+        "en": "Contour interval",
+        "fr": "Équidistance"
+      },
+      "meaning": {
+        "fr": "Régler l’écart vertical entre deux isolignes."
+      },
+      "usage": {
+        "fr": "Régler l’écart vertical entre deux isolignes."
+      },
+      "keywords": {
+        "en": [
+          "contour interval",
+          "navigation chart",
+          "navigation"
+        ],
+        "fr": [
+          "pas des courbes de niveau",
+          "équidistance",
+          "lecture de carte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "contour interval"
+        ],
+        "fr": [
+          "pas des courbes de niveau",
+          "équidistance"
+        ]
+      },
+      "related": [
+        "compass",
+        "running-track"
+      ],
+      "subcategory": "navigation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "compass"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "running-track"
+        }
+      ]
+    },
+    {
+      "id": "contour-lines",
+      "labels": {
+        "en": "Contour lines",
+        "fr": "Courbes de niveau"
+      },
+      "meaning": {
+        "fr": "Afficher les altitudes d’un terrain."
+      },
+      "usage": {
+        "fr": "Afficher les altitudes d’un terrain."
+      },
+      "keywords": {
+        "en": [
+          "topography",
+          "contour lines"
+        ],
+        "fr": [
+          "relief",
+          "courbes de niveau"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "topography",
+          "contour lines"
+        ],
+        "fr": [
+          "relief",
+          "courbes de niveau"
+        ]
+      },
+      "related": [
+        "folded-map"
+      ]
+    },
+    {
+      "id": "coordinate-grid",
+      "labels": {
+        "en": "Coordinate grid",
+        "fr": "Carroyage"
+      },
+      "meaning": {
+        "fr": "Superposer des repères de coordonnées à la carte."
+      },
+      "usage": {
+        "fr": "Superposer des repères de coordonnées à la carte."
+      },
+      "keywords": {
+        "en": [
+          "map grid",
+          "coordinate grid",
+          "navigation chart",
+          "navigation"
+        ],
+        "fr": [
+          "grille de coordonnées",
+          "carroyage",
+          "lecture de carte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "map grid",
+          "coordinate grid"
+        ],
+        "fr": [
+          "grille de coordonnées",
+          "carroyage"
+        ]
+      },
+      "related": [
+        "compass",
+        "installments"
+      ],
+      "subcategory": "navigation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "compass"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "installments"
+        }
+      ]
+    },
+    {
+      "id": "crosshair-location",
+      "labels": {
+        "en": "Crosshair location",
+        "fr": "Centrer la position"
+      },
+      "meaning": {
+        "fr": "Recentrer la carte sur la position courante."
+      },
+      "usage": {
+        "fr": "Recentrer la carte sur la position courante."
+      },
+      "keywords": {
+        "en": [
+          "locate me",
+          "crosshair location"
+        ],
+        "fr": [
+          "géolocaliser",
+          "centrer la position"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "locate me",
+          "crosshair location"
+        ],
+        "fr": [
+          "géolocaliser",
+          "centrer la position"
+        ]
+      },
+      "related": [
+        "location-pin"
+      ]
+    },
+    {
+      "id": "elevation-profile",
+      "labels": {
+        "en": "Elevation profile",
+        "fr": "Profil altimétrique"
+      },
+      "meaning": {
+        "fr": "Lire le dénivelé le long d’un trajet."
+      },
+      "usage": {
+        "fr": "Lire le dénivelé le long d’un trajet."
+      },
+      "keywords": {
+        "en": [
+          "elevation profile",
+          "navigation chart",
+          "navigation"
+        ],
+        "fr": [
+          "coupe de terrain",
+          "profil altimétrique",
+          "lecture de carte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "elevation profile"
+        ],
+        "fr": [
+          "coupe de terrain",
+          "profil altimétrique"
+        ]
+      },
+      "related": [
+        "compass",
+        "histogram"
+      ],
+      "subcategory": "navigation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "compass"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "histogram"
+        }
+      ]
+    },
+    {
+      "id": "folded-map",
+      "labels": {
+        "en": "Folded map",
+        "fr": "Carte pliée"
+      },
+      "meaning": {
+        "fr": "Explorer un fond de carte."
+      },
+      "usage": {
+        "fr": "Explorer un fond de carte."
+      },
+      "keywords": {
+        "en": [
+          "street map",
+          "folded map"
+        ],
+        "fr": [
+          "plan de ville",
+          "carte pliée"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "street map",
+          "folded map"
+        ],
+        "fr": [
+          "plan de ville",
+          "carte pliée"
+        ]
+      },
+      "related": [
+        "location-pin"
+      ]
+    },
+    {
+      "id": "geocoding",
+      "labels": {
+        "en": "Geocoding",
+        "fr": "Géocodage"
+      },
+      "meaning": {
+        "fr": "Convertir une adresse en position cartographique."
+      },
+      "usage": {
+        "fr": "Convertir une adresse en position cartographique."
+      },
+      "keywords": {
+        "en": [
+          "address to coordinates",
+          "geocoding",
+          "navigation chart",
+          "navigation"
+        ],
+        "fr": [
+          "adresse vers coordonnées",
+          "géocodage",
+          "lecture de carte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "address to coordinates",
+          "geocoding"
+        ],
+        "fr": [
+          "adresse vers coordonnées",
+          "géocodage"
+        ]
+      },
+      "related": [
+        "compass",
+        "speech-synthesis"
+      ],
+      "subcategory": "navigation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "compass"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "speech-synthesis"
+        }
+      ]
+    },
+    {
+      "id": "geofence",
+      "labels": {
+        "en": "Geofence",
+        "fr": "Zone de géorepérage"
+      },
+      "meaning": {
+        "fr": "Déclencher une action à la traversée d’une limite virtuelle."
+      },
+      "usage": {
+        "fr": "Déclencher une action à la traversée d’une limite virtuelle."
+      },
+      "keywords": {
+        "en": [
+          "geofenced area",
+          "geofence",
+          "navigation chart",
+          "navigation"
+        ],
+        "fr": [
+          "barrière virtuelle",
+          "zone de géorepérage",
+          "lecture de carte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "geofenced area",
+          "geofence"
+        ],
+        "fr": [
+          "barrière virtuelle",
+          "zone de géorepérage"
+        ]
+      },
+      "related": [
+        "compass",
+        "radio-choice"
+      ],
+      "subcategory": "navigation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "compass"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "radio-choice"
+        }
+      ]
+    },
+    {
+      "id": "island",
+      "labels": {
+        "en": "Island",
+        "fr": "Île"
+      },
+      "meaning": {
+        "fr": "Repérer une île sur un fond de carte."
+      },
+      "usage": {
+        "fr": "Repérer une île sur un fond de carte."
+      },
+      "keywords": {
+        "en": [
+          "island terrain",
+          "island"
+        ],
+        "fr": [
+          "territoire insulaire",
+          "île"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "island terrain",
+          "island"
+        ],
+        "fr": [
+          "territoire insulaire",
+          "île"
+        ]
+      },
+      "related": [
+        "mountain"
+      ]
+    },
+    {
+      "id": "isobath",
+      "labels": {
+        "en": "Isobath",
+        "fr": "Isobathe"
+      },
+      "meaning": {
+        "fr": "Afficher les courbes bathymétriques."
+      },
+      "usage": {
+        "fr": "Afficher les courbes bathymétriques."
+      },
+      "keywords": {
+        "en": [
+          "depth contour",
+          "isobath",
+          "navigation chart",
+          "navigation"
+        ],
+        "fr": [
+          "courbe de profondeur",
+          "isobathe",
+          "lecture de carte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "depth contour",
+          "isobath"
+        ],
+        "fr": [
+          "courbe de profondeur",
+          "isobathe"
+        ]
+      },
+      "related": [
+        "compass",
+        "dead-letter-queue"
+      ],
+      "subcategory": "navigation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "compass"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "dead-letter-queue"
+        }
+      ]
+    },
+    {
+      "id": "latitude",
+      "labels": {
+        "en": "Latitude",
+        "fr": "Latitude"
+      },
+      "meaning": {
+        "fr": "Lire une coordonnée nord ou sud."
+      },
+      "usage": {
+        "fr": "Lire une coordonnée nord ou sud."
+      },
+      "keywords": {
+        "en": [
+          "geographic parallel",
+          "latitude",
+          "navigation chart",
+          "navigation"
+        ],
+        "fr": [
+          "parallèle terrestre",
+          "latitude",
+          "lecture de carte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "geographic parallel",
+          "latitude"
+        ],
+        "fr": [
+          "parallèle terrestre",
+          "latitude"
+        ]
+      },
+      "related": [
+        "compass",
+        "basketball"
+      ],
+      "subcategory": "navigation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "compass"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "basketball"
+        }
+      ]
+    },
+    {
+      "id": "longitude",
+      "labels": {
+        "en": "Longitude",
+        "fr": "Longitude"
+      },
+      "meaning": {
+        "fr": "Lire une coordonnée est ou ouest."
+      },
+      "usage": {
+        "fr": "Lire une coordonnée est ou ouest."
+      },
+      "keywords": {
+        "en": [
+          "geographic meridian",
+          "longitude",
+          "navigation chart",
+          "navigation"
+        ],
+        "fr": [
+          "méridien terrestre",
+          "longitude",
+          "lecture de carte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "geographic meridian",
+          "longitude"
+        ],
+        "fr": [
+          "méridien terrestre",
+          "longitude"
+        ]
+      },
+      "related": [
+        "compass",
+        "status-error--filled"
+      ],
+      "subcategory": "navigation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "compass"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-error--filled"
+        }
+      ]
+    },
+    {
+      "id": "map-boundary",
+      "labels": {
+        "en": "Map boundary",
+        "fr": "Limite de territoire"
+      },
+      "meaning": {
+        "fr": "Délimiter une zone géographique."
+      },
+      "usage": {
+        "fr": "Délimiter une zone géographique."
+      },
+      "keywords": {
+        "en": [
+          "geofence",
+          "map boundary"
+        ],
+        "fr": [
+          "périmètre géographique",
+          "limite de territoire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "geofence",
+          "map boundary"
+        ],
+        "fr": [
+          "périmètre géographique",
+          "limite de territoire"
+        ]
+      },
+      "related": [
+        "lasso-select"
+      ]
+    },
+    {
+      "id": "map-bridge",
+      "labels": {
+        "en": "Map bridge",
+        "fr": "Pont sur carte"
+      },
+      "meaning": {
+        "fr": "Marquer un franchissement sur une carte topographique."
+      },
+      "usage": {
+        "fr": "Marquer un franchissement sur une carte topographique."
+      },
+      "keywords": {
+        "en": [
+          "map bridge symbol",
+          "map bridge",
+          "navigation chart",
+          "navigation"
+        ],
+        "fr": [
+          "franchissement cartographique",
+          "pont sur carte",
+          "lecture de carte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "map bridge symbol",
+          "map bridge"
+        ],
+        "fr": [
+          "franchissement cartographique",
+          "pont sur carte"
+        ]
+      },
+      "related": [
+        "compass",
+        "status-info--filled"
+      ],
+      "subcategory": "navigation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "compass"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-info--filled"
+        }
+      ]
+    },
+    {
+      "id": "map-legend",
+      "labels": {
+        "en": "Map legend",
+        "fr": "Légende cartographique"
+      },
+      "meaning": {
+        "fr": "Consulter le sens des symboles de carte."
+      },
+      "usage": {
+        "fr": "Consulter le sens des symboles de carte."
+      },
+      "keywords": {
+        "en": [
+          "map key",
+          "map legend",
+          "navigation chart",
+          "navigation"
+        ],
+        "fr": [
+          "clé de lecture",
+          "légende cartographique",
+          "lecture de carte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "map key",
+          "map legend"
+        ],
+        "fr": [
+          "clé de lecture",
+          "légende cartographique"
+        ]
+      },
+      "related": [
+        "compass",
+        "coordinate-grid"
+      ],
+      "subcategory": "navigation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "compass"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "coordinate-grid"
+        }
+      ]
+    },
+    {
+      "id": "map-scale-lock",
+      "labels": {
+        "en": "Map scale lock",
+        "fr": "Verrouillage d’échelle"
+      },
+      "meaning": {
+        "fr": "Conserver l’échelle pendant un déplacement."
+      },
+      "usage": {
+        "fr": "Conserver l’échelle pendant un déplacement."
+      },
+      "keywords": {
+        "en": [
+          "locked map scale",
+          "map scale lock",
+          "navigation chart",
+          "navigation"
+        ],
+        "fr": [
+          "échelle fixe",
+          "verrouillage d’échelle",
+          "lecture de carte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "locked map scale",
+          "map scale lock"
+        ],
+        "fr": [
+          "échelle fixe",
+          "verrouillage d’échelle"
+        ]
+      },
+      "related": [
+        "compass",
+        "irrigation"
+      ],
+      "subcategory": "navigation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "compass"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "irrigation"
+        }
+      ]
+    },
+    {
+      "id": "map-tiles",
+      "labels": {
+        "en": "Map tiles",
+        "fr": "Tuiles cartographiques"
+      },
+      "meaning": {
+        "fr": "Identifier les unités de chargement du fond de carte."
+      },
+      "usage": {
+        "fr": "Identifier les unités de chargement du fond de carte."
+      },
+      "keywords": {
+        "en": [
+          "slippy tiles",
+          "map tiles",
+          "navigation chart",
+          "navigation"
+        ],
+        "fr": [
+          "dallage de carte",
+          "tuiles cartographiques",
+          "lecture de carte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "slippy tiles",
+          "map tiles"
+        ],
+        "fr": [
+          "dallage de carte",
+          "tuiles cartographiques"
+        ]
+      },
+      "related": [
+        "compass",
+        "compound-path"
+      ],
+      "subcategory": "navigation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "compass"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "compound-path"
+        }
+      ]
+    },
+    {
+      "id": "mountain",
+      "labels": {
+        "en": "Mountain",
+        "fr": "Montagne"
+      },
+      "meaning": {
+        "fr": "Repérer un massif ou une altitude élevée."
+      },
+      "usage": {
+        "fr": "Repérer un massif ou une altitude élevée."
+      },
+      "keywords": {
+        "en": [
+          "summit",
+          "mountain"
+        ],
+        "fr": [
+          "sommet",
+          "montagne"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "summit",
+          "mountain"
+        ],
+        "fr": [
+          "sommet",
+          "montagne"
+        ]
+      },
+      "related": [
+        "contour-lines"
+      ]
+    },
+    {
+      "id": "north-arrow",
+      "labels": {
+        "en": "North arrow",
+        "fr": "Flèche du nord"
+      },
+      "meaning": {
+        "fr": "Orienter une carte vers le nord."
+      },
+      "usage": {
+        "fr": "Orienter une carte vers le nord."
+      },
+      "keywords": {
+        "en": [
+          "north indicator",
+          "north arrow",
+          "navigation chart",
+          "navigation"
+        ],
+        "fr": [
+          "nord géographique",
+          "flèche du nord",
+          "lecture de carte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "north indicator",
+          "north arrow"
+        ],
+        "fr": [
+          "nord géographique",
+          "flèche du nord"
+        ]
+      },
+      "related": [
+        "compass",
+        "violin-plot"
+      ],
+      "subcategory": "navigation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "compass"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "violin-plot"
+        }
+      ]
+    },
+    {
+      "id": "river-confluence",
+      "labels": {
+        "en": "River confluence",
+        "fr": "Confluence"
+      },
+      "meaning": {
+        "fr": "Marquer la rencontre de deux cours d’eau."
+      },
+      "usage": {
+        "fr": "Marquer la rencontre de deux cours d’eau."
+      },
+      "keywords": {
+        "en": [
+          "river junction",
+          "river confluence",
+          "navigation chart",
+          "navigation"
+        ],
+        "fr": [
+          "jonction de cours d’eau",
+          "confluence",
+          "lecture de carte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "river junction",
+          "river confluence"
+        ],
+        "fr": [
+          "jonction de cours d’eau",
+          "confluence"
+        ]
+      },
+      "related": [
+        "compass",
+        "crutches"
+      ],
+      "subcategory": "navigation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "compass"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "crutches"
+        }
+      ]
+    },
+    {
+      "id": "scale-bar",
+      "labels": {
+        "en": "Scale bar",
+        "fr": "Échelle graphique"
+      },
+      "meaning": {
+        "fr": "Lire une distance sur une carte."
+      },
+      "usage": {
+        "fr": "Lire une distance sur une carte."
+      },
+      "keywords": {
+        "en": [
+          "map scale",
+          "scale bar",
+          "navigation chart",
+          "navigation"
+        ],
+        "fr": [
+          "barre d’échelle",
+          "échelle graphique",
+          "lecture de carte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "map scale",
+          "scale bar"
+        ],
+        "fr": [
+          "barre d’échelle",
+          "échelle graphique"
+        ]
+      },
+      "related": [
+        "compass",
+        "life-meter"
+      ],
+      "subcategory": "navigation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "compass"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "life-meter"
+        }
+      ]
+    },
+    {
+      "id": "survey-benchmark",
+      "labels": {
+        "en": "Survey benchmark",
+        "fr": "Repère de nivellement"
+      },
+      "meaning": {
+        "fr": "Référencer un point de hauteur connue."
+      },
+      "usage": {
+        "fr": "Référencer un point de hauteur connue."
+      },
+      "keywords": {
+        "en": [
+          "elevation benchmark",
+          "survey benchmark",
+          "navigation chart",
+          "navigation"
+        ],
+        "fr": [
+          "borne altimétrique",
+          "repère de nivellement",
+          "lecture de carte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "elevation benchmark",
+          "survey benchmark"
+        ],
+        "fr": [
+          "borne altimétrique",
+          "repère de nivellement"
+        ]
+      },
+      "related": [
+        "compass",
+        "sunrise"
+      ],
+      "subcategory": "navigation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "compass"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "sunrise"
+        }
+      ]
+    },
+    {
+      "id": "survey-stake",
+      "labels": {
+        "en": "Survey stake",
+        "fr": "Piquet d’implantation"
+      },
+      "meaning": {
+        "fr": "Matérialiser un point d’implantation sur le terrain."
+      },
+      "usage": {
+        "fr": "Matérialiser un point d’implantation sur le terrain."
+      },
+      "keywords": {
+        "en": [
+          "survey peg",
+          "survey stake",
+          "navigation chart",
+          "navigation"
+        ],
+        "fr": [
+          "jalon topographique",
+          "piquet d’implantation",
+          "lecture de carte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "survey peg",
+          "survey stake"
+        ],
+        "fr": [
+          "jalon topographique",
+          "piquet d’implantation"
+        ]
+      },
+      "related": [
+        "compass",
+        "necktie"
+      ],
+      "subcategory": "navigation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "compass"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "necktie"
+        }
+      ]
+    },
+    {
+      "id": "swath",
+      "labels": {
+        "en": "Swath",
+        "fr": "Bande de levé"
+      },
+      "meaning": {
+        "fr": "Visualiser la bande couverte par un passage du capteur."
+      },
+      "usage": {
+        "fr": "Visualiser la bande couverte par un passage du capteur."
+      },
+      "keywords": {
+        "en": [
+          "survey swath",
+          "swath",
+          "navigation chart",
+          "navigation"
+        ],
+        "fr": [
+          "fauchée d’acquisition",
+          "bande de levé",
+          "lecture de carte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "survey swath",
+          "swath"
+        ],
+        "fr": [
+          "fauchée d’acquisition",
+          "bande de levé"
+        ]
+      },
+      "related": [
+        "compass",
+        "specimen-slide"
+      ],
+      "subcategory": "navigation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "compass"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "specimen-slide"
+        }
+      ]
+    },
+    {
+      "id": "trailhead",
+      "labels": {
+        "en": "Trailhead",
+        "fr": "Départ de sentier"
+      },
+      "meaning": {
+        "fr": "Localiser le départ balisé d’un sentier."
+      },
+      "usage": {
+        "fr": "Localiser le départ balisé d’un sentier."
+      },
+      "keywords": {
+        "en": [
+          "hiking trail start",
+          "trailhead",
+          "navigation chart",
+          "navigation"
+        ],
+        "fr": [
+          "accès randonnée",
+          "départ de sentier",
+          "lecture de carte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "hiking trail start",
+          "trailhead"
+        ],
+        "fr": [
+          "accès randonnée",
+          "départ de sentier"
+        ]
+      },
+      "related": [
+        "compass",
+        "iv-drip"
+      ],
+      "subcategory": "navigation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "compass"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "iv-drip"
+        }
+      ]
+    },
+    {
+      "id": "transect",
+      "labels": {
+        "en": "Transect",
+        "fr": "Transect"
+      },
+      "meaning": {
+        "fr": "Distribuer des observations le long d’une ligne de levé."
+      },
+      "usage": {
+        "fr": "Distribuer des observations le long d’une ligne de levé."
+      },
+      "keywords": {
+        "en": [
+          "sampling transect",
+          "transect",
+          "navigation chart",
+          "navigation"
+        ],
+        "fr": [
+          "ligne d’échantillonnage",
+          "transect",
+          "lecture de carte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "sampling transect",
+          "transect"
+        ],
+        "fr": [
+          "ligne d’échantillonnage",
+          "transect"
+        ]
+      },
+      "related": [
+        "compass",
+        "correlation"
+      ],
+      "subcategory": "navigation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "compass"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "correlation"
+        }
+      ]
+    },
+    {
+      "id": "triangulation",
+      "labels": {
+        "en": "Triangulation",
+        "fr": "Triangulation"
+      },
+      "meaning": {
+        "fr": "Localiser un point par visées croisées."
+      },
+      "usage": {
+        "fr": "Localiser un point par visées croisées."
+      },
+      "keywords": {
+        "en": [
+          "survey triangulation",
+          "triangulation",
+          "navigation chart",
+          "navigation"
+        ],
+        "fr": [
+          "relèvement croisé",
+          "triangulation",
+          "lecture de carte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "survey triangulation",
+          "triangulation"
+        ],
+        "fr": [
+          "relèvement croisé",
+          "triangulation"
+        ]
+      },
+      "related": [
+        "compass",
+        "roof-truss"
+      ],
+      "subcategory": "navigation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "compass"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "roof-truss"
+        }
+      ]
+    },
+    {
+      "id": "watershed",
+      "labels": {
+        "en": "Watershed",
+        "fr": "Bassin versant"
+      },
+      "meaning": {
+        "fr": "Délimiter les écoulements convergeant vers un exutoire."
+      },
+      "usage": {
+        "fr": "Délimiter les écoulements convergeant vers un exutoire."
+      },
+      "keywords": {
+        "en": [
+          "catchment basin",
+          "watershed",
+          "navigation chart",
+          "navigation"
+        ],
+        "fr": [
+          "aire de drainage",
+          "bassin versant",
+          "lecture de carte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "catchment basin",
+          "watershed"
+        ],
+        "fr": [
+          "aire de drainage",
+          "bassin versant"
+        ]
+      },
+      "related": [
+        "compass",
+        "heart-organ"
+      ],
+      "subcategory": "navigation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "compass"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "heart-organ"
+        }
+      ]
+    },
+    {
+      "id": "waypoint",
+      "labels": {
+        "en": "Waypoint",
+        "fr": "Point de passage GPS"
+      },
+      "meaning": {
+        "fr": "Ajouter une coordonnée intermédiaire au trajet."
+      },
+      "usage": {
+        "fr": "Ajouter une coordonnée intermédiaire au trajet."
+      },
+      "keywords": {
+        "en": [
+          "navigation waypoint",
+          "waypoint",
+          "navigation chart",
+          "navigation"
+        ],
+        "fr": [
+          "jalon de route",
+          "point de passage gps",
+          "lecture de carte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "navigation waypoint",
+          "waypoint"
+        ],
+        "fr": [
+          "jalon de route",
+          "point de passage gps"
+        ]
+      },
+      "related": [
+        "compass",
+        "trend-up"
+      ],
+      "subcategory": "navigation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "compass"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "trend-up"
+        }
+      ]
+    }
+  ]
+}

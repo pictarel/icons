@@ -1,0 +1,271 @@
+{
+  "schema": "pictarel.provenance/1",
+  "collection": "registre",
+  "lot": "os-29",
+  "last_import": {
+    "source": "Pictarel-Registre-1250-Review.zip",
+    "delivery_version": "1250-review"
+  },
+  "archive": {
+    "name": "Pictarel-Registre-1250-Review.zip",
+    "sha256": "c6a510090766a4b735191da5ef7285d6ffaf103c5340e1121309d5e246cce232"
+  },
+  "lot_archive": {
+    "name": "Pictarel-Registre-OS-29.zip",
+    "sha256": "c272746b8b25dcf3f978a47d661d9fc22decae416d4d502efd815b365323f559"
+  },
+  "validated": "strict lot validation: LOT COMPLETE (pictarel validate --strict)",
+  "count": 25,
+  "files": [
+    {
+      "file": "badminton.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "b2aed04d5963a8ad53a966148c4620284cf42b5fc01d58fc33e2b46444b410f2",
+      "master_sha256": "b2aed04d5963a8ad53a966148c4620284cf42b5fc01d58fc33e2b46444b410f2",
+      "master_bytes": 444,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "baseball.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "802889cb9a9a774eaff86d55fd7230a21f7efc86dcf1db21a510b1bfdbffb671",
+      "master_sha256": "802889cb9a9a774eaff86d55fd7230a21f7efc86dcf1db21a510b1bfdbffb671",
+      "master_bytes": 541,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "basketball.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "b9d1f6a091fb61ee67abd1e965b194985d1b5e264ec850065026b8f2ce8d4c56",
+      "master_sha256": "b9d1f6a091fb61ee67abd1e965b194985d1b5e264ec850065026b8f2ce8d4c56",
+      "master_bytes": 526,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "bowling.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "2d5c515e342abd2f3ef346b2f96e8732391cf605a29ce9b0e933072650a252c7",
+      "master_sha256": "2d5c515e342abd2f3ef346b2f96e8732391cf605a29ce9b0e933072650a252c7",
+      "master_bytes": 478,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "climbing-hold.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "4832664d2d1ccdd7a0901699fdd791e5ededd62aa563a2892dec448c4b211483",
+      "master_sha256": "4832664d2d1ccdd7a0901699fdd791e5ededd62aa563a2892dec448c4b211483",
+      "master_bytes": 468,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "dumbbell.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "77bcfc5e07b935b9bf792b8dbde6ea2a3a9be1e5b1df4597b6c6e77e7ac22d4f",
+      "master_sha256": "77bcfc5e07b935b9bf792b8dbde6ea2a3a9be1e5b1df4597b6c6e77e7ac22d4f",
+      "master_bytes": 262,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "finish-line.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "6c20b49e87dfff56cc354f6cb9353e61f46e23d3fafee7a6f75b98b390ee4cdf",
+      "master_sha256": "6c20b49e87dfff56cc354f6cb9353e61f46e23d3fafee7a6f75b98b390ee4cdf",
+      "master_bytes": 670,
+      "layers": 4,
+      "accent_layers": 1
+    },
+    {
+      "file": "fitness-mat.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "96932430ee9ec667715282d0a2ab66e80820aa7a53b06fa09751d4052b8cc84a",
+      "master_sha256": "96932430ee9ec667715282d0a2ab66e80820aa7a53b06fa09751d4052b8cc84a",
+      "master_bytes": 423,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "football.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "fdbafd1a06193759242a659d9e812d5373961e5788c86edcc6206687f806ef85",
+      "master_sha256": "fdbafd1a06193759242a659d9e812d5373961e5788c86edcc6206687f806ef85",
+      "master_bytes": 463,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "golf-flag.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "c5cf4d93ddd40c2cebca78b76bcbb2d87e537962ff1280db65f2456983904648",
+      "master_sha256": "c5cf4d93ddd40c2cebca78b76bcbb2d87e537962ff1280db65f2456983904648",
+      "master_bytes": 487,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "ice-skate.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "818d349dd67387e7a543bc40422289a13fdaa67ed28a45ba712eda3db200a235",
+      "master_sha256": "818d349dd67387e7a543bc40422289a13fdaa67ed28a45ba712eda3db200a235",
+      "master_bytes": 512,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "jump-rope.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "efc6283cbf99fcc11c832d1e087a5f501fbc49c753ebc68e1159d62daaea6382",
+      "master_sha256": "efc6283cbf99fcc11c832d1e087a5f501fbc49c753ebc68e1159d62daaea6382",
+      "master_bytes": 541,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "kettlebell.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "0f67050ecd6ffcc2c3f00784b630f10639eeb52530458fa69abb31721a43324c",
+      "master_sha256": "0f67050ecd6ffcc2c3f00784b630f10639eeb52530458fa69abb31721a43324c",
+      "master_bytes": 423,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "medal.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "efd8fca3697aa5ac2069b415bf5e3420c240d7016ee701b3f056881fa8bd768e",
+      "master_sha256": "efd8fca3697aa5ac2069b415bf5e3420c240d7016ee701b3f056881fa8bd768e",
+      "master_bytes": 494,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "podium.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "97e7c212717fc03db6dab5e21da408a159a9add6b916c8b2785c8c0fd2003197",
+      "master_sha256": "97e7c212717fc03db6dab5e21da408a159a9add6b916c8b2785c8c0fd2003197",
+      "master_bytes": 366,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "roller-skate.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "2299a3a6dbac3bc3e780e69368fd02f732995d6e5947eea434e3be03acb3e608",
+      "master_sha256": "2299a3a6dbac3bc3e780e69368fd02f732995d6e5947eea434e3be03acb3e608",
+      "master_bytes": 563,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "rugby-ball.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "bc1647e6783108ab7c274932eae516f7062cf033969c8a796c315aa10e0baf6d",
+      "master_sha256": "bc1647e6783108ab7c274932eae516f7062cf033969c8a796c315aa10e0baf6d",
+      "master_bytes": 423,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "running-track.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "d885da8969fd595367a800696c8a3de144d75f607946b89086e8a041667ef9d8",
+      "master_sha256": "d885da8969fd595367a800696c8a3de144d75f607946b89086e8a041667ef9d8",
+      "master_bytes": 554,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "skateboard.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "1f68ccc3b5efb34d729879d89379eed2d7aded4a2c4eb20680ff5de6983eba14",
+      "master_sha256": "1f68ccc3b5efb34d729879d89379eed2d7aded4a2c4eb20680ff5de6983eba14",
+      "master_bytes": 580,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "stopwatch-lap.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "cda6fb1db74a03e0616176a307c65907ebef7a9da1ed26f8ac49e63a3ba92052",
+      "master_sha256": "cda6fb1db74a03e0616176a307c65907ebef7a9da1ed26f8ac49e63a3ba92052",
+      "master_bytes": 436,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "swim-goggles.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "c13cf6e465a7a87eab6c43cb0da770fef14550f8360ddecd2228b317a1ac4ebe",
+      "master_sha256": "c13cf6e465a7a87eab6c43cb0da770fef14550f8360ddecd2228b317a1ac4ebe",
+      "master_bytes": 421,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "table-tennis.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "9164a8192582d3cd7d7838b294fbaab9caf0a91b6af584631f0cf1c565fa17c7",
+      "master_sha256": "9164a8192582d3cd7d7838b294fbaab9caf0a91b6af584631f0cf1c565fa17c7",
+      "master_bytes": 411,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "tennis-ball.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "0833e09f0bc5c9861a00a95fef823d75489721c3192fbc185fd882cb14eff9d5",
+      "master_sha256": "0833e09f0bc5c9861a00a95fef823d75489721c3192fbc185fd882cb14eff9d5",
+      "master_bytes": 423,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "trophy.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "0eb249106809383e616c751a06f99bb12c6d0715e4e78b4ee1e2448b0e1c9ecb",
+      "master_sha256": "0eb249106809383e616c751a06f99bb12c6d0715e4e78b4ee1e2448b0e1c9ecb",
+      "master_bytes": 450,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "whistle.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "79d6f548776bf536a25dfc518dc483efa70ee72cf819a92348b7a297bc46f370",
+      "master_sha256": "79d6f548776bf536a25dfc518dc483efa70ee72cf819a92348b7a297bc46f370",
+      "master_bytes": 564,
+      "layers": 3,
+      "accent_layers": 1
+    }
+  ]
+}

@@ -1,0 +1,2280 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "finance",
+  "concepts": [
+    {
+      "id": "backorder",
+      "labels": {
+        "en": "Backorder",
+        "fr": "Reliquat de commande"
+      },
+      "meaning": {
+        "fr": "Identifier le solde d’une commande en attente de stock."
+      },
+      "usage": {
+        "fr": "Identifier le solde d’une commande en attente de stock."
+      },
+      "keywords": {
+        "en": [
+          "unfilled order",
+          "backorder",
+          "sales operations",
+          "gestion commerciale"
+        ],
+        "fr": [
+          "reliquat de commande",
+          "gestion commerciale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "unfilled order",
+          "backorder"
+        ],
+        "fr": [
+          "reliquat de commande"
+        ]
+      },
+      "related": [
+        "invoice",
+        "replication"
+      ],
+      "subcategory": "gestion-commerciale",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "invoice"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "replication"
+        }
+      ]
+    },
+    {
+      "id": "bank-reconciliation",
+      "labels": {
+        "en": "Bank reconciliation",
+        "fr": "Rapprochement bancaire"
+      },
+      "meaning": {
+        "fr": "Associer un mouvement bancaire à une écriture."
+      },
+      "usage": {
+        "fr": "Associer un mouvement bancaire à une écriture."
+      },
+      "keywords": {
+        "en": [
+          "statement matching",
+          "bank reconciliation",
+          "accounting",
+          "comptabilite"
+        ],
+        "fr": [
+          "rapprochement bancaire",
+          "comptabilité"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "statement matching",
+          "bank reconciliation"
+        ],
+        "fr": [
+          "rapprochement bancaire"
+        ]
+      },
+      "related": [
+        "transaction-ledger",
+        "layout-columns"
+      ],
+      "subcategory": "comptabilite",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "transaction-ledger"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "layout-columns"
+        }
+      ]
+    },
+    {
+      "id": "bank-vault",
+      "labels": {
+        "en": "Bank vault",
+        "fr": "Coffre bancaire"
+      },
+      "meaning": {
+        "fr": "Représenter les réserves ou l’espace bancaire sécurisé."
+      },
+      "usage": {
+        "fr": "Représenter les réserves ou l’espace bancaire sécurisé."
+      },
+      "keywords": {
+        "en": [
+          "vault",
+          "bank"
+        ],
+        "fr": [
+          "banque",
+          "réserve"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "vault",
+          "bank"
+        ],
+        "fr": [
+          "banque",
+          "réserve"
+        ]
+      },
+      "related": [
+        "payment"
+      ]
+    },
+    {
+      "id": "banknote-cash",
+      "labels": {
+        "en": "Banknote cash",
+        "fr": "Espèces"
+      },
+      "meaning": {
+        "fr": "Désigner le moyen de paiement en espèces."
+      },
+      "usage": {
+        "fr": "Désigner le moyen de paiement en espèces."
+      },
+      "keywords": {
+        "en": [
+          "cash",
+          "bill"
+        ],
+        "fr": [
+          "billet",
+          "liquide"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "cash",
+          "bill"
+        ],
+        "fr": [
+          "billet",
+          "liquide"
+        ]
+      },
+      "related": [
+        "payment"
+      ]
+    },
+    {
+      "id": "barcode",
+      "labels": {
+        "en": "Barcode",
+        "fr": "Code-barres"
+      },
+      "meaning": {
+        "fr": "Identifier un article par son code à barres linéaire."
+      },
+      "usage": {
+        "fr": "Identifier un article par son code à barres linéaire."
+      },
+      "keywords": {
+        "en": [
+          "SKU",
+          "barcode"
+        ],
+        "fr": [
+          "code produit",
+          "article"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "SKU",
+          "barcode"
+        ],
+        "fr": [
+          "code produit",
+          "article"
+        ]
+      },
+      "related": [
+        "qr-code"
+      ]
+    },
+    {
+      "id": "budget-envelope",
+      "labels": {
+        "en": "Budget envelope",
+        "fr": "Enveloppe budgétaire"
+      },
+      "meaning": {
+        "fr": "Affecter un montant à une catégorie de dépenses."
+      },
+      "usage": {
+        "fr": "Affecter un montant à une catégorie de dépenses."
+      },
+      "keywords": {
+        "en": [
+          "spending allowance",
+          "budget envelope",
+          "accounting",
+          "comptabilite"
+        ],
+        "fr": [
+          "enveloppe budgétaire",
+          "comptabilité"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "spending allowance",
+          "budget envelope"
+        ],
+        "fr": [
+          "enveloppe budgétaire"
+        ]
+      },
+      "related": [
+        "transaction-ledger",
+        "tabs"
+      ],
+      "subcategory": "comptabilite",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "transaction-ledger"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "tabs"
+        }
+      ]
+    },
+    {
+      "id": "calculator",
+      "labels": {
+        "en": "Calculator",
+        "fr": "Calculatrice"
+      },
+      "meaning": {
+        "fr": "Ouvrir un outil de calcul."
+      },
+      "usage": {
+        "fr": "Ouvrir un outil de calcul."
+      },
+      "keywords": {
+        "en": [
+          "calculate",
+          "keypad"
+        ],
+        "fr": [
+          "calcul",
+          "arithmétique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "calculate",
+          "keypad"
+        ],
+        "fr": [
+          "calcul",
+          "arithmétique"
+        ]
+      },
+      "related": [
+        "password-pin"
+      ]
+    },
+    {
+      "id": "cart",
+      "labels": {
+        "en": "Cart",
+        "fr": "Panier d’achat"
+      },
+      "meaning": {
+        "fr": "Ouvrir le panier avant une commande."
+      },
+      "usage": {
+        "fr": "Ouvrir le panier avant une commande."
+      },
+      "keywords": {
+        "en": [
+          "shopping cart",
+          "basket"
+        ],
+        "fr": [
+          "panier",
+          "achats"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "shopping cart",
+          "basket"
+        ],
+        "fr": [
+          "panier",
+          "achats"
+        ]
+      },
+      "related": [
+        "merchant-store"
+      ]
+    },
+    {
+      "id": "cash-flow",
+      "labels": {
+        "en": "Cash flow",
+        "fr": "Flux de trésorerie"
+      },
+      "meaning": {
+        "fr": "Lire les entrées et sorties de liquidités."
+      },
+      "usage": {
+        "fr": "Lire les entrées et sorties de liquidités."
+      },
+      "keywords": {
+        "en": [
+          "cash flow statement",
+          "cash flow",
+          "accounting",
+          "comptabilite"
+        ],
+        "fr": [
+          "flux de trésorerie",
+          "comptabilité"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "cash flow statement",
+          "cash flow"
+        ],
+        "fr": [
+          "flux de trésorerie"
+        ]
+      },
+      "related": [
+        "transaction-ledger",
+        "tornado-chart"
+      ],
+      "subcategory": "comptabilite",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "transaction-ledger"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "tornado-chart"
+        }
+      ]
+    },
+    {
+      "id": "cheque",
+      "labels": {
+        "en": "Cheque",
+        "fr": "Chèque"
+      },
+      "meaning": {
+        "fr": "Identifier un règlement par chèque."
+      },
+      "usage": {
+        "fr": "Identifier un règlement par chèque."
+      },
+      "keywords": {
+        "en": [
+          "bank check",
+          "cheque",
+          "accounting",
+          "comptabilite"
+        ],
+        "fr": [
+          "chèque",
+          "comptabilité"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "bank check",
+          "cheque"
+        ],
+        "fr": [
+          "chèque"
+        ]
+      },
+      "related": [
+        "transaction-ledger",
+        "keyboard-navigation"
+      ],
+      "subcategory": "comptabilite",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "transaction-ledger"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "keyboard-navigation"
+        }
+      ]
+    },
+    {
+      "id": "claim-dispute",
+      "labels": {
+        "en": "Claim dispute",
+        "fr": "Réclamation"
+      },
+      "meaning": {
+        "fr": "Ouvrir ou suivre une contestation de transaction."
+      },
+      "usage": {
+        "fr": "Ouvrir ou suivre une contestation de transaction."
+      },
+      "keywords": {
+        "en": [
+          "dispute",
+          "claim"
+        ],
+        "fr": [
+          "contestation",
+          "litige"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "dispute",
+          "claim"
+        ],
+        "fr": [
+          "contestation",
+          "litige"
+        ]
+      },
+      "related": [
+        "payment"
+      ]
+    },
+    {
+      "id": "compound-interest",
+      "labels": {
+        "en": "Compound interest",
+        "fr": "Intérêts composés"
+      },
+      "meaning": {
+        "fr": "Visualiser la capitalisation des intérêts."
+      },
+      "usage": {
+        "fr": "Visualiser la capitalisation des intérêts."
+      },
+      "keywords": {
+        "en": [
+          "compounding",
+          "compound interest",
+          "accounting",
+          "comptabilite"
+        ],
+        "fr": [
+          "intérêts composés",
+          "comptabilité"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "compounding",
+          "compound interest"
+        ],
+        "fr": [
+          "intérêts composés"
+        ]
+      },
+      "related": [
+        "transaction-ledger",
+        "chart-scatter"
+      ],
+      "subcategory": "comptabilite",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "transaction-ledger"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "chart-scatter"
+        }
+      ]
+    },
+    {
+      "id": "coupon",
+      "labels": {
+        "en": "Coupon",
+        "fr": "Bon de réduction"
+      },
+      "meaning": {
+        "fr": "Appliquer un bon à une commande."
+      },
+      "usage": {
+        "fr": "Appliquer un bon à une commande."
+      },
+      "keywords": {
+        "en": [
+          "voucher",
+          "promo code"
+        ],
+        "fr": [
+          "coupon",
+          "bon d’achat"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "voucher",
+          "promo code"
+        ],
+        "fr": [
+          "coupon",
+          "bon d’achat"
+        ]
+      },
+      "related": [
+        "fee-percent",
+        "payment"
+      ]
+    },
+    {
+      "id": "credit-card",
+      "labels": {
+        "en": "Credit card",
+        "fr": "Carte bancaire"
+      },
+      "meaning": {
+        "fr": "Identifier la carte comme moyen de paiement."
+      },
+      "usage": {
+        "fr": "Identifier la carte comme moyen de paiement."
+      },
+      "keywords": {
+        "en": [
+          "payment card",
+          "debit card"
+        ],
+        "fr": [
+          "carte",
+          "débit"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "payment card",
+          "debit card"
+        ],
+        "fr": [
+          "carte",
+          "débit"
+        ]
+      },
+      "related": [
+        "payment"
+      ]
+    },
+    {
+      "id": "currency-exchange",
+      "labels": {
+        "en": "Currency exchange",
+        "fr": "Change de devises"
+      },
+      "meaning": {
+        "fr": "Convertir une valeur entre deux devises."
+      },
+      "usage": {
+        "fr": "Convertir une valeur entre deux devises."
+      },
+      "keywords": {
+        "en": [
+          "forex",
+          "conversion"
+        ],
+        "fr": [
+          "change",
+          "convertir"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "forex",
+          "conversion"
+        ],
+        "fr": [
+          "change",
+          "convertir"
+        ]
+      },
+      "related": [
+        "transfer"
+      ]
+    },
+    {
+      "id": "deposit",
+      "labels": {
+        "en": "Deposit",
+        "fr": "Acompte"
+      },
+      "meaning": {
+        "fr": "Enregistrer un premier versement sur une commande."
+      },
+      "usage": {
+        "fr": "Enregistrer un premier versement sur une commande."
+      },
+      "keywords": {
+        "en": [
+          "down payment",
+          "deposit",
+          "sales operations",
+          "gestion commerciale"
+        ],
+        "fr": [
+          "acompte",
+          "gestion commerciale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "down payment",
+          "deposit"
+        ],
+        "fr": [
+          "acompte"
+        ]
+      },
+      "related": [
+        "invoice",
+        "status-warning--filled"
+      ],
+      "subcategory": "gestion-commerciale",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "invoice"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-warning--filled"
+        }
+      ]
+    },
+    {
+      "id": "depreciation",
+      "labels": {
+        "en": "Depreciation",
+        "fr": "Amortissement"
+      },
+      "meaning": {
+        "fr": "Suivre la diminution de valeur comptable."
+      },
+      "usage": {
+        "fr": "Suivre la diminution de valeur comptable."
+      },
+      "keywords": {
+        "en": [
+          "asset depreciation",
+          "depreciation",
+          "accounting",
+          "comptabilite"
+        ],
+        "fr": [
+          "amortissement",
+          "comptabilité"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "asset depreciation",
+          "depreciation"
+        ],
+        "fr": [
+          "amortissement"
+        ]
+      },
+      "related": [
+        "transaction-ledger",
+        "reorder-point"
+      ],
+      "subcategory": "comptabilite",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "transaction-ledger"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "reorder-point"
+        }
+      ]
+    },
+    {
+      "id": "dividend",
+      "labels": {
+        "en": "Dividend",
+        "fr": "Dividende"
+      },
+      "meaning": {
+        "fr": "Identifier un revenu distribué aux détenteurs."
+      },
+      "usage": {
+        "fr": "Identifier un revenu distribué aux détenteurs."
+      },
+      "keywords": {
+        "en": [
+          "distribution to holders",
+          "dividend",
+          "accounting",
+          "comptabilite"
+        ],
+        "fr": [
+          "dividende",
+          "comptabilité"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "distribution to holders",
+          "dividend"
+        ],
+        "fr": [
+          "dividende"
+        ]
+      },
+      "related": [
+        "transaction-ledger",
+        "decision-tree"
+      ],
+      "subcategory": "comptabilite",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "transaction-ledger"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "decision-tree"
+        }
+      ]
+    },
+    {
+      "id": "expense-report",
+      "labels": {
+        "en": "Expense report",
+        "fr": "Note de frais"
+      },
+      "meaning": {
+        "fr": "Soumettre des dépenses accompagnées de justificatifs."
+      },
+      "usage": {
+        "fr": "Soumettre des dépenses accompagnées de justificatifs."
+      },
+      "keywords": {
+        "en": [
+          "expense claim",
+          "expense report",
+          "accounting",
+          "comptabilite"
+        ],
+        "fr": [
+          "note de frais",
+          "comptabilité"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "expense claim",
+          "expense report"
+        ],
+        "fr": [
+          "note de frais"
+        ]
+      },
+      "related": [
+        "transaction-ledger",
+        "purchase-order"
+      ],
+      "subcategory": "comptabilite",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "transaction-ledger"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "purchase-order"
+        }
+      ]
+    },
+    {
+      "id": "fee-percent",
+      "labels": {
+        "en": "Fee percent",
+        "fr": "Frais en pourcentage"
+      },
+      "meaning": {
+        "fr": "Afficher des frais proportionnels ou leur taux."
+      },
+      "usage": {
+        "fr": "Afficher des frais proportionnels ou leur taux."
+      },
+      "keywords": {
+        "en": [
+          "rate",
+          "percentage"
+        ],
+        "fr": [
+          "taux",
+          "commission"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "rate",
+          "percentage"
+        ],
+        "fr": [
+          "taux",
+          "commission"
+        ]
+      },
+      "related": [
+        "calculator",
+        "payment"
+      ]
+    },
+    {
+      "id": "fiscal-year",
+      "labels": {
+        "en": "Fiscal year",
+        "fr": "Exercice comptable"
+      },
+      "meaning": {
+        "fr": "Définir la période de clôture annuelle."
+      },
+      "usage": {
+        "fr": "Définir la période de clôture annuelle."
+      },
+      "keywords": {
+        "en": [
+          "accounting period",
+          "fiscal year",
+          "accounting",
+          "comptabilite"
+        ],
+        "fr": [
+          "exercice comptable",
+          "comptabilité"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "accounting period",
+          "fiscal year"
+        ],
+        "fr": [
+          "exercice comptable"
+        ]
+      },
+      "related": [
+        "transaction-ledger",
+        "calendar-range"
+      ],
+      "subcategory": "comptabilite",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "transaction-ledger"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "calendar-range"
+        }
+      ]
+    },
+    {
+      "id": "funds-hold",
+      "labels": {
+        "en": "Funds hold",
+        "fr": "Fonds réservés"
+      },
+      "meaning": {
+        "fr": "Identifier la part d’un solde momentanément indisponible."
+      },
+      "usage": {
+        "fr": "Identifier la part d’un solde momentanément indisponible."
+      },
+      "keywords": {
+        "en": [
+          "reserve",
+          "held balance"
+        ],
+        "fr": [
+          "réserve",
+          "solde bloqué"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "reserve",
+          "held balance"
+        ],
+        "fr": [
+          "réserve",
+          "solde bloqué"
+        ]
+      },
+      "related": [
+        "wallet"
+      ]
+    },
+    {
+      "id": "installments",
+      "labels": {
+        "en": "Installments",
+        "fr": "Paiement échelonné"
+      },
+      "meaning": {
+        "fr": "Répartir une échéance sur plusieurs dates."
+      },
+      "usage": {
+        "fr": "Répartir une échéance sur plusieurs dates."
+      },
+      "keywords": {
+        "en": [
+          "payment installments",
+          "installments",
+          "sales operations",
+          "gestion commerciale"
+        ],
+        "fr": [
+          "paiement échelonné",
+          "gestion commerciale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "payment installments",
+          "installments"
+        ],
+        "fr": [
+          "paiement échelonné"
+        ]
+      },
+      "related": [
+        "invoice",
+        "car"
+      ],
+      "subcategory": "gestion-commerciale",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "invoice"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "car"
+        }
+      ]
+    },
+    {
+      "id": "insurance-cover",
+      "labels": {
+        "en": "Insurance cover",
+        "fr": "Couverture d’assurance"
+      },
+      "meaning": {
+        "fr": "Afficher les garanties d’une police."
+      },
+      "usage": {
+        "fr": "Afficher les garanties d’une police."
+      },
+      "keywords": {
+        "en": [
+          "insured coverage",
+          "insurance cover",
+          "accounting",
+          "comptabilite"
+        ],
+        "fr": [
+          "couverture d’assurance",
+          "comptabilité"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "insured coverage",
+          "insurance cover"
+        ],
+        "fr": [
+          "couverture d’assurance"
+        ]
+      },
+      "related": [
+        "transaction-ledger",
+        "container"
+      ],
+      "subcategory": "comptabilite",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "transaction-ledger"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "container"
+        }
+      ]
+    },
+    {
+      "id": "inventory",
+      "labels": {
+        "en": "Inventory",
+        "fr": "Stock"
+      },
+      "meaning": {
+        "fr": "Afficher les quantités d’articles disponibles."
+      },
+      "usage": {
+        "fr": "Afficher les quantités d’articles disponibles."
+      },
+      "keywords": {
+        "en": [
+          "inventory",
+          "warehouse"
+        ],
+        "fr": [
+          "inventaire",
+          "stock"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "inventory",
+          "warehouse"
+        ],
+        "fr": [
+          "inventaire",
+          "stock"
+        ]
+      },
+      "related": [
+        "layers-stack"
+      ]
+    },
+    {
+      "id": "investment-portfolio",
+      "labels": {
+        "en": "Investment portfolio",
+        "fr": "Portefeuille de placements"
+      },
+      "meaning": {
+        "fr": "Répartir les placements entre catégories."
+      },
+      "usage": {
+        "fr": "Répartir les placements entre catégories."
+      },
+      "keywords": {
+        "en": [
+          "asset portfolio",
+          "investment portfolio",
+          "accounting",
+          "comptabilite"
+        ],
+        "fr": [
+          "portefeuille de placements",
+          "comptabilité"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "asset portfolio",
+          "investment portfolio"
+        ],
+        "fr": [
+          "portefeuille de placements"
+        ]
+      },
+      "related": [
+        "transaction-ledger",
+        "medical-kit"
+      ],
+      "subcategory": "comptabilite",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "transaction-ledger"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "medical-kit"
+        }
+      ]
+    },
+    {
+      "id": "invoice",
+      "labels": {
+        "en": "Invoice",
+        "fr": "Facture"
+      },
+      "meaning": {
+        "fr": "Ouvrir la facture indiquant une somme due."
+      },
+      "usage": {
+        "fr": "Ouvrir la facture indiquant une somme due."
+      },
+      "keywords": {
+        "en": [
+          "invoice",
+          "billing"
+        ],
+        "fr": [
+          "facturation",
+          "document comptable"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "invoice",
+          "billing"
+        ],
+        "fr": [
+          "facturation",
+          "document comptable"
+        ]
+      },
+      "related": [
+        "receipt"
+      ]
+    },
+    {
+      "id": "merchant-store",
+      "labels": {
+        "en": "Merchant store",
+        "fr": "Boutique"
+      },
+      "meaning": {
+        "fr": "Identifier un commerce ou accéder à la fiche d’une boutique."
+      },
+      "usage": {
+        "fr": "Identifier un commerce ou accéder à la fiche d’une boutique."
+      },
+      "keywords": {
+        "en": [
+          "shop",
+          "merchant"
+        ],
+        "fr": [
+          "magasin",
+          "marchand"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "shop",
+          "merchant"
+        ],
+        "fr": [
+          "magasin",
+          "marchand"
+        ]
+      },
+      "related": [
+        "payment"
+      ]
+    },
+    {
+      "id": "mobile-money",
+      "labels": {
+        "en": "Mobile money",
+        "fr": "Portefeuille mobile"
+      },
+      "meaning": {
+        "fr": "Choisir un portefeuille mobile comme moyen de paiement."
+      },
+      "usage": {
+        "fr": "Choisir un portefeuille mobile comme moyen de paiement."
+      },
+      "keywords": {
+        "en": [
+          "mobile wallet",
+          "mobile payment"
+        ],
+        "fr": [
+          "argent mobile",
+          "paiement mobile"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "mobile wallet",
+          "mobile payment"
+        ],
+        "fr": [
+          "argent mobile",
+          "paiement mobile"
+        ]
+      },
+      "related": [
+        "authenticator-app"
+      ]
+    },
+    {
+      "id": "payment",
+      "labels": {
+        "en": "Payment",
+        "fr": "Encaissement"
+      },
+      "meaning": {
+        "fr": "Signaler la réception d’un paiement avec son montant et son statut."
+      },
+      "usage": {
+        "fr": "Signaler la réception d’un paiement avec son montant et son statut."
+      },
+      "keywords": {
+        "en": [
+          "collect payment",
+          "payment received"
+        ],
+        "fr": [
+          "paiement reçu",
+          "encaisser"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "collect payment",
+          "payment received"
+        ],
+        "fr": [
+          "paiement reçu",
+          "encaisser"
+        ]
+      },
+      "related": [
+        "payout-withdraw"
+      ]
+    },
+    {
+      "id": "payment-cancel",
+      "labels": {
+        "en": "Payment cancel",
+        "fr": "Annulation avant paiement"
+      },
+      "meaning": {
+        "fr": "Permettre au payeur de se retirer avant le débit."
+      },
+      "usage": {
+        "fr": "Permettre au payeur de se retirer avant le débit."
+      },
+      "keywords": {
+        "en": [
+          "cancel checkout",
+          "abandon payment"
+        ],
+        "fr": [
+          "annuler",
+          "abandonner le paiement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "cancel checkout",
+          "abandon payment"
+        ],
+        "fr": [
+          "annuler",
+          "abandonner le paiement"
+        ]
+      },
+      "related": [
+        "refund"
+      ]
+    },
+    {
+      "id": "payout-withdraw",
+      "labels": {
+        "en": "Payout withdraw",
+        "fr": "Reversement"
+      },
+      "meaning": {
+        "fr": "Présenter un versement sortant vers le bénéficiaire avec un libellé explicite."
+      },
+      "usage": {
+        "fr": "Présenter un versement sortant vers le bénéficiaire avec un libellé explicite."
+      },
+      "keywords": {
+        "en": [
+          "payout",
+          "withdraw"
+        ],
+        "fr": [
+          "retrait",
+          "versement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "payout",
+          "withdraw"
+        ],
+        "fr": [
+          "retrait",
+          "versement"
+        ]
+      },
+      "related": [
+        "payment"
+      ]
+    },
+    {
+      "id": "petty-cash",
+      "labels": {
+        "en": "Petty cash",
+        "fr": "Petite caisse"
+      },
+      "meaning": {
+        "fr": "Suivre les espèces disponibles pour les dépenses courantes."
+      },
+      "usage": {
+        "fr": "Suivre les espèces disponibles pour les dépenses courantes."
+      },
+      "keywords": {
+        "en": [
+          "cash box",
+          "petty cash",
+          "accounting",
+          "comptabilite"
+        ],
+        "fr": [
+          "petite caisse",
+          "comptabilité"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "cash box",
+          "petty cash"
+        ],
+        "fr": [
+          "petite caisse"
+        ]
+      },
+      "related": [
+        "transaction-ledger",
+        "whole-word"
+      ],
+      "subcategory": "comptabilite",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "transaction-ledger"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "whole-word"
+        }
+      ]
+    },
+    {
+      "id": "pos-terminal",
+      "labels": {
+        "en": "Pos terminal",
+        "fr": "Terminal de paiement"
+      },
+      "meaning": {
+        "fr": "Indiquer un encaissement par terminal en magasin."
+      },
+      "usage": {
+        "fr": "Indiquer un encaissement par terminal en magasin."
+      },
+      "keywords": {
+        "en": [
+          "point of sale",
+          "card reader"
+        ],
+        "fr": [
+          "caisse",
+          "TPE"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "point of sale",
+          "card reader"
+        ],
+        "fr": [
+          "caisse",
+          "TPE"
+        ]
+      },
+      "related": [
+        "mobile-money"
+      ]
+    },
+    {
+      "id": "price-tag",
+      "labels": {
+        "en": "Price tag",
+        "fr": "Étiquette de prix"
+      },
+      "meaning": {
+        "fr": "Afficher le prix unitaire d’un article."
+      },
+      "usage": {
+        "fr": "Afficher le prix unitaire d’un article."
+      },
+      "keywords": {
+        "en": [
+          "retail price",
+          "price tag",
+          "sales operations",
+          "gestion commerciale"
+        ],
+        "fr": [
+          "étiquette de prix",
+          "gestion commerciale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "retail price",
+          "price tag"
+        ],
+        "fr": [
+          "étiquette de prix"
+        ]
+      },
+      "related": [
+        "invoice",
+        "status-info--filled"
+      ],
+      "subcategory": "gestion-commerciale",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "invoice"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-info--filled"
+        }
+      ]
+    },
+    {
+      "id": "purchase-order",
+      "labels": {
+        "en": "Purchase order",
+        "fr": "Bon de commande"
+      },
+      "meaning": {
+        "fr": "Consigner les quantités commandées au fournisseur."
+      },
+      "usage": {
+        "fr": "Consigner les quantités commandées au fournisseur."
+      },
+      "keywords": {
+        "en": [
+          "purchase authorization",
+          "purchase order",
+          "sales operations",
+          "gestion commerciale"
+        ],
+        "fr": [
+          "bon de commande",
+          "gestion commerciale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "purchase authorization",
+          "purchase order"
+        ],
+        "fr": [
+          "bon de commande"
+        ]
+      },
+      "related": [
+        "invoice",
+        "expense-report"
+      ],
+      "subcategory": "gestion-commerciale",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "invoice"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "expense-report"
+        }
+      ]
+    },
+    {
+      "id": "quotation",
+      "labels": {
+        "en": "Quotation",
+        "fr": "Devis"
+      },
+      "meaning": {
+        "fr": "Proposer un montant avant facturation."
+      },
+      "usage": {
+        "fr": "Proposer un montant avant facturation."
+      },
+      "keywords": {
+        "en": [
+          "price estimate",
+          "quotation",
+          "sales operations",
+          "gestion commerciale"
+        ],
+        "fr": [
+          "devis",
+          "gestion commerciale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "price estimate",
+          "quotation"
+        ],
+        "fr": [
+          "devis"
+        ]
+      },
+      "related": [
+        "invoice",
+        "recovery-codes"
+      ],
+      "subcategory": "gestion-commerciale",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "invoice"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "recovery-codes"
+        }
+      ]
+    },
+    {
+      "id": "receipt",
+      "labels": {
+        "en": "Receipt",
+        "fr": "Reçu"
+      },
+      "meaning": {
+        "fr": "Afficher la preuve d’une transaction déjà effectuée."
+      },
+      "usage": {
+        "fr": "Afficher la preuve d’une transaction déjà effectuée."
+      },
+      "keywords": {
+        "en": [
+          "receipt",
+          "payment proof"
+        ],
+        "fr": [
+          "justificatif",
+          "preuve de paiement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "receipt",
+          "payment proof"
+        ],
+        "fr": [
+          "justificatif",
+          "preuve de paiement"
+        ]
+      },
+      "related": [
+        "invoice"
+      ]
+    },
+    {
+      "id": "recurring-payment",
+      "labels": {
+        "en": "Recurring payment",
+        "fr": "Paiement récurrent"
+      },
+      "meaning": {
+        "fr": "Indiquer des débits programmés répétés."
+      },
+      "usage": {
+        "fr": "Indiquer des débits programmés répétés."
+      },
+      "keywords": {
+        "en": [
+          "subscription",
+          "repeat payment"
+        ],
+        "fr": [
+          "abonnement",
+          "échéance"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "subscription",
+          "repeat payment"
+        ],
+        "fr": [
+          "abonnement",
+          "échéance"
+        ]
+      },
+      "related": [
+        "refund"
+      ]
+    },
+    {
+      "id": "refund",
+      "labels": {
+        "en": "Refund",
+        "fr": "Remboursement"
+      },
+      "meaning": {
+        "fr": "Restituer tout ou partie d’un paiement confirmé selon les règles du produit."
+      },
+      "usage": {
+        "fr": "Restituer tout ou partie d’un paiement confirmé selon les règles du produit."
+      },
+      "keywords": {
+        "en": [
+          "refund",
+          "reimburse"
+        ],
+        "fr": [
+          "restituer",
+          "rembourser"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "refund",
+          "reimburse"
+        ],
+        "fr": [
+          "restituer",
+          "rembourser"
+        ]
+      },
+      "related": [
+        "payment-cancel"
+      ]
+    },
+    {
+      "id": "reorder-point",
+      "labels": {
+        "en": "Reorder point",
+        "fr": "Seuil de réapprovisionnement"
+      },
+      "meaning": {
+        "fr": "Signaler le niveau déclenchant une commande."
+      },
+      "usage": {
+        "fr": "Signaler le niveau déclenchant une commande."
+      },
+      "keywords": {
+        "en": [
+          "restock threshold",
+          "reorder point",
+          "sales operations",
+          "gestion commerciale"
+        ],
+        "fr": [
+          "seuil de réapprovisionnement",
+          "gestion commerciale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "restock threshold",
+          "reorder point"
+        ],
+        "fr": [
+          "seuil de réapprovisionnement"
+        ]
+      },
+      "related": [
+        "invoice",
+        "depreciation"
+      ],
+      "subcategory": "gestion-commerciale",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "invoice"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "depreciation"
+        }
+      ]
+    },
+    {
+      "id": "review-scale",
+      "labels": {
+        "en": "Review scale",
+        "fr": "Arbitrage"
+      },
+      "meaning": {
+        "fr": "Présenter un arbitrage ou un rapprochement nécessitant une décision."
+      },
+      "usage": {
+        "fr": "Présenter un arbitrage ou un rapprochement nécessitant une décision."
+      },
+      "keywords": {
+        "en": [
+          "balance",
+          "arbitration"
+        ],
+        "fr": [
+          "équilibre",
+          "réconciliation"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "balance",
+          "arbitration"
+        ],
+        "fr": [
+          "équilibre",
+          "réconciliation"
+        ]
+      },
+      "related": [
+        "payment"
+      ]
+    },
+    {
+      "id": "savings-jar",
+      "labels": {
+        "en": "Savings jar",
+        "fr": "Épargne"
+      },
+      "meaning": {
+        "fr": "Identifier des fonds mis en réserve."
+      },
+      "usage": {
+        "fr": "Identifier des fonds mis en réserve."
+      },
+      "keywords": {
+        "en": [
+          "savings pot",
+          "savings jar",
+          "accounting",
+          "comptabilite"
+        ],
+        "fr": [
+          "épargne",
+          "comptabilité"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "savings pot",
+          "savings jar"
+        ],
+        "fr": [
+          "épargne"
+        ]
+      },
+      "related": [
+        "transaction-ledger",
+        "medicine-bottle"
+      ],
+      "subcategory": "comptabilite",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "transaction-ledger"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "medicine-bottle"
+        }
+      ]
+    },
+    {
+      "id": "shipment",
+      "labels": {
+        "en": "Shipment",
+        "fr": "Livraison"
+      },
+      "meaning": {
+        "fr": "Consulter l’acheminement d’une commande physique."
+      },
+      "usage": {
+        "fr": "Consulter l’acheminement d’une commande physique."
+      },
+      "keywords": {
+        "en": [
+          "delivery",
+          "shipping"
+        ],
+        "fr": [
+          "expédition",
+          "livraison"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "delivery",
+          "shipping"
+        ],
+        "fr": [
+          "expédition",
+          "livraison"
+        ]
+      },
+      "related": [
+        "sdk-package"
+      ]
+    },
+    {
+      "id": "shopping-bag",
+      "labels": {
+        "en": "Shopping bag",
+        "fr": "Achats en magasin"
+      },
+      "meaning": {
+        "fr": "Représenter un achat à emporter dans un point de vente."
+      },
+      "usage": {
+        "fr": "Représenter un achat à emporter dans un point de vente."
+      },
+      "keywords": {
+        "en": [
+          "shopping bag",
+          "retail"
+        ],
+        "fr": [
+          "sac",
+          "achats en magasin"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "shopping bag",
+          "retail"
+        ],
+        "fr": [
+          "sac",
+          "achats en magasin"
+        ]
+      },
+      "related": [
+        "cart",
+        "payment"
+      ]
+    },
+    {
+      "id": "split-payment",
+      "labels": {
+        "en": "Split payment",
+        "fr": "Répartir un paiement"
+      },
+      "meaning": {
+        "fr": "Répartir un montant entre deux destinations."
+      },
+      "usage": {
+        "fr": "Répartir un montant entre deux destinations."
+      },
+      "keywords": {
+        "en": [
+          "split bill",
+          "allocation"
+        ],
+        "fr": [
+          "partage",
+          "ventilation"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "split bill",
+          "allocation"
+        ],
+        "fr": [
+          "partage",
+          "ventilation"
+        ]
+      },
+      "related": [
+        "transfer"
+      ]
+    },
+    {
+      "id": "stocktake",
+      "labels": {
+        "en": "Stocktake",
+        "fr": "Inventaire physique"
+      },
+      "meaning": {
+        "fr": "Compter le stock réellement présent."
+      },
+      "usage": {
+        "fr": "Compter le stock réellement présent."
+      },
+      "keywords": {
+        "en": [
+          "physical count",
+          "stocktake",
+          "sales operations",
+          "gestion commerciale"
+        ],
+        "fr": [
+          "inventaire physique",
+          "gestion commerciale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "physical count",
+          "stocktake"
+        ],
+        "fr": [
+          "inventaire physique"
+        ]
+      },
+      "related": [
+        "invoice",
+        "replication"
+      ],
+      "subcategory": "gestion-commerciale",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "invoice"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "replication"
+        }
+      ]
+    },
+    {
+      "id": "storefront-awning",
+      "labels": {
+        "en": "Storefront awning",
+        "fr": "Point de retrait"
+      },
+      "meaning": {
+        "fr": "Indiquer le comptoir de retrait d’une commande."
+      },
+      "usage": {
+        "fr": "Indiquer le comptoir de retrait d’une commande."
+      },
+      "keywords": {
+        "en": [
+          "pickup counter",
+          "storefront awning",
+          "sales operations",
+          "gestion commerciale"
+        ],
+        "fr": [
+          "point de retrait",
+          "gestion commerciale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "pickup counter",
+          "storefront awning"
+        ],
+        "fr": [
+          "point de retrait"
+        ]
+      },
+      "related": [
+        "invoice",
+        "solar-panel"
+      ],
+      "subcategory": "gestion-commerciale",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "invoice"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "solar-panel"
+        }
+      ]
+    },
+    {
+      "id": "t-account",
+      "labels": {
+        "en": "T account",
+        "fr": "Compte en T"
+      },
+      "meaning": {
+        "fr": "Distinguer les deux côtés d’un compte."
+      },
+      "usage": {
+        "fr": "Distinguer les deux côtés d’un compte."
+      },
+      "keywords": {
+        "en": [
+          "ledger T account",
+          "t account",
+          "accounting",
+          "comptabilite"
+        ],
+        "fr": [
+          "compte débit crédit",
+          "compte en t",
+          "comptabilité"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "ledger T account",
+          "t account"
+        ],
+        "fr": [
+          "compte débit crédit",
+          "compte en t"
+        ]
+      },
+      "related": [
+        "transaction-ledger",
+        "tornado-chart"
+      ],
+      "subcategory": "comptabilite",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "transaction-ledger"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "tornado-chart"
+        }
+      ]
+    },
+    {
+      "id": "transaction-ledger",
+      "labels": {
+        "en": "Transaction ledger",
+        "fr": "Journal comptable"
+      },
+      "meaning": {
+        "fr": "Consulter les écritures financières classées dans un journal."
+      },
+      "usage": {
+        "fr": "Consulter les écritures financières classées dans un journal."
+      },
+      "keywords": {
+        "en": [
+          "ledger",
+          "entry"
+        ],
+        "fr": [
+          "écriture",
+          "grand livre"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "ledger",
+          "entry"
+        ],
+        "fr": [
+          "écriture",
+          "grand livre"
+        ]
+      },
+      "related": [
+        "payment"
+      ]
+    },
+    {
+      "id": "transfer",
+      "labels": {
+        "en": "Transfer",
+        "fr": "Transfert"
+      },
+      "meaning": {
+        "fr": "Déplacer des fonds entre deux comptes identifiés."
+      },
+      "usage": {
+        "fr": "Déplacer des fonds entre deux comptes identifiés."
+      },
+      "keywords": {
+        "en": [
+          "transfer",
+          "move funds"
+        ],
+        "fr": [
+          "virement",
+          "transférer"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "transfer",
+          "move funds"
+        ],
+        "fr": [
+          "virement",
+          "transférer"
+        ]
+      },
+      "related": [
+        "payment"
+      ]
+    },
+    {
+      "id": "trial-balance",
+      "labels": {
+        "en": "Trial balance",
+        "fr": "Balance générale"
+      },
+      "meaning": {
+        "fr": "Comparer les soldes débiteurs et créditeurs."
+      },
+      "usage": {
+        "fr": "Comparer les soldes débiteurs et créditeurs."
+      },
+      "keywords": {
+        "en": [
+          "trial balance report",
+          "trial balance",
+          "accounting",
+          "comptabilite"
+        ],
+        "fr": [
+          "balance générale",
+          "comptabilité"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "trial balance report",
+          "trial balance"
+        ],
+        "fr": [
+          "balance générale"
+        ]
+      },
+      "related": [
+        "transaction-ledger",
+        "window-opening"
+      ],
+      "subcategory": "comptabilite",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "transaction-ledger"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "window-opening"
+        }
+      ]
+    },
+    {
+      "id": "wallet",
+      "labels": {
+        "en": "Wallet",
+        "fr": "Portefeuille"
+      },
+      "meaning": {
+        "fr": "Ouvrir le portefeuille et consulter son solde."
+      },
+      "usage": {
+        "fr": "Ouvrir le portefeuille et consulter son solde."
+      },
+      "keywords": {
+        "en": [
+          "wallet",
+          "balance"
+        ],
+        "fr": [
+          "solde",
+          "portefeuille"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "wallet",
+          "balance"
+        ],
+        "fr": [
+          "solde",
+          "portefeuille"
+        ]
+      },
+      "related": [
+        "payment"
+      ]
+    },
+    {
+      "id": "wishlist",
+      "labels": {
+        "en": "Wishlist",
+        "fr": "Liste d’envies"
+      },
+      "meaning": {
+        "fr": "Retrouver les articles conservés pour plus tard."
+      },
+      "usage": {
+        "fr": "Retrouver les articles conservés pour plus tard."
+      },
+      "keywords": {
+        "en": [
+          "saved products",
+          "wishlist",
+          "sales operations",
+          "gestion commerciale"
+        ],
+        "fr": [
+          "liste d’envies",
+          "gestion commerciale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "saved products",
+          "wishlist"
+        ],
+        "fr": [
+          "liste d’envies"
+        ]
+      },
+      "related": [
+        "invoice",
+        "wrap-text"
+      ],
+      "subcategory": "gestion-commerciale",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "invoice"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "wrap-text"
+        }
+      ]
+    }
+  ]
+}

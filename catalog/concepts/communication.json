@@ -1,0 +1,1196 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "communication",
+  "concepts": [
+    {
+      "id": "announcement-megaphone",
+      "labels": {
+        "en": "Announcement megaphone",
+        "fr": "Annonce"
+      },
+      "meaning": {
+        "fr": "Présenter une annonce destinée à plusieurs personnes."
+      },
+      "usage": {
+        "fr": "Présenter une annonce destinée à plusieurs personnes."
+      },
+      "keywords": {
+        "en": [
+          "announcement",
+          "broadcast"
+        ],
+        "fr": [
+          "diffuser",
+          "annoncer"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "announcement",
+          "broadcast"
+        ],
+        "fr": [
+          "diffuser",
+          "annoncer"
+        ]
+      },
+      "related": [
+        "conversation-thread"
+      ]
+    },
+    {
+      "id": "attachment",
+      "labels": {
+        "en": "Attachment",
+        "fr": "Pièce jointe"
+      },
+      "meaning": {
+        "fr": "Joindre un fichier à une conversation."
+      },
+      "usage": {
+        "fr": "Joindre un fichier à une conversation."
+      },
+      "keywords": {
+        "en": [
+          "paperclip",
+          "attach"
+        ],
+        "fr": [
+          "joindre",
+          "trombone"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "paperclip",
+          "attach"
+        ],
+        "fr": [
+          "joindre",
+          "trombone"
+        ]
+      },
+      "related": [
+        "link-url"
+      ]
+    },
+    {
+      "id": "bell-notifications",
+      "labels": {
+        "en": "Bell notifications",
+        "fr": "Notifications"
+      },
+      "meaning": {
+        "fr": "Ouvrir les notifications et consulter les nouvelles alertes."
+      },
+      "usage": {
+        "fr": "Ouvrir les notifications et consulter les nouvelles alertes."
+      },
+      "keywords": {
+        "en": [
+          "alert",
+          "notification"
+        ],
+        "fr": [
+          "alerte",
+          "notification"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "alert",
+          "notification"
+        ],
+        "fr": [
+          "alerte",
+          "notification"
+        ]
+      },
+      "related": [
+        "bell-off"
+      ]
+    },
+    {
+      "id": "bell-off",
+      "labels": {
+        "en": "Bell off",
+        "fr": "Notifications coupées"
+      },
+      "meaning": {
+        "fr": "Désactiver les notifications d’un canal ou d’un fil."
+      },
+      "usage": {
+        "fr": "Désactiver les notifications d’un canal ou d’un fil."
+      },
+      "keywords": {
+        "en": [
+          "mute alerts",
+          "silence"
+        ],
+        "fr": [
+          "silencieux",
+          "couper les alertes"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "mute alerts",
+          "silence"
+        ],
+        "fr": [
+          "silencieux",
+          "couper les alertes"
+        ]
+      },
+      "related": [
+        "bell-notifications"
+      ]
+    },
+    {
+      "id": "check-double",
+      "labels": {
+        "en": "Check double",
+        "fr": "Accusé de lecture"
+      },
+      "meaning": {
+        "fr": "Indiquer que le destinataire a lu un message."
+      },
+      "usage": {
+        "fr": "Indiquer que le destinataire a lu un message."
+      },
+      "keywords": {
+        "en": [
+          "read receipt",
+          "seen"
+        ],
+        "fr": [
+          "lu",
+          "accusé de lecture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "read receipt",
+          "seen"
+        ],
+        "fr": [
+          "lu",
+          "accusé de lecture"
+        ]
+      },
+      "related": [
+        "conversation-thread"
+      ]
+    },
+    {
+      "id": "comment-add",
+      "labels": {
+        "en": "Comment add",
+        "fr": "Ajouter un commentaire"
+      },
+      "meaning": {
+        "fr": "Ouvrir la saisie d’un nouveau commentaire."
+      },
+      "usage": {
+        "fr": "Ouvrir la saisie d’un nouveau commentaire."
+      },
+      "keywords": {
+        "en": [
+          "comment",
+          "annotate"
+        ],
+        "fr": [
+          "commenter",
+          "annoter"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "comment",
+          "annotate"
+        ],
+        "fr": [
+          "commenter",
+          "annoter"
+        ]
+      },
+      "related": [
+        "conversation-thread"
+      ]
+    },
+    {
+      "id": "contacts",
+      "labels": {
+        "en": "Contacts",
+        "fr": "Carnet d’adresses"
+      },
+      "meaning": {
+        "fr": "Parcourir un répertoire de contacts."
+      },
+      "usage": {
+        "fr": "Parcourir un répertoire de contacts."
+      },
+      "keywords": {
+        "en": [
+          "address book",
+          "directory"
+        ],
+        "fr": [
+          "répertoire",
+          "contacts"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "address book",
+          "directory"
+        ],
+        "fr": [
+          "répertoire",
+          "contacts"
+        ]
+      },
+      "related": [
+        "team-users"
+      ]
+    },
+    {
+      "id": "conversation-thread",
+      "labels": {
+        "en": "Conversation thread",
+        "fr": "Fil de discussion"
+      },
+      "meaning": {
+        "fr": "Ouvrir les réponses regroupées autour d’un même sujet."
+      },
+      "usage": {
+        "fr": "Ouvrir les réponses regroupées autour d’un même sujet."
+      },
+      "keywords": {
+        "en": [
+          "thread",
+          "conversation"
+        ],
+        "fr": [
+          "conversation",
+          "fil"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "thread",
+          "conversation"
+        ],
+        "fr": [
+          "conversation",
+          "fil"
+        ]
+      },
+      "related": [
+        "announcement-megaphone"
+      ]
+    },
+    {
+      "id": "decision-gavel",
+      "labels": {
+        "en": "Decision gavel",
+        "fr": "Décision"
+      },
+      "meaning": {
+        "fr": "Identifier une décision formelle dans un dossier."
+      },
+      "usage": {
+        "fr": "Identifier une décision formelle dans un dossier."
+      },
+      "keywords": {
+        "en": [
+          "ruling",
+          "approval"
+        ],
+        "fr": [
+          "approbation",
+          "décision"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "ruling",
+          "approval"
+        ],
+        "fr": [
+          "approbation",
+          "décision"
+        ]
+      },
+      "related": [
+        "conversation-thread"
+      ]
+    },
+    {
+      "id": "flag-report",
+      "labels": {
+        "en": "Flag report",
+        "fr": "Signalement"
+      },
+      "meaning": {
+        "fr": "Signaler un contenu ou un problème à examiner."
+      },
+      "usage": {
+        "fr": "Signaler un contenu ou un problème à examiner."
+      },
+      "keywords": {
+        "en": [
+          "flag",
+          "report abuse"
+        ],
+        "fr": [
+          "signaler",
+          "abus"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "flag",
+          "report abuse"
+        ],
+        "fr": [
+          "signaler",
+          "abus"
+        ]
+      },
+      "related": [
+        "conversation-thread"
+      ]
+    },
+    {
+      "id": "hand-raise",
+      "labels": {
+        "en": "Hand raise",
+        "fr": "Main levée"
+      },
+      "meaning": {
+        "fr": "Demander la parole pendant une réunion."
+      },
+      "usage": {
+        "fr": "Demander la parole pendant une réunion."
+      },
+      "keywords": {
+        "en": [
+          "raise hand",
+          "hand raise"
+        ],
+        "fr": [
+          "demande de parole",
+          "main levée"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "raise hand",
+          "hand raise"
+        ],
+        "fr": [
+          "demande de parole",
+          "main levée"
+        ]
+      },
+      "related": [
+        "hand-tap"
+      ]
+    },
+    {
+      "id": "inbox-queue",
+      "labels": {
+        "en": "Inbox queue",
+        "fr": "Boîte de réception"
+      },
+      "meaning": {
+        "fr": "Consulter les éléments reçus en attente de traitement."
+      },
+      "usage": {
+        "fr": "Consulter les éléments reçus en attente de traitement."
+      },
+      "keywords": {
+        "en": [
+          "inbox",
+          "work queue"
+        ],
+        "fr": [
+          "file de traitement",
+          "réception"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "inbox",
+          "work queue"
+        ],
+        "fr": [
+          "file de traitement",
+          "réception"
+        ]
+      },
+      "related": [
+        "conversation-thread"
+      ]
+    },
+    {
+      "id": "mail-bounced",
+      "labels": {
+        "en": "Mail bounced",
+        "fr": "Message non distribué"
+      },
+      "meaning": {
+        "fr": "Indiquer qu’un courriel a été renvoyé sans être distribué."
+      },
+      "usage": {
+        "fr": "Indiquer qu’un courriel a été renvoyé sans être distribué."
+      },
+      "keywords": {
+        "en": [
+          "bounce",
+          "undelivered email"
+        ],
+        "fr": [
+          "échec de remise",
+          "retour"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "bounce",
+          "undelivered email"
+        ],
+        "fr": [
+          "échec de remise",
+          "retour"
+        ]
+      },
+      "related": [
+        "conversation-thread"
+      ]
+    },
+    {
+      "id": "mail-envelope",
+      "labels": {
+        "en": "Mail envelope",
+        "fr": "E-mail"
+      },
+      "meaning": {
+        "fr": "Ouvrir la messagerie ou proposer un contact par courriel."
+      },
+      "usage": {
+        "fr": "Ouvrir la messagerie ou proposer un contact par courriel."
+      },
+      "keywords": {
+        "en": [
+          "email",
+          "mail"
+        ],
+        "fr": [
+          "courriel",
+          "messagerie"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "email",
+          "mail"
+        ],
+        "fr": [
+          "courriel",
+          "messagerie"
+        ]
+      },
+      "related": [
+        "mail-opened"
+      ]
+    },
+    {
+      "id": "mail-opened",
+      "labels": {
+        "en": "Mail opened",
+        "fr": "Message ouvert"
+      },
+      "meaning": {
+        "fr": "Indiquer qu’un courriel a été ouvert."
+      },
+      "usage": {
+        "fr": "Indiquer qu’un courriel a été ouvert."
+      },
+      "keywords": {
+        "en": [
+          "opened email",
+          "read mail"
+        ],
+        "fr": [
+          "courriel lu",
+          "message ouvert"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "opened email",
+          "read mail"
+        ],
+        "fr": [
+          "courriel lu",
+          "message ouvert"
+        ]
+      },
+      "related": [
+        "mail-envelope"
+      ]
+    },
+    {
+      "id": "mention",
+      "labels": {
+        "en": "Mention",
+        "fr": "Mention"
+      },
+      "meaning": {
+        "fr": "Insérer la mention d’une personne."
+      },
+      "usage": {
+        "fr": "Insérer la mention d’une personne."
+      },
+      "keywords": {
+        "en": [
+          "at",
+          "mention user"
+        ],
+        "fr": [
+          "arobase",
+          "interpeller"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "at",
+          "mention user"
+        ],
+        "fr": [
+          "arobase",
+          "interpeller"
+        ]
+      },
+      "related": [
+        "mail-envelope"
+      ]
+    },
+    {
+      "id": "organization-building",
+      "labels": {
+        "en": "Organization building",
+        "fr": "Organisation"
+      },
+      "meaning": {
+        "fr": "Identifier l’entreprise ou l’organisation rattachée à un compte."
+      },
+      "usage": {
+        "fr": "Identifier l’entreprise ou l’organisation rattachée à un compte."
+      },
+      "keywords": {
+        "en": [
+          "organization",
+          "company"
+        ],
+        "fr": [
+          "entreprise",
+          "structure"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "organization",
+          "company"
+        ],
+        "fr": [
+          "entreprise",
+          "structure"
+        ]
+      },
+      "related": [
+        "conversation-thread"
+      ]
+    },
+    {
+      "id": "phone-call",
+      "labels": {
+        "en": "Phone call",
+        "fr": "Appel téléphonique"
+      },
+      "meaning": {
+        "fr": "Lancer un appel vocal."
+      },
+      "usage": {
+        "fr": "Lancer un appel vocal."
+      },
+      "keywords": {
+        "en": [
+          "voice call",
+          "phone call"
+        ],
+        "fr": [
+          "appel vocal",
+          "appel téléphonique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "voice call",
+          "phone call"
+        ],
+        "fr": [
+          "appel vocal",
+          "appel téléphonique"
+        ]
+      },
+      "related": [
+        "phone"
+      ]
+    },
+    {
+      "id": "pin",
+      "labels": {
+        "en": "Pin",
+        "fr": "Épingler"
+      },
+      "meaning": {
+        "fr": "Maintenir un message en tête d’une conversation."
+      },
+      "usage": {
+        "fr": "Maintenir un message en tête d’une conversation."
+      },
+      "keywords": {
+        "en": [
+          "pin message",
+          "keep on top"
+        ],
+        "fr": [
+          "épingler",
+          "fixer"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "pin message",
+          "keep on top"
+        ],
+        "fr": [
+          "épingler",
+          "fixer"
+        ]
+      },
+      "related": [
+        "location-pin"
+      ]
+    },
+    {
+      "id": "poll",
+      "labels": {
+        "en": "Poll",
+        "fr": "Sondage"
+      },
+      "meaning": {
+        "fr": "Recueillir un choix parmi plusieurs réponses."
+      },
+      "usage": {
+        "fr": "Recueillir un choix parmi plusieurs réponses."
+      },
+      "keywords": {
+        "en": [
+          "poll results",
+          "poll"
+        ],
+        "fr": [
+          "vote de groupe",
+          "sondage"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "poll results",
+          "poll"
+        ],
+        "fr": [
+          "vote de groupe",
+          "sondage"
+        ]
+      },
+      "related": [
+        "radio-choice"
+      ]
+    },
+    {
+      "id": "reply",
+      "labels": {
+        "en": "Reply",
+        "fr": "Répondre"
+      },
+      "meaning": {
+        "fr": "Répondre à un message dans son fil."
+      },
+      "usage": {
+        "fr": "Répondre à un message dans son fil."
+      },
+      "keywords": {
+        "en": [
+          "reply",
+          "response"
+        ],
+        "fr": [
+          "réponse",
+          "répondre"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "reply",
+          "response"
+        ],
+        "fr": [
+          "réponse",
+          "répondre"
+        ]
+      },
+      "related": [
+        "undo",
+        "conversation-thread"
+      ]
+    },
+    {
+      "id": "screen-share",
+      "labels": {
+        "en": "Screen share",
+        "fr": "Partage d’écran"
+      },
+      "meaning": {
+        "fr": "Présenter le contenu de son écran en réunion."
+      },
+      "usage": {
+        "fr": "Présenter le contenu de son écran en réunion."
+      },
+      "keywords": {
+        "en": [
+          "present screen",
+          "screen share"
+        ],
+        "fr": [
+          "présenter son écran",
+          "partage d’écran"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "present screen",
+          "screen share"
+        ],
+        "fr": [
+          "présenter son écran",
+          "partage d’écran"
+        ]
+      },
+      "related": [
+        "monitor"
+      ]
+    },
+    {
+      "id": "send-dispatch",
+      "labels": {
+        "en": "Send dispatch",
+        "fr": "Envoyer"
+      },
+      "meaning": {
+        "fr": "Envoyer le message ou soumettre le contenu courant."
+      },
+      "usage": {
+        "fr": "Envoyer le message ou soumettre le contenu courant."
+      },
+      "keywords": {
+        "en": [
+          "send",
+          "dispatch"
+        ],
+        "fr": [
+          "expédier",
+          "envoyer"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "send",
+          "dispatch"
+        ],
+        "fr": [
+          "expédier",
+          "envoyer"
+        ]
+      },
+      "related": [
+        "conversation-thread"
+      ]
+    },
+    {
+      "id": "share",
+      "labels": {
+        "en": "Share",
+        "fr": "Partager"
+      },
+      "meaning": {
+        "fr": "Ouvrir les options de partage d’un élément."
+      },
+      "usage": {
+        "fr": "Ouvrir les options de partage d’un élément."
+      },
+      "keywords": {
+        "en": [
+          "share",
+          "distribute"
+        ],
+        "fr": [
+          "partager",
+          "diffuser"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "share",
+          "distribute"
+        ],
+        "fr": [
+          "partager",
+          "diffuser"
+        ]
+      },
+      "related": [
+        "send-dispatch"
+      ]
+    },
+    {
+      "id": "sms-message",
+      "labels": {
+        "en": "Sms message",
+        "fr": "Message court"
+      },
+      "meaning": {
+        "fr": "Présenter un message court dans une conversation."
+      },
+      "usage": {
+        "fr": "Présenter un message court dans une conversation."
+      },
+      "keywords": {
+        "en": [
+          "SMS",
+          "text message"
+        ],
+        "fr": [
+          "texto",
+          "message"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "SMS",
+          "text message"
+        ],
+        "fr": [
+          "texto",
+          "message"
+        ]
+      },
+      "related": [
+        "conversation-thread"
+      ]
+    },
+    {
+      "id": "support-lifebuoy",
+      "labels": {
+        "en": "Support lifebuoy",
+        "fr": "Assistance"
+      },
+      "meaning": {
+        "fr": "Ouvrir le centre d’aide ou un canal d’assistance."
+      },
+      "usage": {
+        "fr": "Ouvrir le centre d’aide ou un canal d’assistance."
+      },
+      "keywords": {
+        "en": [
+          "support",
+          "help desk"
+        ],
+        "fr": [
+          "aide",
+          "support"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "support",
+          "help desk"
+        ],
+        "fr": [
+          "aide",
+          "support"
+        ]
+      },
+      "related": [
+        "conversation-thread"
+      ]
+    },
+    {
+      "id": "team-users",
+      "labels": {
+        "en": "Team users",
+        "fr": "Équipe"
+      },
+      "meaning": {
+        "fr": "Consulter le groupe des personnes qui collaborent dans un espace."
+      },
+      "usage": {
+        "fr": "Consulter le groupe des personnes qui collaborent dans un espace."
+      },
+      "keywords": {
+        "en": [
+          "team",
+          "members"
+        ],
+        "fr": [
+          "membres",
+          "groupe"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "team",
+          "members"
+        ],
+        "fr": [
+          "membres",
+          "groupe"
+        ]
+      },
+      "related": [
+        "user-profile"
+      ]
+    },
+    {
+      "id": "thread-replies",
+      "labels": {
+        "en": "Thread replies",
+        "fr": "Réponses en fil"
+      },
+      "meaning": {
+        "fr": "Afficher les réponses rattachées à un message."
+      },
+      "usage": {
+        "fr": "Afficher les réponses rattachées à un message."
+      },
+      "keywords": {
+        "en": [
+          "threaded replies",
+          "thread replies"
+        ],
+        "fr": [
+          "réponses imbriquées",
+          "réponses en fil"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "threaded replies",
+          "thread replies"
+        ],
+        "fr": [
+          "réponses imbriquées",
+          "réponses en fil"
+        ]
+      },
+      "related": [
+        "conversation-thread"
+      ]
+    },
+    {
+      "id": "user-edit",
+      "labels": {
+        "en": "User edit",
+        "fr": "Modifier un membre"
+      },
+      "meaning": {
+        "fr": "Modifier les informations ou le rôle d’un membre."
+      },
+      "usage": {
+        "fr": "Modifier les informations ou le rôle d’un membre."
+      },
+      "keywords": {
+        "en": [
+          "edit member",
+          "edit user"
+        ],
+        "fr": [
+          "modifier",
+          "profil"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "edit member",
+          "edit user"
+        ],
+        "fr": [
+          "modifier",
+          "profil"
+        ]
+      },
+      "related": [
+        "conversation-thread"
+      ]
+    },
+    {
+      "id": "user-invite",
+      "labels": {
+        "en": "User invite",
+        "fr": "Inviter un membre"
+      },
+      "meaning": {
+        "fr": "Inviter une personne à rejoindre un espace partagé."
+      },
+      "usage": {
+        "fr": "Inviter une personne à rejoindre un espace partagé."
+      },
+      "keywords": {
+        "en": [
+          "invite user",
+          "add member"
+        ],
+        "fr": [
+          "invitation",
+          "ajout"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "invite user",
+          "add member"
+        ],
+        "fr": [
+          "invitation",
+          "ajout"
+        ]
+      },
+      "related": [
+        "conversation-thread"
+      ]
+    },
+    {
+      "id": "user-profile",
+      "labels": {
+        "en": "User profile",
+        "fr": "Profil"
+      },
+      "meaning": {
+        "fr": "Ouvrir le profil d’une personne ou son compte."
+      },
+      "usage": {
+        "fr": "Ouvrir le profil d’une personne ou son compte."
+      },
+      "keywords": {
+        "en": [
+          "user",
+          "profile"
+        ],
+        "fr": [
+          "utilisateur",
+          "compte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "user",
+          "profile"
+        ],
+        "fr": [
+          "utilisateur",
+          "compte"
+        ]
+      },
+      "related": [
+        "account-restore",
+        "team-users"
+      ]
+    },
+    {
+      "id": "user-remove",
+      "labels": {
+        "en": "User remove",
+        "fr": "Retirer un membre"
+      },
+      "meaning": {
+        "fr": "Retirer un membre d’un groupe en nommant la personne concernée."
+      },
+      "usage": {
+        "fr": "Retirer un membre d’un groupe en nommant la personne concernée."
+      },
+      "keywords": {
+        "en": [
+          "remove user",
+          "remove member"
+        ],
+        "fr": [
+          "retirer",
+          "membre"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "remove user",
+          "remove member"
+        ],
+        "fr": [
+          "retirer",
+          "membre"
+        ]
+      },
+      "related": [
+        "conversation-thread"
+      ]
+    },
+    {
+      "id": "video-call",
+      "labels": {
+        "en": "Video call",
+        "fr": "Appel vidéo"
+      },
+      "meaning": {
+        "fr": "Rejoindre une conversation vidéo."
+      },
+      "usage": {
+        "fr": "Rejoindre une conversation vidéo."
+      },
+      "keywords": {
+        "en": [
+          "video meeting",
+          "video call"
+        ],
+        "fr": [
+          "visioconférence",
+          "appel vidéo"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "video meeting",
+          "video call"
+        ],
+        "fr": [
+          "visioconférence",
+          "appel vidéo"
+        ]
+      },
+      "related": [
+        "video"
+      ]
+    }
+  ]
+}

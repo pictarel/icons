@@ -1,0 +1,1774 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "ai",
+  "concepts": [
+    {
+      "id": "active-learning",
+      "labels": {
+        "en": "Active learning",
+        "fr": "Apprentissage actif"
+      },
+      "meaning": {
+        "fr": "Sélectionner les exemples qui nécessitent une annotation."
+      },
+      "usage": {
+        "fr": "Sélectionner les exemples qui nécessitent une annotation."
+      },
+      "keywords": {
+        "en": [
+          "uncertainty sampling",
+          "active learning",
+          "machine learning",
+          "apprentissage"
+        ],
+        "fr": [
+          "apprentissage actif",
+          "apprentissage automatique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "uncertainty sampling",
+          "active learning"
+        ],
+        "fr": [
+          "apprentissage actif"
+        ]
+      },
+      "related": [
+        "model-evaluation",
+        "token-stream"
+      ],
+      "subcategory": "apprentissage",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "model-evaluation"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "token-stream"
+        }
+      ]
+    },
+    {
+      "id": "attention-map",
+      "labels": {
+        "en": "Attention map",
+        "fr": "Carte d’attention"
+      },
+      "meaning": {
+        "fr": "Visualiser les liens pondérés entre éléments d’une séquence."
+      },
+      "usage": {
+        "fr": "Visualiser les liens pondérés entre éléments d’une séquence."
+      },
+      "keywords": {
+        "en": [
+          "attention weights",
+          "attention map",
+          "machine learning",
+          "apprentissage"
+        ],
+        "fr": [
+          "carte d’attention",
+          "apprentissage automatique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "attention weights",
+          "attention map"
+        ],
+        "fr": [
+          "carte d’attention"
+        ]
+      },
+      "related": [
+        "model-evaluation",
+        "sliding-door"
+      ],
+      "subcategory": "apprentissage",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "model-evaluation"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "sliding-door"
+        }
+      ]
+    },
+    {
+      "id": "batch-training",
+      "labels": {
+        "en": "Batch training",
+        "fr": "Entraînement par lots"
+      },
+      "meaning": {
+        "fr": "Traiter un groupe d’exemples par mise à jour."
+      },
+      "usage": {
+        "fr": "Traiter un groupe d’exemples par mise à jour."
+      },
+      "keywords": {
+        "en": [
+          "mini batch",
+          "batch training",
+          "machine learning",
+          "apprentissage"
+        ],
+        "fr": [
+          "entraînement par lots",
+          "apprentissage automatique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "mini batch",
+          "batch training"
+        ],
+        "fr": [
+          "entraînement par lots"
+        ]
+      },
+      "related": [
+        "model-evaluation",
+        "status-info--filled"
+      ],
+      "subcategory": "apprentissage",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "model-evaluation"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-info--filled"
+        }
+      ]
+    },
+    {
+      "id": "bounding-box",
+      "labels": {
+        "en": "Bounding box",
+        "fr": "Boîte de détection"
+      },
+      "meaning": {
+        "fr": "Annoter les limites rectangulaires d’un objet."
+      },
+      "usage": {
+        "fr": "Annoter les limites rectangulaires d’un objet."
+      },
+      "keywords": {
+        "en": [
+          "object detection",
+          "bounding box"
+        ],
+        "fr": [
+          "détection d’objet",
+          "boîte de détection"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "object detection",
+          "bounding box"
+        ],
+        "fr": [
+          "détection d’objet",
+          "boîte de détection"
+        ]
+      },
+      "related": [
+        "focus-ring"
+      ]
+    },
+    {
+      "id": "confusion-matrix",
+      "labels": {
+        "en": "Confusion matrix",
+        "fr": "Matrice de confusion"
+      },
+      "meaning": {
+        "fr": "Comparer classes prédites et classes réelles."
+      },
+      "usage": {
+        "fr": "Comparer classes prédites et classes réelles."
+      },
+      "keywords": {
+        "en": [
+          "classification errors",
+          "confusion matrix",
+          "machine learning",
+          "apprentissage"
+        ],
+        "fr": [
+          "matrice de confusion",
+          "apprentissage automatique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "classification errors",
+          "confusion matrix"
+        ],
+        "fr": [
+          "matrice de confusion"
+        ]
+      },
+      "related": [
+        "model-evaluation",
+        "trial-balance"
+      ],
+      "subcategory": "apprentissage",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "model-evaluation"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "trial-balance"
+        }
+      ]
+    },
+    {
+      "id": "context-window",
+      "labels": {
+        "en": "Context window",
+        "fr": "Fenêtre de contexte"
+      },
+      "meaning": {
+        "fr": "Afficher l’étendue de contexte disponible."
+      },
+      "usage": {
+        "fr": "Afficher l’étendue de contexte disponible."
+      },
+      "keywords": {
+        "en": [
+          "context length",
+          "context window",
+          "inference system",
+          "inference et recherche"
+        ],
+        "fr": [
+          "fenêtre de contexte",
+          "traitement de modèles"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "context length",
+          "context window"
+        ],
+        "fr": [
+          "fenêtre de contexte"
+        ]
+      },
+      "related": [
+        "model-inference",
+        "anonymization"
+      ],
+      "subcategory": "inference-et-recherche",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "model-inference"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "anonymization"
+        }
+      ]
+    },
+    {
+      "id": "data-labeling",
+      "labels": {
+        "en": "Data labeling",
+        "fr": "Étiquetage des exemples"
+      },
+      "meaning": {
+        "fr": "Associer des étiquettes aux exemples d’apprentissage."
+      },
+      "usage": {
+        "fr": "Associer des étiquettes aux exemples d’apprentissage."
+      },
+      "keywords": {
+        "en": [
+          "training annotation",
+          "data labeling",
+          "machine learning",
+          "apprentissage"
+        ],
+        "fr": [
+          "étiquetage des exemples",
+          "apprentissage automatique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "training annotation",
+          "data labeling"
+        ],
+        "fr": [
+          "étiquetage des exemples"
+        ]
+      },
+      "related": [
+        "model-evaluation",
+        "stocktake"
+      ],
+      "subcategory": "apprentissage",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "model-evaluation"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "stocktake"
+        }
+      ]
+    },
+    {
+      "id": "dataset-split",
+      "labels": {
+        "en": "Dataset split",
+        "fr": "Partition du jeu de données"
+      },
+      "meaning": {
+        "fr": "Répartir les observations entre entraînement et évaluation."
+      },
+      "usage": {
+        "fr": "Répartir les observations entre entraînement et évaluation."
+      },
+      "keywords": {
+        "en": [
+          "train test split",
+          "dataset split"
+        ],
+        "fr": [
+          "partitionnement",
+          "partition du jeu de données"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "train test split",
+          "dataset split"
+        ],
+        "fr": [
+          "partitionnement",
+          "partition du jeu de données"
+        ]
+      },
+      "related": [
+        "training-dataset"
+      ]
+    },
+    {
+      "id": "decision-tree",
+      "labels": {
+        "en": "Decision tree",
+        "fr": "Arbre de décision"
+      },
+      "meaning": {
+        "fr": "Examiner une succession de décisions de modèle."
+      },
+      "usage": {
+        "fr": "Examiner une succession de décisions de modèle."
+      },
+      "keywords": {
+        "en": [
+          "classification tree",
+          "decision tree"
+        ],
+        "fr": [
+          "arbre de classification",
+          "arbre de décision"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "classification tree",
+          "decision tree"
+        ],
+        "fr": [
+          "arbre de classification",
+          "arbre de décision"
+        ]
+      },
+      "related": [
+        "tree-view"
+      ]
+    },
+    {
+      "id": "early-stopping",
+      "labels": {
+        "en": "Early stopping",
+        "fr": "Arrêt anticipé"
+      },
+      "meaning": {
+        "fr": "Marquer le point d’arrêt choisi sur une courbe de validation."
+      },
+      "usage": {
+        "fr": "Marquer le point d’arrêt choisi sur une courbe de validation."
+      },
+      "keywords": {
+        "en": [
+          "early stop",
+          "early stopping",
+          "machine learning",
+          "apprentissage"
+        ],
+        "fr": [
+          "arrêt anticipé",
+          "apprentissage automatique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "early stop",
+          "early stopping"
+        ],
+        "fr": [
+          "arrêt anticipé"
+        ]
+      },
+      "related": [
+        "model-evaluation",
+        "audio-compressor"
+      ],
+      "subcategory": "apprentissage",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "model-evaluation"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "audio-compressor"
+        }
+      ]
+    },
+    {
+      "id": "embedding-vector",
+      "labels": {
+        "en": "Embedding vector",
+        "fr": "Vecteur de représentation"
+      },
+      "meaning": {
+        "fr": "Identifier la représentation numérique d’un contenu."
+      },
+      "usage": {
+        "fr": "Identifier la représentation numérique d’un contenu."
+      },
+      "keywords": {
+        "en": [
+          "embedding",
+          "vector representation"
+        ],
+        "fr": [
+          "plongement",
+          "représentation vectorielle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "embedding",
+          "vector representation"
+        ],
+        "fr": [
+          "plongement",
+          "représentation vectorielle"
+        ]
+      },
+      "related": [
+        "chart-scatter",
+        "code-api"
+      ]
+    },
+    {
+      "id": "ensemble-model",
+      "labels": {
+        "en": "Ensemble model",
+        "fr": "Ensemble de modèles"
+      },
+      "meaning": {
+        "fr": "Combiner les sorties de plusieurs estimateurs."
+      },
+      "usage": {
+        "fr": "Combiner les sorties de plusieurs estimateurs."
+      },
+      "keywords": {
+        "en": [
+          "ensemble prediction",
+          "ensemble model",
+          "machine learning",
+          "apprentissage"
+        ],
+        "fr": [
+          "ensemble de modèles",
+          "apprentissage automatique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "ensemble prediction",
+          "ensemble model"
+        ],
+        "fr": [
+          "ensemble de modèles"
+        ]
+      },
+      "related": [
+        "model-evaluation",
+        "play-resume"
+      ],
+      "subcategory": "apprentissage",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "model-evaluation"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "play-resume"
+        }
+      ]
+    },
+    {
+      "id": "feature-importance",
+      "labels": {
+        "en": "Feature importance",
+        "fr": "Importance des variables"
+      },
+      "meaning": {
+        "fr": "Comparer la contribution des variables prédictives."
+      },
+      "usage": {
+        "fr": "Comparer la contribution des variables prédictives."
+      },
+      "keywords": {
+        "en": [
+          "feature ranking",
+          "feature importance",
+          "machine learning",
+          "apprentissage"
+        ],
+        "fr": [
+          "importance des variables",
+          "apprentissage automatique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "feature ranking",
+          "feature importance"
+        ],
+        "fr": [
+          "importance des variables"
+        ]
+      },
+      "related": [
+        "model-evaluation",
+        "multitrack"
+      ],
+      "subcategory": "apprentissage",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "model-evaluation"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "multitrack"
+        }
+      ]
+    },
+    {
+      "id": "fine-tuning",
+      "labels": {
+        "en": "Fine tuning",
+        "fr": "Ajustement du modèle"
+      },
+      "meaning": {
+        "fr": "Adapter un modèle à un corpus spécialisé."
+      },
+      "usage": {
+        "fr": "Adapter un modèle à un corpus spécialisé."
+      },
+      "keywords": {
+        "en": [
+          "fine tune",
+          "fine tuning",
+          "machine learning",
+          "apprentissage"
+        ],
+        "fr": [
+          "ajustement du modèle",
+          "apprentissage automatique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "fine tune",
+          "fine tuning"
+        ],
+        "fr": [
+          "ajustement du modèle"
+        ]
+      },
+      "related": [
+        "model-evaluation",
+        "status-info--filled"
+      ],
+      "subcategory": "apprentissage",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "model-evaluation"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-info--filled"
+        }
+      ]
+    },
+    {
+      "id": "gradient-descent",
+      "labels": {
+        "en": "Gradient descent",
+        "fr": "Descente de gradient"
+      },
+      "meaning": {
+        "fr": "Suivre les itérations vers un minimum."
+      },
+      "usage": {
+        "fr": "Suivre les itérations vers un minimum."
+      },
+      "keywords": {
+        "en": [
+          "optimization descent",
+          "gradient descent",
+          "machine learning",
+          "apprentissage"
+        ],
+        "fr": [
+          "descente de gradient",
+          "apprentissage automatique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "optimization descent",
+          "gradient descent"
+        ],
+        "fr": [
+          "descente de gradient"
+        ]
+      },
+      "related": [
+        "model-evaluation",
+        "spellcheck"
+      ],
+      "subcategory": "apprentissage",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "model-evaluation"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "spellcheck"
+        }
+      ]
+    },
+    {
+      "id": "human-review",
+      "labels": {
+        "en": "Human review",
+        "fr": "Validation humaine"
+      },
+      "meaning": {
+        "fr": "Transmettre une sortie à une personne pour examen."
+      },
+      "usage": {
+        "fr": "Transmettre une sortie à une personne pour examen."
+      },
+      "keywords": {
+        "en": [
+          "human in the loop",
+          "human review",
+          "inference system",
+          "inference et recherche"
+        ],
+        "fr": [
+          "validation humaine",
+          "traitement de modèles"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "human in the loop",
+          "human review"
+        ],
+        "fr": [
+          "validation humaine"
+        ]
+      },
+      "related": [
+        "model-inference",
+        "role-based-access"
+      ],
+      "subcategory": "inference-et-recherche",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "model-inference"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "role-based-access"
+        }
+      ]
+    },
+    {
+      "id": "image-classifier",
+      "labels": {
+        "en": "Image classifier",
+        "fr": "Classification d’image"
+      },
+      "meaning": {
+        "fr": "Attribuer une classe à une image entière."
+      },
+      "usage": {
+        "fr": "Attribuer une classe à une image entière."
+      },
+      "keywords": {
+        "en": [
+          "image labeling",
+          "image classifier"
+        ],
+        "fr": [
+          "classe d’image",
+          "classification d’image"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "image labeling",
+          "image classifier"
+        ],
+        "fr": [
+          "classe d’image",
+          "classification d’image"
+        ]
+      },
+      "related": [
+        "image"
+      ]
+    },
+    {
+      "id": "learning-rate",
+      "labels": {
+        "en": "Learning rate",
+        "fr": "Taux d’apprentissage"
+      },
+      "meaning": {
+        "fr": "Ajuster la taille des pas d’optimisation."
+      },
+      "usage": {
+        "fr": "Ajuster la taille des pas d’optimisation."
+      },
+      "keywords": {
+        "en": [
+          "step size",
+          "learning rate",
+          "machine learning",
+          "apprentissage"
+        ],
+        "fr": [
+          "taux d’apprentissage",
+          "apprentissage automatique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "step size",
+          "learning rate"
+        ],
+        "fr": [
+          "taux d’apprentissage"
+        ]
+      },
+      "related": [
+        "model-evaluation",
+        "acute-angle"
+      ],
+      "subcategory": "apprentissage",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "model-evaluation"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "acute-angle"
+        }
+      ]
+    },
+    {
+      "id": "loss-curve",
+      "labels": {
+        "en": "Loss curve",
+        "fr": "Courbe de perte"
+      },
+      "meaning": {
+        "fr": "Suivre la perte au cours des itérations."
+      },
+      "usage": {
+        "fr": "Suivre la perte au cours des itérations."
+      },
+      "keywords": {
+        "en": [
+          "training loss",
+          "loss curve",
+          "machine learning",
+          "apprentissage"
+        ],
+        "fr": [
+          "courbe de perte",
+          "apprentissage automatique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "training loss",
+          "loss curve"
+        ],
+        "fr": [
+          "courbe de perte"
+        ]
+      },
+      "related": [
+        "model-evaluation",
+        "set-square"
+      ],
+      "subcategory": "apprentissage",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "model-evaluation"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "set-square"
+        }
+      ]
+    },
+    {
+      "id": "model-card",
+      "labels": {
+        "en": "Model card",
+        "fr": "Fiche de modèle"
+      },
+      "meaning": {
+        "fr": "Consulter les usages et limites documentés d’un modèle."
+      },
+      "usage": {
+        "fr": "Consulter les usages et limites documentés d’un modèle."
+      },
+      "keywords": {
+        "en": [
+          "model documentation",
+          "model card",
+          "inference system",
+          "inference et recherche"
+        ],
+        "fr": [
+          "fiche de modèle",
+          "traitement de modèles"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "model documentation",
+          "model card"
+        ],
+        "fr": [
+          "fiche de modèle"
+        ]
+      },
+      "related": [
+        "model-inference",
+        "modal-dialog"
+      ],
+      "subcategory": "inference-et-recherche",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "model-inference"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "modal-dialog"
+        }
+      ]
+    },
+    {
+      "id": "model-checkpoint",
+      "labels": {
+        "en": "Model checkpoint",
+        "fr": "Point de reprise du modèle"
+      },
+      "meaning": {
+        "fr": "Reprendre un entraînement depuis des poids enregistrés."
+      },
+      "usage": {
+        "fr": "Reprendre un entraînement depuis des poids enregistrés."
+      },
+      "keywords": {
+        "en": [
+          "model snapshot",
+          "model checkpoint"
+        ],
+        "fr": [
+          "poids sauvegardés",
+          "point de reprise du modèle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "model snapshot",
+          "model checkpoint"
+        ],
+        "fr": [
+          "poids sauvegardés",
+          "point de reprise du modèle"
+        ]
+      },
+      "related": [
+        "backup"
+      ]
+    },
+    {
+      "id": "model-drift",
+      "labels": {
+        "en": "Model drift",
+        "fr": "Dérive du modèle"
+      },
+      "meaning": {
+        "fr": "Surveiller le déplacement des distributions de prédiction."
+      },
+      "usage": {
+        "fr": "Surveiller le déplacement des distributions de prédiction."
+      },
+      "keywords": {
+        "en": [
+          "prediction drift",
+          "model drift",
+          "machine learning",
+          "apprentissage"
+        ],
+        "fr": [
+          "dérive du modèle",
+          "apprentissage automatique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "prediction drift",
+          "model drift"
+        ],
+        "fr": [
+          "dérive du modèle"
+        ]
+      },
+      "related": [
+        "model-evaluation",
+        "mountain"
+      ],
+      "subcategory": "apprentissage",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "model-evaluation"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "mountain"
+        }
+      ]
+    },
+    {
+      "id": "model-evaluation",
+      "labels": {
+        "en": "Model evaluation",
+        "fr": "Évaluation de modèle"
+      },
+      "meaning": {
+        "fr": "Comparer des résultats de modèle à une référence."
+      },
+      "usage": {
+        "fr": "Comparer des résultats de modèle à une référence."
+      },
+      "keywords": {
+        "en": [
+          "model benchmark",
+          "model evaluation"
+        ],
+        "fr": [
+          "évaluation prédictive",
+          "évaluation de modèle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "model benchmark",
+          "model evaluation"
+        ],
+        "fr": [
+          "évaluation prédictive",
+          "évaluation de modèle"
+        ]
+      },
+      "related": [
+        "unit-test"
+      ]
+    },
+    {
+      "id": "model-inference",
+      "labels": {
+        "en": "Model inference",
+        "fr": "Inférence de modèle"
+      },
+      "meaning": {
+        "fr": "Exécuter un modèle sur une entrée pour obtenir une prédiction."
+      },
+      "usage": {
+        "fr": "Exécuter un modèle sur une entrée pour obtenir une prédiction."
+      },
+      "keywords": {
+        "en": [
+          "inference",
+          "prediction"
+        ],
+        "fr": [
+          "prédiction",
+          "inférence"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "inference",
+          "prediction"
+        ],
+        "fr": [
+          "prédiction",
+          "inférence"
+        ]
+      },
+      "related": [
+        "cpu",
+        "code-api"
+      ]
+    },
+    {
+      "id": "neural-network",
+      "labels": {
+        "en": "Neural network",
+        "fr": "Réseau neuronal"
+      },
+      "meaning": {
+        "fr": "Afficher une architecture à couches connectées."
+      },
+      "usage": {
+        "fr": "Afficher une architecture à couches connectées."
+      },
+      "keywords": {
+        "en": [
+          "neural layers",
+          "neural network"
+        ],
+        "fr": [
+          "couches neuronales",
+          "réseau neuronal"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "neural layers",
+          "neural network"
+        ],
+        "fr": [
+          "couches neuronales",
+          "réseau neuronal"
+        ]
+      },
+      "related": [
+        "model-inference"
+      ]
+    },
+    {
+      "id": "prompt-input",
+      "labels": {
+        "en": "Prompt input",
+        "fr": "Saisie d’une consigne"
+      },
+      "meaning": {
+        "fr": "Rédiger l’instruction envoyée à un modèle."
+      },
+      "usage": {
+        "fr": "Rédiger l’instruction envoyée à un modèle."
+      },
+      "keywords": {
+        "en": [
+          "prompt",
+          "instruction"
+        ],
+        "fr": [
+          "consigne",
+          "invite"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "prompt",
+          "instruction"
+        ],
+        "fr": [
+          "consigne",
+          "invite"
+        ]
+      },
+      "related": [
+        "terminal"
+      ]
+    },
+    {
+      "id": "reranker",
+      "labels": {
+        "en": "Reranker",
+        "fr": "Reclassement des résultats"
+      },
+      "meaning": {
+        "fr": "Réordonner les documents après récupération."
+      },
+      "usage": {
+        "fr": "Réordonner les documents après récupération."
+      },
+      "keywords": {
+        "en": [
+          "reranking",
+          "reranker",
+          "inference system",
+          "inference et recherche"
+        ],
+        "fr": [
+          "reclassement des résultats",
+          "traitement de modèles"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "reranking",
+          "reranker"
+        ],
+        "fr": [
+          "reclassement des résultats"
+        ]
+      },
+      "related": [
+        "model-inference",
+        "whole-rest"
+      ],
+      "subcategory": "inference-et-recherche",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "model-inference"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "whole-rest"
+        }
+      ]
+    },
+    {
+      "id": "retrieval-augmentation",
+      "labels": {
+        "en": "Retrieval augmentation",
+        "fr": "Génération augmentée par recherche"
+      },
+      "meaning": {
+        "fr": "Associer des passages de référence à une génération."
+      },
+      "usage": {
+        "fr": "Associer des passages de référence à une génération."
+      },
+      "keywords": {
+        "en": [
+          "RAG",
+          "retrieval augmentation",
+          "inference system",
+          "inference et recherche"
+        ],
+        "fr": [
+          "génération augmentée par recherche",
+          "traitement de modèles"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "RAG",
+          "retrieval augmentation"
+        ],
+        "fr": [
+          "génération augmentée par recherche"
+        ]
+      },
+      "related": [
+        "model-inference",
+        "source-map"
+      ],
+      "subcategory": "inference-et-recherche",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "model-inference"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "source-map"
+        }
+      ]
+    },
+    {
+      "id": "segmentation-mask",
+      "labels": {
+        "en": "Segmentation mask",
+        "fr": "Masque de segmentation"
+      },
+      "meaning": {
+        "fr": "Annoter une région irrégulière d’une image."
+      },
+      "usage": {
+        "fr": "Annoter une région irrégulière d’une image."
+      },
+      "keywords": {
+        "en": [
+          "image segmentation",
+          "segmentation mask"
+        ],
+        "fr": [
+          "segmentation d’image",
+          "masque de segmentation"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "image segmentation",
+          "segmentation mask"
+        ],
+        "fr": [
+          "segmentation d’image",
+          "masque de segmentation"
+        ]
+      },
+      "related": [
+        "bounding-box"
+      ]
+    },
+    {
+      "id": "semantic-chunks",
+      "labels": {
+        "en": "Semantic chunks",
+        "fr": "Segments sémantiques"
+      },
+      "meaning": {
+        "fr": "Découper un document en passages cohérents."
+      },
+      "usage": {
+        "fr": "Découper un document en passages cohérents."
+      },
+      "keywords": {
+        "en": [
+          "document chunking",
+          "semantic chunks",
+          "inference system",
+          "inference et recherche"
+        ],
+        "fr": [
+          "segments sémantiques",
+          "traitement de modèles"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "document chunking",
+          "semantic chunks"
+        ],
+        "fr": [
+          "segments sémantiques"
+        ]
+      },
+      "related": [
+        "model-inference",
+        "funnel-chart"
+      ],
+      "subcategory": "inference-et-recherche",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "model-inference"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "funnel-chart"
+        }
+      ]
+    },
+    {
+      "id": "speech-synthesis",
+      "labels": {
+        "en": "Speech synthesis",
+        "fr": "Synthèse vocale"
+      },
+      "meaning": {
+        "fr": "Restituer un texte à voix haute."
+      },
+      "usage": {
+        "fr": "Restituer un texte à voix haute."
+      },
+      "keywords": {
+        "en": [
+          "text to speech",
+          "speech synthesis",
+          "inference system",
+          "inference et recherche"
+        ],
+        "fr": [
+          "synthèse vocale",
+          "traitement de modèles"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "text to speech",
+          "speech synthesis"
+        ],
+        "fr": [
+          "synthèse vocale"
+        ]
+      },
+      "related": [
+        "model-inference",
+        "data-classification"
+      ],
+      "subcategory": "inference-et-recherche",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "model-inference"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "data-classification"
+        }
+      ]
+    },
+    {
+      "id": "speech-to-text",
+      "labels": {
+        "en": "Speech to text",
+        "fr": "Transcription vocale"
+      },
+      "meaning": {
+        "fr": "Transcrire une prise de parole."
+      },
+      "usage": {
+        "fr": "Transcrire une prise de parole."
+      },
+      "keywords": {
+        "en": [
+          "speech recognition",
+          "speech to text"
+        ],
+        "fr": [
+          "reconnaissance vocale",
+          "transcription vocale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "speech recognition",
+          "speech to text"
+        ],
+        "fr": [
+          "reconnaissance vocale",
+          "transcription vocale"
+        ]
+      },
+      "related": [
+        "microphone"
+      ]
+    },
+    {
+      "id": "text-summary",
+      "labels": {
+        "en": "Text summary",
+        "fr": "Résumé automatique"
+      },
+      "meaning": {
+        "fr": "Condenser un document en points essentiels."
+      },
+      "usage": {
+        "fr": "Condenser un document en points essentiels."
+      },
+      "keywords": {
+        "en": [
+          "summarization",
+          "text summary",
+          "inference system",
+          "inference et recherche"
+        ],
+        "fr": [
+          "résumé automatique",
+          "traitement de modèles"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "summarization",
+          "text summary"
+        ],
+        "fr": [
+          "résumé automatique"
+        ]
+      },
+      "related": [
+        "model-inference",
+        "window-blinds"
+      ],
+      "subcategory": "inference-et-recherche",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "model-inference"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "window-blinds"
+        }
+      ]
+    },
+    {
+      "id": "text-tokenizer",
+      "labels": {
+        "en": "Text tokenizer",
+        "fr": "Découpage en jetons"
+      },
+      "meaning": {
+        "fr": "Afficher les frontières des jetons d’un texte."
+      },
+      "usage": {
+        "fr": "Afficher les frontières des jetons d’un texte."
+      },
+      "keywords": {
+        "en": [
+          "tokenization",
+          "text tokenizer",
+          "inference system",
+          "inference et recherche"
+        ],
+        "fr": [
+          "découpage en jetons",
+          "traitement de modèles"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "tokenization",
+          "text tokenizer"
+        ],
+        "fr": [
+          "découpage en jetons"
+        ]
+      },
+      "related": [
+        "model-inference",
+        "drum"
+      ],
+      "subcategory": "inference-et-recherche",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "model-inference"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "drum"
+        }
+      ]
+    },
+    {
+      "id": "token-stream",
+      "labels": {
+        "en": "Token stream",
+        "fr": "Flux de jetons"
+      },
+      "meaning": {
+        "fr": "Indiquer une réponse produite progressivement par fragments."
+      },
+      "usage": {
+        "fr": "Indiquer une réponse produite progressivement par fragments."
+      },
+      "keywords": {
+        "en": [
+          "streaming tokens",
+          "incremental output"
+        ],
+        "fr": [
+          "jetons",
+          "sortie progressive"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "streaming tokens",
+          "incremental output"
+        ],
+        "fr": [
+          "jetons",
+          "sortie progressive"
+        ]
+      },
+      "related": [
+        "status-live-pulse"
+      ]
+    },
+    {
+      "id": "tool-call",
+      "labels": {
+        "en": "Tool call",
+        "fr": "Appel d’outil"
+      },
+      "meaning": {
+        "fr": "Afficher une invocation structurée d’outil."
+      },
+      "usage": {
+        "fr": "Afficher une invocation structurée d’outil."
+      },
+      "keywords": {
+        "en": [
+          "function calling",
+          "tool call",
+          "inference system",
+          "inference et recherche"
+        ],
+        "fr": [
+          "appel d’outil",
+          "traitement de modèles"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "function calling",
+          "tool call"
+        ],
+        "fr": [
+          "appel d’outil"
+        ]
+      },
+      "related": [
+        "model-inference",
+        "unit-test"
+      ],
+      "subcategory": "inference-et-recherche",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "model-inference"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "unit-test"
+        }
+      ]
+    },
+    {
+      "id": "training-dataset",
+      "labels": {
+        "en": "Training dataset",
+        "fr": "Jeu d’entraînement"
+      },
+      "meaning": {
+        "fr": "Choisir un jeu d’exemples annotés pour entraîner un modèle."
+      },
+      "usage": {
+        "fr": "Choisir un jeu d’exemples annotés pour entraîner un modèle."
+      },
+      "keywords": {
+        "en": [
+          "training set",
+          "labeled data"
+        ],
+        "fr": [
+          "jeu annoté",
+          "entraînement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "training set",
+          "labeled data"
+        ],
+        "fr": [
+          "jeu annoté",
+          "entraînement"
+        ]
+      },
+      "related": [
+        "database",
+        "code-api"
+      ]
+    },
+    {
+      "id": "transfer-learning",
+      "labels": {
+        "en": "Transfer learning",
+        "fr": "Transfert d’apprentissage"
+      },
+      "meaning": {
+        "fr": "Réutiliser des représentations apprises pour une autre tâche."
+      },
+      "usage": {
+        "fr": "Réutiliser des représentations apprises pour une autre tâche."
+      },
+      "keywords": {
+        "en": [
+          "pretrained transfer",
+          "transfer learning",
+          "machine learning",
+          "apprentissage"
+        ],
+        "fr": [
+          "transfert d’apprentissage",
+          "apprentissage automatique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "pretrained transfer",
+          "transfer learning"
+        ],
+        "fr": [
+          "transfert d’apprentissage"
+        ]
+      },
+      "related": [
+        "model-evaluation",
+        "source-map"
+      ],
+      "subcategory": "apprentissage",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "model-evaluation"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "source-map"
+        }
+      ]
+    },
+    {
+      "id": "translation",
+      "labels": {
+        "en": "Translation",
+        "fr": "Traduction"
+      },
+      "meaning": {
+        "fr": "Traduire un contenu entre deux langues."
+      },
+      "usage": {
+        "fr": "Traduire un contenu entre deux langues."
+      },
+      "keywords": {
+        "en": [
+          "machine translation",
+          "translation",
+          "inference system",
+          "inference et recherche"
+        ],
+        "fr": [
+          "traduction",
+          "traitement de modèles"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "machine translation",
+          "translation"
+        ],
+        "fr": [
+          "traduction"
+        ]
+      },
+      "related": [
+        "model-inference",
+        "audit-sample"
+      ],
+      "subcategory": "inference-et-recherche",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "model-inference"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "audit-sample"
+        }
+      ]
+    },
+    {
+      "id": "vector-search",
+      "labels": {
+        "en": "Vector search",
+        "fr": "Recherche vectorielle"
+      },
+      "meaning": {
+        "fr": "Explorer les voisins d’un vecteur."
+      },
+      "usage": {
+        "fr": "Explorer les voisins d’un vecteur."
+      },
+      "keywords": {
+        "en": [
+          "similarity search",
+          "vector search"
+        ],
+        "fr": [
+          "recherche par similarité",
+          "recherche vectorielle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "similarity search",
+          "vector search"
+        ],
+        "fr": [
+          "recherche par similarité",
+          "recherche vectorielle"
+        ]
+      },
+      "related": [
+        "embedding-vector"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "schema": "pictarel.families/1",
+  "families": [
+    {
+      "id": "core",
+      "labels": {
+        "en": "Interface & navigation",
+        "fr": "Interface & navigation"
+      }
+    },
+    {
+      "id": "finance",
+      "labels": {
+        "en": "Finance & commerce",
+        "fr": "Finance & commerce"
+      }
+    },
+    {
+      "id": "dev",
+      "labels": {
+        "en": "Developer tools",
+        "fr": "Outils développeur"
+      }
+    },
+    {
+      "id": "infra",
+      "labels": {
+        "en": "Infrastructure & cloud",
+        "fr": "Infrastructure & cloud"
+      }
+    },
+    {
+      "id": "security",
+      "labels": {
+        "en": "Security & identity",
+        "fr": "Sécurité & identité"
+      }
+    },
+    {
+      "id": "communication",
+      "labels": {
+        "en": "Communication & collaboration",
+        "fr": "Communication & collaboration"
+      }
+    },
+    {
+      "id": "files",
+      "labels": {
+        "en": "Files & media",
+        "fr": "Fichiers & médias"
+      }
+    },
+    {
+      "id": "data",
+      "labels": {
+        "en": "Data & analytics",
+        "fr": "Données & analyse"
+      }
+    },
+    {
+      "id": "devices",
+      "labels": {
+        "en": "Devices & connectivity",
+        "fr": "Appareils & connectivité"
+      }
+    },
+    {
+      "id": "access",
+      "labels": {
+        "en": "Accessibility",
+        "fr": "Accessibilité"
+      }
+    },
+    {
+      "id": "ai",
+      "labels": {
+        "en": "Artificial intelligence",
+        "fr": "Intelligence artificielle"
+      }
+    },
+    {
+      "id": "design",
+      "labels": {
+        "en": "Design & creation",
+        "fr": "Design & création"
+      }
+    },
+    {
+      "id": "media",
+      "labels": {
+        "en": "Multimedia",
+        "fr": "Multimédia"
+      }
+    },
+    {
+      "id": "edu",
+      "labels": {
+        "en": "Education",
+        "fr": "Éducation"
+      }
+    },
+    {
+      "id": "science",
+      "labels": {
+        "en": "Science & research",
+        "fr": "Sciences & recherche"
+      }
+    },
+    {
+      "id": "health",
+      "labels": {
+        "en": "Health & care",
+        "fr": "Santé & soins"
+      }
+    },
+    {
+      "id": "transport",
+      "labels": {
+        "en": "Transport & logistics",
+        "fr": "Transport & logistique"
+      }
+    },
+    {
+      "id": "maps",
+      "labels": {
+        "en": "Maps & cartography",
+        "fr": "Cartographie"
+      }
+    },
+    {
+      "id": "energy",
+      "labels": {
+        "en": "Environment & energy",
+        "fr": "Environnement & énergie"
+      }
+    },
+    {
+      "id": "industry",
+      "labels": {
+        "en": "Industry & engineering",
+        "fr": "Industrie & ingénierie"
+      }
+    },
+    {
+      "id": "home",
+      "labels": {
+        "en": "Smart home",
+        "fr": "Maison connectée"
+      }
+    },
+    {
+      "id": "work",
+      "labels": {
+        "en": "Productivity",
+        "fr": "Productivité"
+      }
+    },
+    {
+      "id": "architecture",
+      "labels": {
+        "en": "Architecture & construction",
+        "fr": "Architecture & construction"
+      }
+    },
+    {
+      "id": "food",
+      "labels": {
+        "en": "Food & cooking",
+        "fr": "Cuisine & alimentation"
+      }
+    },
+    {
+      "id": "agri",
+      "labels": {
+        "en": "Agriculture",
+        "fr": "Agriculture"
+      }
+    },
+    {
+      "id": "sport",
+      "labels": {
+        "en": "Sport & activities",
+        "fr": "Sport & activités"
+      }
+    },
+    {
+      "id": "music",
+      "labels": {
+        "en": "Music & sound",
+        "fr": "Musique & son"
+      }
+    },
+    {
+      "id": "travel",
+      "labels": {
+        "en": "Hospitality & travel",
+        "fr": "Hôtellerie & tourisme"
+      }
+    },
+    {
+      "id": "law",
+      "labels": {
+        "en": "Law & administration",
+        "fr": "Droit & administration"
+      }
+    },
+    {
+      "id": "fashion",
+      "labels": {
+        "en": "Fashion & clothing",
+        "fr": "Mode & habillement"
+      }
+    },
+    {
+      "id": "electronics",
+      "labels": {
+        "en": "Electronics",
+        "fr": "Électronique"
+      }
+    },
+    {
+      "id": "math",
+      "labels": {
+        "en": "Mathematics",
+        "fr": "Mathématiques"
+      }
+    },
+    {
+      "id": "games",
+      "labels": {
+        "en": "Games & entertainment",
+        "fr": "Jeux & divertissement"
+      }
+    },
+    {
+      "id": "arts",
+      "labels": {
+        "en": "Arts & heritage",
+        "fr": "Arts & patrimoine"
+      }
+    },
+    {
+      "id": "people",
+      "labels": {
+        "en": "Human resources",
+        "fr": "Ressources humaines"
+      }
+    },
+    {
+      "id": "market",
+      "labels": {
+        "en": "Marketing",
+        "fr": "Marketing"
+      }
+    },
+    {
+      "id": "events",
+      "labels": {
+        "en": "Events & performances",
+        "fr": "Événements & spectacles"
+      }
+    }
+  ]
+}

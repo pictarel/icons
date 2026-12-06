@@ -1,0 +1,258 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "work",
+  "concepts": [
+    {
+      "id": "calendar-agenda",
+      "labels": {
+        "en": "Calendar agenda",
+        "fr": "Ordre du jour"
+      },
+      "meaning": {
+        "fr": "Afficher la succession des sujets d’une réunion."
+      },
+      "usage": {
+        "fr": "Afficher la succession des sujets d’une réunion."
+      },
+      "keywords": {
+        "en": [
+          "meeting agenda",
+          "calendar agenda"
+        ],
+        "fr": [
+          "programme de réunion",
+          "ordre du jour"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "meeting agenda",
+          "calendar agenda"
+        ],
+        "fr": [
+          "programme de réunion",
+          "ordre du jour"
+        ]
+      },
+      "related": [
+        "calendar-date"
+      ]
+    },
+    {
+      "id": "calendar-range",
+      "labels": {
+        "en": "Calendar range",
+        "fr": "Plage de dates"
+      },
+      "meaning": {
+        "fr": "Sélectionner plusieurs jours consécutifs."
+      },
+      "usage": {
+        "fr": "Sélectionner plusieurs jours consécutifs."
+      },
+      "keywords": {
+        "en": [
+          "date interval",
+          "calendar range"
+        ],
+        "fr": [
+          "intervalle de dates",
+          "plage de dates"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "date interval",
+          "calendar range"
+        ],
+        "fr": [
+          "intervalle de dates",
+          "plage de dates"
+        ]
+      },
+      "related": [
+        "calendar-date"
+      ]
+    },
+    {
+      "id": "gantt-chart",
+      "labels": {
+        "en": "Gantt chart",
+        "fr": "Diagramme de Gantt"
+      },
+      "meaning": {
+        "fr": "Planifier les durées et le chevauchement des tâches."
+      },
+      "usage": {
+        "fr": "Planifier les durées et le chevauchement des tâches."
+      },
+      "keywords": {
+        "en": [
+          "project timeline",
+          "gantt chart"
+        ],
+        "fr": [
+          "planning de projet",
+          "diagramme de gantt"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "project timeline",
+          "gantt chart"
+        ],
+        "fr": [
+          "planning de projet",
+          "diagramme de gantt"
+        ]
+      },
+      "related": [
+        "chart-range"
+      ]
+    },
+    {
+      "id": "kanban-board",
+      "labels": {
+        "en": "Kanban board",
+        "fr": "Tableau Kanban"
+      },
+      "meaning": {
+        "fr": "Répartir les tâches entre les étapes du travail."
+      },
+      "usage": {
+        "fr": "Répartir les tâches entre les étapes du travail."
+      },
+      "keywords": {
+        "en": [
+          "workflow board",
+          "kanban board"
+        ],
+        "fr": [
+          "tableau de suivi",
+          "tableau kanban"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "workflow board",
+          "kanban board"
+        ],
+        "fr": [
+          "tableau de suivi",
+          "tableau kanban"
+        ]
+      },
+      "related": [
+        "layout-columns"
+      ]
+    },
+    {
+      "id": "milestone",
+      "labels": {
+        "en": "Milestone",
+        "fr": "Jalon de projet"
+      },
+      "meaning": {
+        "fr": "Marquer un événement sur le calendrier du projet."
+      },
+      "usage": {
+        "fr": "Marquer un événement sur le calendrier du projet."
+      },
+      "keywords": {
+        "en": [
+          "project milestone",
+          "milestone"
+        ],
+        "fr": [
+          "étape clé",
+          "jalon de projet"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "project milestone",
+          "milestone"
+        ],
+        "fr": [
+          "étape clé",
+          "jalon de projet"
+        ]
+      },
+      "related": [
+        "flag-golive"
+      ]
+    },
+    {
+      "id": "sticky-note",
+      "labels": {
+        "en": "Sticky note",
+        "fr": "Note adhésive"
+      },
+      "meaning": {
+        "fr": "Déposer une note libre sur un tableau."
+      },
+      "usage": {
+        "fr": "Déposer une note libre sur un tableau."
+      },
+      "keywords": {
+        "en": [
+          "sticky memo",
+          "sticky note"
+        ],
+        "fr": [
+          "pense-bête",
+          "note adhésive"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "sticky memo",
+          "sticky note"
+        ],
+        "fr": [
+          "pense-bête",
+          "note adhésive"
+        ]
+      },
+      "related": [
+        "document-file"
+      ]
+    },
+    {
+      "id": "target-goal",
+      "labels": {
+        "en": "Target goal",
+        "fr": "Objectif"
+      },
+      "meaning": {
+        "fr": "Associer les tâches à un objectif mesurable."
+      },
+      "usage": {
+        "fr": "Associer les tâches à un objectif mesurable."
+      },
+      "keywords": {
+        "en": [
+          "objective",
+          "target goal"
+        ],
+        "fr": [
+          "but à atteindre",
+          "objectif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "objective",
+          "target goal"
+        ],
+        "fr": [
+          "but à atteindre",
+          "objectif"
+        ]
+      },
+      "related": [
+        "milestone"
+      ]
+    }
+  ]
+}

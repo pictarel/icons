@@ -1,0 +1,1231 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "travel",
+  "concepts": [
+    {
+      "id": "air-conditioning",
+      "labels": {
+        "en": "Air conditioning",
+        "fr": "Climatisation"
+      },
+      "meaning": {
+        "fr": "Filtrer les hébergements climatisés."
+      },
+      "usage": {
+        "fr": "Filtrer les hébergements climatisés."
+      },
+      "keywords": {
+        "en": [
+          "air conditioner",
+          "air conditioning",
+          "hotel amenities",
+          "hebergement"
+        ],
+        "fr": [
+          "climatisation",
+          "services hôteliers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "air conditioner",
+          "air conditioning"
+        ],
+        "fr": [
+          "climatisation"
+        ]
+      },
+      "related": [
+        "suitcase",
+        "smoke-detector"
+      ],
+      "subcategory": "hebergement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "suitcase"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "smoke-detector"
+        }
+      ]
+    },
+    {
+      "id": "baggage-carousel",
+      "labels": {
+        "en": "Baggage carousel",
+        "fr": "Tapis à bagages"
+      },
+      "meaning": {
+        "fr": "Retrouver le point de livraison des bagages."
+      },
+      "usage": {
+        "fr": "Retrouver le point de livraison des bagages."
+      },
+      "keywords": {
+        "en": [
+          "baggage claim",
+          "baggage carousel",
+          "hotel amenities",
+          "hebergement"
+        ],
+        "fr": [
+          "tapis à bagages",
+          "services hôteliers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "baggage claim",
+          "baggage carousel"
+        ],
+        "fr": [
+          "tapis à bagages"
+        ]
+      },
+      "related": [
+        "suitcase",
+        "status-warning--filled"
+      ],
+      "subcategory": "hebergement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "suitcase"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-warning--filled"
+        }
+      ]
+    },
+    {
+      "id": "bathtub",
+      "labels": {
+        "en": "Bathtub",
+        "fr": "Baignoire"
+      },
+      "meaning": {
+        "fr": "Sélectionner une chambre équipée d’une baignoire."
+      },
+      "usage": {
+        "fr": "Sélectionner une chambre équipée d’une baignoire."
+      },
+      "keywords": {
+        "en": [
+          "bath facility",
+          "bathtub",
+          "hotel amenities",
+          "hebergement"
+        ],
+        "fr": [
+          "baignoire",
+          "services hôteliers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "bath facility",
+          "bathtub"
+        ],
+        "fr": [
+          "baignoire"
+        ]
+      },
+      "related": [
+        "suitcase",
+        "bus"
+      ],
+      "subcategory": "hebergement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "suitcase"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "bus"
+        }
+      ]
+    },
+    {
+      "id": "boarding-pass",
+      "labels": {
+        "en": "Boarding pass",
+        "fr": "Carte d’embarquement"
+      },
+      "meaning": {
+        "fr": "Présenter un titre d’embarquement aérien."
+      },
+      "usage": {
+        "fr": "Présenter un titre d’embarquement aérien."
+      },
+      "keywords": {
+        "en": [
+          "flight boarding pass",
+          "boarding pass",
+          "hotel amenities",
+          "hebergement"
+        ],
+        "fr": [
+          "carte d’embarquement",
+          "services hôteliers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "flight boarding pass",
+          "boarding pass"
+        ],
+        "fr": [
+          "carte d’embarquement"
+        ]
+      },
+      "related": [
+        "suitcase",
+        "formula-bar"
+      ],
+      "subcategory": "hebergement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "suitcase"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "formula-bar"
+        }
+      ]
+    },
+    {
+      "id": "breakfast",
+      "labels": {
+        "en": "Breakfast",
+        "fr": "Petit-déjeuner"
+      },
+      "meaning": {
+        "fr": "Indiquer un petit-déjeuner compris."
+      },
+      "usage": {
+        "fr": "Indiquer un petit-déjeuner compris."
+      },
+      "keywords": {
+        "en": [
+          "breakfast included",
+          "breakfast",
+          "hotel amenities",
+          "hebergement"
+        ],
+        "fr": [
+          "petit-déjeuner",
+          "services hôteliers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "breakfast included",
+          "breakfast"
+        ],
+        "fr": [
+          "petit-déjeuner"
+        ]
+      },
+      "related": [
+        "suitcase",
+        "compound-interest"
+      ],
+      "subcategory": "hebergement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "suitcase"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "compound-interest"
+        }
+      ]
+    },
+    {
+      "id": "bunk-bed",
+      "labels": {
+        "en": "Bunk bed",
+        "fr": "Lits superposés"
+      },
+      "meaning": {
+        "fr": "Choisir un couchage en dortoir."
+      },
+      "usage": {
+        "fr": "Choisir un couchage en dortoir."
+      },
+      "keywords": {
+        "en": [
+          "hostel bunk",
+          "bunk bed",
+          "hotel amenities",
+          "hebergement"
+        ],
+        "fr": [
+          "lits superposés",
+          "services hôteliers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "hostel bunk",
+          "bunk bed"
+        ],
+        "fr": [
+          "lits superposés"
+        ]
+      },
+      "related": [
+        "suitcase",
+        "loop-region"
+      ],
+      "subcategory": "hebergement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "suitcase"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "loop-region"
+        }
+      ]
+    },
+    {
+      "id": "campfire",
+      "labels": {
+        "en": "Campfire",
+        "fr": "Feu de camp"
+      },
+      "meaning": {
+        "fr": "Repérer une aire de feu autorisée."
+      },
+      "usage": {
+        "fr": "Repérer une aire de feu autorisée."
+      },
+      "keywords": {
+        "en": [
+          "campfire area",
+          "campfire",
+          "hotel amenities",
+          "hebergement"
+        ],
+        "fr": [
+          "feu de camp",
+          "services hôteliers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "campfire area",
+          "campfire"
+        ],
+        "fr": [
+          "feu de camp"
+        ]
+      },
+      "related": [
+        "suitcase",
+        "status-warning--filled"
+      ],
+      "subcategory": "hebergement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "suitcase"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-warning--filled"
+        }
+      ]
+    },
+    {
+      "id": "campsite",
+      "labels": {
+        "en": "Campsite",
+        "fr": "Camping"
+      },
+      "meaning": {
+        "fr": "Localiser un emplacement de camping."
+      },
+      "usage": {
+        "fr": "Localiser un emplacement de camping."
+      },
+      "keywords": {
+        "en": [
+          "tent pitch",
+          "campsite",
+          "hotel amenities",
+          "hebergement"
+        ],
+        "fr": [
+          "camping",
+          "services hôteliers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "tent pitch",
+          "campsite"
+        ],
+        "fr": [
+          "camping"
+        ]
+      },
+      "related": [
+        "suitcase",
+        "status-warning--filled"
+      ],
+      "subcategory": "hebergement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "suitcase"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-warning--filled"
+        }
+      ]
+    },
+    {
+      "id": "concierge-cart",
+      "labels": {
+        "en": "Concierge cart",
+        "fr": "Chariot à bagages"
+      },
+      "meaning": {
+        "fr": "Demander le transport de bagages à l’hôtel."
+      },
+      "usage": {
+        "fr": "Demander le transport de bagages à l’hôtel."
+      },
+      "keywords": {
+        "en": [
+          "luggage trolley",
+          "concierge cart",
+          "hotel amenities",
+          "hebergement"
+        ],
+        "fr": [
+          "chariot à bagages",
+          "services hôteliers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "luggage trolley",
+          "concierge cart"
+        ],
+        "fr": [
+          "chariot à bagages"
+        ]
+      },
+      "related": [
+        "suitcase",
+        "customs"
+      ],
+      "subcategory": "hebergement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "suitcase"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "customs"
+        }
+      ]
+    },
+    {
+      "id": "customs",
+      "labels": {
+        "en": "Customs",
+        "fr": "Douane"
+      },
+      "meaning": {
+        "fr": "Identifier un point de déclaration douanière."
+      },
+      "usage": {
+        "fr": "Identifier un point de déclaration douanière."
+      },
+      "keywords": {
+        "en": [
+          "border declaration",
+          "customs",
+          "hotel amenities",
+          "hebergement"
+        ],
+        "fr": [
+          "douane",
+          "services hôteliers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "border declaration",
+          "customs"
+        ],
+        "fr": [
+          "douane"
+        ]
+      },
+      "related": [
+        "suitcase",
+        "scaffold"
+      ],
+      "subcategory": "hebergement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "suitcase"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "scaffold"
+        }
+      ]
+    },
+    {
+      "id": "do-not-disturb",
+      "labels": {
+        "en": "Do not disturb",
+        "fr": "Ne pas déranger"
+      },
+      "meaning": {
+        "fr": "Demander la tranquillité dans une chambre."
+      },
+      "usage": {
+        "fr": "Demander la tranquillité dans une chambre."
+      },
+      "keywords": {
+        "en": [
+          "door hanger",
+          "do not disturb",
+          "hotel amenities",
+          "hebergement"
+        ],
+        "fr": [
+          "ne pas déranger",
+          "services hôteliers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "door hanger",
+          "do not disturb"
+        ],
+        "fr": [
+          "ne pas déranger"
+        ]
+      },
+      "related": [
+        "suitcase",
+        "metronome"
+      ],
+      "subcategory": "hebergement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "suitcase"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "metronome"
+        }
+      ]
+    },
+    {
+      "id": "double-bed",
+      "labels": {
+        "en": "Double bed",
+        "fr": "Lit double"
+      },
+      "meaning": {
+        "fr": "Choisir une chambre pour deux personnes."
+      },
+      "usage": {
+        "fr": "Choisir une chambre pour deux personnes."
+      },
+      "keywords": {
+        "en": [
+          "double room",
+          "double bed",
+          "hotel amenities",
+          "hebergement"
+        ],
+        "fr": [
+          "lit double",
+          "services hôteliers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "double room",
+          "double bed"
+        ],
+        "fr": [
+          "lit double"
+        ]
+      },
+      "related": [
+        "suitcase",
+        "harvest-crate"
+      ],
+      "subcategory": "hebergement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "suitcase"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "harvest-crate"
+        }
+      ]
+    },
+    {
+      "id": "hair-dryer",
+      "labels": {
+        "en": "Hair dryer",
+        "fr": "Sèche-cheveux"
+      },
+      "meaning": {
+        "fr": "Indiquer un appareil de séchage dans la chambre."
+      },
+      "usage": {
+        "fr": "Indiquer un appareil de séchage dans la chambre."
+      },
+      "keywords": {
+        "en": [
+          "hairdryer",
+          "hair dryer",
+          "hotel amenities",
+          "hebergement"
+        ],
+        "fr": [
+          "sèche-cheveux",
+          "services hôteliers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "hairdryer",
+          "hair dryer"
+        ],
+        "fr": [
+          "sèche-cheveux"
+        ]
+      },
+      "related": [
+        "suitcase",
+        "mushroom"
+      ],
+      "subcategory": "hebergement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "suitcase"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "mushroom"
+        }
+      ]
+    },
+    {
+      "id": "hotel",
+      "labels": {
+        "en": "Hotel",
+        "fr": "Hôtel"
+      },
+      "meaning": {
+        "fr": "Identifier un établissement d’hébergement."
+      },
+      "usage": {
+        "fr": "Identifier un établissement d’hébergement."
+      },
+      "keywords": {
+        "en": [
+          "hotel property",
+          "hotel",
+          "hotel amenities",
+          "hebergement"
+        ],
+        "fr": [
+          "hôtel",
+          "services hôteliers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "hotel property",
+          "hotel"
+        ],
+        "fr": [
+          "hôtel"
+        ]
+      },
+      "related": [
+        "suitcase",
+        "consent-record"
+      ],
+      "subcategory": "hebergement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "suitcase"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "consent-record"
+        }
+      ]
+    },
+    {
+      "id": "laundry-service",
+      "labels": {
+        "en": "Laundry service",
+        "fr": "Service de blanchisserie"
+      },
+      "meaning": {
+        "fr": "Demander le lavage du linge."
+      },
+      "usage": {
+        "fr": "Demander le lavage du linge."
+      },
+      "keywords": {
+        "en": [
+          "hotel laundry",
+          "laundry service",
+          "hotel amenities",
+          "hebergement"
+        ],
+        "fr": [
+          "service de blanchisserie",
+          "services hôteliers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "hotel laundry",
+          "laundry service"
+        ],
+        "fr": [
+          "service de blanchisserie"
+        ]
+      },
+      "related": [
+        "suitcase",
+        "status-error--filled"
+      ],
+      "subcategory": "hebergement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "suitcase"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-error--filled"
+        }
+      ]
+    },
+    {
+      "id": "luggage-locker",
+      "labels": {
+        "en": "Luggage locker",
+        "fr": "Consigne à bagages"
+      },
+      "meaning": {
+        "fr": "Localiser une consigne en gare ou à l’hôtel."
+      },
+      "usage": {
+        "fr": "Localiser une consigne en gare ou à l’hôtel."
+      },
+      "keywords": {
+        "en": [
+          "left luggage",
+          "luggage locker",
+          "hotel amenities",
+          "hebergement"
+        ],
+        "fr": [
+          "consigne à bagages",
+          "services hôteliers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "left luggage",
+          "luggage locker"
+        ],
+        "fr": [
+          "consigne à bagages"
+        ]
+      },
+      "related": [
+        "suitcase",
+        "conditional-format"
+      ],
+      "subcategory": "hebergement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "suitcase"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "conditional-format"
+        }
+      ]
+    },
+    {
+      "id": "passport",
+      "labels": {
+        "en": "Passport",
+        "fr": "Passeport"
+      },
+      "meaning": {
+        "fr": "Identifier le document de voyage requis."
+      },
+      "usage": {
+        "fr": "Identifier le document de voyage requis."
+      },
+      "keywords": {
+        "en": [
+          "travel document",
+          "passport",
+          "hotel amenities",
+          "hebergement"
+        ],
+        "fr": [
+          "passeport",
+          "services hôteliers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "travel document",
+          "passport"
+        ],
+        "fr": [
+          "passeport"
+        ]
+      },
+      "related": [
+        "suitcase",
+        "vision-chart"
+      ],
+      "subcategory": "hebergement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "suitcase"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "vision-chart"
+        }
+      ]
+    },
+    {
+      "id": "picnic-table",
+      "labels": {
+        "en": "Picnic table",
+        "fr": "Table de pique-nique"
+      },
+      "meaning": {
+        "fr": "Localiser une aire de pique-nique."
+      },
+      "usage": {
+        "fr": "Localiser une aire de pique-nique."
+      },
+      "keywords": {
+        "en": [
+          "picnic area",
+          "picnic table",
+          "hotel amenities",
+          "hebergement"
+        ],
+        "fr": [
+          "table de pique-nique",
+          "services hôteliers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "picnic area",
+          "picnic table"
+        ],
+        "fr": [
+          "table de pique-nique"
+        ]
+      },
+      "related": [
+        "suitcase",
+        "play-resume"
+      ],
+      "subcategory": "hebergement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "suitcase"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "play-resume"
+        }
+      ]
+    },
+    {
+      "id": "pool-ladder",
+      "labels": {
+        "en": "Pool ladder",
+        "fr": "Piscine"
+      },
+      "meaning": {
+        "fr": "Repérer une piscine ouverte aux voyageurs."
+      },
+      "usage": {
+        "fr": "Repérer une piscine ouverte aux voyageurs."
+      },
+      "keywords": {
+        "en": [
+          "swimming pool",
+          "pool ladder",
+          "hotel amenities",
+          "hebergement"
+        ],
+        "fr": [
+          "piscine",
+          "services hôteliers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "swimming pool",
+          "pool ladder"
+        ],
+        "fr": [
+          "piscine"
+        ]
+      },
+      "related": [
+        "suitcase",
+        "milk-carton"
+      ],
+      "subcategory": "hebergement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "suitcase"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "milk-carton"
+        }
+      ]
+    },
+    {
+      "id": "reception-desk",
+      "labels": {
+        "en": "Reception desk",
+        "fr": "Accueil hôtelier"
+      },
+      "meaning": {
+        "fr": "Repérer le comptoir d’accueil."
+      },
+      "usage": {
+        "fr": "Repérer le comptoir d’accueil."
+      },
+      "keywords": {
+        "en": [
+          "front desk",
+          "reception desk",
+          "hotel amenities",
+          "hebergement"
+        ],
+        "fr": [
+          "accueil hôtelier",
+          "services hôteliers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "front desk",
+          "reception desk"
+        ],
+        "fr": [
+          "accueil hôtelier"
+        ]
+      },
+      "related": [
+        "suitcase",
+        "petty-cash"
+      ],
+      "subcategory": "hebergement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "suitcase"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "petty-cash"
+        }
+      ]
+    },
+    {
+      "id": "room-cleaning",
+      "labels": {
+        "en": "Room cleaning",
+        "fr": "Ménage de chambre"
+      },
+      "meaning": {
+        "fr": "Programmer le passage du service de ménage."
+      },
+      "usage": {
+        "fr": "Programmer le passage du service de ménage."
+      },
+      "keywords": {
+        "en": [
+          "housekeeping",
+          "room cleaning",
+          "hotel amenities",
+          "hebergement"
+        ],
+        "fr": [
+          "ménage de chambre",
+          "services hôteliers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "housekeeping",
+          "room cleaning"
+        ],
+        "fr": [
+          "ménage de chambre"
+        ]
+      },
+      "related": [
+        "suitcase",
+        "waterfall-chart"
+      ],
+      "subcategory": "hebergement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "suitcase"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "waterfall-chart"
+        }
+      ]
+    },
+    {
+      "id": "room-keycard",
+      "labels": {
+        "en": "Room keycard",
+        "fr": "Carte de chambre"
+      },
+      "meaning": {
+        "fr": "Identifier une carte d’accès à la chambre."
+      },
+      "usage": {
+        "fr": "Identifier une carte d’accès à la chambre."
+      },
+      "keywords": {
+        "en": [
+          "hotel key card",
+          "room keycard",
+          "hotel amenities",
+          "hebergement"
+        ],
+        "fr": [
+          "carte de chambre",
+          "services hôteliers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "hotel key card",
+          "room keycard"
+        ],
+        "fr": [
+          "carte de chambre"
+        ]
+      },
+      "related": [
+        "suitcase",
+        "status-verified-seal"
+      ],
+      "subcategory": "hebergement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "suitcase"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-verified-seal"
+        }
+      ]
+    },
+    {
+      "id": "service-bell",
+      "labels": {
+        "en": "Service bell",
+        "fr": "Clochette d’accueil"
+      },
+      "meaning": {
+        "fr": "Appeler le personnel d’accueil."
+      },
+      "usage": {
+        "fr": "Appeler le personnel d’accueil."
+      },
+      "keywords": {
+        "en": [
+          "reception bell",
+          "service bell",
+          "hotel amenities",
+          "hebergement"
+        ],
+        "fr": [
+          "clochette d’accueil",
+          "services hôteliers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "reception bell",
+          "service bell"
+        ],
+        "fr": [
+          "clochette d’accueil"
+        ]
+      },
+      "related": [
+        "suitcase",
+        "status-warning--filled"
+      ],
+      "subcategory": "hebergement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "suitcase"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-warning--filled"
+        }
+      ]
+    },
+    {
+      "id": "shower",
+      "labels": {
+        "en": "Shower",
+        "fr": "Douche"
+      },
+      "meaning": {
+        "fr": "Indiquer une douche disponible."
+      },
+      "usage": {
+        "fr": "Indiquer une douche disponible."
+      },
+      "keywords": {
+        "en": [
+          "shower facility",
+          "shower",
+          "hotel amenities",
+          "hebergement"
+        ],
+        "fr": [
+          "douche",
+          "services hôteliers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "shower facility",
+          "shower"
+        ],
+        "fr": [
+          "douche"
+        ]
+      },
+      "related": [
+        "suitcase",
+        "expense-report"
+      ],
+      "subcategory": "hebergement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "suitcase"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "expense-report"
+        }
+      ]
+    },
+    {
+      "id": "travel-itinerary",
+      "labels": {
+        "en": "Travel itinerary",
+        "fr": "Carnet de voyage"
+      },
+      "meaning": {
+        "fr": "Regrouper les étapes et réservations d’un voyage."
+      },
+      "usage": {
+        "fr": "Regrouper les étapes et réservations d’un voyage."
+      },
+      "keywords": {
+        "en": [
+          "trip agenda",
+          "travel itinerary",
+          "hotel amenities",
+          "hebergement"
+        ],
+        "fr": [
+          "carnet de voyage",
+          "services hôteliers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "trip agenda",
+          "travel itinerary"
+        ],
+        "fr": [
+          "carnet de voyage"
+        ]
+      },
+      "related": [
+        "suitcase",
+        "vision-chart"
+      ],
+      "subcategory": "hebergement",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "suitcase"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "vision-chart"
+        }
+      ]
+    }
+  ]
+}
