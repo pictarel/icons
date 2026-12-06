@@ -25,7 +25,7 @@ export function createIcon(name, collection, layers, flags) {
         const root = { xmlns: 'http://www.w3.org/2000/svg', width: props.size, height: props.size, viewBox, fill: 'none', ...a11yAttributes(props.title, attrs) }
         if (props.color != null) root.color = props.color
         const paths = layers.map((layer) => h('path', layerAttributes(layer, contract, heavy, tint)))
-        return h('svg', root, slots.default ? [...paths, slots.default()] : paths)
+        return h('svg', root, slots.default ? [...paths, ...slots.default()] : paths)
       }
     },
   })

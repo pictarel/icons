@@ -31,13 +31,33 @@ Consequences for Pictarel:
 4. **Check third-party resemblance.** Before going public, run a similarity review of the masters against major open icon sets and brand marks. Internal comparisons so far cover Pictarel against itself only.
 5. **Contributor terms.** Adopt a Developer Certificate of Origin (`Signed-off-by`) for contributions, including a statement that contributed drawings do not reproduce third-party work.
 
+## Direction given (December 2026)
+
+The project owners stated a preference for **MIT for code and drawings**, a **separate policy for the name and logo**, and the **DCO** for contributions. The corresponding documents are prepared as drafts, none adopted:
+
+- [legal/LICENSE.draft](legal/LICENSE.draft): MIT text, copyright holder to confirm;
+- [legal/TRADEMARKS.draft.md](legal/TRADEMARKS.draft.md): name and logo policy;
+- [legal/DCO.md](legal/DCO.md): sign-off rule and the DCO 1.1 text.
+
+## Reservations on redistribution rights
+
+These points must be cleared before any license is applied; the license can only pass on rights the licensor holds.
+
+1. **Chain of title.** The drawings were produced for Kadryza Icons. The future licensor must hold the rights, or a written assignment or license from whoever holds them, including the right to sublicense under MIT.
+2. **AI-assisted creation.** Protection exists only for the human contribution (see above). MIT still states intent and disclaims warranties; it does not create rights in unprotectable parts.
+3. **Generation tool terms.** The terms of every tool used to produce drawings must allow open-source redistribution of the output. Not verified yet.
+4. **Third-party resemblance.** No similarity review against major icon sets, fonts and brand marks has been run yet. Brand-like glyphs (payment, social, operators) deserve particular care.
+5. **Contributed metadata.** Labels and meanings written for Kadryza must not contain product-confidential wording; the Phase 1 audit removed internal fields, and the remaining text is generic.
+6. **Name.** No trademark search for "Pictarel" was made; the name policy is only a statement of intent until then.
+7. **Jurisdictions.** Only United States sources were reviewed.
+
 ## Decision needed
 
-1. Adopt MIT for code, drawings and metadata (recommended), or MIT for code plus CC0 for drawings.
-2. Confirm the copyright holder line (proposed: `Copyright (c) 2026 Kadryza and Pictarel contributors`).
-3. Approve the trademark notice and the DCO policy.
+1. Adopt MIT for code, drawings and metadata (preferred), or MIT for code plus CC0 for drawings.
+2. Confirm the copyright holder line in `legal/LICENSE.draft` and the chain of title (reservation 1).
+3. Approve the trademark policy and the DCO, and decide when the DCO check is enforced.
 
-Once decided: add `LICENSE`, set `license` in every `package.json`, record the decision in `docs/decisions/0002-license.md`.
+Once decided: move the draft to `LICENSE`, set `license` in every `package.json` (the repository check refuses anything but `UNLICENSED` until then, so the change is deliberate), adopt `TRADEMARKS.md`, and record the decision in `docs/decisions/0002-license.md`.
 
 ## Sources
 

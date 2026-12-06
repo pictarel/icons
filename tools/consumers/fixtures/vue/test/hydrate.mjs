@@ -1,10 +1,9 @@
 // Hydration of server-rendered icons in a DOM (jsdom), then a reactive update.
 import assert from 'node:assert/strict'
-import { JSDOM } from 'jsdom'
+import { installDom } from '../shared/dom.mjs'
 import { report } from '../shared/scenarios.mjs'
 
-const dom = new JSDOM('<!doctype html><html><body><div id="app"></div></body></html>')
-Object.assign(globalThis, { window: dom.window, document: dom.window.document, navigator: dom.window.navigator, SVGElement: dom.window.SVGElement, Element: dom.window.Element, Node: dom.window.Node })
+await installDom('<div id="app"></div>')
 
 const { createSSRApp, h, ref, nextTick } = await import('vue')
 const { renderToString } = await import('vue/server-renderer')

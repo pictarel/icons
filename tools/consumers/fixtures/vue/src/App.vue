@@ -12,7 +12,8 @@ const accent = ref<string | undefined>('#e11d48')
     <ShareIcon class="icon" :accent="accent" title="Share" @click="accent = undefined" />
     <CheckIcon bold :size="20" aria-label="Done" />
     <StatusSuccessFilledIcon color="#15803d" size="1.5em" />
-    <CloseXIcon data-testid="close" />
+    <!-- strictTemplates rejects data-* attributes on components; bind them as an object -->
+    <CloseXIcon v-bind="{ 'data-testid': 'close' }" />
     <RedoIcon :size="16" />
     <!-- @vue-expect-error bold is not available on ShareIcon -->
     <ShareIcon bold />

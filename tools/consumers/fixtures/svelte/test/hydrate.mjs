@@ -1,13 +1,10 @@
 // Hydration of the server-rendered app with a development client bundle (jsdom).
 import assert from 'node:assert/strict'
-import { JSDOM } from 'jsdom'
+import { installDom } from '../shared/dom.mjs'
 import { report } from '../shared/scenarios.mjs'
 import { renderApp } from '../dist-ssr/entry-server.js'
 
-const dom = new JSDOM('<!doctype html><html><body><div id="app"></div></body></html>')
-for (const key of ['window', 'document', 'navigator', 'Node', 'Element', 'HTMLElement', 'SVGElement', 'Text', 'Comment', 'getComputedStyle', 'requestAnimationFrame', 'MutationObserver']) {
-  if (dom.window[key] !== undefined) globalThis[key] = key === 'window' ? dom.window : dom.window[key]
-}
+await installDom('<div id="app"></div>')
 
 const results = []
 const warnings = []

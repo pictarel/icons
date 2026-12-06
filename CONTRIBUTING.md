@@ -41,6 +41,14 @@ Green checks are necessary, not sufficient: maintainers also review the meaning,
 
 Conventional style: `feat(registre): add OS-45 lot`, `fix(core): ...`, `docs: ...`.
 
+## Sign-off (proposed)
+
+External contributions will require a Developer Certificate of Origin sign-off (`git commit -s`), including for drawings. See [docs/legal/DCO.md](docs/legal/DCO.md). Not enforced until the public release.
+
+## Distribution packages
+
+`packages/react`, `packages/vue`, `packages/svelte` and `packages/svg` are generated: edit the generators in `packages/core/src/targets/`, never `dist/`. After a change, run `npm run manifest` and review the `dist.sha256` diffs, then `npm run consumers` on a machine that can install the frameworks (the dev VPS or CI). See [docs/frameworks.md](docs/frameworks.md).
+
 ## Conduct
 
 Participation is governed by the [Code of Conduct](CODE_OF_CONDUCT.md).

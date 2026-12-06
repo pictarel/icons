@@ -1,10 +1,9 @@
 // Hydration of server-rendered icons in a DOM (jsdom), then client updates and ref.
 import assert from 'node:assert/strict'
-import { JSDOM } from 'jsdom'
+import { installDom } from '../shared/dom.mjs'
 import { report } from '../shared/scenarios.mjs'
 
-const dom = new JSDOM('<!doctype html><html><body><div id="root"></div></body></html>')
-Object.assign(globalThis, { window: dom.window, document: dom.window.document, navigator: dom.window.navigator, HTMLElement: dom.window.HTMLElement, SVGElement: dom.window.SVGElement, Node: dom.window.Node })
+await installDom('<div id="root"></div>')
 globalThis.IS_REACT_ACT_ENVIRONMENT = true
 
 const { createElement, act, createRef, useState } = await import('react')

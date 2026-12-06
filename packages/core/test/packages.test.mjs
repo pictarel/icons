@@ -1,0 +1,54 @@
+// Publication policy of the distribution packages.
+import assert from 'node:assert/strict'
+import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+import { test } from 'node:test'
+import { verifyPackages } from '../src/packages.mjs'
+
+const good = (pkg, extra = {}) => ({
+  name: `@pictarel/${pkg}`,
+  version: '0.1.0',
+  private: true,
+  type: 'module',
+  license: 'UNLICENSED',
+  sideEffects: false,
+  files: ['dist'],
+  exports: { '.': { types: './dist/index.d.ts', default: './dist/index.js' }, './registre/*': './dist/registre/*.js', './package.json': './package.json' },
+  peerDependencies: { react: '^19.0.0' },
+  ...extra,
+})
+const outputs = new Map([['index.js', ''], ['index.d.ts', ''], ['registre/check.js', '']])
+
+function verify(meta) {
+  const root = mkdtempSync(join(tmpdir(), 'pictarel-pkg-'))
+  mkdirSync(join(root, 'packages', 'react'), { recursive: true })
+  writeFileSync(join(root, 'packages', 'react', 'package.json'), JSON.stringify(meta))
+  return verifyPackages(root, new Map([['react', outputs]]))
+}
+
+test('a conforming package passes', () => assert.deepEqual(verify(good('react')), []))
+
+test('runtime dependencies, install scripts and a public publish config are refused', () => {
+  assert.match(verify(good('react', { dependencies: { clsx: '1' } })).join(), /dependencies is not allowed/)
+  assert.match(verify(good('react', { scripts: { postinstall: 'node x' } })).join(), /lifecycle scripts/)
+  assert.match(verify(good('react', { publishConfig: { access: 'public' } })).join(), /publishConfig/)
+  assert.match(verify(good('react', { private: false })).join(), /private/)
+  assert.match(verify(good('react', { license: 'MIT' })).join(), /UNLICENSED/)
+})
+
+test('peers are exactly the framework, exports must resolve to generated files', () => {
+  assert.match(verify(good('react', { peerDependencies: { react: '*', 'react-dom': '*' } })).join(), /peerDependencies must be exactly \[react\]/)
+  assert.match(verify(good('react', { exports: { '.': './dist/missing.js' } })).join(), /resolves to no generated file/)
+  assert.match(verify(good('react', { sideEffects: true })).join(), /sideEffects/)
+  assert.match(verify(good('react', { files: ['dist', 'src'] })).join(), /files must be/)
+})
+
+test('packages must share one version', () => {
+  const root = mkdtempSync(join(tmpdir(), 'pictarel-pkg-'))
+  for (const [pkg, version] of [['react', '0.1.0'], ['svg', '0.2.0']]) {
+    mkdirSync(join(root, 'packages', pkg), { recursive: true })
+    writeFileSync(join(root, 'packages', pkg, 'package.json'), JSON.stringify(good(pkg, { version, peerDependencies: pkg === 'svg' ? undefined : { react: '^19' } })))
+  }
+  assert.match(verifyPackages(root, new Map([['react', outputs], ['svg', outputs]])).join(), /share one version/)
+})

@@ -16,6 +16,11 @@ All notable changes are documented here. The project follows [Semantic Versionin
 - CI: zero-dependency policy, full check, strict lot validation, tests, reproducible build on Node 22 and 24.
 - Documentation: architecture, SVG contract, icon guide, catalog, consumers, provenance, licensing recommendation, decision records.
 
+- Framework packages generated from the canonical nodes (private, not published): `@pictarel/react` (React 18.2+ and 19, Next.js), `@pictarel/vue` (Vue 3.3+, Nuxt), `@pictarel/svelte` (Svelte 5, SvelteKit). One module per icon, typed props (`size`, `color`, `accent`, `bold` where allowed, `title`), decorative by default, SSR and hydration safe, tree-shakeable.
+- Per-package fingerprints and publication policy checks; consumer suite installing the packed packages in React, React 18, Next.js, Vue, Nuxt, Svelte, SvelteKit and four bundlers; private-resource scan in CI.
+- Optical-area review tracking for the 44 masters awaiting an art review (drawings unchanged).
+- Draft license (MIT), name and logo policy, and DCO, not adopted.
+
 ### Preserved
 
 - Concept identifiers, geometry and SHA-256 fingerprints of every earlier master. The `data-kz-tone` accent attribute keeps its name.
