@@ -1,0 +1,6 @@
+# Canonical masters and every text file are stored with LF line endings.
+# Fingerprints (SHA-256) are computed on these exact bytes.
+* text=auto eol=lf
+*.svg text eol=lf
+*.json text eol=lf
+*.png binary
