@@ -32,7 +32,7 @@ Imports:
 | `import { CheckIcon } from '@pictarel/svelte/registre'` | Registre explicitly |
 | `import CheckIcon from '@pictarel/svelte/registre/check'` | one component |
 
-Production builds tree-shake named imports from the root. **Prefer deep imports** in large apps: with a barrel import, the dev server and the build still have to compile every `.svelte` file the barrel names, which costs seconds (see the measurements in `docs/frameworks.md`).
+Production builds tree-shake named imports from the root: one icon costs about 1 KB gzipped either way. **Prefer deep imports** in large apps: with a root import, the build still compiles the `.svelte` files the barrel names, measured at 1.6 to 2.8 s for one icon against 25 to 65 ms with a deep import (see `docs/frameworks.md`).
 
 ## Props
 

@@ -78,6 +78,54 @@ Layers render exactly as in the master: stroke layers with `stroke="currentColor
 
 The SSR scenarios are shared (`tools/consumers/shared/scenarios.mjs`), so the three frameworks are held to the same expectations.
 
+## Measurements
+
+From the consumer suite on GitHub Actions (Node 24, 2026-12-06); byte counts are identical on the dev VPS, times vary by machine. The framework runtime (react, vue, svelte) is external: sizes are Pictarel code only, runtime included, minified. "Icons" counts the icons whose full geometry is present in the output; every case matched its expectation (1, 10 or 1 252).
+
+| Package | Case | Vite 8 (Rolldown) | esbuild 0.28 | Rollup 4.70 | webpack 5.113 |
+|---|---|---|---|---|---|
+| react | 1 icon, root import | 915 B gz | 744 B gz | 720 B gz | 741 B gz |
+| react | 10 icons, root import | 1.8 KB gz | 1.7 KB gz | 1.6 KB gz | 1.6 KB gz |
+| react | all 1 252 icons | 94.7 KB gz | 92.4 KB gz | 91.5 KB gz | 93.2 KB gz |
+| vue | 1 icon, root import | 911 B gz | 727 B gz | 704 B gz | 731 B gz |
+| vue | 10 icons, root import | 1.8 KB gz | 1.6 KB gz | 1.6 KB gz | 1.6 KB gz |
+| vue | all 1 252 icons | 94.7 KB gz | 92.4 KB gz | 91.5 KB gz | 93.2 KB gz |
+| svelte | 1 icon, root import | 1.2 KB gz | | 960 B gz | |
+| svelte | 10 icons, root import | 2.3 KB gz | | 2.0 KB gz | |
+| svelte | all 1 252 icons | 118 KB gz | | 105 KB gz | |
+
+A root import and a deep import of one icon give the same bytes with every bundler: the barrel is fully tree-shaken. Each additional icon costs about 100 bytes gzipped.
+
+Build time of the one-icon case (Actions runner):
+
+| Package | Root import | Deep import |
+|---|---|---|
+| react, vue (Vite, esbuild) | 0.1 to 0.2 s | 4 to 22 ms |
+| react, vue (Rollup) | 1.5 to 1.9 s | 12 to 24 ms |
+| svelte (Vite, Rollup) | 1.6 to 2.8 s | 25 to 65 ms |
+
+The root barrel names 1 252 modules; bundlers drop the unused ones but still read them, and Svelte compiles every `.svelte` file it reaches. Deep imports are recommended for Svelte apps and for large codebases where build time matters; root imports stay convenient and produce the same output.
+
+Packed sizes (npm pack): `@pictarel/react` 187 KB (917 KB unpacked, 2 513 files), `@pictarel/vue` 187 KB (916 KB), `@pictarel/svelte` 177 KB (1.0 MB), `@pictarel/svg` 443 KB (2.7 MB). Packing twice gives byte-identical tarballs.
+
+## Supported versions
+
+| Package | Verified | Declared peer |
+|---|---|---|
+| `@pictarel/react` | React 19.3.1 and 18.3.1, Next.js 16.5.0, Vite 8.4.1, TypeScript 6.0.3 | `react ^18.2.0 \|\| ^19.0.0` |
+| `@pictarel/vue` | Vue 3.5.47, Nuxt 4.7.1, Vite 8.4.1, vue-tsc 3.4.0, TypeScript 6.0.3 | `vue ^3.3.0` |
+| `@pictarel/svelte` | Svelte 5.60.2, SvelteKit 3.5.0, Vite 8.4.1, svelte-check 4.7.9, TypeScript 6.0.3 | `svelte ^5.0.0` |
+
+Lower bounds inside the declared ranges (React 18.2, Vue 3.3, early Svelte 5) are declared from the APIs used, not tested. TypeScript 7.0 (native port) was not tested: svelte-check 4.7 and SvelteKit 3.5 require TypeScript 6 or 7.1+.
+
+## Limitations
+
+- ES modules only, no CommonJS build.
+- Vue with `strictTemplates`: `vue-tsc` checks attributes on components in camelCase, so `data-*` attributes are rejected on any component that does not declare them. Bind them as an object: `<CloseXIcon v-bind="{ 'data-testid': 'close' }" />`. `aria-*`, `class` and `style` work directly.
+- The accent can be set per icon (`accent`) or with CSS on `[data-kz-tone="accent"]`; there is no global theme provider.
+- The `pulse` animation of the collection rules is not exposed by the components yet.
+- Svelte components are compiled by the consumer: the package follows the app's Svelte version and settings, and root imports cost build time (see above).
+
 ## Adding a framework
 
 1. Add `packages/core/src/targets/<framework>.mjs` that turns `{ groups, defaultCollection }` into a `Map` of dist files, reusing `RUNTIME_FUNCTIONS`, `contractsSource` and the per-icon `layers` and `flags`.

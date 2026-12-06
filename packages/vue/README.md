@@ -46,7 +46,7 @@ Names follow the icon name: `arrow-right` is `ArrowRightIcon`. Imports:
 | `bold` | `boolean` | `false` | heavier weight (2.25), typed only on glyphs that allow it |
 | `title` | `string` | | accessible name |
 
-Other attributes (`class`, `style`, `aria-*`, `data-*`, listeners) fall through to the `<svg>`. The default slot is rendered after the icon layers. Types include the SVG attributes, so templates type-check with `strictTemplates`.
+Other attributes (`class`, `style`, `aria-*`, `data-*`, listeners) fall through to the `<svg>`. The default slot is rendered after the icon layers. Types include the SVG attributes, so templates type-check with `strictTemplates`; under that option `vue-tsc` rejects `data-*` attributes on components, bind them as an object: `v-bind="{ 'data-testid': 'close' }"`.
 
 ## Accessibility, accent, SSR
 
