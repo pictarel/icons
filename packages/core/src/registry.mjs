@@ -51,10 +51,20 @@ export function loadCollection(dir) {
   const drawings = new Map(Object.entries(drawingsDoc.concepts ?? {}))
   const files = new Map()
   const derived = new Map()
+  // Identifiers become file names: refuse anything that is not a plain identifier
+  // before any path is built, whichever command loads the collection.
+  if (!CONCEPT_ID.test(meta.id ?? '')) throw new Error(`${dir}: invalid collection id "${meta.id}"`)
   for (const [concept, d] of drawings) {
-    for (const [variant, lot] of Object.entries(d.variants ?? {})) files.set(fileOf(concept, variant), { concept, variant, lot })
+    if (!CONCEPT_ID.test(concept)) throw new Error(`${meta.id}/drawings.json: invalid concept id "${concept}"`)
+    for (const [variant, lot] of Object.entries(d.variants ?? {})) {
+      if (variant !== 'default' && !VARIANT_ID.test(variant)) throw new Error(`${meta.id}/drawings.json: invalid variant "${variant}" for ${concept}`)
+      files.set(fileOf(concept, variant), { concept, variant, lot })
+    }
     const mirror = d.generated?.mirror
-    if (mirror?.id) derived.set(mirror.id, { from: concept, kind: 'mirror' })
+    if (mirror?.id) {
+      if (!CONCEPT_ID.test(mirror.id)) throw new Error(`${meta.id}/drawings.json: invalid mirror id "${mirror.id}"`)
+      derived.set(mirror.id, { from: concept, kind: 'mirror' })
+    }
   }
   return {
     id: meta.id,

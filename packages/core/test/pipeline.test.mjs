@@ -152,6 +152,22 @@ test('tampering is detected: edited master, stray file, missing provenance, stal
   assert.deepEqual(checkRepository(root).errors, [])
 })
 
+test('drawings.json keys that are not plain identifiers are refused at load time', () => {
+  const file = join(root, 'collections/demo/drawings.json')
+  const original = readFileSync(file, 'utf8')
+  for (const bad of ['../escape', 'Alpha', 'a/b']) {
+    const data = JSON.parse(original)
+    data.concepts[bad] = { variants: { default: 'demo-1' } }
+    writeFileSync(file, json(data))
+    assert.throws(() => loadRegistry(root), /invalid concept id/, bad)
+  }
+  const data = JSON.parse(original)
+  data.concepts.alpha.variants['../x'] = 'demo-1'
+  writeFileSync(file, json(data))
+  assert.throws(() => loadRegistry(root), /invalid variant/)
+  writeFileSync(file, original)
+})
+
 test('catalog policy: reserved ids, unknown relations and label collisions are refused', () => {
   const file = join(root, 'catalog/concepts/core.json')
   const original = readFileSync(file, 'utf8')

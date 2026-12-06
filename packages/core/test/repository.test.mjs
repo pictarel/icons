@@ -89,6 +89,17 @@ test('the distribution is deterministic and every output SVG passes the contract
   assert.equal(icons.count, 1252)
 })
 
+test('optical-area warnings are exactly the masters tracked for art review', () => {
+  const review = JSON.parse(readFileSync(join(registre.dir, 'reviews', 'optical-area.json'), 'utf8'))
+  const warned = result.warnings
+    .filter((w) => w.includes('exceeds the optical area'))
+    .map((w) => /svg\/([^:]+):/.exec(w)[1])
+    .sort()
+  assert.equal(review.count, review.items.length)
+  assert.deepEqual(warned, review.items.map((i) => i.file))
+  assert.equal(warned.length, 44)
+})
+
 test('generated mirrors are exact mirrors of their source', () => {
   const icons = collectionIcons(registre)
   const redo = icons.get('redo')

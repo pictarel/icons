@@ -1,0 +1,231 @@
+{
+  "schema": "pictarel.review/1",
+  "collection": "registre",
+  "topic": "optical-area",
+  "rule": "Masters exceeding the optical area 1..23. Tolerated by the contract (warning), kept unchanged until an art review decides.",
+  "opened": "2026-12-06",
+  "reviewer": "Astra (design)",
+  "count": 44,
+  "items": [
+    {
+      "file": "adhesive-bandage.svg",
+      "bounds": "0.825,0.825 -> 23.175,23.175",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "audio-guide.svg",
+      "bounds": "3.625,2.325 -> 23.575,21.675",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "auditorium.svg",
+      "bounds": "2.425,3.325 -> 21.575,23.875",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "backpack.svg",
+      "bounds": "4.125,0.725 -> 19.875,21.675",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "binary-heap.svg",
+      "bounds": "0.925,2.1 -> 20.075,21.875",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "binary-star.svg",
+      "bounds": "0.825,1.825 -> 23.175,22.175",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "biometric-iris.svg",
+      "bounds": "2.025,0.525 -> 21.975,23.475",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "blood-drop.svg",
+      "bounds": "3.925,1.925 -> 20.075,23.775",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "bone.svg",
+      "bounds": "0.825,0.825 -> 23.275,23.275",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "contour-lines.svg",
+      "bounds": "1.925,0.825 -> 21.875,21.275",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "ear-hearing.svg",
+      "bounds": "4.325,0.525 -> 19.475,23.775",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "egg.svg",
+      "bounds": "3.525,2.325 -> 20.475,23.475",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "filter-reset.svg",
+      "bounds": "2.225,3.425 -> 23.575,20.275",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "fire.svg",
+      "bounds": "1.725,1.925 -> 23.875,22.075",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "galaxy.svg",
+      "bounds": "2.425,1.425 -> 22.075,23.075",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "hearing-aid.svg",
+      "bounds": "5.325,0.625 -> 19.375,21.575",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "heart-organ.svg",
+      "bounds": "0.225,2.125 -> 23.175,21.575",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "infinity.svg",
+      "bounds": "0.725,5.125 -> 23.375,18.675",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "jump-rope.svg",
+      "bounds": "0.925,3.025 -> 23.075,21.475",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "kettle.svg",
+      "bounds": "2.125,3.625 -> 23.275,21.075",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "lead-magnet.svg",
+      "bounds": "2.725,2.925 -> 21.875,23.875",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "life-meter.svg",
+      "bounds": "0.825,6.725 -> 21.775,16.175",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "lightbulb.svg",
+      "bounds": "1.025,0.125 -> 20.975,21.875",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "magnetic-field.svg",
+      "bounds": "2.325,0.125 -> 21.675,23.875",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "medical-mask.svg",
+      "bounds": "0.825,4.925 -> 23.175,21.875",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "nfc-tap.svg",
+      "bounds": "2.925,3.925 -> 23.875,20.675",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "paint-bucket.svg",
+      "bounds": "2.125,2.425 -> 23.875,21.475",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "payroll.svg",
+      "bounds": "2.725,2.725 -> 21.775,23.075",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "pill-capsule.svg",
+      "bounds": "0.225,0.225 -> 23.775,23.775",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "pipe-leak.svg",
+      "bounds": "2.125,5.425 -> 21.875,23.275",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "planet-rings.svg",
+      "bounds": "0.625,4.425 -> 22.675,19.575",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "podcast.svg",
+      "bounds": "0.125,1.925 -> 23.875,21.875",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "portable-restroom.svg",
+      "bounds": "5.025,0.325 -> 18.975,21.575",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "proportional.svg",
+      "bounds": "0.925,3.525 -> 20.975,20.775",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "rain.svg",
+      "bounds": "0.425,1.025 -> 22.575,20.075",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "replication.svg",
+      "bounds": "2.125,3.525 -> 21.875,23.575",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "ring-topology.svg",
+      "bounds": "0.825,1.9 -> 23.175,22.375",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "running-track.svg",
+      "bounds": "0.125,4.525 -> 23.875,19.475",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "server-region.svg",
+      "bounds": "4.525,0.525 -> 19.475,21.675",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "set-intersection.svg",
+      "bounds": "4.725,0.925 -> 19.275,20.275",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "set-union.svg",
+      "bounds": "4.725,3.725 -> 19.275,23.075",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "stethoscope.svg",
+      "bounds": "2.525,3.125 -> 21.875,23.375",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "table-tennis.svg",
+      "bounds": "3.225,1.325 -> 23.475,21.475",
+      "status": "pending-art-review"
+    },
+    {
+      "file": "trie.svg",
+      "bounds": "2.3,0.925 -> 22.575,20.575",
+      "status": "pending-art-review"
+    }
+  ]
+}
