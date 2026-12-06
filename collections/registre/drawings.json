@@ -1,0 +1,9408 @@
+{
+  "schema": "pictarel.drawings/1",
+  "collection": "registre",
+  "concepts": {
+    "abacus": {
+      "variants": {
+        "default": "os-07"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "ac-source": {
+      "variants": {
+        "default": "os-19"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "access-expiry": {
+      "variants": {
+        "default": "os-26"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "access-recertification": {
+      "variants": {
+        "default": "os-26"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "access-request": {
+      "variants": {
+        "default": "os-26"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "accessibility": {
+      "variants": {
+        "default": "os-04"
+      }
+    },
+    "accordion": {
+      "variants": {
+        "default": "os-24"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "account-locked": {
+      "variants": {
+        "default": "os-01"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "account-restore": {
+      "variants": {
+        "default": "lot-3"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "active-learning": {
+      "variants": {
+        "default": "os-27"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "active-standby": {
+      "variants": {
+        "default": "os-17"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "acute-angle": {
+      "variants": {
+        "default": "os-20"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "ad-slot": {
+      "variants": {
+        "default": "os-41"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "adhesive-bandage": {
+      "variants": {
+        "default": "os-08"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "aeration-basin": {
+      "variants": {
+        "default": "os-44"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "air-conditioning": {
+      "variants": {
+        "default": "os-31"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "air-duct": {
+      "variants": {
+        "default": "os-22"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "aircraft-chocks": {
+      "variants": {
+        "default": "os-43"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "aircraft-marshalling": {
+      "variants": {
+        "default": "os-43"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "airplane": {
+      "variants": {
+        "default": "os-09"
+      }
+    },
+    "align-left": {
+      "variants": {
+        "default": "os-06"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "altitude": {
+      "variants": {
+        "default": "os-10"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "ambulance": {
+      "variants": {
+        "default": "os-08"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "ammeter": {
+      "variants": {
+        "default": "os-19"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "amphora": {
+      "variants": {
+        "default": "os-38"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "analytics-chart": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "anchor": {
+      "variants": {
+        "default": "os-09"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "and-gate": {
+      "variants": {
+        "default": "os-19"
+      }
+    },
+    "announcement-megaphone": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "anonymization": {
+      "variants": {
+        "default": "os-26"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "api-key": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "api-version": {
+      "variants": {
+        "default": "os-01"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "apoapsis": {
+      "variants": {
+        "default": "os-37"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "apple-fruit": {
+      "variants": {
+        "default": "os-21"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "approximately-equal": {
+      "variants": {
+        "default": "os-20"
+      }
+    },
+    "arbor-press": {
+      "variants": {
+        "default": "os-42"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "archaeology-trench": {
+      "variants": {
+        "default": "os-38"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "archive-box": {
+      "variants": {
+        "default": "os-02"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "arrow-down": {
+      "variants": {
+        "default": "os-01"
+      }
+    },
+    "arrow-external": {
+      "variants": {
+        "default": "lot-1"
+      }
+    },
+    "arrow-left": {
+      "variants": {
+        "default": "lot-1"
+      }
+    },
+    "arrow-right": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "bold": true
+      }
+    },
+    "arrow-up": {
+      "variants": {
+        "default": "os-01"
+      }
+    },
+    "artboard": {
+      "variants": {
+        "default": "os-35"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "artifact-id": {
+      "variants": {
+        "default": "os-38"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "asteroid": {
+      "variants": {
+        "default": "os-37"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "atom": {
+      "variants": {
+        "default": "os-07"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "attachment": {
+      "variants": {
+        "default": "os-01"
+      }
+    },
+    "attention-map": {
+      "variants": {
+        "default": "os-27"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "attribute-policy": {
+      "variants": {
+        "default": "os-26"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "audio-compressor": {
+      "variants": {
+        "default": "os-24"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "audio-crossfade": {
+      "variants": {
+        "default": "os-24"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "audio-description": {
+      "variants": {
+        "default": "os-04"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "audio-fader": {
+      "variants": {
+        "default": "os-24"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "audio-gate": {
+      "variants": {
+        "default": "os-24"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "audio-guide": {
+      "variants": {
+        "default": "os-38"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "audio-limiter": {
+      "variants": {
+        "default": "os-24"
+      }
+    },
+    "audit-sample": {
+      "variants": {
+        "default": "os-26"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "audit-trail": {
+      "variants": {
+        "default": "os-12"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "auditorium": {
+      "variants": {
+        "default": "os-40"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "authenticator-app": {
+      "variants": {
+        "default": "lot-3"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "autoscale": {
+      "variants": {
+        "default": "os-28"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "azimuth": {
+      "variants": {
+        "default": "os-36"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "backorder": {
+      "variants": {
+        "default": "os-23"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "backpack": {
+      "variants": {
+        "default": "os-07"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "backstage-pass": {
+      "variants": {
+        "default": "os-40"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "backup": {
+      "variants": {
+        "default": "os-03"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "badge-lanyard": {
+      "variants": {
+        "default": "os-40"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "badminton": {
+      "variants": {
+        "default": "os-29"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "baggage-carousel": {
+      "variants": {
+        "default": "os-31"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "ball-bearing": {
+      "variants": {
+        "default": "os-11"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "ballot-box": {
+      "variants": {
+        "default": "os-32"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "bandwidth": {
+      "variants": {
+        "default": "os-28"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "bank-reconciliation": {
+      "variants": {
+        "default": "os-23"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "bank-vault": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "banknote-cash": {
+      "variants": {
+        "default": "os-01"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "banquet-table": {
+      "variants": {
+        "default": "os-40"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "barcode": {
+      "variants": {
+        "default": "os-04"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "barn": {
+      "variants": {
+        "default": "os-30"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "baseball": {
+      "variants": {
+        "default": "os-29"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "baseline-grid": {
+      "variants": {
+        "default": "os-15"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "basketball": {
+      "variants": {
+        "default": "os-29"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "batch-training": {
+      "variants": {
+        "default": "os-27"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "bathtub": {
+      "variants": {
+        "default": "os-31"
+      }
+    },
+    "battery": {
+      "variants": {
+        "default": "os-10"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "battery-rack": {
+      "variants": {
+        "default": "os-44"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "bearing-puller": {
+      "variants": {
+        "default": "os-42"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "beehive": {
+      "variants": {
+        "default": "os-30"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "bell-curve": {
+      "variants": {
+        "default": "os-13"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "bell-notifications": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "bell-off": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "belt": {
+      "variants": {
+        "default": "os-33"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "bench-vise": {
+      "variants": {
+        "default": "os-42"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "benchmark": {
+      "variants": {
+        "default": "os-25"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "bevel-join": {
+      "variants": {
+        "default": "os-35"
+      }
+    },
+    "bezier-curve": {
+      "variants": {
+        "default": "os-06"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "bicycle": {
+      "variants": {
+        "default": "os-09"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "binary-file": {
+      "variants": {
+        "default": "os-12"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "binary-heap": {
+      "variants": {
+        "default": "os-17"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "binary-star": {
+      "variants": {
+        "default": "os-37"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "biogas-digester": {
+      "variants": {
+        "default": "os-44"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "biometric-iris": {
+      "variants": {
+        "default": "os-12"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "bioswale": {
+      "variants": {
+        "default": "os-44"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "bipartite-graph": {
+      "variants": {
+        "default": "os-17"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "blackboard": {
+      "variants": {
+        "default": "os-07"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "block-storage": {
+      "variants": {
+        "default": "os-28"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "blockquote": {
+      "variants": {
+        "default": "os-15"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "blood-drop": {
+      "variants": {
+        "default": "os-08"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "blue-green": {
+      "variants": {
+        "default": "os-28"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "bluetooth": {
+      "variants": {
+        "default": "os-14"
+      }
+    },
+    "boarding-gangway": {
+      "variants": {
+        "default": "os-43"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "boarding-pass": {
+      "variants": {
+        "default": "os-31"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "bold": {
+      "variants": {
+        "default": "os-15"
+      }
+    },
+    "bolt-quick-action": {
+      "variants": {
+        "default": "lot-2"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "bone": {
+      "variants": {
+        "default": "os-08"
+      }
+    },
+    "book-docs": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "book-open": {
+      "variants": {
+        "default": "os-07"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "book-stack": {
+      "variants": {
+        "default": "os-07"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "bookmark": {
+      "variants": {
+        "default": "os-01"
+      }
+    },
+    "boom-mic": {
+      "variants": {
+        "default": "os-39"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "boot": {
+      "variants": {
+        "default": "os-33"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "bounce-reflector": {
+      "variants": {
+        "default": "os-39"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "bounding-box": {
+      "variants": {
+        "default": "os-13"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "bow-tie": {
+      "variants": {
+        "default": "os-33"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "bowling": {
+      "variants": {
+        "default": "os-29"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "box-office": {
+      "variants": {
+        "default": "os-40"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "box-plot": {
+      "variants": {
+        "default": "os-13"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "braille": {
+      "variants": {
+        "default": "os-14"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "brand-palette": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "brand-recall": {
+      "variants": {
+        "default": "os-41"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "breadcrumbs": {
+      "variants": {
+        "default": "os-05"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "break-glass-access": {
+      "variants": {
+        "default": "os-26"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "break-node": {
+      "variants": {
+        "default": "os-35"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "breakfast": {
+      "variants": {
+        "default": "os-31"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "breakpoint": {
+      "variants": {
+        "default": "os-12"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "brickwork": {
+      "variants": {
+        "default": "os-22"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "bridge": {
+      "variants": {
+        "default": "os-09"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "brochure-fold": {
+      "variants": {
+        "default": "os-41"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "browser-page": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "bubble-chart": {
+      "variants": {
+        "default": "os-18"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "budget-envelope": {
+      "variants": {
+        "default": "os-23"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "buffer-stop": {
+      "variants": {
+        "default": "os-43"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "bug": {
+      "variants": {
+        "default": "os-01"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "build-artifact": {
+      "variants": {
+        "default": "os-25"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "building-section": {
+      "variants": {
+        "default": "os-22"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "bunk-bed": {
+      "variants": {
+        "default": "os-31"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "burst-shooting": {
+      "variants": {
+        "default": "os-39"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "bus": {
+      "variants": {
+        "default": "os-09"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "button-fastener": {
+      "variants": {
+        "default": "os-33"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "cable-vault": {
+      "variants": {
+        "default": "os-44"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "cache": {
+      "variants": {
+        "default": "os-12"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "calculator": {
+      "variants": {
+        "default": "os-01"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "calendar-agenda": {
+      "variants": {
+        "default": "os-14"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "calendar-date": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "calendar-range": {
+      "variants": {
+        "default": "os-14"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "calibration": {
+      "variants": {
+        "default": "os-11"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "caliper": {
+      "variants": {
+        "default": "os-11"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "call-stack": {
+      "variants": {
+        "default": "os-25"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "camera-dolly": {
+      "variants": {
+        "default": "os-39"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "camera-flash": {
+      "variants": {
+        "default": "os-39"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "camera-media": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "camera-sensor": {
+      "variants": {
+        "default": "os-39"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "camera-tripod": {
+      "variants": {
+        "default": "os-39"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "campfire": {
+      "variants": {
+        "default": "os-31"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "campsite": {
+      "variants": {
+        "default": "os-31"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "camshaft": {
+      "variants": {
+        "default": "os-42"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "canal-lock": {
+      "variants": {
+        "default": "os-43"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "canary-release": {
+      "variants": {
+        "default": "os-28"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "candlestick": {
+      "variants": {
+        "default": "os-18"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "cap": {
+      "variants": {
+        "default": "os-33"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "capacitor": {
+      "variants": {
+        "default": "os-19"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "capslock": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "captions": {
+      "variants": {
+        "default": "os-04"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "car": {
+      "variants": {
+        "default": "os-09"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "cargo-ship": {
+      "variants": {
+        "default": "os-09"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "carrot": {
+      "variants": {
+        "default": "os-21"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "cart": {
+      "variants": {
+        "default": "os-04"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "case-folder": {
+      "variants": {
+        "default": "os-32"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "cash-flow": {
+      "variants": {
+        "default": "os-23"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "catering-tray": {
+      "variants": {
+        "default": "os-40"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "ceiling-fan": {
+      "variants": {
+        "default": "os-11"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "celestial-equator": {
+      "variants": {
+        "default": "os-37"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "cell-comment": {
+      "variants": {
+        "default": "os-16"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "cell-range": {
+      "variants": {
+        "default": "os-16"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "certificate": {
+      "variants": {
+        "default": "os-01"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "certificate-chain": {
+      "variants": {
+        "default": "os-26"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "certificate-expiry": {
+      "variants": {
+        "default": "os-26"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "character-sheet": {
+      "variants": {
+        "default": "os-34"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "charging-station": {
+      "variants": {
+        "default": "os-10"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "chart-line": {
+      "variants": {
+        "default": "os-03"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "chart-pie": {
+      "variants": {
+        "default": "os-03"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "chart-range": {
+      "variants": {
+        "default": "os-03"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "chart-scatter": {
+      "variants": {
+        "default": "os-03"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "chassis-ground": {
+      "variants": {
+        "default": "os-19"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "check": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "bold": true
+      }
+    },
+    "check-double": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "check-valve": {
+      "variants": {
+        "default": "os-44"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "checkbox": {
+      "variants": {
+        "default": "os-05"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "checkerboard": {
+      "variants": {
+        "default": "os-34"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "checklist-verify": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "checkpoint-flag": {
+      "variants": {
+        "default": "os-34"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "cheese-wedge": {
+      "variants": {
+        "default": "os-21"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "cheque": {
+      "variants": {
+        "default": "os-23"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "chess-knight": {
+      "variants": {
+        "default": "os-34"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "chess-rook": {
+      "variants": {
+        "default": "os-34"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "chevron-down": {
+      "variants": {
+        "default": "lot-1"
+      }
+    },
+    "chevron-left": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "chevron-right": {
+      "variants": {
+        "default": "lot-1"
+      }
+    },
+    "chevron-sort": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "chevron-up": {
+      "variants": {
+        "default": "os-01"
+      }
+    },
+    "circuit-board": {
+      "variants": {
+        "default": "os-11"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "circuit-breaker": {
+      "variants": {
+        "default": "os-17"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "claim-dispute": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "clapperboard": {
+      "variants": {
+        "default": "os-06"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "clarifier": {
+      "variants": {
+        "default": "os-44"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "click-engagement": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "climbing-hold": {
+      "variants": {
+        "default": "os-29"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "clip-mask": {
+      "variants": {
+        "default": "os-35"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "clipboard": {
+      "variants": {
+        "default": "os-02"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "cloakroom": {
+      "variants": {
+        "default": "os-40"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "cloche": {
+      "variants": {
+        "default": "os-21"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "clock-time": {
+      "variants": {
+        "default": "lot-1"
+      }
+    },
+    "close-x": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "bold": true
+      }
+    },
+    "cloud-connected": {
+      "variants": {
+        "default": "os-01"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "cloud-offline": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "coastline": {
+      "variants": {
+        "default": "os-36"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "code-api": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "code-coverage": {
+      "variants": {
+        "default": "os-25"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "code-file": {
+      "variants": {
+        "default": "os-03"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "code-fold": {
+      "variants": {
+        "default": "os-25"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "code-fork": {
+      "variants": {
+        "default": "os-12"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "code-indent": {
+      "variants": {
+        "default": "os-12"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "code-library": {
+      "variants": {
+        "default": "os-12"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "code-review": {
+      "variants": {
+        "default": "os-25"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "coffee-cup": {
+      "variants": {
+        "default": "os-21"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "colander": {
+      "variants": {
+        "default": "os-21"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "collapse": {
+      "variants": {
+        "default": "os-02"
+      }
+    },
+    "color-bars": {
+      "variants": {
+        "default": "os-39"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "column-pillar": {
+      "variants": {
+        "default": "os-22"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "column-span": {
+      "variants": {
+        "default": "os-15"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "column-width": {
+      "variants": {
+        "default": "os-16"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "comet": {
+      "variants": {
+        "default": "os-37"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "command-palette": {
+      "variants": {
+        "default": "os-05"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "comment-add": {
+      "variants": {
+        "default": "os-02"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "compass": {
+      "variants": {
+        "default": "os-10"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "compiler": {
+      "variants": {
+        "default": "os-25"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "compost": {
+      "variants": {
+        "default": "os-30"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "compound-interest": {
+      "variants": {
+        "default": "os-23"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "compound-path": {
+      "variants": {
+        "default": "os-35"
+      }
+    },
+    "compression-spring": {
+      "variants": {
+        "default": "os-42"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "computer-mouse": {
+      "variants": {
+        "default": "os-14"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "concierge-cart": {
+      "variants": {
+        "default": "os-31"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "concrete-mixer": {
+      "variants": {
+        "default": "os-22"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "condition-report": {
+      "variants": {
+        "default": "os-38"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "conditional-format": {
+      "variants": {
+        "default": "os-16"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "confidence-band": {
+      "variants": {
+        "default": "os-18"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "confusion-matrix": {
+      "variants": {
+        "default": "os-27"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "consent-record": {
+      "variants": {
+        "default": "os-26"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "constellation": {
+      "variants": {
+        "default": "os-37"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "contact-sheet": {
+      "variants": {
+        "default": "os-39"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "contacts": {
+      "variants": {
+        "default": "os-02"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "container": {
+      "variants": {
+        "default": "os-03"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "container-crane": {
+      "variants": {
+        "default": "os-43"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "container-pod": {
+      "variants": {
+        "default": "os-28"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "context-window": {
+      "variants": {
+        "default": "os-27"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "contour-interval": {
+      "variants": {
+        "default": "os-36"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "contour-lines": {
+      "variants": {
+        "default": "os-10"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "contract-sign": {
+      "variants": {
+        "default": "os-32"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "contrast": {
+      "variants": {
+        "default": "os-04"
+      }
+    },
+    "control-chart": {
+      "variants": {
+        "default": "os-18"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "control-tower": {
+      "variants": {
+        "default": "os-43"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "conversation-thread": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "conversion-goal": {
+      "variants": {
+        "default": "os-41"
+      }
+    },
+    "conveyor": {
+      "variants": {
+        "default": "os-11"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "cooling-tower": {
+      "variants": {
+        "default": "os-44"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "coordinate-grid": {
+      "variants": {
+        "default": "os-36"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "coordinate-origin": {
+      "variants": {
+        "default": "os-20"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "copy": {
+      "variants": {
+        "default": "lot-1"
+      }
+    },
+    "corkscrew": {
+      "variants": {
+        "default": "os-21"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "corn": {
+      "variants": {
+        "default": "os-30"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "corner-node": {
+      "variants": {
+        "default": "os-35"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "correlation": {
+      "variants": {
+        "default": "os-18"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "cotter-pin": {
+      "variants": {
+        "default": "os-42"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "countersink": {
+      "variants": {
+        "default": "os-42"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "coupon": {
+      "variants": {
+        "default": "os-04"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "court-hearing": {
+      "variants": {
+        "default": "os-32"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "courthouse": {
+      "variants": {
+        "default": "os-32"
+      }
+    },
+    "cpu": {
+      "variants": {
+        "default": "os-03"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "crane": {
+      "variants": {
+        "default": "os-11"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "credit-card": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "crescendo": {
+      "variants": {
+        "default": "os-24"
+      }
+    },
+    "crop": {
+      "variants": {
+        "default": "os-02"
+      }
+    },
+    "crop-marks": {
+      "variants": {
+        "default": "os-35"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "cross-dissolve": {
+      "variants": {
+        "default": "os-39"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "crosshair-location": {
+      "variants": {
+        "default": "os-10"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "crutches": {
+      "variants": {
+        "default": "os-08"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "crystal-oscillator": {
+      "variants": {
+        "default": "os-19"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "curator-tour": {
+      "variants": {
+        "default": "os-38"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "currency-exchange": {
+      "variants": {
+        "default": "os-01"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "cursor-select": {
+      "variants": {
+        "default": "os-03"
+      }
+    },
+    "customer-journey": {
+      "variants": {
+        "default": "os-41"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "customs": {
+      "variants": {
+        "default": "os-31"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "cutting-board": {
+      "variants": {
+        "default": "os-21"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "cymbal": {
+      "variants": {
+        "default": "os-24"
+      }
+    },
+    "d-pad": {
+      "variants": {
+        "default": "os-34"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "daisy-chain": {
+      "variants": {
+        "default": "os-17"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "dance-floor": {
+      "variants": {
+        "default": "os-40"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "dashboard-home": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "data-classification": {
+      "variants": {
+        "default": "os-26"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "data-join": {
+      "variants": {
+        "default": "os-13"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "data-labeling": {
+      "variants": {
+        "default": "os-27"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "data-lineage": {
+      "variants": {
+        "default": "os-13"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "data-residency": {
+      "variants": {
+        "default": "os-26"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "data-retention": {
+      "variants": {
+        "default": "os-26"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "database": {
+      "variants": {
+        "default": "os-01"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "dataset-split": {
+      "variants": {
+        "default": "os-13"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "dc-source": {
+      "variants": {
+        "default": "os-19"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "dead-letter-queue": {
+      "variants": {
+        "default": "os-28"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "decision-gavel": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "decision-tree": {
+      "variants": {
+        "default": "os-13"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "delegated-access": {
+      "variants": {
+        "default": "os-26"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "delete-trash": {
+      "variants": {
+        "default": "lot-1"
+      }
+    },
+    "dental-brush": {
+      "variants": {
+        "default": "os-08"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "dependency-graph": {
+      "variants": {
+        "default": "os-12"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "deposit": {
+      "variants": {
+        "default": "os-23"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "depreciation": {
+      "variants": {
+        "default": "os-23"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "device-trust": {
+      "variants": {
+        "default": "os-26"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "diagnostic-health": {
+      "variants": {
+        "default": "lot-1"
+      }
+    },
+    "dial-indicator": {
+      "variants": {
+        "default": "os-42"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "diameter": {
+      "variants": {
+        "default": "os-20"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "die-six": {
+      "variants": {
+        "default": "os-34"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "diff": {
+      "variants": {
+        "default": "os-03"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "dining-cutlery": {
+      "variants": {
+        "default": "os-21"
+      }
+    },
+    "diode": {
+      "variants": {
+        "default": "os-19"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "directed-cycle": {
+      "variants": {
+        "default": "os-17"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "disk-array": {
+      "variants": {
+        "default": "os-28"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "display-case": {
+      "variants": {
+        "default": "os-38"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "distribute-horizontal": {
+      "variants": {
+        "default": "os-06"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "distributed-trace": {
+      "variants": {
+        "default": "os-28"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "distribution-cabinet": {
+      "variants": {
+        "default": "os-44"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "district-heating": {
+      "variants": {
+        "default": "os-44"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "dividend": {
+      "variants": {
+        "default": "os-23"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "dna-helix": {
+      "variants": {
+        "default": "os-07"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "dns-zone": {
+      "variants": {
+        "default": "os-28"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "do-not-disturb": {
+      "variants": {
+        "default": "os-31"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "dock-bottom": {
+      "variants": {
+        "default": "os-05"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "document-file": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "domino": {
+      "variants": {
+        "default": "os-34"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "door-swing": {
+      "variants": {
+        "default": "os-22"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "doorbell": {
+      "variants": {
+        "default": "os-11"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "dot-matrix": {
+      "variants": {
+        "default": "os-18"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "double-bed": {
+      "variants": {
+        "default": "os-31"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "download-export": {
+      "variants": {
+        "default": "lot-2"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "drag-handle": {
+      "variants": {
+        "default": "os-01"
+      }
+    },
+    "drain": {
+      "variants": {
+        "default": "os-22"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "drawing-compass": {
+      "variants": {
+        "default": "os-20"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "dress": {
+      "variants": {
+        "default": "os-33"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "drill-press": {
+      "variants": {
+        "default": "os-42"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "drop-cap": {
+      "variants": {
+        "default": "os-15"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "dropdown-field": {
+      "variants": {
+        "default": "os-05"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "drum": {
+      "variants": {
+        "default": "os-24"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "dry-dock": {
+      "variants": {
+        "default": "os-43"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "dumbbell": {
+      "variants": {
+        "default": "os-29"
+      }
+    },
+    "e-reader": {
+      "variants": {
+        "default": "os-14"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "ear-hearing": {
+      "variants": {
+        "default": "os-08"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "early-stopping": {
+      "variants": {
+        "default": "os-27"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "edge-node": {
+      "variants": {
+        "default": "os-17"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "edit-pencil": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "egg": {
+      "variants": {
+        "default": "os-21"
+      }
+    },
+    "element-of": {
+      "variants": {
+        "default": "os-20"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "elevation-profile": {
+      "variants": {
+        "default": "os-36"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "elevator": {
+      "variants": {
+        "default": "os-22"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "embedding-vector": {
+      "variants": {
+        "default": "os-04"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "employee-badge": {
+      "variants": {
+        "default": "os-32"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "empty-result": {
+      "variants": {
+        "default": "os-16"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "empty-set": {
+      "variants": {
+        "default": "os-20"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "encrypted-storage": {
+      "variants": {
+        "default": "os-26"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "end-mill": {
+      "variants": {
+        "default": "os-42"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "endcap-display": {
+      "variants": {
+        "default": "os-41"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "engine-lathe": {
+      "variants": {
+        "default": "os-42"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "ensemble-model": {
+      "variants": {
+        "default": "os-27"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "equalizer": {
+      "variants": {
+        "default": "os-06"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "eraser": {
+      "variants": {
+        "default": "os-15"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "error-bars": {
+      "variants": {
+        "default": "os-18"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "ethernet": {
+      "variants": {
+        "default": "os-12"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "event-tent": {
+      "variants": {
+        "default": "os-40"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "exam-paper": {
+      "variants": {
+        "default": "os-07"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "excavator": {
+      "variants": {
+        "default": "os-22"
+      }
+    },
+    "exhibit-light": {
+      "variants": {
+        "default": "os-38"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "exhibit-loan": {
+      "variants": {
+        "default": "os-38"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "exhibition-booth": {
+      "variants": {
+        "default": "os-40"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "expand": {
+      "variants": {
+        "default": "os-01"
+      }
+    },
+    "expense-report": {
+      "variants": {
+        "default": "os-23"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "experience-points": {
+      "variants": {
+        "default": "os-34"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "exposure-compensation": {
+      "variants": {
+        "default": "os-39"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "eye-blink": {
+      "variants": {
+        "default": "lot-3"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "eye-hide": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "eye-show": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "eyedropper": {
+      "variants": {
+        "default": "os-06"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "fabric-roll": {
+      "variants": {
+        "default": "os-33"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "face-scan": {
+      "variants": {
+        "default": "lot-3"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "facet-counts": {
+      "variants": {
+        "default": "os-16"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "factorial": {
+      "variants": {
+        "default": "os-20"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "factory": {
+      "variants": {
+        "default": "os-11"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "failover": {
+      "variants": {
+        "default": "os-28"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "fan-in": {
+      "variants": {
+        "default": "os-17"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "feather-flag": {
+      "variants": {
+        "default": "os-41"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "feature-importance": {
+      "variants": {
+        "default": "os-27"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "fee-percent": {
+      "variants": {
+        "default": "os-01"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "feedback-kiosk": {
+      "variants": {
+        "default": "os-41"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "feeler-gauge": {
+      "variants": {
+        "default": "os-42"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "fermata": {
+      "variants": {
+        "default": "os-24"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "ferry": {
+      "variants": {
+        "default": "os-09"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "field-rows": {
+      "variants": {
+        "default": "os-30"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "file-add": {
+      "variants": {
+        "default": "os-02"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "file-zip": {
+      "variants": {
+        "default": "os-02"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "fill-down": {
+      "variants": {
+        "default": "os-16"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "film-canister": {
+      "variants": {
+        "default": "os-39"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "film-reel": {
+      "variants": {
+        "default": "os-38"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "film-splice": {
+      "variants": {
+        "default": "os-39"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "film-strip": {
+      "variants": {
+        "default": "os-06"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "filter": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "filter-branch": {
+      "variants": {
+        "default": "os-16"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "filter-chip": {
+      "variants": {
+        "default": "os-16"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "filter-reset": {
+      "variants": {
+        "default": "os-16"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "fine-tuning": {
+      "variants": {
+        "default": "os-27"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "fingerprint": {
+      "variants": {
+        "default": "os-01"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "finish-line": {
+      "variants": {
+        "default": "os-29"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "fire": {
+      "variants": {
+        "default": "os-10"
+      }
+    },
+    "fire-hydrant": {
+      "variants": {
+        "default": "os-44"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "firewall": {
+      "variants": {
+        "default": "os-12"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "first-page": {
+      "variants": {
+        "default": "os-05"
+      }
+    },
+    "fiscal-year": {
+      "variants": {
+        "default": "os-23"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "fish-food": {
+      "variants": {
+        "default": "os-21"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "fitness-mat": {
+      "variants": {
+        "default": "os-29"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "flag-golive": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "flag-report": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "flashcards": {
+      "variants": {
+        "default": "os-07"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "flask": {
+      "variants": {
+        "default": "os-07"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "flip-flop": {
+      "variants": {
+        "default": "os-19"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "flip-horizontal": {
+      "variants": {
+        "default": "os-06"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "floor-plan": {
+      "variants": {
+        "default": "os-22"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "floor-tiles": {
+      "variants": {
+        "default": "os-22"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "flow-lifecycle": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "focus-peaking": {
+      "variants": {
+        "default": "os-39"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "focus-ring": {
+      "variants": {
+        "default": "os-04"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "fog": {
+      "variants": {
+        "default": "os-10"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "folded-map": {
+      "variants": {
+        "default": "os-10"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "folder-dossier": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "folder-open": {
+      "variants": {
+        "default": "os-02"
+      }
+    },
+    "follow-spot": {
+      "variants": {
+        "default": "os-40"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "football": {
+      "variants": {
+        "default": "os-29"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "forklift": {
+      "variants": {
+        "default": "os-09"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "formula": {
+      "variants": {
+        "default": "os-07"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "formula-bar": {
+      "variants": {
+        "default": "os-16"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "fraction": {
+      "variants": {
+        "default": "os-20"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "freeze-column": {
+      "variants": {
+        "default": "os-16"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "freeze-row": {
+      "variants": {
+        "default": "os-16"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "freight-wagon": {
+      "variants": {
+        "default": "os-43"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "frequency-cap": {
+      "variants": {
+        "default": "os-41"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "frying-pan": {
+      "variants": {
+        "default": "os-21"
+      }
+    },
+    "fuel-pump": {
+      "variants": {
+        "default": "os-09"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "funds-hold": {
+      "variants": {
+        "default": "os-01"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "funnel-chart": {
+      "variants": {
+        "default": "os-13"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "fuse": {
+      "variants": {
+        "default": "os-19"
+      }
+    },
+    "galaxy": {
+      "variants": {
+        "default": "os-37"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "gallery-wall": {
+      "variants": {
+        "default": "os-38"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "game-cartridge": {
+      "variants": {
+        "default": "os-34"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "game-pawn": {
+      "variants": {
+        "default": "os-34"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "gamepad": {
+      "variants": {
+        "default": "os-14"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "gantt-chart": {
+      "variants": {
+        "default": "os-14"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "garden-fork": {
+      "variants": {
+        "default": "os-30"
+      }
+    },
+    "gauge-blocks": {
+      "variants": {
+        "default": "os-42"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "geocoding": {
+      "variants": {
+        "default": "os-36"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "geofence": {
+      "variants": {
+        "default": "os-36"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "geothermal-loop": {
+      "variants": {
+        "default": "os-44"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "git-bisect": {
+      "variants": {
+        "default": "os-25"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "git-blame": {
+      "variants": {
+        "default": "os-25"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "git-branch": {
+      "variants": {
+        "default": "os-01"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "git-cherry-pick": {
+      "variants": {
+        "default": "os-25"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "git-commit": {
+      "variants": {
+        "default": "os-03"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "git-conflict": {
+      "variants": {
+        "default": "os-25"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "git-merge": {
+      "variants": {
+        "default": "os-03"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "git-rebase": {
+      "variants": {
+        "default": "os-25"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "git-stash": {
+      "variants": {
+        "default": "os-25"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "git-tag": {
+      "variants": {
+        "default": "os-25"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "globe-language": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "glove": {
+      "variants": {
+        "default": "os-33"
+      }
+    },
+    "golf-flag": {
+      "variants": {
+        "default": "os-29"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "gradient-descent": {
+      "variants": {
+        "default": "os-27"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "graduation-cap": {
+      "variants": {
+        "default": "os-07"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "grain-silo": {
+      "variants": {
+        "default": "os-30"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "graph-path": {
+      "variants": {
+        "default": "os-17"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "grater": {
+      "variants": {
+        "default": "os-21"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "greenhouse": {
+      "variants": {
+        "default": "os-30"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "grid-view": {
+      "variants": {
+        "default": "os-02"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "ground": {
+      "variants": {
+        "default": "os-19"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "ground-power-unit": {
+      "variants": {
+        "default": "os-43"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "group-by": {
+      "variants": {
+        "default": "os-03"
+      }
+    },
+    "guest-list": {
+      "variants": {
+        "default": "os-40"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "guitar": {
+      "variants": {
+        "default": "os-24"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "hair-dryer": {
+      "variants": {
+        "default": "os-31"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "hammer": {
+      "variants": {
+        "default": "os-11"
+      }
+    },
+    "hand-raise": {
+      "variants": {
+        "default": "os-14"
+      }
+    },
+    "hand-tap": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "hand-truck": {
+      "variants": {
+        "default": "os-09"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "handbag": {
+      "variants": {
+        "default": "os-33"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "hanger": {
+      "variants": {
+        "default": "os-33"
+      }
+    },
+    "hard-drive": {
+      "variants": {
+        "default": "os-03"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "hard-hat": {
+      "variants": {
+        "default": "os-11"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "hardware-token": {
+      "variants": {
+        "default": "os-12"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "harp": {
+      "variants": {
+        "default": "os-24"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "harvest-crate": {
+      "variants": {
+        "default": "os-30"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "hash-reference": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "hay-bale": {
+      "variants": {
+        "default": "os-30"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "headphones": {
+      "variants": {
+        "default": "os-04"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "hearing-aid": {
+      "variants": {
+        "default": "os-08"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "heart-organ": {
+      "variants": {
+        "default": "os-08"
+      }
+    },
+    "heat-exchanger": {
+      "variants": {
+        "default": "os-44"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "heatmap": {
+      "variants": {
+        "default": "os-13"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "histogram": {
+      "variants": {
+        "default": "os-13"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "history-search": {
+      "variants": {
+        "default": "os-16"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "home": {
+      "variants": {
+        "default": "os-02"
+      }
+    },
+    "honeycomb": {
+      "variants": {
+        "default": "os-30"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "hoodie": {
+      "variants": {
+        "default": "os-33"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "horizontal-rule": {
+      "variants": {
+        "default": "os-15"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "hospital-bed": {
+      "variants": {
+        "default": "os-08"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "hospital-building": {
+      "variants": {
+        "default": "os-08"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "hotel": {
+      "variants": {
+        "default": "os-31"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "human-review": {
+      "variants": {
+        "default": "os-27"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "hydropower": {
+      "variants": {
+        "default": "os-10"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "hypervisor": {
+      "variants": {
+        "default": "os-28"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "ice-skate": {
+      "variants": {
+        "default": "os-29"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "identity-provider": {
+      "variants": {
+        "default": "os-26"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "image": {
+      "variants": {
+        "default": "os-01"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "image-classifier": {
+      "variants": {
+        "default": "os-13"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "inbox-queue": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "incident-siren": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "incident-timeline": {
+      "variants": {
+        "default": "os-26"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "inductor": {
+      "variants": {
+        "default": "os-19"
+      }
+    },
+    "infinity": {
+      "variants": {
+        "default": "os-20"
+      }
+    },
+    "inkwell": {
+      "variants": {
+        "default": "os-38"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "insert-column": {
+      "variants": {
+        "default": "os-16"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "insert-row": {
+      "variants": {
+        "default": "os-16"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "installments": {
+      "variants": {
+        "default": "os-23"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "insurance-cover": {
+      "variants": {
+        "default": "os-23"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "integral": {
+      "variants": {
+        "default": "os-20"
+      }
+    },
+    "interview": {
+      "variants": {
+        "default": "os-32"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "inventory": {
+      "variants": {
+        "default": "os-04"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "investment-portfolio": {
+      "variants": {
+        "default": "os-23"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "invoice": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "iris-aperture": {
+      "variants": {
+        "default": "os-39"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "irrigation": {
+      "variants": {
+        "default": "os-30"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "island": {
+      "variants": {
+        "default": "os-10"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "isobath": {
+      "variants": {
+        "default": "os-36"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "isolated-node": {
+      "variants": {
+        "default": "os-17"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "italic": {
+      "variants": {
+        "default": "os-15"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "iv-drip": {
+      "variants": {
+        "default": "os-08"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "jacket": {
+      "variants": {
+        "default": "os-33"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "jet-bridge": {
+      "variants": {
+        "default": "os-43"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "jigsaw-board": {
+      "variants": {
+        "default": "os-34"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "job-opening": {
+      "variants": {
+        "default": "os-32"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "join-nodes": {
+      "variants": {
+        "default": "os-35"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "journal-history": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "joystick": {
+      "variants": {
+        "default": "os-34"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "json-brackets": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "jump-rope": {
+      "variants": {
+        "default": "os-29"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "kanban-board": {
+      "variants": {
+        "default": "os-14"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "kettle": {
+      "variants": {
+        "default": "os-21"
+      }
+    },
+    "kettlebell": {
+      "variants": {
+        "default": "os-29"
+      }
+    },
+    "key-escrow": {
+      "variants": {
+        "default": "os-26"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "key-rotation": {
+      "variants": {
+        "default": "os-01"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "keyboard": {
+      "variants": {
+        "default": "os-03"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "keyboard-navigation": {
+      "variants": {
+        "default": "os-14"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "kyc-identity": {
+      "variants": {
+        "default": "lot-1"
+      }
+    },
+    "ladle": {
+      "variants": {
+        "default": "os-21"
+      }
+    },
+    "land-parcel": {
+      "variants": {
+        "default": "os-32"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "lander": {
+      "variants": {
+        "default": "os-37"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "laptop": {
+      "variants": {
+        "default": "os-14"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "lasso-select": {
+      "variants": {
+        "default": "os-05"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "last-page": {
+      "variants": {
+        "default": "os-05"
+      }
+    },
+    "latitude": {
+      "variants": {
+        "default": "os-36"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "launch-rocket": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "laundry-service": {
+      "variants": {
+        "default": "os-31"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "layers-stack": {
+      "variants": {
+        "default": "lot-2"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "layout-columns": {
+      "variants": {
+        "default": "os-03"
+      }
+    },
+    "lead-magnet": {
+      "variants": {
+        "default": "os-41"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "lead-scoring": {
+      "variants": {
+        "default": "os-41"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "leader-election": {
+      "variants": {
+        "default": "os-17"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "leaf": {
+      "variants": {
+        "default": "os-10"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "learning-rate": {
+      "variants": {
+        "default": "os-27"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "leave-request": {
+      "variants": {
+        "default": "os-32"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "lectern": {
+      "variants": {
+        "default": "os-40"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "legal-clause": {
+      "variants": {
+        "default": "os-32"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "legal-code": {
+      "variants": {
+        "default": "os-32"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "legal-deadline": {
+      "variants": {
+        "default": "os-32"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "lens-hood": {
+      "variants": {
+        "default": "os-39"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "letter-spacing": {
+      "variants": {
+        "default": "os-15"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "letterbox": {
+      "variants": {
+        "default": "os-39"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "level-crossing": {
+      "variants": {
+        "default": "os-43"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "life-meter": {
+      "variants": {
+        "default": "os-34"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "ligature": {
+      "variants": {
+        "default": "os-15"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "light-emitting-diode": {
+      "variants": {
+        "default": "os-19"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "lightbulb": {
+      "variants": {
+        "default": "os-11"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "lighthouse": {
+      "variants": {
+        "default": "os-43"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "lighting-truss": {
+      "variants": {
+        "default": "os-40"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "limits-gauge": {
+      "variants": {
+        "default": "lot-1"
+      }
+    },
+    "line-height": {
+      "variants": {
+        "default": "os-15"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "line-insulator": {
+      "variants": {
+        "default": "os-44"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "link-attribution": {
+      "variants": {
+        "default": "os-41"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "link-broken": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "link-url": {
+      "variants": {
+        "default": "lot-1"
+      }
+    },
+    "linked-list": {
+      "variants": {
+        "default": "os-17"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "linker": {
+      "variants": {
+        "default": "os-25"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "list-view": {
+      "variants": {
+        "default": "os-02"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "livestock-tag": {
+      "variants": {
+        "default": "os-30"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "load-balancer": {
+      "variants": {
+        "default": "os-03"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "loading-bay": {
+      "variants": {
+        "default": "os-40"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "loading-spinner": {
+      "variants": {
+        "default": "os-05"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "loaf-bread": {
+      "variants": {
+        "default": "os-21"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "location-pin": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "lock": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "lock-open": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "log-tail": {
+      "variants": {
+        "default": "os-28"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "logic-probe": {
+      "variants": {
+        "default": "os-19"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "logout": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "lollipop-chart": {
+      "variants": {
+        "default": "os-18"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "longitude": {
+      "variants": {
+        "default": "os-36"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "loop-region": {
+      "variants": {
+        "default": "os-24"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "loss-curve": {
+      "variants": {
+        "default": "os-27"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "loyalty-stamps": {
+      "variants": {
+        "default": "os-41"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "luggage-locker": {
+      "variants": {
+        "default": "os-31"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "lunar-eclipse": {
+      "variants": {
+        "default": "os-37"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "lungs": {
+      "variants": {
+        "default": "os-08"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "magnet-snap": {
+      "variants": {
+        "default": "os-06"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "magnetic-field": {
+      "variants": {
+        "default": "os-07"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "mahjong-tile": {
+      "variants": {
+        "default": "os-34"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "mail-bounced": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "mail-envelope": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "mail-opened": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "maintenance-window": {
+      "variants": {
+        "default": "os-28"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "manhole-cover": {
+      "variants": {
+        "default": "os-44"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "manuscript-scroll": {
+      "variants": {
+        "default": "os-38"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "map-boundary": {
+      "variants": {
+        "default": "os-10"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "map-bridge": {
+      "variants": {
+        "default": "os-36"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "map-legend": {
+      "variants": {
+        "default": "os-36"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "map-scale-lock": {
+      "variants": {
+        "default": "os-36"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "map-tiles": {
+      "variants": {
+        "default": "os-36"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "margin": {
+      "variants": {
+        "default": "os-15"
+      }
+    },
+    "match-bracket": {
+      "variants": {
+        "default": "os-34"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "match-case": {
+      "variants": {
+        "default": "os-16"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "matrix": {
+      "variants": {
+        "default": "os-20"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "maze": {
+      "variants": {
+        "default": "os-34"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "measuring-jug": {
+      "variants": {
+        "default": "os-21"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "medal": {
+      "variants": {
+        "default": "os-29"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "median": {
+      "variants": {
+        "default": "os-13"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "medical-kit": {
+      "variants": {
+        "default": "os-08"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "medical-mask": {
+      "variants": {
+        "default": "os-08"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "medicine-bottle": {
+      "variants": {
+        "default": "os-08"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "mention": {
+      "variants": {
+        "default": "os-02"
+      }
+    },
+    "menu-context": {
+      "variants": {
+        "default": "os-05"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "menu-list": {
+      "variants": {
+        "default": "lot-1"
+      }
+    },
+    "merchant-store": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "merge-cells": {
+      "variants": {
+        "default": "os-16"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "mesh-topology": {
+      "variants": {
+        "default": "os-17"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "message-queue": {
+      "variants": {
+        "default": "os-12"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "meteor-shower": {
+      "variants": {
+        "default": "os-37"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "metronome": {
+      "variants": {
+        "default": "os-24"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "microphone": {
+      "variants": {
+        "default": "os-02"
+      }
+    },
+    "microscope": {
+      "variants": {
+        "default": "os-07"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "milestone": {
+      "variants": {
+        "default": "os-14"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "milk-carton": {
+      "variants": {
+        "default": "os-21"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "milk-churn": {
+      "variants": {
+        "default": "os-30"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "minus-remove": {
+      "variants": {
+        "default": "os-01"
+      }
+    },
+    "mission-capsule": {
+      "variants": {
+        "default": "os-37"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "mission-telemetry": {
+      "variants": {
+        "default": "os-37"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "miter-join": {
+      "variants": {
+        "default": "os-35"
+      }
+    },
+    "mobile-money": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "modal-dialog": {
+      "variants": {
+        "default": "os-05"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "model-card": {
+      "variants": {
+        "default": "os-27"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "model-checkpoint": {
+      "variants": {
+        "default": "os-13"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "model-drift": {
+      "variants": {
+        "default": "os-27"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "model-evaluation": {
+      "variants": {
+        "default": "os-13"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "model-inference": {
+      "variants": {
+        "default": "os-04"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "molecule": {
+      "variants": {
+        "default": "os-07"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "monitor": {
+      "variants": {
+        "default": "os-03"
+      }
+    },
+    "monochrome-mode": {
+      "variants": {
+        "default": "os-14"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "moon-phases": {
+      "variants": {
+        "default": "os-37"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "mooring-bollard": {
+      "variants": {
+        "default": "os-43"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "more-overflow": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "mosaic": {
+      "variants": {
+        "default": "os-38"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "motorbike": {
+      "variants": {
+        "default": "os-09"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "mountain": {
+      "variants": {
+        "default": "os-10"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "move-tool": {
+      "variants": {
+        "default": "os-05"
+      }
+    },
+    "moving-average": {
+      "variants": {
+        "default": "os-18"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "multicast": {
+      "variants": {
+        "default": "os-17"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "multiplexer": {
+      "variants": {
+        "default": "os-19"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "multitrack": {
+      "variants": {
+        "default": "os-24"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "museum-label": {
+      "variants": {
+        "default": "os-38"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "mushroom": {
+      "variants": {
+        "default": "os-21"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "music-note": {
+      "variants": {
+        "default": "os-06"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "named-range": {
+      "variants": {
+        "default": "os-16"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "navigation-buoy": {
+      "variants": {
+        "default": "os-43"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "necktie": {
+      "variants": {
+        "default": "os-33"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "network-backbone": {
+      "variants": {
+        "default": "os-17"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "network-egress": {
+      "variants": {
+        "default": "os-28"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "network-ingress": {
+      "variants": {
+        "default": "os-28"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "network-latency": {
+      "variants": {
+        "default": "os-12"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "network-partition": {
+      "variants": {
+        "default": "os-17"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "network-topology": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "neural-network": {
+      "variants": {
+        "default": "os-13"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "nfc-tap": {
+      "variants": {
+        "default": "os-14"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "north-arrow": {
+      "variants": {
+        "default": "os-36"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "not-equal": {
+      "variants": {
+        "default": "os-20"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "not-gate": {
+      "variants": {
+        "default": "os-19"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "notary-stamp": {
+      "variants": {
+        "default": "os-32"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "numbered-list": {
+      "variants": {
+        "default": "os-15"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "object-storage": {
+      "variants": {
+        "default": "os-28"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "observatory-dome": {
+      "variants": {
+        "default": "os-37"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "offset-path": {
+      "variants": {
+        "default": "os-35"
+      }
+    },
+    "onboarding": {
+      "variants": {
+        "default": "os-32"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "onion-skin": {
+      "variants": {
+        "default": "os-35"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "open-new-window": {
+      "variants": {
+        "default": "os-05"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "or-gate": {
+      "variants": {
+        "default": "os-19"
+      }
+    },
+    "orbit-insertion": {
+      "variants": {
+        "default": "os-37"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "orchard": {
+      "variants": {
+        "default": "os-30"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "orchestra-pit": {
+      "variants": {
+        "default": "os-40"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "org-chart": {
+      "variants": {
+        "default": "os-32"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "organic-reach": {
+      "variants": {
+        "default": "os-41"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "organization-building": {
+      "variants": {
+        "default": "lot-2"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "outlier": {
+      "variants": {
+        "default": "os-18"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "outside-micrometer": {
+      "variants": {
+        "default": "os-42"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "oven-mitt": {
+      "variants": {
+        "default": "os-21"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "overhead-catenary": {
+      "variants": {
+        "default": "os-43"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "package-lock": {
+      "variants": {
+        "default": "os-25"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "package-registry": {
+      "variants": {
+        "default": "os-12"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "packet-loss": {
+      "variants": {
+        "default": "os-28"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "page-break": {
+      "variants": {
+        "default": "os-15"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "paid-reach": {
+      "variants": {
+        "default": "os-41"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "paint-bucket": {
+      "variants": {
+        "default": "os-06"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "paint-roller": {
+      "variants": {
+        "default": "os-06"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "pallet": {
+      "variants": {
+        "default": "os-09"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "paragraph": {
+      "variants": {
+        "default": "os-15"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "parallel-coordinates": {
+      "variants": {
+        "default": "os-18"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "parallel-lines": {
+      "variants": {
+        "default": "os-20"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "pareto-chart": {
+      "variants": {
+        "default": "os-18"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "parking": {
+      "variants": {
+        "default": "os-09"
+      }
+    },
+    "partition-wall": {
+      "variants": {
+        "default": "os-22"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "passkey": {
+      "variants": {
+        "default": "lot-3"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "passport": {
+      "variants": {
+        "default": "os-31"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "password-pin": {
+      "variants": {
+        "default": "lot-1"
+      }
+    },
+    "pasture": {
+      "variants": {
+        "default": "os-30"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "patch-bay": {
+      "variants": {
+        "default": "os-24"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "path-dash": {
+      "variants": {
+        "default": "os-35"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "patient-chart": {
+      "variants": {
+        "default": "os-08"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "pause": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "payment": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "payment-cancel": {
+      "variants": {
+        "default": "lot-3"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "payout-withdraw": {
+      "variants": {
+        "default": "lot-3"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "payroll": {
+      "variants": {
+        "default": "os-32"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "peer-to-peer": {
+      "variants": {
+        "default": "os-17"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "pen-nib": {
+      "variants": {
+        "default": "os-06"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "periapsis": {
+      "variants": {
+        "default": "os-37"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "perpendicular": {
+      "variants": {
+        "default": "os-20"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "perspective-grid": {
+      "variants": {
+        "default": "os-35"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "petri-dish": {
+      "variants": {
+        "default": "os-07"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "petty-cash": {
+      "variants": {
+        "default": "os-23"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "phone": {
+      "variants": {
+        "default": "os-03"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "phone-call": {
+      "variants": {
+        "default": "os-14"
+      }
+    },
+    "piano-keys": {
+      "variants": {
+        "default": "os-24"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "picnic-table": {
+      "variants": {
+        "default": "os-31"
+      }
+    },
+    "picture-frame": {
+      "variants": {
+        "default": "os-38"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "picture-in-picture": {
+      "variants": {
+        "default": "os-06"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "pill-capsule": {
+      "variants": {
+        "default": "os-08"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "pin": {
+      "variants": {
+        "default": "os-02"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "pipe-leak": {
+      "variants": {
+        "default": "os-44"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "pipeline": {
+      "variants": {
+        "default": "os-03"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "pipette-lab": {
+      "variants": {
+        "default": "os-07"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "pivot-table": {
+      "variants": {
+        "default": "os-13"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "pixel-preview": {
+      "variants": {
+        "default": "os-35"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "planet-rings": {
+      "variants": {
+        "default": "os-07"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "play-resume": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "playing-cards": {
+      "variants": {
+        "default": "os-34"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "plugin-extension": {
+      "variants": {
+        "default": "lot-1"
+      }
+    },
+    "plumb-bob": {
+      "variants": {
+        "default": "os-22"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "plus-add": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "bold": true
+      }
+    },
+    "podcast": {
+      "variants": {
+        "default": "os-06"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "podium": {
+      "variants": {
+        "default": "os-29"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "points-redeem": {
+      "variants": {
+        "default": "os-41"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "polar-area": {
+      "variants": {
+        "default": "os-18"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "poll": {
+      "variants": {
+        "default": "os-14"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "polygon": {
+      "variants": {
+        "default": "os-20"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "polyhedral-die": {
+      "variants": {
+        "default": "os-34"
+      }
+    },
+    "pool-ladder": {
+      "variants": {
+        "default": "os-31"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "population-pyramid": {
+      "variants": {
+        "default": "os-18"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "portable-restroom": {
+      "variants": {
+        "default": "os-40"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "pos-terminal": {
+      "variants": {
+        "default": "os-01"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "potentiometer": {
+      "variants": {
+        "default": "os-19"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "pottery-wheel": {
+      "variants": {
+        "default": "os-38"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "power-control": {
+      "variants": {
+        "default": "lot-1"
+      }
+    },
+    "presentation-easel": {
+      "variants": {
+        "default": "os-07"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "pressure-reducer": {
+      "variants": {
+        "default": "os-44"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "price-tag": {
+      "variants": {
+        "default": "os-23"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "print": {
+      "variants": {
+        "default": "os-01"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "privacy-screen": {
+      "variants": {
+        "default": "os-12"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "product-operator": {
+      "variants": {
+        "default": "os-20"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "product-sample": {
+      "variants": {
+        "default": "os-41"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "progress-bar": {
+      "variants": {
+        "default": "os-05"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "prompt-input": {
+      "variants": {
+        "default": "os-04"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "proportional": {
+      "variants": {
+        "default": "os-20"
+      }
+    },
+    "protractor": {
+      "variants": {
+        "default": "os-20"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "proxy": {
+      "variants": {
+        "default": "os-28"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "pruning-shears": {
+      "variants": {
+        "default": "os-30"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "public-counter": {
+      "variants": {
+        "default": "os-32"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "public-notice": {
+      "variants": {
+        "default": "os-32"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "pull-request": {
+      "variants": {
+        "default": "os-12"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "pulley-belt": {
+      "variants": {
+        "default": "os-42"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "pulse-oximeter": {
+      "variants": {
+        "default": "os-08"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "punch-coupon": {
+      "variants": {
+        "default": "os-41"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "purchase-order": {
+      "variants": {
+        "default": "os-23"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "push-button": {
+      "variants": {
+        "default": "os-19"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "pushback-tug": {
+      "variants": {
+        "default": "os-43"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "qr-code": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "quantile-cut": {
+      "variants": {
+        "default": "os-18"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "quarantine": {
+      "variants": {
+        "default": "os-26"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "quest-scroll": {
+      "variants": {
+        "default": "os-34"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "queue-barrier": {
+      "variants": {
+        "default": "os-40"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "quill": {
+      "variants": {
+        "default": "os-38"
+      }
+    },
+    "quorum": {
+      "variants": {
+        "default": "os-17"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "quotation": {
+      "variants": {
+        "default": "os-23"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "rack-server": {
+      "variants": {
+        "default": "os-12"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "radar-chart": {
+      "variants": {
+        "default": "os-13"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "radiator": {
+      "variants": {
+        "default": "os-11"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "radio-choice": {
+      "variants": {
+        "default": "os-05"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "radiotelescope": {
+      "variants": {
+        "default": "os-37"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "radius": {
+      "variants": {
+        "default": "os-20"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "rail-coupler": {
+      "variants": {
+        "default": "os-43"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "rail-platform": {
+      "variants": {
+        "default": "os-43"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "rail-sleeper": {
+      "variants": {
+        "default": "os-43"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "rail-switch": {
+      "variants": {
+        "default": "os-43"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "rain": {
+      "variants": {
+        "default": "os-10"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "rainwater-cistern": {
+      "variants": {
+        "default": "os-44"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "ramp": {
+      "variants": {
+        "default": "os-22"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "range-control": {
+      "variants": {
+        "default": "os-05"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "reading-guide": {
+      "variants": {
+        "default": "os-14"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "receipt": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "reception-desk": {
+      "variants": {
+        "default": "os-31"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "record-audio": {
+      "variants": {
+        "default": "os-06"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "record-disc": {
+      "variants": {
+        "default": "os-06"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "recovery-codes": {
+      "variants": {
+        "default": "lot-3"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "recurring-payment": {
+      "variants": {
+        "default": "os-01"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "recycling": {
+      "variants": {
+        "default": "os-10"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "redaction": {
+      "variants": {
+        "default": "os-26"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "reduced-motion": {
+      "variants": {
+        "default": "os-04"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "referral-link": {
+      "variants": {
+        "default": "os-41"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "refresh-sync": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "mirror": {
+          "id": "refresh-sync-ccw"
+        }
+      }
+    },
+    "refrigerator": {
+      "variants": {
+        "default": "os-11"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "refund": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "regex": {
+      "variants": {
+        "default": "os-03"
+      }
+    },
+    "registration-mark": {
+      "variants": {
+        "default": "os-35"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "relay": {
+      "variants": {
+        "default": "os-19"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "reorder-point": {
+      "variants": {
+        "default": "os-23"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "repeat-bar": {
+      "variants": {
+        "default": "os-24"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "replication": {
+      "variants": {
+        "default": "os-12"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "reply": {
+      "variants": {
+        "default": "os-02"
+      }
+    },
+    "repository-mirror": {
+      "variants": {
+        "default": "os-25"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "reranker": {
+      "variants": {
+        "default": "os-27"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "resistor": {
+      "variants": {
+        "default": "os-19"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "resize-handle": {
+      "variants": {
+        "default": "os-05"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "resume": {
+      "variants": {
+        "default": "os-32"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "retaining-ring": {
+      "variants": {
+        "default": "os-42"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "retargeting": {
+      "variants": {
+        "default": "os-41"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "retrieval-augmentation": {
+      "variants": {
+        "default": "os-27"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "retry-backoff": {
+      "variants": {
+        "default": "os-28"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "reverse-path": {
+      "variants": {
+        "default": "os-35"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "revert-commit": {
+      "variants": {
+        "default": "os-25"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "review-scale": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "reward-tier": {
+      "variants": {
+        "default": "os-41"
+      }
+    },
+    "ridgeline": {
+      "variants": {
+        "default": "os-18"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "ring-topology": {
+      "variants": {
+        "default": "os-17"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "river-confluence": {
+      "variants": {
+        "default": "os-36"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "road": {
+      "variants": {
+        "default": "os-09"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "roadside-billboard": {
+      "variants": {
+        "default": "os-41"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "robot-arm": {
+      "variants": {
+        "default": "os-11"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "role-based-access": {
+      "variants": {
+        "default": "os-26"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "roll-up-banner": {
+      "variants": {
+        "default": "os-41"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "roller-skate": {
+      "variants": {
+        "default": "os-29"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "rolling-pin": {
+      "variants": {
+        "default": "os-21"
+      }
+    },
+    "rolling-update": {
+      "variants": {
+        "default": "os-28"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "rolling-window": {
+      "variants": {
+        "default": "os-18"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "roof-truss": {
+      "variants": {
+        "default": "os-22"
+      }
+    },
+    "room-cleaning": {
+      "variants": {
+        "default": "os-31"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "room-keycard": {
+      "variants": {
+        "default": "os-31"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "rooted-tree": {
+      "variants": {
+        "default": "os-17"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "rotate-object": {
+      "variants": {
+        "default": "os-06"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "round-join": {
+      "variants": {
+        "default": "os-35"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "route-itinerary": {
+      "variants": {
+        "default": "os-09"
+      }
+    },
+    "router": {
+      "variants": {
+        "default": "os-12"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "rover": {
+      "variants": {
+        "default": "os-37"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "row-height": {
+      "variants": {
+        "default": "os-16"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "rugby-ball": {
+      "variants": {
+        "default": "os-29"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "ruler": {
+      "variants": {
+        "default": "os-06"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "running-track": {
+      "variants": {
+        "default": "os-29"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "runout-check": {
+      "variants": {
+        "default": "os-42"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "runway": {
+      "variants": {
+        "default": "os-43"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "safe-area": {
+      "variants": {
+        "default": "os-35"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "safe-title": {
+      "variants": {
+        "default": "os-39"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "safety-pin": {
+      "variants": {
+        "default": "os-33"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "sample-size": {
+      "variants": {
+        "default": "os-18"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "sandbox-test": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "sandwich-board": {
+      "variants": {
+        "default": "os-41"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "sankey": {
+      "variants": {
+        "default": "os-13"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "satellite": {
+      "variants": {
+        "default": "os-37"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "save": {
+      "variants": {
+        "default": "os-02"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "save-slot": {
+      "variants": {
+        "default": "os-34"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "saved-search": {
+      "variants": {
+        "default": "os-16"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "savings-jar": {
+      "variants": {
+        "default": "os-23"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "scaffold": {
+      "variants": {
+        "default": "os-22"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "scale-bar": {
+      "variants": {
+        "default": "os-36"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "scarf": {
+      "variants": {
+        "default": "os-33"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "school": {
+      "variants": {
+        "default": "os-07"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "scissors": {
+      "variants": {
+        "default": "os-02"
+      }
+    },
+    "screen-reader": {
+      "variants": {
+        "default": "os-14"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "screen-share": {
+      "variants": {
+        "default": "os-14"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "screwdriver": {
+      "variants": {
+        "default": "os-11"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "scroll-to-top": {
+      "variants": {
+        "default": "os-05"
+      }
+    },
+    "sculpture-bust": {
+      "variants": {
+        "default": "os-38"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "sdk-package": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "search": {
+      "variants": {
+        "default": "lot-1"
+      }
+    },
+    "search-replace": {
+      "variants": {
+        "default": "os-16"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "seasonality": {
+      "variants": {
+        "default": "os-18"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "seat-aisle": {
+      "variants": {
+        "default": "os-40"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "seat-row": {
+      "variants": {
+        "default": "os-40"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "secret-vault": {
+      "variants": {
+        "default": "os-12"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "security-camera": {
+      "variants": {
+        "default": "os-11"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "security-event": {
+      "variants": {
+        "default": "os-26"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "seed-packet": {
+      "variants": {
+        "default": "os-30"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "seedling": {
+      "variants": {
+        "default": "os-10"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "segmentation-mask": {
+      "variants": {
+        "default": "os-13"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "select-all": {
+      "variants": {
+        "default": "os-05"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "semantic-chunks": {
+      "variants": {
+        "default": "os-27"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "semantic-version": {
+      "variants": {
+        "default": "os-25"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "send-dispatch": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "septic-tank": {
+      "variants": {
+        "default": "os-44"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "server": {
+      "variants": {
+        "default": "os-01"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "server-region": {
+      "variants": {
+        "default": "os-12"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "service-bell": {
+      "variants": {
+        "default": "os-31"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "service-discovery": {
+      "variants": {
+        "default": "os-17"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "service-level": {
+      "variants": {
+        "default": "os-28"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "service-restart": {
+      "variants": {
+        "default": "os-28"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "session-closed-door": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "session-timeout": {
+      "variants": {
+        "default": "os-12"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "set-intersection": {
+      "variants": {
+        "default": "os-20"
+      }
+    },
+    "set-square": {
+      "variants": {
+        "default": "os-07"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "set-union": {
+      "variants": {
+        "default": "os-20"
+      }
+    },
+    "settings": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "sewing-needle": {
+      "variants": {
+        "default": "os-33"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "sewing-pattern": {
+      "variants": {
+        "default": "os-33"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "shaft-coupling": {
+      "variants": {
+        "default": "os-42"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "shaft-key": {
+      "variants": {
+        "default": "os-42"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "shape-exclude": {
+      "variants": {
+        "default": "os-35"
+      }
+    },
+    "shape-intersect": {
+      "variants": {
+        "default": "os-35"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "shape-subtract": {
+      "variants": {
+        "default": "os-35"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "shape-union": {
+      "variants": {
+        "default": "os-35"
+      }
+    },
+    "share": {
+      "variants": {
+        "default": "os-01"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "shield-alert": {
+      "variants": {
+        "default": "lot-1"
+      }
+    },
+    "shield-off": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "shield-policy": {
+      "variants": {
+        "default": "os-04"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "shield-protection": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "shift-schedule": {
+      "variants": {
+        "default": "os-32"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "shipment": {
+      "variants": {
+        "default": "os-04"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "shipping-container": {
+      "variants": {
+        "default": "os-09"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "shirt": {
+      "variants": {
+        "default": "os-33"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "shoe": {
+      "variants": {
+        "default": "os-33"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "shopping-bag": {
+      "variants": {
+        "default": "os-04"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "shovel": {
+      "variants": {
+        "default": "os-30"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "shower": {
+      "variants": {
+        "default": "os-31"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "shuffle": {
+      "variants": {
+        "default": "os-06"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "sidebar": {
+      "variants": {
+        "default": "os-02"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "signal-cellular": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "signature-hmac": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "signpost": {
+      "variants": {
+        "default": "os-05"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "single-sign-on": {
+      "variants": {
+        "default": "os-26"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "skateboard": {
+      "variants": {
+        "default": "os-29"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "skills-matrix": {
+      "variants": {
+        "default": "os-32"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "skip-next": {
+      "variants": {
+        "default": "os-06"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "skip-previous": {
+      "variants": {
+        "default": "os-06"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "skirt": {
+      "variants": {
+        "default": "os-33"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "slice-path": {
+      "variants": {
+        "default": "os-35"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "sliders": {
+      "variants": {
+        "default": "os-02"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "sliding-door": {
+      "variants": {
+        "default": "os-22"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "slope-chart": {
+      "variants": {
+        "default": "os-18"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "smart-outlet": {
+      "variants": {
+        "default": "os-11"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "smartwatch": {
+      "variants": {
+        "default": "os-14"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "smoke-detector": {
+      "variants": {
+        "default": "os-11"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "smooth-node": {
+      "variants": {
+        "default": "os-35"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "sms-message": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "snapshot-test": {
+      "variants": {
+        "default": "os-25"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "snowflake": {
+      "variants": {
+        "default": "os-10"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "sock": {
+      "variants": {
+        "default": "os-33"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "sofa": {
+      "variants": {
+        "default": "os-11"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "softbox": {
+      "variants": {
+        "default": "os-39"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "soil-layers": {
+      "variants": {
+        "default": "os-30"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "soil-moisture": {
+      "variants": {
+        "default": "os-30"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "solar-eclipse": {
+      "variants": {
+        "default": "os-37"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "solar-panel": {
+      "variants": {
+        "default": "os-10"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "sort-ascending": {
+      "variants": {
+        "default": "os-02"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "sort-descending": {
+      "variants": {
+        "default": "os-02"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "source-map": {
+      "variants": {
+        "default": "os-25"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "space-station": {
+      "variants": {
+        "default": "os-37"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "sparkle-empty": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "spatula": {
+      "variants": {
+        "default": "os-21"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "speaker-volume": {
+      "variants": {
+        "default": "os-02"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "specimen-slide": {
+      "variants": {
+        "default": "os-07"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "spectator-seat": {
+      "variants": {
+        "default": "os-34"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "speech-synthesis": {
+      "variants": {
+        "default": "os-27"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "speech-to-text": {
+      "variants": {
+        "default": "os-13"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "speed-ramp": {
+      "variants": {
+        "default": "os-39"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "spellcheck": {
+      "variants": {
+        "default": "os-15"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "spirit-level": {
+      "variants": {
+        "default": "os-22"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "split-horizontal": {
+      "variants": {
+        "default": "os-05"
+      }
+    },
+    "split-payment": {
+      "variants": {
+        "default": "os-01"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "split-screen": {
+      "variants": {
+        "default": "os-39"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "square-root": {
+      "variants": {
+        "default": "os-20"
+      }
+    },
+    "square-wave": {
+      "variants": {
+        "default": "os-19"
+      }
+    },
+    "stack-frame": {
+      "variants": {
+        "default": "os-25"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "stacked-area": {
+      "variants": {
+        "default": "os-13"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "stacked-bars": {
+      "variants": {
+        "default": "os-18"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "staff-turnover": {
+      "variants": {
+        "default": "os-32"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "stage-curtain": {
+      "variants": {
+        "default": "os-38"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "stage-monitor": {
+      "variants": {
+        "default": "os-40"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "stained-glass": {
+      "variants": {
+        "default": "os-38"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "stairs": {
+      "variants": {
+        "default": "os-22"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "standpipe": {
+      "variants": {
+        "default": "os-44"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "star-catalog": {
+      "variants": {
+        "default": "os-37"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "star-favorite": {
+      "variants": {
+        "default": "os-01"
+      }
+    },
+    "star-topology": {
+      "variants": {
+        "default": "os-17"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "star-trails": {
+      "variants": {
+        "default": "os-37"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "star-transit": {
+      "variants": {
+        "default": "os-37"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "statue-plinth": {
+      "variants": {
+        "default": "os-38"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "status-blocked-cancelled": {
+      "variants": {
+        "default": "lot-1",
+        "signal": "lot-3"
+      }
+    },
+    "status-error": {
+      "variants": {
+        "default": "lot-1",
+        "filled": "lot-1",
+        "signal": "lot-3"
+      }
+    },
+    "status-help-unknown": {
+      "variants": {
+        "default": "lot-1"
+      }
+    },
+    "status-info": {
+      "variants": {
+        "default": "lot-1",
+        "filled": "lot-1",
+        "signal": "lot-3"
+      }
+    },
+    "status-live-pulse": {
+      "variants": {
+        "default": "lot-1",
+        "signal": "lot-3"
+      },
+      "generated": {
+        "accent": true,
+        "pulse": true
+      }
+    },
+    "status-pending-review": {
+      "variants": {
+        "default": "lot-1",
+        "signal": "lot-3"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "status-success": {
+      "variants": {
+        "default": "lot-1",
+        "filled": "lot-1",
+        "signal": "lot-3"
+      }
+    },
+    "status-verified-seal": {
+      "variants": {
+        "default": "lot-1"
+      }
+    },
+    "status-warning": {
+      "variants": {
+        "default": "lot-1",
+        "filled": "lot-1"
+      }
+    },
+    "steel-beam": {
+      "variants": {
+        "default": "os-22"
+      }
+    },
+    "step-chart": {
+      "variants": {
+        "default": "os-18"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "step-over": {
+      "variants": {
+        "default": "os-12"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "step-up-auth": {
+      "variants": {
+        "default": "os-26"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "stereo-pan": {
+      "variants": {
+        "default": "os-24"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "stethoscope": {
+      "variants": {
+        "default": "os-08"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "sticky-note": {
+      "variants": {
+        "default": "os-14"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "stockpot": {
+      "variants": {
+        "default": "os-21"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "stocktake": {
+      "variants": {
+        "default": "os-23"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "stopwatch": {
+      "variants": {
+        "default": "os-07"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "stopwatch-lap": {
+      "variants": {
+        "default": "os-29"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "storage-snapshot": {
+      "variants": {
+        "default": "os-28"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "storefront-awning": {
+      "variants": {
+        "default": "os-23"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "storm-inlet": {
+      "variants": {
+        "default": "os-44"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "strikethrough": {
+      "variants": {
+        "default": "os-15"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "stroke-outline": {
+      "variants": {
+        "default": "os-35"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "strong-component": {
+      "variants": {
+        "default": "os-17"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "studio-monitor": {
+      "variants": {
+        "default": "os-24"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "subscript": {
+      "variants": {
+        "default": "os-15"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "suitcase": {
+      "variants": {
+        "default": "os-09"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "summation": {
+      "variants": {
+        "default": "os-20"
+      }
+    },
+    "sun-hat": {
+      "variants": {
+        "default": "os-33"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "sunrise": {
+      "variants": {
+        "default": "os-10"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "supernova": {
+      "variants": {
+        "default": "os-37"
+      }
+    },
+    "superscript": {
+      "variants": {
+        "default": "os-15"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "support-lifebuoy": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "surface-plate": {
+      "variants": {
+        "default": "os-42"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "surface-roughness": {
+      "variants": {
+        "default": "os-42"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "survey-benchmark": {
+      "variants": {
+        "default": "os-36"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "survey-stake": {
+      "variants": {
+        "default": "os-36"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "survey-tripod": {
+      "variants": {
+        "default": "os-22"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "survival-curve": {
+      "variants": {
+        "default": "os-18"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "swatches": {
+      "variants": {
+        "default": "os-06"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "swath": {
+      "variants": {
+        "default": "os-36"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "swim-goggles": {
+      "variants": {
+        "default": "os-29"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "syntax-tree": {
+      "variants": {
+        "default": "os-25"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "syringe": {
+      "variants": {
+        "default": "os-08"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "t-account": {
+      "variants": {
+        "default": "os-23"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "table": {
+      "variants": {
+        "default": "os-03"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "table-tennis": {
+      "variants": {
+        "default": "os-29"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "tablet": {
+      "variants": {
+        "default": "os-04"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "tabs": {
+      "variants": {
+        "default": "os-05"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "tag-label": {
+      "variants": {
+        "default": "os-01"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "tambourine": {
+      "variants": {
+        "default": "os-24"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "tangent-line": {
+      "variants": {
+        "default": "os-20"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "tap-and-die": {
+      "variants": {
+        "default": "os-42"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "tape-measure": {
+      "variants": {
+        "default": "os-22"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "target-goal": {
+      "variants": {
+        "default": "os-14"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "taxiway": {
+      "variants": {
+        "default": "os-43"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "team-users": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "teleprompter": {
+      "variants": {
+        "default": "os-39"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "telescope": {
+      "variants": {
+        "default": "os-07"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "tennis-ball": {
+      "variants": {
+        "default": "os-29"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "terminal": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "test-suite": {
+      "variants": {
+        "default": "os-25"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "test-tube": {
+      "variants": {
+        "default": "os-03"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "text-center": {
+      "variants": {
+        "default": "os-15"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "text-cursor": {
+      "variants": {
+        "default": "os-15"
+      }
+    },
+    "text-field": {
+      "variants": {
+        "default": "os-05"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "text-justify": {
+      "variants": {
+        "default": "os-15"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "text-on-path": {
+      "variants": {
+        "default": "os-15"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "text-size": {
+      "variants": {
+        "default": "os-04"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "text-summary": {
+      "variants": {
+        "default": "os-27"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "text-tokenizer": {
+      "variants": {
+        "default": "os-27"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "theatre-masks": {
+      "variants": {
+        "default": "os-38"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "theme-auto": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "theme-moon": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "theme-sun": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "thermometer": {
+      "variants": {
+        "default": "os-07"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "thermostat": {
+      "variants": {
+        "default": "os-11"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "thread-pitch-gauge": {
+      "variants": {
+        "default": "os-42"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "thread-replies": {
+      "variants": {
+        "default": "os-14"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "thread-spool": {
+      "variants": {
+        "default": "os-33"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "ticket": {
+      "variants": {
+        "default": "os-09"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "ticket-roll": {
+      "variants": {
+        "default": "os-40"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "tile-rack": {
+      "variants": {
+        "default": "os-34"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "timer-countdown": {
+      "variants": {
+        "default": "lot-1"
+      }
+    },
+    "timesheet": {
+      "variants": {
+        "default": "os-32"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "toggle-switch": {
+      "variants": {
+        "default": "lot-2"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "token-stream": {
+      "variants": {
+        "default": "os-04"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "tool-call": {
+      "variants": {
+        "default": "os-27"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "tooltip": {
+      "variants": {
+        "default": "os-05"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "tooth": {
+      "variants": {
+        "default": "os-08"
+      }
+    },
+    "tornado-chart": {
+      "variants": {
+        "default": "os-18"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "torque-wrench": {
+      "variants": {
+        "default": "os-42"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "tractor": {
+      "variants": {
+        "default": "os-30"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "traffic-cone": {
+      "variants": {
+        "default": "os-09"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "traffic-light": {
+      "variants": {
+        "default": "os-09"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "trailhead": {
+      "variants": {
+        "default": "os-36"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "train": {
+      "variants": {
+        "default": "os-09"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "training-dataset": {
+      "variants": {
+        "default": "os-04"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "training-plan": {
+      "variants": {
+        "default": "os-32"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "transaction-ledger": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "transect": {
+      "variants": {
+        "default": "os-36"
+      }
+    },
+    "transfer": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "transfer-learning": {
+      "variants": {
+        "default": "os-27"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "transformer": {
+      "variants": {
+        "default": "os-19"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "translation": {
+      "variants": {
+        "default": "os-27"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "transmission-pylon": {
+      "variants": {
+        "default": "os-44"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "transpose-table": {
+      "variants": {
+        "default": "os-16"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "travel-itinerary": {
+      "variants": {
+        "default": "os-31"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "treasure-chest": {
+      "variants": {
+        "default": "os-34"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "tree": {
+      "variants": {
+        "default": "os-10"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "tree-view": {
+      "variants": {
+        "default": "os-05"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "treemap": {
+      "variants": {
+        "default": "os-13"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "trend-down": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "trend-up": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "trial-balance": {
+      "variants": {
+        "default": "os-23"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "triangulation": {
+      "variants": {
+        "default": "os-36"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "trie": {
+      "variants": {
+        "default": "os-17"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "trim-in": {
+      "variants": {
+        "default": "os-39"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "trim-out": {
+      "variants": {
+        "default": "os-39"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "trophy": {
+      "variants": {
+        "default": "os-29"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "trousers": {
+      "variants": {
+        "default": "os-33"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "trowel": {
+      "variants": {
+        "default": "os-22"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "truck": {
+      "variants": {
+        "default": "os-09"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "trumpet": {
+      "variants": {
+        "default": "os-24"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "tugboat": {
+      "variants": {
+        "default": "os-43"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "tuning-fork": {
+      "variants": {
+        "default": "os-24"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "turn-order": {
+      "variants": {
+        "default": "os-34"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "turnstile": {
+      "variants": {
+        "default": "os-40"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "underline": {
+      "variants": {
+        "default": "os-15"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "undo": {
+      "variants": {
+        "default": "os-01"
+      },
+      "generated": {
+        "accent": true,
+        "mirror": {
+          "id": "redo"
+        }
+      }
+    },
+    "unit-test": {
+      "variants": {
+        "default": "os-12"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "unmerge-cells": {
+      "variants": {
+        "default": "os-16"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "unsubscribe": {
+      "variants": {
+        "default": "os-41"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "upload-import": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "usb-plug": {
+      "variants": {
+        "default": "os-04"
+      }
+    },
+    "user-devices": {
+      "variants": {
+        "default": "lot-2"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "user-edit": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "user-invite": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "user-profile": {
+      "variants": {
+        "default": "lot-1"
+      }
+    },
+    "user-remove": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "valve": {
+      "variants": {
+        "default": "os-11"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "vector-search": {
+      "variants": {
+        "default": "os-13"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "velvet-rope": {
+      "variants": {
+        "default": "os-38"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "venn-diagram": {
+      "variants": {
+        "default": "os-13"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "vibrate-push": {
+      "variants": {
+        "default": "lot-2"
+      }
+    },
+    "video": {
+      "variants": {
+        "default": "os-02"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "video-call": {
+      "variants": {
+        "default": "os-14"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "violin": {
+      "variants": {
+        "default": "os-24"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "violin-plot": {
+      "variants": {
+        "default": "os-18"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "virtual-machine": {
+      "variants": {
+        "default": "os-28"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "vision-chart": {
+      "variants": {
+        "default": "os-08"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "voltmeter": {
+      "variants": {
+        "default": "os-19"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "volume-muted": {
+      "variants": {
+        "default": "os-06"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "wallet": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "warehouse": {
+      "variants": {
+        "default": "os-09"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "washing-machine": {
+      "variants": {
+        "default": "os-11"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "waste-station": {
+      "variants": {
+        "default": "os-40"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "watch-expression": {
+      "variants": {
+        "default": "os-25"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "water-meter": {
+      "variants": {
+        "default": "os-44"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "water-pipe": {
+      "variants": {
+        "default": "os-22"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "water-tap": {
+      "variants": {
+        "default": "os-10"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "water-tower": {
+      "variants": {
+        "default": "os-44"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "waterfall-chart": {
+      "variants": {
+        "default": "os-13"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "watering-can": {
+      "variants": {
+        "default": "os-30"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "watershed": {
+      "variants": {
+        "default": "os-36"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "waveform": {
+      "variants": {
+        "default": "os-06"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "waves": {
+      "variants": {
+        "default": "os-10"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "waypoint": {
+      "variants": {
+        "default": "os-36"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "weaving-loom": {
+      "variants": {
+        "default": "os-38"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "webhook": {
+      "variants": {
+        "default": "lot-1"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "weighbridge": {
+      "variants": {
+        "default": "os-09"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "weight-scale": {
+      "variants": {
+        "default": "os-08"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "wellhead": {
+      "variants": {
+        "default": "os-44"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "wheat": {
+      "variants": {
+        "default": "os-30"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "wheelbarrow": {
+      "variants": {
+        "default": "os-30"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "wheelchair": {
+      "variants": {
+        "default": "os-08"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "whisk": {
+      "variants": {
+        "default": "os-21"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "whistle": {
+      "variants": {
+        "default": "os-29"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "white-balance": {
+      "variants": {
+        "default": "os-39"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "whole-rest": {
+      "variants": {
+        "default": "os-24"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "whole-word": {
+      "variants": {
+        "default": "os-16"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "wifi": {
+      "variants": {
+        "default": "os-03"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "wind": {
+      "variants": {
+        "default": "os-10"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "wind-turbine": {
+      "variants": {
+        "default": "os-10"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "window-blinds": {
+      "variants": {
+        "default": "os-11"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "window-opening": {
+      "variants": {
+        "default": "os-22"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "windsock": {
+      "variants": {
+        "default": "os-43"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "wine-glass": {
+      "variants": {
+        "default": "os-21"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "wishlist": {
+      "variants": {
+        "default": "os-23"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "workflow-diamond": {
+      "variants": {
+        "default": "os-17"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "worm-gear": {
+      "variants": {
+        "default": "os-42"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "wrap-text": {
+      "variants": {
+        "default": "os-15"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "wrench": {
+      "variants": {
+        "default": "os-11"
+      }
+    },
+    "wristband": {
+      "variants": {
+        "default": "os-40"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "xor-gate": {
+      "variants": {
+        "default": "os-19"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "zipper": {
+      "variants": {
+        "default": "os-33"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "zoom-in": {
+      "variants": {
+        "default": "os-01"
+      },
+      "generated": {
+        "accent": true
+      }
+    },
+    "zoom-out": {
+      "variants": {
+        "default": "os-01"
+      },
+      "generated": {
+        "accent": true
+      }
+    }
+  }
+}

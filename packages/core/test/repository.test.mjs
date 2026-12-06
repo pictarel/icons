@@ -1,0 +1,109 @@
+// Invariants of the committed repository: the catalog, the Registre collection,
+// the policy decisions and the reproducible distribution.
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
+import { test } from 'node:test'
+import { buildDistribution, collectionIcons } from '../src/build.mjs'
+import { checkRepository } from '../src/check.mjs'
+import { normalize } from '../src/contract.mjs'
+import { REPO_ROOT } from '../src/registry.mjs'
+
+const result = checkRepository(REPO_ROOT)
+const { registry } = result
+const registre = registry.collections.get('registre')
+const { concepts, policy } = registry.catalog
+
+test('the repository check passes with no error', () => {
+  assert.deepEqual(result.errors, [])
+  assert.equal(result.distribution.reproducible, true)
+})
+
+test('Registre holds 1 250 masters for 1 240 concepts in 37 families', () => {
+  assert.equal(concepts.size, 1240)
+  assert.equal(registry.catalog.families.families.length, 37)
+  assert.equal(registre.files.size, 1250)
+  const variants = [...registre.files.values()].reduce((o, f) => ({ ...o, [f.variant]: (o[f.variant] ?? 0) + 1 }), {})
+  assert.deepEqual(variants, { default: 1240, filled: 4, signal: 6 })
+  const generated = [...registre.drawings.values()].map((d) => d.generated ?? {})
+  assert.equal(generated.filter((g) => g.accent).length, 1057)
+  assert.equal(generated.filter((g) => g.bold).length, 4)
+  assert.deepEqual([...registre.derived.keys()].sort(), ['redo', 'refresh-sync-ccw'])
+})
+
+test('every lot is registered and strictly complete: lots 1-3 and OS-01 to OS-44', () => {
+  const lots = result.collections.find((c) => c.id === 'registre').lots
+  assert.equal(lots.length, 47)
+  for (let i = 1; i <= 44; i++) assert.ok(registre.lots.has(`os-${String(i).padStart(2, '0')}`))
+  for (const l of lots) assert.equal(l.verdict, 'LOT COMPLETE', l.lot)
+  assert.equal(lots.reduce((n, l) => n + l.expected, 0), 1250)
+})
+
+test('share and cloud-connected are reactivated for generic use, archived product concepts stay reserved', () => {
+  for (const id of ['share', 'cloud-connected']) {
+    assert.ok(concepts.has(id))
+    assert.ok(registre.files.has(`${id}.svg`))
+    assert.ok(policy.reactivations.some((r) => r.id === id && /does not reactivate/.test(r.scope)))
+    assert.ok(!policy.reserved.some((r) => r.id === id))
+  }
+  assert.equal(policy.reserved.length, 14)
+  for (const r of policy.reserved) {
+    assert.ok(!concepts.has(r.id), r.id)
+    assert.ok(![...registre.files.keys()].some((f) => f.startsWith(`${r.id}.`) || f.startsWith(`${r.id}--`)), r.id)
+  }
+})
+
+test('historical close pairs keep distinct concepts and distinct drawings', () => {
+  for (const [a, b] of [['book-docs', 'book-open'], ['shipment', 'truck']]) {
+    assert.ok(concepts.has(a) && concepts.has(b))
+    assert.ok(policy.close_pairs.some((p) => p.ids.includes(a) && p.ids.includes(b)))
+    const da = readFileSync(join(registre.svgDir, `${a}.svg`), 'utf8')
+    const db = readFileSync(join(registre.svgDir, `${b}.svg`), 'utf8')
+    assert.notEqual(da, db)
+    assert.notEqual(concepts.get(a).labels.en, concepts.get(b).labels.en)
+  }
+})
+
+test('identifiers are unique across concepts, masters and generated variants', () => {
+  const names = [...registre.files.keys()].map((f) => f.slice(0, -4))
+  assert.equal(new Set(names).size, names.length)
+  for (const id of registre.derived.keys()) assert.ok(!concepts.has(id) && !names.includes(id))
+})
+
+test('the distribution is deterministic and every output SVG passes the contract again', () => {
+  const a = buildDistribution(registry)
+  const b = buildDistribution(registry)
+  assert.deepEqual([...a.keys()], [...b.keys()])
+  for (const [k, v] of a) assert.equal(v, b.get(k), k)
+  let svgs = 0
+  for (const [path, content] of a) {
+    if (!/^registre\/svg\/.+\.svg$/.test(path)) continue
+    normalize(content, path, registre.contract)
+    svgs++
+  }
+  assert.equal(svgs, 1252)
+  const sprite = a.get('registre/sprite.svg')
+  assert.equal((sprite.match(/<symbol /g) || []).length, 1252)
+  assert.ok(!/<script|\son[a-z]+=|href|style|url\(/i.test(sprite))
+  const icons = JSON.parse(a.get('registre/icons.json'))
+  assert.equal(icons.count, 1252)
+})
+
+test('optical-area warnings are exactly the masters tracked for art review', () => {
+  const review = JSON.parse(readFileSync(join(registre.dir, 'reviews', 'optical-area.json'), 'utf8'))
+  const warned = result.warnings
+    .filter((w) => w.includes('exceeds the optical area'))
+    .map((w) => /svg\/([^:]+):/.exec(w)[1])
+    .sort()
+  assert.equal(review.count, review.items.length)
+  assert.deepEqual(warned, review.items.map((i) => i.file))
+  assert.equal(warned.length, 44)
+})
+
+test('generated mirrors are exact mirrors of their source', () => {
+  const icons = collectionIcons(registre)
+  const redo = icons.get('redo')
+  assert.equal(redo.derived.from, 'undo')
+  assert.equal(redo.nodes.length, icons.get('undo').nodes.length)
+  assert.notEqual(redo.nodes[0].d, icons.get('undo').nodes[0].d)
+})

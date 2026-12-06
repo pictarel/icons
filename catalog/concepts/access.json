@@ -1,0 +1,440 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "access",
+  "concepts": [
+    {
+      "id": "accessibility",
+      "labels": {
+        "en": "Accessibility",
+        "fr": "Options d’accessibilité"
+      },
+      "meaning": {
+        "fr": "Ouvrir les options d’accessibilité d’une interface."
+      },
+      "usage": {
+        "fr": "Ouvrir les options d’accessibilité d’une interface."
+      },
+      "keywords": {
+        "en": [
+          "accessibility",
+          "inclusion"
+        ],
+        "fr": [
+          "accessibilité",
+          "adaptation"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "accessibility",
+          "inclusion"
+        ],
+        "fr": [
+          "accessibilité",
+          "adaptation"
+        ]
+      },
+      "related": [
+        "user-profile"
+      ]
+    },
+    {
+      "id": "audio-description",
+      "labels": {
+        "en": "Audio description",
+        "fr": "Audiodescription"
+      },
+      "meaning": {
+        "fr": "Activer la piste de description des éléments visuels."
+      },
+      "usage": {
+        "fr": "Activer la piste de description des éléments visuels."
+      },
+      "keywords": {
+        "en": [
+          "described video",
+          "narration"
+        ],
+        "fr": [
+          "audiodescription",
+          "narration"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "described video",
+          "narration"
+        ],
+        "fr": [
+          "audiodescription",
+          "narration"
+        ]
+      },
+      "related": [
+        "speaker-volume",
+        "user-profile"
+      ]
+    },
+    {
+      "id": "braille",
+      "labels": {
+        "en": "Braille",
+        "fr": "Braille"
+      },
+      "meaning": {
+        "fr": "Identifier un contenu transcrit en braille."
+      },
+      "usage": {
+        "fr": "Identifier un contenu transcrit en braille."
+      },
+      "keywords": {
+        "en": [
+          "braille cell",
+          "braille"
+        ],
+        "fr": [
+          "lecture tactile",
+          "braille"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "braille cell",
+          "braille"
+        ],
+        "fr": [
+          "lecture tactile",
+          "braille"
+        ]
+      },
+      "related": [
+        "accessibility"
+      ]
+    },
+    {
+      "id": "captions",
+      "labels": {
+        "en": "Captions",
+        "fr": "Sous-titres"
+      },
+      "meaning": {
+        "fr": "Activer les sous-titres d’un média."
+      },
+      "usage": {
+        "fr": "Activer les sous-titres d’un média."
+      },
+      "keywords": {
+        "en": [
+          "subtitles",
+          "captions"
+        ],
+        "fr": [
+          "sous-titres",
+          "transcription"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "subtitles",
+          "captions"
+        ],
+        "fr": [
+          "sous-titres",
+          "transcription"
+        ]
+      },
+      "related": [
+        "sms-message"
+      ]
+    },
+    {
+      "id": "contrast",
+      "labels": {
+        "en": "Contrast",
+        "fr": "Contraste"
+      },
+      "meaning": {
+        "fr": "Ajuster le contraste de l’interface."
+      },
+      "usage": {
+        "fr": "Ajuster le contraste de l’interface."
+      },
+      "keywords": {
+        "en": [
+          "contrast",
+          "high contrast"
+        ],
+        "fr": [
+          "contraste",
+          "lisibilité"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "contrast",
+          "high contrast"
+        ],
+        "fr": [
+          "contraste",
+          "lisibilité"
+        ]
+      },
+      "related": [
+        "theme-auto"
+      ]
+    },
+    {
+      "id": "focus-ring",
+      "labels": {
+        "en": "Focus ring",
+        "fr": "Focus clavier"
+      },
+      "meaning": {
+        "fr": "Indiquer l’élément qui recevra la prochaine interaction clavier."
+      },
+      "usage": {
+        "fr": "Indiquer l’élément qui recevra la prochaine interaction clavier."
+      },
+      "keywords": {
+        "en": [
+          "keyboard focus",
+          "focus indicator"
+        ],
+        "fr": [
+          "focus",
+          "élément actif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "keyboard focus",
+          "focus indicator"
+        ],
+        "fr": [
+          "focus",
+          "élément actif"
+        ]
+      },
+      "related": [
+        "face-scan"
+      ]
+    },
+    {
+      "id": "keyboard-navigation",
+      "labels": {
+        "en": "Keyboard navigation",
+        "fr": "Navigation au clavier"
+      },
+      "meaning": {
+        "fr": "Afficher les commandes de navigation au clavier."
+      },
+      "usage": {
+        "fr": "Afficher les commandes de navigation au clavier."
+      },
+      "keywords": {
+        "en": [
+          "keyboard traversal",
+          "keyboard navigation"
+        ],
+        "fr": [
+          "parcours au clavier",
+          "navigation au clavier"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "keyboard traversal",
+          "keyboard navigation"
+        ],
+        "fr": [
+          "parcours au clavier",
+          "navigation au clavier"
+        ]
+      },
+      "related": [
+        "keyboard"
+      ]
+    },
+    {
+      "id": "monochrome-mode",
+      "labels": {
+        "en": "Monochrome mode",
+        "fr": "Affichage en niveaux de gris"
+      },
+      "meaning": {
+        "fr": "Prévisualiser une interface en niveaux de gris."
+      },
+      "usage": {
+        "fr": "Prévisualiser une interface en niveaux de gris."
+      },
+      "keywords": {
+        "en": [
+          "grayscale",
+          "monochrome mode"
+        ],
+        "fr": [
+          "échelle de gris",
+          "affichage en niveaux de gris"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "grayscale",
+          "monochrome mode"
+        ],
+        "fr": [
+          "échelle de gris",
+          "affichage en niveaux de gris"
+        ]
+      },
+      "related": [
+        "contrast"
+      ]
+    },
+    {
+      "id": "reading-guide",
+      "labels": {
+        "en": "Reading guide",
+        "fr": "Guide de lecture"
+      },
+      "meaning": {
+        "fr": "Isoler une ligne pour faciliter le suivi du texte."
+      },
+      "usage": {
+        "fr": "Isoler une ligne pour faciliter le suivi du texte."
+      },
+      "keywords": {
+        "en": [
+          "line focus",
+          "reading guide"
+        ],
+        "fr": [
+          "règle de lecture",
+          "guide de lecture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "line focus",
+          "reading guide"
+        ],
+        "fr": [
+          "règle de lecture",
+          "guide de lecture"
+        ]
+      },
+      "related": [
+        "text-size"
+      ]
+    },
+    {
+      "id": "reduced-motion",
+      "labels": {
+        "en": "Reduced motion",
+        "fr": "Mouvement réduit"
+      },
+      "meaning": {
+        "fr": "Accéder à la préférence de réduction des animations."
+      },
+      "usage": {
+        "fr": "Accéder à la préférence de réduction des animations."
+      },
+      "keywords": {
+        "en": [
+          "reduce animation",
+          "motion preference"
+        ],
+        "fr": [
+          "animation réduite",
+          "mouvement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "reduce animation",
+          "motion preference"
+        ],
+        "fr": [
+          "animation réduite",
+          "mouvement"
+        ]
+      },
+      "related": [
+        "pause"
+      ]
+    },
+    {
+      "id": "screen-reader",
+      "labels": {
+        "en": "Screen reader",
+        "fr": "Lecteur d’écran"
+      },
+      "meaning": {
+        "fr": "Ouvrir les réglages de restitution vocale de l’écran."
+      },
+      "usage": {
+        "fr": "Ouvrir les réglages de restitution vocale de l’écran."
+      },
+      "keywords": {
+        "en": [
+          "screen narration",
+          "screen reader"
+        ],
+        "fr": [
+          "lecture vocale",
+          "lecteur d’écran"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "screen narration",
+          "screen reader"
+        ],
+        "fr": [
+          "lecture vocale",
+          "lecteur d’écran"
+        ]
+      },
+      "related": [
+        "audio-description"
+      ]
+    },
+    {
+      "id": "text-size",
+      "labels": {
+        "en": "Text size",
+        "fr": "Taille du texte"
+      },
+      "meaning": {
+        "fr": "Ajuster la taille du texte indépendamment du zoom global."
+      },
+      "usage": {
+        "fr": "Ajuster la taille du texte indépendamment du zoom global."
+      },
+      "keywords": {
+        "en": [
+          "font scale",
+          "large text"
+        ],
+        "fr": [
+          "taille de police",
+          "agrandir le texte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "font scale",
+          "large text"
+        ],
+        "fr": [
+          "taille de police",
+          "agrandir le texte"
+        ]
+      },
+      "related": [
+        "zoom-in",
+        "user-profile"
+      ]
+    }
+  ]
+}

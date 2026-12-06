@@ -1,0 +1,4513 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "core",
+  "concepts": [
+    {
+      "id": "arrow-down",
+      "labels": {
+        "en": "Arrow down",
+        "fr": "Flèche vers le bas"
+      },
+      "meaning": {
+        "fr": "Déplacer un élément vers le bas."
+      },
+      "usage": {
+        "fr": "Déplacer un élément vers le bas."
+      },
+      "keywords": {
+        "en": [
+          "downward",
+          "move down"
+        ],
+        "fr": [
+          "descendre",
+          "bas"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "downward",
+          "move down"
+        ],
+        "fr": [
+          "descendre",
+          "bas"
+        ]
+      },
+      "related": [
+        "arrow-right"
+      ]
+    },
+    {
+      "id": "arrow-external",
+      "labels": {
+        "en": "Arrow external",
+        "fr": "Ouvrir un lien externe"
+      },
+      "meaning": {
+        "fr": "Annoncer qu’un lien mène à une ressource externe."
+      },
+      "usage": {
+        "fr": "Annoncer qu’un lien mène à une ressource externe."
+      },
+      "keywords": {
+        "en": [
+          "external link",
+          "new window"
+        ],
+        "fr": [
+          "lien sortant",
+          "nouvel onglet"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "external link",
+          "new window"
+        ],
+        "fr": [
+          "lien sortant",
+          "nouvel onglet"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "arrow-left",
+      "labels": {
+        "en": "Arrow left",
+        "fr": "Précédent"
+      },
+      "meaning": {
+        "fr": "Revenir à la vue ou à l’élément précédent."
+      },
+      "usage": {
+        "fr": "Revenir à la vue ou à l’élément précédent."
+      },
+      "keywords": {
+        "en": [
+          "previous",
+          "back"
+        ],
+        "fr": [
+          "reculer",
+          "retour"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "previous",
+          "back"
+        ],
+        "fr": [
+          "reculer",
+          "retour"
+        ]
+      },
+      "related": [
+        "arrow-right"
+      ]
+    },
+    {
+      "id": "arrow-right",
+      "labels": {
+        "en": "Arrow right",
+        "fr": "Suivant"
+      },
+      "meaning": {
+        "fr": "Avancer vers l’étape ou l’élément suivant."
+      },
+      "usage": {
+        "fr": "Avancer vers l’étape ou l’élément suivant."
+      },
+      "keywords": {
+        "en": [
+          "next",
+          "forward"
+        ],
+        "fr": [
+          "avancer",
+          "continuer"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "next",
+          "forward"
+        ],
+        "fr": [
+          "avancer",
+          "continuer"
+        ]
+      },
+      "related": [
+        "arrow-left"
+      ]
+    },
+    {
+      "id": "arrow-up",
+      "labels": {
+        "en": "Arrow up",
+        "fr": "Flèche vers le haut"
+      },
+      "meaning": {
+        "fr": "Déplacer un élément vers le haut."
+      },
+      "usage": {
+        "fr": "Déplacer un élément vers le haut."
+      },
+      "keywords": {
+        "en": [
+          "upward",
+          "move up"
+        ],
+        "fr": [
+          "monter",
+          "haut"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "upward",
+          "move up"
+        ],
+        "fr": [
+          "monter",
+          "haut"
+        ]
+      },
+      "related": [
+        "arrow-right"
+      ]
+    },
+    {
+      "id": "blockquote",
+      "labels": {
+        "en": "Blockquote",
+        "fr": "Citation"
+      },
+      "meaning": {
+        "fr": "Isoler les mots d’un autre auteur."
+      },
+      "usage": {
+        "fr": "Isoler les mots d’un autre auteur."
+      },
+      "keywords": {
+        "en": [
+          "quote block",
+          "blockquote",
+          "typesetting",
+          "typographie"
+        ],
+        "fr": [
+          "bloc cité",
+          "citation",
+          "mise en forme"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "quote block",
+          "blockquote"
+        ],
+        "fr": [
+          "bloc cité",
+          "citation"
+        ]
+      },
+      "related": [
+        "text-field",
+        "monochrome-mode"
+      ],
+      "subcategory": "typographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "text-field"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "monochrome-mode"
+        }
+      ]
+    },
+    {
+      "id": "bold",
+      "labels": {
+        "en": "Bold",
+        "fr": "Gras"
+      },
+      "meaning": {
+        "fr": "Renforcer un passage sélectionné."
+      },
+      "usage": {
+        "fr": "Renforcer un passage sélectionné."
+      },
+      "keywords": {
+        "en": [
+          "boldface",
+          "bold",
+          "typesetting",
+          "typographie"
+        ],
+        "fr": [
+          "graisse forte",
+          "gras",
+          "mise en forme"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "boldface",
+          "bold"
+        ],
+        "fr": [
+          "graisse forte",
+          "gras"
+        ]
+      },
+      "related": [
+        "text-field",
+        "strikethrough"
+      ],
+      "subcategory": "typographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "text-field"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "strikethrough"
+        }
+      ]
+    },
+    {
+      "id": "bolt-quick-action",
+      "labels": {
+        "en": "Bolt quick action",
+        "fr": "Action rapide"
+      },
+      "meaning": {
+        "fr": "Ouvrir un raccourci vers une opération fréquente."
+      },
+      "usage": {
+        "fr": "Ouvrir un raccourci vers une opération fréquente."
+      },
+      "keywords": {
+        "en": [
+          "shortcut",
+          "quick action"
+        ],
+        "fr": [
+          "raccourci",
+          "instantané"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "shortcut",
+          "quick action"
+        ],
+        "fr": [
+          "raccourci",
+          "instantané"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "bookmark",
+      "labels": {
+        "en": "Bookmark",
+        "fr": "Marque-page"
+      },
+      "meaning": {
+        "fr": "Conserver un emplacement pour y revenir."
+      },
+      "usage": {
+        "fr": "Conserver un emplacement pour y revenir."
+      },
+      "keywords": {
+        "en": [
+          "save for later",
+          "reading list"
+        ],
+        "fr": [
+          "enregistrer",
+          "signet"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "save for later",
+          "reading list"
+        ],
+        "fr": [
+          "enregistrer",
+          "signet"
+        ]
+      },
+      "related": [
+        "star-favorite",
+        "settings"
+      ]
+    },
+    {
+      "id": "breadcrumbs",
+      "labels": {
+        "en": "Breadcrumbs",
+        "fr": "Fil d’Ariane"
+      },
+      "meaning": {
+        "fr": "Afficher les niveaux qui mènent à la page courante."
+      },
+      "usage": {
+        "fr": "Afficher les niveaux qui mènent à la page courante."
+      },
+      "keywords": {
+        "en": [
+          "navigation trail",
+          "breadcrumbs"
+        ],
+        "fr": [
+          "chemin de navigation",
+          "fil d’ariane"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "navigation trail",
+          "breadcrumbs"
+        ],
+        "fr": [
+          "chemin de navigation",
+          "fil d’ariane"
+        ]
+      },
+      "related": [
+        "chevron-right"
+      ]
+    },
+    {
+      "id": "calendar-date",
+      "labels": {
+        "en": "Calendar date",
+        "fr": "Date"
+      },
+      "meaning": {
+        "fr": "Ouvrir un sélecteur de date ou afficher une période."
+      },
+      "usage": {
+        "fr": "Ouvrir un sélecteur de date ou afficher une période."
+      },
+      "keywords": {
+        "en": [
+          "date",
+          "calendar"
+        ],
+        "fr": [
+          "calendrier",
+          "jour"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "date",
+          "calendar"
+        ],
+        "fr": [
+          "calendrier",
+          "jour"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "check",
+      "labels": {
+        "en": "Check",
+        "fr": "Valider"
+      },
+      "meaning": {
+        "fr": "Confirmer une sélection ou cocher un élément."
+      },
+      "usage": {
+        "fr": "Confirmer une sélection ou cocher un élément."
+      },
+      "keywords": {
+        "en": [
+          "confirm",
+          "selected"
+        ],
+        "fr": [
+          "coche",
+          "sélectionné"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "confirm",
+          "selected"
+        ],
+        "fr": [
+          "coche",
+          "sélectionné"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "checkbox",
+      "labels": {
+        "en": "Checkbox",
+        "fr": "Case à cocher"
+      },
+      "meaning": {
+        "fr": "Sélectionner plusieurs éléments indépendants."
+      },
+      "usage": {
+        "fr": "Sélectionner plusieurs éléments indépendants."
+      },
+      "keywords": {
+        "en": [
+          "multiple selection",
+          "checkbox"
+        ],
+        "fr": [
+          "case de sélection",
+          "case à cocher"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "multiple selection",
+          "checkbox"
+        ],
+        "fr": [
+          "case de sélection",
+          "case à cocher"
+        ]
+      },
+      "related": [
+        "checklist-verify"
+      ]
+    },
+    {
+      "id": "chevron-down",
+      "labels": {
+        "en": "Chevron down",
+        "fr": "Déplier"
+      },
+      "meaning": {
+        "fr": "Déplier une section ou ouvrir une liste de choix."
+      },
+      "usage": {
+        "fr": "Déplier une section ou ouvrir une liste de choix."
+      },
+      "keywords": {
+        "en": [
+          "disclosure",
+          "open section"
+        ],
+        "fr": [
+          "dérouler",
+          "chevron bas"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "disclosure",
+          "open section"
+        ],
+        "fr": [
+          "dérouler",
+          "chevron bas"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "chevron-left",
+      "labels": {
+        "en": "Chevron left",
+        "fr": "Remonter d’un niveau"
+      },
+      "meaning": {
+        "fr": "Revenir au niveau parent d’une navigation."
+      },
+      "usage": {
+        "fr": "Revenir au niveau parent d’une navigation."
+      },
+      "keywords": {
+        "en": [
+          "back",
+          "previous level"
+        ],
+        "fr": [
+          "chevron gauche",
+          "précédent"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "back",
+          "previous level"
+        ],
+        "fr": [
+          "chevron gauche",
+          "précédent"
+        ]
+      },
+      "related": [
+        "chevron-right"
+      ]
+    },
+    {
+      "id": "chevron-right",
+      "labels": {
+        "en": "Chevron right",
+        "fr": "Aller au détail"
+      },
+      "meaning": {
+        "fr": "Ouvrir le détail d’une ligne ou descendre dans une arborescence."
+      },
+      "usage": {
+        "fr": "Ouvrir le détail d’une ligne ou descendre dans une arborescence."
+      },
+      "keywords": {
+        "en": [
+          "disclosure",
+          "next level"
+        ],
+        "fr": [
+          "détail",
+          "chevron droit"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "disclosure",
+          "next level"
+        ],
+        "fr": [
+          "détail",
+          "chevron droit"
+        ]
+      },
+      "related": [
+        "chevron-left"
+      ]
+    },
+    {
+      "id": "chevron-sort",
+      "labels": {
+        "en": "Chevron sort",
+        "fr": "Choisir un ordre"
+      },
+      "meaning": {
+        "fr": "Signaler qu’une colonne propose un ordre de tri."
+      },
+      "usage": {
+        "fr": "Signaler qu’une colonne propose un ordre de tri."
+      },
+      "keywords": {
+        "en": [
+          "sort selector",
+          "ordering"
+        ],
+        "fr": [
+          "tri",
+          "sélecteur"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "sort selector",
+          "ordering"
+        ],
+        "fr": [
+          "tri",
+          "sélecteur"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "chevron-up",
+      "labels": {
+        "en": "Chevron up",
+        "fr": "Chevron vers le haut"
+      },
+      "meaning": {
+        "fr": "Replier le contenu d’une section ouverte."
+      },
+      "usage": {
+        "fr": "Replier le contenu d’une section ouverte."
+      },
+      "keywords": {
+        "en": [
+          "disclosure",
+          "fold"
+        ],
+        "fr": [
+          "replier",
+          "remonter"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "disclosure",
+          "fold"
+        ],
+        "fr": [
+          "replier",
+          "remonter"
+        ]
+      },
+      "related": [
+        "chevron-down"
+      ]
+    },
+    {
+      "id": "clock-time",
+      "labels": {
+        "en": "Clock time",
+        "fr": "Heure"
+      },
+      "meaning": {
+        "fr": "Présenter une heure ou une durée écoulée."
+      },
+      "usage": {
+        "fr": "Présenter une heure ou une durée écoulée."
+      },
+      "keywords": {
+        "en": [
+          "time",
+          "clock"
+        ],
+        "fr": [
+          "heure",
+          "horloge"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "time",
+          "clock"
+        ],
+        "fr": [
+          "heure",
+          "horloge"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "close-x",
+      "labels": {
+        "en": "Close x",
+        "fr": "Fermer"
+      },
+      "meaning": {
+        "fr": "Fermer une boîte de dialogue ou effacer un champ selon son libellé."
+      },
+      "usage": {
+        "fr": "Fermer une boîte de dialogue ou effacer un champ selon son libellé."
+      },
+      "keywords": {
+        "en": [
+          "dismiss",
+          "clear"
+        ],
+        "fr": [
+          "fermer",
+          "effacer"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "dismiss",
+          "clear"
+        ],
+        "fr": [
+          "fermer",
+          "effacer"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "collapse",
+      "labels": {
+        "en": "Collapse",
+        "fr": "Réduire la vue"
+      },
+      "meaning": {
+        "fr": "Rétablir la taille normale d’une vue étendue."
+      },
+      "usage": {
+        "fr": "Rétablir la taille normale d’une vue étendue."
+      },
+      "keywords": {
+        "en": [
+          "minimize",
+          "exit fullscreen"
+        ],
+        "fr": [
+          "quitter le plein écran",
+          "réduire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "minimize",
+          "exit fullscreen"
+        ],
+        "fr": [
+          "quitter le plein écran",
+          "réduire"
+        ]
+      },
+      "related": [
+        "expand",
+        "settings"
+      ]
+    },
+    {
+      "id": "command-palette",
+      "labels": {
+        "en": "Command palette",
+        "fr": "Palette de commandes"
+      },
+      "meaning": {
+        "fr": "Chercher une action au clavier dans toute l’application."
+      },
+      "usage": {
+        "fr": "Chercher une action au clavier dans toute l’application."
+      },
+      "keywords": {
+        "en": [
+          "command launcher",
+          "command palette"
+        ],
+        "fr": [
+          "lanceur de commandes",
+          "palette de commandes"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "command launcher",
+          "command palette"
+        ],
+        "fr": [
+          "lanceur de commandes",
+          "palette de commandes"
+        ]
+      },
+      "related": [
+        "terminal"
+      ]
+    },
+    {
+      "id": "cursor-select",
+      "labels": {
+        "en": "Cursor select",
+        "fr": "Sélection au pointeur"
+      },
+      "meaning": {
+        "fr": "Activer la sélection par pointeur dans un éditeur."
+      },
+      "usage": {
+        "fr": "Activer la sélection par pointeur dans un éditeur."
+      },
+      "keywords": {
+        "en": [
+          "pointer",
+          "selection"
+        ],
+        "fr": [
+          "curseur",
+          "pointeur"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "pointer",
+          "selection"
+        ],
+        "fr": [
+          "curseur",
+          "pointeur"
+        ]
+      },
+      "related": [
+        "hand-tap"
+      ]
+    },
+    {
+      "id": "dashboard-home",
+      "labels": {
+        "en": "Dashboard home",
+        "fr": "Vue d’ensemble"
+      },
+      "meaning": {
+        "fr": "Ouvrir la synthèse d’une application comportant plusieurs indicateurs."
+      },
+      "usage": {
+        "fr": "Ouvrir la synthèse d’une application comportant plusieurs indicateurs."
+      },
+      "keywords": {
+        "en": [
+          "overview",
+          "dashboard"
+        ],
+        "fr": [
+          "tableau de bord",
+          "synthèse"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "overview",
+          "dashboard"
+        ],
+        "fr": [
+          "tableau de bord",
+          "synthèse"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "dock-bottom",
+      "labels": {
+        "en": "Dock bottom",
+        "fr": "Panneau inférieur"
+      },
+      "meaning": {
+        "fr": "Afficher un panneau d’outils sous le contenu."
+      },
+      "usage": {
+        "fr": "Afficher un panneau d’outils sous le contenu."
+      },
+      "keywords": {
+        "en": [
+          "bottom panel",
+          "dock bottom"
+        ],
+        "fr": [
+          "volet inférieur",
+          "panneau inférieur"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "bottom panel",
+          "dock bottom"
+        ],
+        "fr": [
+          "volet inférieur",
+          "panneau inférieur"
+        ]
+      },
+      "related": [
+        "sidebar"
+      ]
+    },
+    {
+      "id": "drag-handle",
+      "labels": {
+        "en": "Drag handle",
+        "fr": "Poignée de déplacement"
+      },
+      "meaning": {
+        "fr": "Saisir une ligne pour en changer l’ordre."
+      },
+      "usage": {
+        "fr": "Saisir une ligne pour en changer l’ordre."
+      },
+      "keywords": {
+        "en": [
+          "reorder",
+          "grip"
+        ],
+        "fr": [
+          "réordonner",
+          "poignée"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "reorder",
+          "grip"
+        ],
+        "fr": [
+          "réordonner",
+          "poignée"
+        ]
+      },
+      "related": [
+        "menu-list"
+      ]
+    },
+    {
+      "id": "dropdown-field",
+      "labels": {
+        "en": "Dropdown field",
+        "fr": "Liste déroulante"
+      },
+      "meaning": {
+        "fr": "Choisir une valeur dans un champ de formulaire."
+      },
+      "usage": {
+        "fr": "Choisir une valeur dans un champ de formulaire."
+      },
+      "keywords": {
+        "en": [
+          "combobox",
+          "dropdown field"
+        ],
+        "fr": [
+          "sélecteur de valeur",
+          "liste déroulante"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "combobox",
+          "dropdown field"
+        ],
+        "fr": [
+          "sélecteur de valeur",
+          "liste déroulante"
+        ]
+      },
+      "related": [
+        "chevron-down"
+      ]
+    },
+    {
+      "id": "empty-result",
+      "labels": {
+        "en": "Empty result",
+        "fr": "Aucun résultat"
+      },
+      "meaning": {
+        "fr": "Indiquer qu’une requête ne renvoie aucune correspondance."
+      },
+      "usage": {
+        "fr": "Indiquer qu’une requête ne renvoie aucune correspondance."
+      },
+      "keywords": {
+        "en": [
+          "no matches",
+          "empty result",
+          "query builder",
+          "actions de recherche"
+        ],
+        "fr": [
+          "aucun résultat",
+          "requête"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "no matches",
+          "empty result"
+        ],
+        "fr": [
+          "aucun résultat"
+        ]
+      },
+      "related": [
+        "search",
+        "zoom-out"
+      ],
+      "subcategory": "actions-de-recherche",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "search"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "zoom-out"
+        }
+      ]
+    },
+    {
+      "id": "eraser",
+      "labels": {
+        "en": "Eraser",
+        "fr": "Gomme"
+      },
+      "meaning": {
+        "fr": "Effacer une partie du tracé."
+      },
+      "usage": {
+        "fr": "Effacer une partie du tracé."
+      },
+      "keywords": {
+        "en": [
+          "erase tool",
+          "eraser",
+          "typesetting",
+          "typographie"
+        ],
+        "fr": [
+          "effacement",
+          "gomme",
+          "mise en forme"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "erase tool",
+          "eraser"
+        ],
+        "fr": [
+          "effacement",
+          "gomme"
+        ]
+      },
+      "related": [
+        "text-field",
+        "status-verified-seal"
+      ],
+      "subcategory": "typographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "text-field"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-verified-seal"
+        }
+      ]
+    },
+    {
+      "id": "expand",
+      "labels": {
+        "en": "Expand",
+        "fr": "Agrandir la vue"
+      },
+      "meaning": {
+        "fr": "Étendre une vue pour occuper l’espace disponible."
+      },
+      "usage": {
+        "fr": "Étendre une vue pour occuper l’espace disponible."
+      },
+      "keywords": {
+        "en": [
+          "fullscreen",
+          "maximize"
+        ],
+        "fr": [
+          "plein écran",
+          "étendre"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "fullscreen",
+          "maximize"
+        ],
+        "fr": [
+          "plein écran",
+          "étendre"
+        ]
+      },
+      "related": [
+        "arrow-external"
+      ]
+    },
+    {
+      "id": "facet-counts",
+      "labels": {
+        "en": "Facet counts",
+        "fr": "Facettes de recherche"
+      },
+      "meaning": {
+        "fr": "Afficher le nombre de résultats par critère."
+      },
+      "usage": {
+        "fr": "Afficher le nombre de résultats par critère."
+      },
+      "keywords": {
+        "en": [
+          "facet list",
+          "facet counts",
+          "query builder",
+          "actions de recherche"
+        ],
+        "fr": [
+          "facettes de recherche",
+          "requête"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "facet list",
+          "facet counts"
+        ],
+        "fr": [
+          "facettes de recherche"
+        ]
+      },
+      "related": [
+        "search",
+        "monochrome-mode"
+      ],
+      "subcategory": "actions-de-recherche",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "search"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "monochrome-mode"
+        }
+      ]
+    },
+    {
+      "id": "filter",
+      "labels": {
+        "en": "Filter",
+        "fr": "Filtrer"
+      },
+      "meaning": {
+        "fr": "Restreindre une liste aux éléments correspondant aux critères choisis."
+      },
+      "usage": {
+        "fr": "Restreindre une liste aux éléments correspondant aux critères choisis."
+      },
+      "keywords": {
+        "en": [
+          "funnel",
+          "restrict results"
+        ],
+        "fr": [
+          "entonnoir",
+          "critère"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "funnel",
+          "restrict results"
+        ],
+        "fr": [
+          "entonnoir",
+          "critère"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "filter-branch",
+      "labels": {
+        "en": "Filter branch",
+        "fr": "Groupe de conditions"
+      },
+      "meaning": {
+        "fr": "Imbriquer des conditions dans une requête."
+      },
+      "usage": {
+        "fr": "Imbriquer des conditions dans une requête."
+      },
+      "keywords": {
+        "en": [
+          "nested filter",
+          "filter branch",
+          "query builder",
+          "actions de recherche"
+        ],
+        "fr": [
+          "groupe de conditions",
+          "requête"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "nested filter",
+          "filter branch"
+        ],
+        "fr": [
+          "groupe de conditions"
+        ]
+      },
+      "related": [
+        "search",
+        "status-info--filled"
+      ],
+      "subcategory": "actions-de-recherche",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "search"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-info--filled"
+        }
+      ]
+    },
+    {
+      "id": "filter-chip",
+      "labels": {
+        "en": "Filter chip",
+        "fr": "Critère actif"
+      },
+      "meaning": {
+        "fr": "Retirer une condition active d’une recherche."
+      },
+      "usage": {
+        "fr": "Retirer une condition active d’une recherche."
+      },
+      "keywords": {
+        "en": [
+          "filter token",
+          "filter chip",
+          "query builder",
+          "actions de recherche"
+        ],
+        "fr": [
+          "critère actif",
+          "requête"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "filter token",
+          "filter chip"
+        ],
+        "fr": [
+          "critère actif"
+        ]
+      },
+      "related": [
+        "search",
+        "toggle-switch"
+      ],
+      "subcategory": "actions-de-recherche",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "search"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "toggle-switch"
+        }
+      ]
+    },
+    {
+      "id": "filter-reset",
+      "labels": {
+        "en": "Filter reset",
+        "fr": "Réinitialiser les filtres"
+      },
+      "meaning": {
+        "fr": "Restaurer les critères initiaux."
+      },
+      "usage": {
+        "fr": "Restaurer les critères initiaux."
+      },
+      "keywords": {
+        "en": [
+          "clear filters",
+          "filter reset",
+          "query builder",
+          "actions de recherche"
+        ],
+        "fr": [
+          "réinitialiser les filtres",
+          "requête"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "clear filters",
+          "filter reset"
+        ],
+        "fr": [
+          "réinitialiser les filtres"
+        ]
+      },
+      "related": [
+        "search",
+        "funnel-chart"
+      ],
+      "subcategory": "actions-de-recherche",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "search"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "funnel-chart"
+        }
+      ]
+    },
+    {
+      "id": "first-page",
+      "labels": {
+        "en": "First page",
+        "fr": "Première page"
+      },
+      "meaning": {
+        "fr": "Atteindre la première page d’une liste paginée."
+      },
+      "usage": {
+        "fr": "Atteindre la première page d’une liste paginée."
+      },
+      "keywords": {
+        "en": [
+          "start of list",
+          "first page"
+        ],
+        "fr": [
+          "début de liste",
+          "première page"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "start of list",
+          "first page"
+        ],
+        "fr": [
+          "début de liste",
+          "première page"
+        ]
+      },
+      "related": [
+        "arrow-left"
+      ]
+    },
+    {
+      "id": "flag-golive",
+      "labels": {
+        "en": "Flag golive",
+        "fr": "Jalon"
+      },
+      "meaning": {
+        "fr": "Mettre en évidence un jalon dans une chronologie."
+      },
+      "usage": {
+        "fr": "Mettre en évidence un jalon dans une chronologie."
+      },
+      "keywords": {
+        "en": [
+          "milestone",
+          "launch"
+        ],
+        "fr": [
+          "lancement",
+          "étape clé"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "milestone",
+          "launch"
+        ],
+        "fr": [
+          "lancement",
+          "étape clé"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "globe-language",
+      "labels": {
+        "en": "Globe language",
+        "fr": "Langue"
+      },
+      "meaning": {
+        "fr": "Ouvrir le choix de la langue ou de la région."
+      },
+      "usage": {
+        "fr": "Ouvrir le choix de la langue ou de la région."
+      },
+      "keywords": {
+        "en": [
+          "locale",
+          "language"
+        ],
+        "fr": [
+          "langue",
+          "international"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "locale",
+          "language"
+        ],
+        "fr": [
+          "langue",
+          "international"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "grid-view",
+      "labels": {
+        "en": "Grid view",
+        "fr": "Vue en grille"
+      },
+      "meaning": {
+        "fr": "Présenter une collection en vignettes de même rang."
+      },
+      "usage": {
+        "fr": "Présenter une collection en vignettes de même rang."
+      },
+      "keywords": {
+        "en": [
+          "gallery",
+          "tiles"
+        ],
+        "fr": [
+          "vignettes",
+          "mosaïque"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "gallery",
+          "tiles"
+        ],
+        "fr": [
+          "vignettes",
+          "mosaïque"
+        ]
+      },
+      "related": [
+        "dashboard-home"
+      ]
+    },
+    {
+      "id": "hand-tap",
+      "labels": {
+        "en": "Hand tap",
+        "fr": "Sélection tactile"
+      },
+      "meaning": {
+        "fr": "Indiquer un emplacement d’interaction tactile."
+      },
+      "usage": {
+        "fr": "Indiquer un emplacement d’interaction tactile."
+      },
+      "keywords": {
+        "en": [
+          "touch",
+          "tap"
+        ],
+        "fr": [
+          "toucher",
+          "sélection"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "touch",
+          "tap"
+        ],
+        "fr": [
+          "toucher",
+          "sélection"
+        ]
+      },
+      "related": [
+        "click-engagement"
+      ]
+    },
+    {
+      "id": "history-search",
+      "labels": {
+        "en": "History search",
+        "fr": "Rechercher dans l’historique"
+      },
+      "meaning": {
+        "fr": "Retrouver une recherche antérieure."
+      },
+      "usage": {
+        "fr": "Retrouver une recherche antérieure."
+      },
+      "keywords": {
+        "en": [
+          "past queries",
+          "history search",
+          "query builder",
+          "actions de recherche"
+        ],
+        "fr": [
+          "rechercher dans l’historique",
+          "requête"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "past queries",
+          "history search"
+        ],
+        "fr": [
+          "rechercher dans l’historique"
+        ]
+      },
+      "related": [
+        "search",
+        "named-range"
+      ],
+      "subcategory": "actions-de-recherche",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "search"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "named-range"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "labels": {
+        "en": "Home",
+        "fr": "Accueil"
+      },
+      "meaning": {
+        "fr": "Ouvrir le point d’entrée d’un site."
+      },
+      "usage": {
+        "fr": "Ouvrir le point d’entrée d’un site."
+      },
+      "keywords": {
+        "en": [
+          "start page",
+          "home"
+        ],
+        "fr": [
+          "maison",
+          "accueil"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "start page",
+          "home"
+        ],
+        "fr": [
+          "maison",
+          "accueil"
+        ]
+      },
+      "related": [
+        "dashboard-home"
+      ]
+    },
+    {
+      "id": "horizontal-rule",
+      "labels": {
+        "en": "Horizontal rule",
+        "fr": "Filet horizontal"
+      },
+      "meaning": {
+        "fr": "Insérer une rupture entre deux blocs."
+      },
+      "usage": {
+        "fr": "Insérer une rupture entre deux blocs."
+      },
+      "keywords": {
+        "en": [
+          "section divider",
+          "horizontal rule",
+          "typesetting",
+          "typographie"
+        ],
+        "fr": [
+          "séparateur de section",
+          "filet horizontal",
+          "mise en forme"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "section divider",
+          "horizontal rule"
+        ],
+        "fr": [
+          "séparateur de section",
+          "filet horizontal"
+        ]
+      },
+      "related": [
+        "text-field",
+        "sliders"
+      ],
+      "subcategory": "typographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "text-field"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "sliders"
+        }
+      ]
+    },
+    {
+      "id": "italic",
+      "labels": {
+        "en": "Italic",
+        "fr": "Italique"
+      },
+      "meaning": {
+        "fr": "Composer une expression en italique."
+      },
+      "usage": {
+        "fr": "Composer une expression en italique."
+      },
+      "keywords": {
+        "en": [
+          "oblique type",
+          "italic",
+          "typesetting",
+          "typographie"
+        ],
+        "fr": [
+          "caractères penchés",
+          "italique",
+          "mise en forme"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "oblique type",
+          "italic"
+        ],
+        "fr": [
+          "caractères penchés",
+          "italique"
+        ]
+      },
+      "related": [
+        "text-field",
+        "solar-panel"
+      ],
+      "subcategory": "typographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "text-field"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "solar-panel"
+        }
+      ]
+    },
+    {
+      "id": "lasso-select",
+      "labels": {
+        "en": "Lasso select",
+        "fr": "Sélection au lasso"
+      },
+      "meaning": {
+        "fr": "Entourer un groupe d’objets à sélectionner."
+      },
+      "usage": {
+        "fr": "Entourer un groupe d’objets à sélectionner."
+      },
+      "keywords": {
+        "en": [
+          "free selection",
+          "lasso select"
+        ],
+        "fr": [
+          "sélection libre",
+          "sélection au lasso"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "free selection",
+          "lasso select"
+        ],
+        "fr": [
+          "sélection libre",
+          "sélection au lasso"
+        ]
+      },
+      "related": [
+        "cursor-select"
+      ]
+    },
+    {
+      "id": "last-page",
+      "labels": {
+        "en": "Last page",
+        "fr": "Dernière page"
+      },
+      "meaning": {
+        "fr": "Atteindre la dernière page d’une liste paginée."
+      },
+      "usage": {
+        "fr": "Atteindre la dernière page d’une liste paginée."
+      },
+      "keywords": {
+        "en": [
+          "end of list",
+          "last page"
+        ],
+        "fr": [
+          "fin de liste",
+          "dernière page"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "end of list",
+          "last page"
+        ],
+        "fr": [
+          "fin de liste",
+          "dernière page"
+        ]
+      },
+      "related": [
+        "arrow-right"
+      ]
+    },
+    {
+      "id": "launch-rocket",
+      "labels": {
+        "en": "Launch rocket",
+        "fr": "Démarrage rapide"
+      },
+      "meaning": {
+        "fr": "Introduire le parcours de démarrage d’un outil."
+      },
+      "usage": {
+        "fr": "Introduire le parcours de démarrage d’un outil."
+      },
+      "keywords": {
+        "en": [
+          "quickstart",
+          "launch"
+        ],
+        "fr": [
+          "lancement",
+          "démarrage"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "quickstart",
+          "launch"
+        ],
+        "fr": [
+          "lancement",
+          "démarrage"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "layout-columns",
+      "labels": {
+        "en": "Layout columns",
+        "fr": "Disposition en colonnes"
+      },
+      "meaning": {
+        "fr": "Répartir une zone de travail en colonnes de même rang."
+      },
+      "usage": {
+        "fr": "Répartir une zone de travail en colonnes de même rang."
+      },
+      "keywords": {
+        "en": [
+          "columns",
+          "split view"
+        ],
+        "fr": [
+          "colonnes",
+          "disposition"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "columns",
+          "split view"
+        ],
+        "fr": [
+          "colonnes",
+          "disposition"
+        ]
+      },
+      "related": [
+        "sidebar",
+        "settings"
+      ]
+    },
+    {
+      "id": "letter-spacing",
+      "labels": {
+        "en": "Letter spacing",
+        "fr": "Approche"
+      },
+      "meaning": {
+        "fr": "Ajuster l’intervalle entre lettres."
+      },
+      "usage": {
+        "fr": "Ajuster l’intervalle entre lettres."
+      },
+      "keywords": {
+        "en": [
+          "tracking",
+          "letter spacing",
+          "typesetting",
+          "typographie"
+        ],
+        "fr": [
+          "espacement des lettres",
+          "approche",
+          "mise en forme"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "tracking",
+          "letter spacing"
+        ],
+        "fr": [
+          "espacement des lettres",
+          "approche"
+        ]
+      },
+      "related": [
+        "text-field",
+        "drop-cap"
+      ],
+      "subcategory": "typographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "text-field"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "drop-cap"
+        }
+      ]
+    },
+    {
+      "id": "line-height",
+      "labels": {
+        "en": "Line height",
+        "fr": "Interligne"
+      },
+      "meaning": {
+        "fr": "Régler la distance entre lignes."
+      },
+      "usage": {
+        "fr": "Régler la distance entre lignes."
+      },
+      "keywords": {
+        "en": [
+          "leading",
+          "line height",
+          "typesetting",
+          "typographie"
+        ],
+        "fr": [
+          "espacement vertical",
+          "interligne",
+          "mise en forme"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "leading",
+          "line height"
+        ],
+        "fr": [
+          "espacement vertical",
+          "interligne"
+        ]
+      },
+      "related": [
+        "text-field",
+        "text-size"
+      ],
+      "subcategory": "typographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "text-field"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "text-size"
+        }
+      ]
+    },
+    {
+      "id": "list-view",
+      "labels": {
+        "en": "List view",
+        "fr": "Vue en liste"
+      },
+      "meaning": {
+        "fr": "Présenter une collection sous forme de lignes."
+      },
+      "usage": {
+        "fr": "Présenter une collection sous forme de lignes."
+      },
+      "keywords": {
+        "en": [
+          "rows",
+          "list layout"
+        ],
+        "fr": [
+          "lignes",
+          "liste"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "rows",
+          "list layout"
+        ],
+        "fr": [
+          "lignes",
+          "liste"
+        ]
+      },
+      "related": [
+        "menu-list"
+      ]
+    },
+    {
+      "id": "loading-spinner",
+      "labels": {
+        "en": "Loading spinner",
+        "fr": "Chargement indéterminé"
+      },
+      "meaning": {
+        "fr": "Indiquer qu’une opération est en cours sans progression chiffrée."
+      },
+      "usage": {
+        "fr": "Indiquer qu’une opération est en cours sans progression chiffrée."
+      },
+      "keywords": {
+        "en": [
+          "loading",
+          "loading spinner"
+        ],
+        "fr": [
+          "patientez",
+          "chargement indéterminé"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "loading",
+          "loading spinner"
+        ],
+        "fr": [
+          "patientez",
+          "chargement indéterminé"
+        ]
+      },
+      "related": [
+        "refresh-sync"
+      ]
+    },
+    {
+      "id": "location-pin",
+      "labels": {
+        "en": "Location pin",
+        "fr": "Localisation"
+      },
+      "meaning": {
+        "fr": "Marquer un emplacement géographique ou ouvrir une adresse."
+      },
+      "usage": {
+        "fr": "Marquer un emplacement géographique ou ouvrir une adresse."
+      },
+      "keywords": {
+        "en": [
+          "map marker",
+          "address"
+        ],
+        "fr": [
+          "adresse",
+          "emplacement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "map marker",
+          "address"
+        ],
+        "fr": [
+          "adresse",
+          "emplacement"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "match-case",
+      "labels": {
+        "en": "Match case",
+        "fr": "Respecter la casse"
+      },
+      "meaning": {
+        "fr": "Distinguer majuscules et minuscules."
+      },
+      "usage": {
+        "fr": "Distinguer majuscules et minuscules."
+      },
+      "keywords": {
+        "en": [
+          "case sensitive",
+          "match case",
+          "query builder",
+          "actions de recherche"
+        ],
+        "fr": [
+          "respecter la casse",
+          "requête"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "case sensitive",
+          "match case"
+        ],
+        "fr": [
+          "respecter la casse"
+        ]
+      },
+      "related": [
+        "search",
+        "hospital-bed"
+      ],
+      "subcategory": "actions-de-recherche",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "search"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "hospital-bed"
+        }
+      ]
+    },
+    {
+      "id": "menu-context",
+      "labels": {
+        "en": "Menu context",
+        "fr": "Menu contextuel"
+      },
+      "meaning": {
+        "fr": "Ouvrir les actions propres à l’objet pointé."
+      },
+      "usage": {
+        "fr": "Ouvrir les actions propres à l’objet pointé."
+      },
+      "keywords": {
+        "en": [
+          "context menu",
+          "menu context"
+        ],
+        "fr": [
+          "actions de sélection",
+          "menu contextuel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "context menu",
+          "menu context"
+        ],
+        "fr": [
+          "actions de sélection",
+          "menu contextuel"
+        ]
+      },
+      "related": [
+        "more-overflow"
+      ]
+    },
+    {
+      "id": "menu-list",
+      "labels": {
+        "en": "Menu list",
+        "fr": "Menu"
+      },
+      "meaning": {
+        "fr": "Ouvrir ou fermer le menu de navigation principal."
+      },
+      "usage": {
+        "fr": "Ouvrir ou fermer le menu de navigation principal."
+      },
+      "keywords": {
+        "en": [
+          "hamburger",
+          "navigation"
+        ],
+        "fr": [
+          "navigation",
+          "ouvrir le menu"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "hamburger",
+          "navigation"
+        ],
+        "fr": [
+          "navigation",
+          "ouvrir le menu"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "minus-remove",
+      "labels": {
+        "en": "Minus remove",
+        "fr": "Soustraire"
+      },
+      "meaning": {
+        "fr": "Diminuer une quantité dans un sélecteur."
+      },
+      "usage": {
+        "fr": "Diminuer une quantité dans un sélecteur."
+      },
+      "keywords": {
+        "en": [
+          "decrement",
+          "subtract"
+        ],
+        "fr": [
+          "diminuer",
+          "retirer"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "decrement",
+          "subtract"
+        ],
+        "fr": [
+          "diminuer",
+          "retirer"
+        ]
+      },
+      "related": [
+        "plus-add"
+      ]
+    },
+    {
+      "id": "modal-dialog",
+      "labels": {
+        "en": "Modal dialog",
+        "fr": "Boîte de dialogue"
+      },
+      "meaning": {
+        "fr": "Ouvrir une étape de confirmation au-dessus de la vue."
+      },
+      "usage": {
+        "fr": "Ouvrir une étape de confirmation au-dessus de la vue."
+      },
+      "keywords": {
+        "en": [
+          "modal",
+          "modal dialog"
+        ],
+        "fr": [
+          "fenêtre modale",
+          "boîte de dialogue"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "modal",
+          "modal dialog"
+        ],
+        "fr": [
+          "fenêtre modale",
+          "boîte de dialogue"
+        ]
+      },
+      "related": [
+        "browser-page"
+      ]
+    },
+    {
+      "id": "more-overflow",
+      "labels": {
+        "en": "More overflow",
+        "fr": "Autres options"
+      },
+      "meaning": {
+        "fr": "Afficher les actions complémentaires d’un élément."
+      },
+      "usage": {
+        "fr": "Afficher les actions complémentaires d’un élément."
+      },
+      "keywords": {
+        "en": [
+          "ellipsis",
+          "more actions"
+        ],
+        "fr": [
+          "options",
+          "actions secondaires"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "ellipsis",
+          "more actions"
+        ],
+        "fr": [
+          "options",
+          "actions secondaires"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "move-tool",
+      "labels": {
+        "en": "Move tool",
+        "fr": "Déplacer librement"
+      },
+      "meaning": {
+        "fr": "Déplacer un objet dans les deux axes."
+      },
+      "usage": {
+        "fr": "Déplacer un objet dans les deux axes."
+      },
+      "keywords": {
+        "en": [
+          "move selection",
+          "move tool"
+        ],
+        "fr": [
+          "outil déplacement",
+          "déplacer librement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "move selection",
+          "move tool"
+        ],
+        "fr": [
+          "outil déplacement",
+          "déplacer librement"
+        ]
+      },
+      "related": [
+        "drag-handle"
+      ]
+    },
+    {
+      "id": "numbered-list",
+      "labels": {
+        "en": "Numbered list",
+        "fr": "Liste numérotée"
+      },
+      "meaning": {
+        "fr": "Ordonner les étapes d’une procédure."
+      },
+      "usage": {
+        "fr": "Ordonner les étapes d’une procédure."
+      },
+      "keywords": {
+        "en": [
+          "ordered list",
+          "numbered list",
+          "typesetting",
+          "typographie"
+        ],
+        "fr": [
+          "énumération",
+          "liste numérotée",
+          "mise en forme"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "ordered list",
+          "numbered list"
+        ],
+        "fr": [
+          "énumération",
+          "liste numérotée"
+        ]
+      },
+      "related": [
+        "text-field",
+        "list-view"
+      ],
+      "subcategory": "typographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "text-field"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "list-view"
+        }
+      ]
+    },
+    {
+      "id": "open-new-window",
+      "labels": {
+        "en": "Open new window",
+        "fr": "Nouvelle fenêtre"
+      },
+      "meaning": {
+        "fr": "Détacher un outil dans une seconde fenêtre."
+      },
+      "usage": {
+        "fr": "Détacher un outil dans une seconde fenêtre."
+      },
+      "keywords": {
+        "en": [
+          "pop out",
+          "open new window"
+        ],
+        "fr": [
+          "détacher la vue",
+          "nouvelle fenêtre"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "pop out",
+          "open new window"
+        ],
+        "fr": [
+          "détacher la vue",
+          "nouvelle fenêtre"
+        ]
+      },
+      "related": [
+        "arrow-external"
+      ]
+    },
+    {
+      "id": "page-break",
+      "labels": {
+        "en": "Page break",
+        "fr": "Saut de page"
+      },
+      "meaning": {
+        "fr": "Commencer le contenu sur une nouvelle page."
+      },
+      "usage": {
+        "fr": "Commencer le contenu sur une nouvelle page."
+      },
+      "keywords": {
+        "en": [
+          "page break",
+          "typesetting",
+          "typographie"
+        ],
+        "fr": [
+          "pagination forcée",
+          "saut de page",
+          "mise en forme"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "page break"
+        ],
+        "fr": [
+          "pagination forcée",
+          "saut de page"
+        ]
+      },
+      "related": [
+        "text-field",
+        "window-blinds"
+      ],
+      "subcategory": "typographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "text-field"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "window-blinds"
+        }
+      ]
+    },
+    {
+      "id": "paragraph",
+      "labels": {
+        "en": "Paragraph",
+        "fr": "Paragraphe"
+      },
+      "meaning": {
+        "fr": "Afficher les marques de paragraphe."
+      },
+      "usage": {
+        "fr": "Afficher les marques de paragraphe."
+      },
+      "keywords": {
+        "en": [
+          "pilcrow",
+          "paragraph",
+          "typesetting",
+          "typographie"
+        ],
+        "fr": [
+          "pied de mouche",
+          "paragraphe",
+          "mise en forme"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "pilcrow",
+          "paragraph"
+        ],
+        "fr": [
+          "pied de mouche",
+          "paragraphe"
+        ]
+      },
+      "related": [
+        "text-field",
+        "fingerprint"
+      ],
+      "subcategory": "typographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "text-field"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "fingerprint"
+        }
+      ]
+    },
+    {
+      "id": "plus-add",
+      "labels": {
+        "en": "Plus add",
+        "fr": "Ajouter"
+      },
+      "meaning": {
+        "fr": "Créer un objet ou augmenter une quantité."
+      },
+      "usage": {
+        "fr": "Créer un objet ou augmenter une quantité."
+      },
+      "keywords": {
+        "en": [
+          "create",
+          "increment"
+        ],
+        "fr": [
+          "créer",
+          "augmenter"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "create",
+          "increment"
+        ],
+        "fr": [
+          "créer",
+          "augmenter"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "progress-bar",
+      "labels": {
+        "en": "Progress bar",
+        "fr": "Progression mesurée"
+      },
+      "meaning": {
+        "fr": "Afficher la fraction accomplie d’une tâche."
+      },
+      "usage": {
+        "fr": "Afficher la fraction accomplie d’une tâche."
+      },
+      "keywords": {
+        "en": [
+          "completion",
+          "progress bar"
+        ],
+        "fr": [
+          "avancement",
+          "progression mesurée"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "completion",
+          "progress bar"
+        ],
+        "fr": [
+          "avancement",
+          "progression mesurée"
+        ]
+      },
+      "related": [
+        "limits-gauge"
+      ]
+    },
+    {
+      "id": "radio-choice",
+      "labels": {
+        "en": "Radio choice",
+        "fr": "Choix unique"
+      },
+      "meaning": {
+        "fr": "Choisir une seule valeur dans un groupe."
+      },
+      "usage": {
+        "fr": "Choisir une seule valeur dans un groupe."
+      },
+      "keywords": {
+        "en": [
+          "radio button",
+          "radio choice"
+        ],
+        "fr": [
+          "bouton radio",
+          "choix unique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "radio button",
+          "radio choice"
+        ],
+        "fr": [
+          "bouton radio",
+          "choix unique"
+        ]
+      },
+      "related": [
+        "check"
+      ]
+    },
+    {
+      "id": "range-control",
+      "labels": {
+        "en": "Range control",
+        "fr": "Intervalle réglable"
+      },
+      "meaning": {
+        "fr": "Définir les deux bornes d’un intervalle."
+      },
+      "usage": {
+        "fr": "Définir les deux bornes d’un intervalle."
+      },
+      "keywords": {
+        "en": [
+          "range slider",
+          "range control"
+        ],
+        "fr": [
+          "curseurs de plage",
+          "intervalle réglable"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "range slider",
+          "range control"
+        ],
+        "fr": [
+          "curseurs de plage",
+          "intervalle réglable"
+        ]
+      },
+      "related": [
+        "sliders"
+      ]
+    },
+    {
+      "id": "refresh-sync",
+      "labels": {
+        "en": "Refresh sync",
+        "fr": "Actualiser"
+      },
+      "meaning": {
+        "fr": "Demander une actualisation des données affichées."
+      },
+      "usage": {
+        "fr": "Demander une actualisation des données affichées."
+      },
+      "keywords": {
+        "en": [
+          "reload",
+          "synchronize"
+        ],
+        "fr": [
+          "recharger",
+          "synchroniser"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "reload",
+          "synchronize"
+        ],
+        "fr": [
+          "recharger",
+          "synchroniser"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "resize-handle",
+      "labels": {
+        "en": "Resize handle",
+        "fr": "Poignée de redimensionnement"
+      },
+      "meaning": {
+        "fr": "Ajuster la taille d’une fenêtre depuis son coin."
+      },
+      "usage": {
+        "fr": "Ajuster la taille d’une fenêtre depuis son coin."
+      },
+      "keywords": {
+        "en": [
+          "resize corner",
+          "resize handle"
+        ],
+        "fr": [
+          "redimensionner",
+          "poignée de redimensionnement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "resize corner",
+          "resize handle"
+        ],
+        "fr": [
+          "redimensionner",
+          "poignée de redimensionnement"
+        ]
+      },
+      "related": [
+        "expand"
+      ]
+    },
+    {
+      "id": "saved-search",
+      "labels": {
+        "en": "Saved search",
+        "fr": "Recherche enregistrée"
+      },
+      "meaning": {
+        "fr": "Rappeler une requête réutilisable."
+      },
+      "usage": {
+        "fr": "Rappeler une requête réutilisable."
+      },
+      "keywords": {
+        "en": [
+          "saved query",
+          "saved search",
+          "query builder",
+          "actions de recherche"
+        ],
+        "fr": [
+          "recherche enregistrée",
+          "requête"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "saved query",
+          "saved search"
+        ],
+        "fr": [
+          "recherche enregistrée"
+        ]
+      },
+      "related": [
+        "search",
+        "venn-diagram"
+      ],
+      "subcategory": "actions-de-recherche",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "search"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "venn-diagram"
+        }
+      ]
+    },
+    {
+      "id": "scroll-to-top",
+      "labels": {
+        "en": "Scroll to top",
+        "fr": "Haut de page"
+      },
+      "meaning": {
+        "fr": "Revenir au sommet d’une page longue."
+      },
+      "usage": {
+        "fr": "Revenir au sommet d’une page longue."
+      },
+      "keywords": {
+        "en": [
+          "back to top",
+          "scroll to top"
+        ],
+        "fr": [
+          "remonter la page",
+          "haut de page"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "back to top",
+          "scroll to top"
+        ],
+        "fr": [
+          "remonter la page",
+          "haut de page"
+        ]
+      },
+      "related": [
+        "arrow-up"
+      ]
+    },
+    {
+      "id": "search",
+      "labels": {
+        "en": "Search",
+        "fr": "Rechercher"
+      },
+      "meaning": {
+        "fr": "Ouvrir la recherche ou lancer une requête."
+      },
+      "usage": {
+        "fr": "Ouvrir la recherche ou lancer une requête."
+      },
+      "keywords": {
+        "en": [
+          "find",
+          "lookup"
+        ],
+        "fr": [
+          "chercher",
+          "recherche"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "find",
+          "lookup"
+        ],
+        "fr": [
+          "chercher",
+          "recherche"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "search-replace",
+      "labels": {
+        "en": "Search replace",
+        "fr": "Rechercher et remplacer"
+      },
+      "meaning": {
+        "fr": "Substituer un terme dans un document."
+      },
+      "usage": {
+        "fr": "Substituer un terme dans un document."
+      },
+      "keywords": {
+        "en": [
+          "find replace",
+          "search replace",
+          "query builder",
+          "actions de recherche"
+        ],
+        "fr": [
+          "rechercher et remplacer",
+          "requête"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "find replace",
+          "search replace"
+        ],
+        "fr": [
+          "rechercher et remplacer"
+        ]
+      },
+      "related": [
+        "search",
+        "hydropower"
+      ],
+      "subcategory": "actions-de-recherche",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "search"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "hydropower"
+        }
+      ]
+    },
+    {
+      "id": "select-all",
+      "labels": {
+        "en": "Select all",
+        "fr": "Tout sélectionner"
+      },
+      "meaning": {
+        "fr": "Sélectionner tous les objets visibles."
+      },
+      "usage": {
+        "fr": "Sélectionner tous les objets visibles."
+      },
+      "keywords": {
+        "en": [
+          "select every item",
+          "select all"
+        ],
+        "fr": [
+          "sélection globale",
+          "tout sélectionner"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "select every item",
+          "select all"
+        ],
+        "fr": [
+          "sélection globale",
+          "tout sélectionner"
+        ]
+      },
+      "related": [
+        "checkbox"
+      ]
+    },
+    {
+      "id": "settings",
+      "labels": {
+        "en": "Settings",
+        "fr": "Paramètres"
+      },
+      "meaning": {
+        "fr": "Ouvrir les préférences générales d’une application."
+      },
+      "usage": {
+        "fr": "Ouvrir les préférences générales d’une application."
+      },
+      "keywords": {
+        "en": [
+          "preferences",
+          "configure"
+        ],
+        "fr": [
+          "réglages",
+          "configurer"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "preferences",
+          "configure"
+        ],
+        "fr": [
+          "réglages",
+          "configurer"
+        ]
+      },
+      "related": [
+        "arrow-external"
+      ]
+    },
+    {
+      "id": "sidebar",
+      "labels": {
+        "en": "Sidebar",
+        "fr": "Panneau latéral"
+      },
+      "meaning": {
+        "fr": "Afficher un volet de navigation persistant."
+      },
+      "usage": {
+        "fr": "Afficher un volet de navigation persistant."
+      },
+      "keywords": {
+        "en": [
+          "navigation panel",
+          "drawer"
+        ],
+        "fr": [
+          "volet",
+          "barre latérale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "navigation panel",
+          "drawer"
+        ],
+        "fr": [
+          "volet",
+          "barre latérale"
+        ]
+      },
+      "related": [
+        "browser-page"
+      ]
+    },
+    {
+      "id": "signpost",
+      "labels": {
+        "en": "Signpost",
+        "fr": "Orientation"
+      },
+      "meaning": {
+        "fr": "Présenter plusieurs destinations possibles."
+      },
+      "usage": {
+        "fr": "Présenter plusieurs destinations possibles."
+      },
+      "keywords": {
+        "en": [
+          "wayfinding",
+          "signpost"
+        ],
+        "fr": [
+          "panneau indicateur",
+          "orientation"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "wayfinding",
+          "signpost"
+        ],
+        "fr": [
+          "panneau indicateur",
+          "orientation"
+        ]
+      },
+      "related": [
+        "location-pin"
+      ]
+    },
+    {
+      "id": "sliders",
+      "labels": {
+        "en": "Sliders",
+        "fr": "Réglages fins"
+      },
+      "meaning": {
+        "fr": "Ouvrir les contrôles de réglage d’une vue."
+      },
+      "usage": {
+        "fr": "Ouvrir les contrôles de réglage d’une vue."
+      },
+      "keywords": {
+        "en": [
+          "adjust",
+          "tune"
+        ],
+        "fr": [
+          "ajuster",
+          "réglages"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "adjust",
+          "tune"
+        ],
+        "fr": [
+          "ajuster",
+          "réglages"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "sort-ascending",
+      "labels": {
+        "en": "Sort ascending",
+        "fr": "Tri croissant"
+      },
+      "meaning": {
+        "fr": "Trier des valeurs du plus petit au plus grand."
+      },
+      "usage": {
+        "fr": "Trier des valeurs du plus petit au plus grand."
+      },
+      "keywords": {
+        "en": [
+          "ascending",
+          "smallest first"
+        ],
+        "fr": [
+          "croissant",
+          "ordonner"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "ascending",
+          "smallest first"
+        ],
+        "fr": [
+          "croissant",
+          "ordonner"
+        ]
+      },
+      "related": [
+        "chevron-sort"
+      ]
+    },
+    {
+      "id": "sort-descending",
+      "labels": {
+        "en": "Sort descending",
+        "fr": "Tri décroissant"
+      },
+      "meaning": {
+        "fr": "Trier des valeurs du plus grand au plus petit."
+      },
+      "usage": {
+        "fr": "Trier des valeurs du plus grand au plus petit."
+      },
+      "keywords": {
+        "en": [
+          "descending",
+          "largest first"
+        ],
+        "fr": [
+          "décroissant",
+          "ordonner"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "descending",
+          "largest first"
+        ],
+        "fr": [
+          "décroissant",
+          "ordonner"
+        ]
+      },
+      "related": [
+        "chevron-sort"
+      ]
+    },
+    {
+      "id": "sparkle-empty",
+      "labels": {
+        "en": "Sparkle empty",
+        "fr": "Mise en évidence"
+      },
+      "meaning": {
+        "fr": "Mettre en évidence une suggestion dans un état vide."
+      },
+      "usage": {
+        "fr": "Mettre en évidence une suggestion dans un état vide."
+      },
+      "keywords": {
+        "en": [
+          "highlight",
+          "empty state"
+        ],
+        "fr": [
+          "éclat",
+          "état vide"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "highlight",
+          "empty state"
+        ],
+        "fr": [
+          "éclat",
+          "état vide"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "spellcheck",
+      "labels": {
+        "en": "Spellcheck",
+        "fr": "Vérifier l’orthographe"
+      },
+      "meaning": {
+        "fr": "Contrôler l’orthographe d’un passage."
+      },
+      "usage": {
+        "fr": "Contrôler l’orthographe d’un passage."
+      },
+      "keywords": {
+        "en": [
+          "spelling checker",
+          "spellcheck",
+          "typesetting",
+          "typographie"
+        ],
+        "fr": [
+          "correcteur",
+          "vérifier l’orthographe",
+          "mise en forme"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "spelling checker",
+          "spellcheck"
+        ],
+        "fr": [
+          "correcteur",
+          "vérifier l’orthographe"
+        ]
+      },
+      "related": [
+        "text-field",
+        "eye-show"
+      ],
+      "subcategory": "typographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "text-field"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "eye-show"
+        }
+      ]
+    },
+    {
+      "id": "split-horizontal",
+      "labels": {
+        "en": "Split horizontal",
+        "fr": "Diviser en lignes"
+      },
+      "meaning": {
+        "fr": "Partager un espace en deux vues horizontales."
+      },
+      "usage": {
+        "fr": "Partager un espace en deux vues horizontales."
+      },
+      "keywords": {
+        "en": [
+          "horizontal split",
+          "split horizontal"
+        ],
+        "fr": [
+          "deux vues superposées",
+          "diviser en lignes"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "horizontal split",
+          "split horizontal"
+        ],
+        "fr": [
+          "deux vues superposées",
+          "diviser en lignes"
+        ]
+      },
+      "related": [
+        "layout-columns"
+      ]
+    },
+    {
+      "id": "star-favorite",
+      "labels": {
+        "en": "Star favorite",
+        "fr": "Favori"
+      },
+      "meaning": {
+        "fr": "Ajouter un élément aux favoris."
+      },
+      "usage": {
+        "fr": "Ajouter un élément aux favoris."
+      },
+      "keywords": {
+        "en": [
+          "star",
+          "favorite"
+        ],
+        "fr": [
+          "étoile",
+          "favori"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "star",
+          "favorite"
+        ],
+        "fr": [
+          "étoile",
+          "favori"
+        ]
+      },
+      "related": [
+        "bookmark",
+        "settings"
+      ]
+    },
+    {
+      "id": "status-blocked-cancelled",
+      "labels": {
+        "en": "Status blocked cancelled",
+        "fr": "État bloqué"
+      },
+      "meaning": {
+        "fr": "Étiqueter un élément bloqué, annulé ou expiré ; nommer l’état précis."
+      },
+      "usage": {
+        "fr": "Étiqueter un élément bloqué, annulé ou expiré ; nommer l’état précis."
+      },
+      "keywords": {
+        "en": [
+          "blocked",
+          "cancelled"
+        ],
+        "fr": [
+          "bloqué",
+          "annulé"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "blocked",
+          "cancelled"
+        ],
+        "fr": [
+          "bloqué",
+          "annulé"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "status-error",
+      "labels": {
+        "en": "Status error",
+        "fr": "Échec"
+      },
+      "meaning": {
+        "fr": "Signaler l’échec d’une opération et afficher un libellé expliquant la suite possible."
+      },
+      "usage": {
+        "fr": "Signaler l’échec d’une opération et afficher un libellé expliquant la suite possible."
+      },
+      "keywords": {
+        "en": [
+          "error",
+          "failure"
+        ],
+        "fr": [
+          "erreur",
+          "échoué"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "error",
+          "failure"
+        ],
+        "fr": [
+          "erreur",
+          "échoué"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "status-help-unknown",
+      "labels": {
+        "en": "Status help unknown",
+        "fr": "Aide"
+      },
+      "meaning": {
+        "fr": "Proposer de l’aide ou expliquer une valeur inconnue."
+      },
+      "usage": {
+        "fr": "Proposer de l’aide ou expliquer une valeur inconnue."
+      },
+      "keywords": {
+        "en": [
+          "help",
+          "unknown"
+        ],
+        "fr": [
+          "inconnu",
+          "assistance"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "help",
+          "unknown"
+        ],
+        "fr": [
+          "inconnu",
+          "assistance"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "status-info",
+      "labels": {
+        "en": "Status info",
+        "fr": "Information"
+      },
+      "meaning": {
+        "fr": "Accompagner une information complémentaire dans un encadré ou un journal."
+      },
+      "usage": {
+        "fr": "Accompagner une information complémentaire dans un encadré ou un journal."
+      },
+      "keywords": {
+        "en": [
+          "information",
+          "notice"
+        ],
+        "fr": [
+          "renseignement",
+          "notice"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "information",
+          "notice"
+        ],
+        "fr": [
+          "renseignement",
+          "notice"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "status-live-pulse",
+      "labels": {
+        "en": "Status live pulse",
+        "fr": "En direct"
+      },
+      "meaning": {
+        "fr": "Indiquer qu’une source ou un traitement est en direct."
+      },
+      "usage": {
+        "fr": "Indiquer qu’une source ou un traitement est en direct."
+      },
+      "keywords": {
+        "en": [
+          "live",
+          "pulse"
+        ],
+        "fr": [
+          "activité",
+          "direct"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "live",
+          "pulse"
+        ],
+        "fr": [
+          "activité",
+          "direct"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "status-pending-review",
+      "labels": {
+        "en": "Status pending review",
+        "fr": "En attente"
+      },
+      "meaning": {
+        "fr": "Indiquer qu’une décision ou une vérification est en attente."
+      },
+      "usage": {
+        "fr": "Indiquer qu’une décision ou une vérification est en attente."
+      },
+      "keywords": {
+        "en": [
+          "pending",
+          "under review"
+        ],
+        "fr": [
+          "en vérification",
+          "attente"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "pending",
+          "under review"
+        ],
+        "fr": [
+          "en vérification",
+          "attente"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "status-success",
+      "labels": {
+        "en": "Status success",
+        "fr": "Succès"
+      },
+      "meaning": {
+        "fr": "Marquer une opération confirmée. Le signal peut accompagner un badge compact."
+      },
+      "usage": {
+        "fr": "Marquer une opération confirmée. Le signal peut accompagner un badge compact."
+      },
+      "keywords": {
+        "en": [
+          "success",
+          "confirmed"
+        ],
+        "fr": [
+          "réussi",
+          "confirmé"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "success",
+          "confirmed"
+        ],
+        "fr": [
+          "réussi",
+          "confirmé"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "status-warning",
+      "labels": {
+        "en": "Status warning",
+        "fr": "Avertissement"
+      },
+      "meaning": {
+        "fr": "Attirer l’attention sur une condition qui mérite vérification."
+      },
+      "usage": {
+        "fr": "Attirer l’attention sur une condition qui mérite vérification."
+      },
+      "keywords": {
+        "en": [
+          "warning",
+          "caution"
+        ],
+        "fr": [
+          "attention",
+          "avertir"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "warning",
+          "caution"
+        ],
+        "fr": [
+          "attention",
+          "avertir"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "strikethrough",
+      "labels": {
+        "en": "Strikethrough",
+        "fr": "Barrer"
+      },
+      "meaning": {
+        "fr": "Marquer un passage comme supprimé."
+      },
+      "usage": {
+        "fr": "Marquer un passage comme supprimé."
+      },
+      "keywords": {
+        "en": [
+          "strike text",
+          "strikethrough",
+          "typesetting",
+          "typographie"
+        ],
+        "fr": [
+          "texte rayé",
+          "barrer",
+          "mise en forme"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "strike text",
+          "strikethrough"
+        ],
+        "fr": [
+          "texte rayé",
+          "barrer"
+        ]
+      },
+      "related": [
+        "text-field",
+        "bold"
+      ],
+      "subcategory": "typographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "text-field"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "bold"
+        }
+      ]
+    },
+    {
+      "id": "subscript",
+      "labels": {
+        "en": "Subscript",
+        "fr": "Indice"
+      },
+      "meaning": {
+        "fr": "Placer un caractère sous la ligne de base."
+      },
+      "usage": {
+        "fr": "Placer un caractère sous la ligne de base."
+      },
+      "keywords": {
+        "en": [
+          "lowered character",
+          "subscript",
+          "typesetting",
+          "typographie"
+        ],
+        "fr": [
+          "indice typographique",
+          "indice",
+          "mise en forme"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "lowered character",
+          "subscript"
+        ],
+        "fr": [
+          "indice typographique",
+          "indice"
+        ]
+      },
+      "related": [
+        "text-field",
+        "eraser"
+      ],
+      "subcategory": "typographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "text-field"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "eraser"
+        }
+      ]
+    },
+    {
+      "id": "superscript",
+      "labels": {
+        "en": "Superscript",
+        "fr": "Exposant"
+      },
+      "meaning": {
+        "fr": "Placer un caractère en exposant."
+      },
+      "usage": {
+        "fr": "Placer un caractère en exposant."
+      },
+      "keywords": {
+        "en": [
+          "raised character",
+          "superscript",
+          "typesetting",
+          "typographie"
+        ],
+        "fr": [
+          "puissance typographique",
+          "exposant",
+          "mise en forme"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "raised character",
+          "superscript"
+        ],
+        "fr": [
+          "puissance typographique",
+          "exposant"
+        ]
+      },
+      "related": [
+        "text-field",
+        "dental-brush"
+      ],
+      "subcategory": "typographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "text-field"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "dental-brush"
+        }
+      ]
+    },
+    {
+      "id": "tabs",
+      "labels": {
+        "en": "Tabs",
+        "fr": "Onglets"
+      },
+      "meaning": {
+        "fr": "Organiser des vues sœurs dans une même fenêtre."
+      },
+      "usage": {
+        "fr": "Organiser des vues sœurs dans une même fenêtre."
+      },
+      "keywords": {
+        "en": [
+          "tab strip",
+          "tabs"
+        ],
+        "fr": [
+          "rubriques",
+          "onglets"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "tab strip",
+          "tabs"
+        ],
+        "fr": [
+          "rubriques",
+          "onglets"
+        ]
+      },
+      "related": [
+        "browser-page"
+      ]
+    },
+    {
+      "id": "tag-label",
+      "labels": {
+        "en": "Tag label",
+        "fr": "Étiquette"
+      },
+      "meaning": {
+        "fr": "Associer une catégorie libre à un élément."
+      },
+      "usage": {
+        "fr": "Associer une catégorie libre à un élément."
+      },
+      "keywords": {
+        "en": [
+          "tag",
+          "classify"
+        ],
+        "fr": [
+          "libellé",
+          "classement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "tag",
+          "classify"
+        ],
+        "fr": [
+          "libellé",
+          "classement"
+        ]
+      },
+      "related": [
+        "bookmark",
+        "settings"
+      ]
+    },
+    {
+      "id": "text-center",
+      "labels": {
+        "en": "Text center",
+        "fr": "Centrer le texte"
+      },
+      "meaning": {
+        "fr": "Centrer les lignes autour de l’axe du paragraphe."
+      },
+      "usage": {
+        "fr": "Centrer les lignes autour de l’axe du paragraphe."
+      },
+      "keywords": {
+        "en": [
+          "center paragraph",
+          "text center",
+          "typesetting",
+          "typographie"
+        ],
+        "fr": [
+          "centrage du paragraphe",
+          "centrer le texte",
+          "mise en forme"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "center paragraph",
+          "text center"
+        ],
+        "fr": [
+          "centrage du paragraphe",
+          "centrer le texte"
+        ]
+      },
+      "related": [
+        "text-field",
+        "text-justify"
+      ],
+      "subcategory": "typographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "text-field"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "text-justify"
+        }
+      ]
+    },
+    {
+      "id": "text-field",
+      "labels": {
+        "en": "Text field",
+        "fr": "Champ de saisie"
+      },
+      "meaning": {
+        "fr": "Saisir une valeur textuelle libre."
+      },
+      "usage": {
+        "fr": "Saisir une valeur textuelle libre."
+      },
+      "keywords": {
+        "en": [
+          "text input",
+          "text field"
+        ],
+        "fr": [
+          "entrée de texte",
+          "champ de saisie"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "text input",
+          "text field"
+        ],
+        "fr": [
+          "entrée de texte",
+          "champ de saisie"
+        ]
+      },
+      "related": [
+        "password-pin"
+      ]
+    },
+    {
+      "id": "text-justify",
+      "labels": {
+        "en": "Text justify",
+        "fr": "Justifier"
+      },
+      "meaning": {
+        "fr": "Aligner les deux bords du paragraphe."
+      },
+      "usage": {
+        "fr": "Aligner les deux bords du paragraphe."
+      },
+      "keywords": {
+        "en": [
+          "justify paragraph",
+          "text justify",
+          "typesetting",
+          "typographie"
+        ],
+        "fr": [
+          "texte en pavé",
+          "justifier",
+          "mise en forme"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "justify paragraph",
+          "text justify"
+        ],
+        "fr": [
+          "texte en pavé",
+          "justifier"
+        ]
+      },
+      "related": [
+        "text-field",
+        "text-center"
+      ],
+      "subcategory": "typographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "text-field"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "text-center"
+        }
+      ]
+    },
+    {
+      "id": "theme-auto",
+      "labels": {
+        "en": "Theme auto",
+        "fr": "Thème automatique"
+      },
+      "meaning": {
+        "fr": "Suivre la préférence de thème du système."
+      },
+      "usage": {
+        "fr": "Suivre la préférence de thème du système."
+      },
+      "keywords": {
+        "en": [
+          "system theme",
+          "appearance"
+        ],
+        "fr": [
+          "apparence",
+          "thème système"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "system theme",
+          "appearance"
+        ],
+        "fr": [
+          "apparence",
+          "thème système"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "theme-moon",
+      "labels": {
+        "en": "Theme moon",
+        "fr": "Thème sombre"
+      },
+      "meaning": {
+        "fr": "Choisir le thème sombre de l’interface."
+      },
+      "usage": {
+        "fr": "Choisir le thème sombre de l’interface."
+      },
+      "keywords": {
+        "en": [
+          "dark mode",
+          "night"
+        ],
+        "fr": [
+          "nuit",
+          "mode sombre"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "dark mode",
+          "night"
+        ],
+        "fr": [
+          "nuit",
+          "mode sombre"
+        ]
+      },
+      "related": [
+        "theme-sun"
+      ]
+    },
+    {
+      "id": "theme-sun",
+      "labels": {
+        "en": "Theme sun",
+        "fr": "Thème clair"
+      },
+      "meaning": {
+        "fr": "Choisir le thème clair de l’interface."
+      },
+      "usage": {
+        "fr": "Choisir le thème clair de l’interface."
+      },
+      "keywords": {
+        "en": [
+          "light mode",
+          "day"
+        ],
+        "fr": [
+          "jour",
+          "mode clair"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "light mode",
+          "day"
+        ],
+        "fr": [
+          "jour",
+          "mode clair"
+        ]
+      },
+      "related": [
+        "theme-moon"
+      ]
+    },
+    {
+      "id": "timer-countdown",
+      "labels": {
+        "en": "Timer countdown",
+        "fr": "Compte à rebours"
+      },
+      "meaning": {
+        "fr": "Montrer le temps restant avant une échéance."
+      },
+      "usage": {
+        "fr": "Montrer le temps restant avant une échéance."
+      },
+      "keywords": {
+        "en": [
+          "countdown",
+          "expiration"
+        ],
+        "fr": [
+          "minuteur",
+          "expiration"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "countdown",
+          "expiration"
+        ],
+        "fr": [
+          "minuteur",
+          "expiration"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "toggle-switch",
+      "labels": {
+        "en": "Toggle switch",
+        "fr": "Interrupteur"
+      },
+      "meaning": {
+        "fr": "Représenter un réglage à deux positions ; fournir sa valeur en texte."
+      },
+      "usage": {
+        "fr": "Représenter un réglage à deux positions ; fournir sa valeur en texte."
+      },
+      "keywords": {
+        "en": [
+          "toggle",
+          "switch"
+        ],
+        "fr": [
+          "bascule",
+          "activer"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "toggle",
+          "switch"
+        ],
+        "fr": [
+          "bascule",
+          "activer"
+        ]
+      },
+      "related": [
+        "settings"
+      ]
+    },
+    {
+      "id": "tooltip",
+      "labels": {
+        "en": "Tooltip",
+        "fr": "Infobulle"
+      },
+      "meaning": {
+        "fr": "Afficher une indication courte à proximité d’une commande."
+      },
+      "usage": {
+        "fr": "Afficher une indication courte à proximité d’une commande."
+      },
+      "keywords": {
+        "en": [
+          "hint",
+          "tooltip"
+        ],
+        "fr": [
+          "aide contextuelle",
+          "infobulle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "hint",
+          "tooltip"
+        ],
+        "fr": [
+          "aide contextuelle",
+          "infobulle"
+        ]
+      },
+      "related": [
+        "status-info"
+      ]
+    },
+    {
+      "id": "tree-view",
+      "labels": {
+        "en": "Tree view",
+        "fr": "Arborescence"
+      },
+      "meaning": {
+        "fr": "Explorer des éléments imbriqués par niveau."
+      },
+      "usage": {
+        "fr": "Explorer des éléments imbriqués par niveau."
+      },
+      "keywords": {
+        "en": [
+          "hierarchy",
+          "tree view"
+        ],
+        "fr": [
+          "vue hiérarchique",
+          "arborescence"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "hierarchy",
+          "tree view"
+        ],
+        "fr": [
+          "vue hiérarchique",
+          "arborescence"
+        ]
+      },
+      "related": [
+        "network-topology"
+      ]
+    },
+    {
+      "id": "underline",
+      "labels": {
+        "en": "Underline",
+        "fr": "Souligner"
+      },
+      "meaning": {
+        "fr": "Souligner une sélection."
+      },
+      "usage": {
+        "fr": "Souligner une sélection."
+      },
+      "keywords": {
+        "en": [
+          "underline text",
+          "underline",
+          "typesetting",
+          "typographie"
+        ],
+        "fr": [
+          "soulignement",
+          "souligner",
+          "mise en forme"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "underline text",
+          "underline"
+        ],
+        "fr": [
+          "soulignement",
+          "souligner"
+        ]
+      },
+      "related": [
+        "text-field",
+        "incident-siren"
+      ],
+      "subcategory": "typographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "text-field"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "incident-siren"
+        }
+      ]
+    },
+    {
+      "id": "undo",
+      "labels": {
+        "en": "Undo",
+        "fr": "Annuler la dernière modification"
+      },
+      "meaning": {
+        "fr": "Revenir d’une étape dans l’historique d’édition."
+      },
+      "usage": {
+        "fr": "Revenir d’une étape dans l’historique d’édition."
+      },
+      "keywords": {
+        "en": [
+          "revert",
+          "undo edit"
+        ],
+        "fr": [
+          "défaire",
+          "annuler"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "revert",
+          "undo edit"
+        ],
+        "fr": [
+          "défaire",
+          "annuler"
+        ]
+      },
+      "related": [
+        "refresh-sync"
+      ]
+    },
+    {
+      "id": "whole-word",
+      "labels": {
+        "en": "Whole word",
+        "fr": "Mot entier"
+      },
+      "meaning": {
+        "fr": "Restreindre les résultats aux mots complets."
+      },
+      "usage": {
+        "fr": "Restreindre les résultats aux mots complets."
+      },
+      "keywords": {
+        "en": [
+          "exact word",
+          "whole word",
+          "query builder",
+          "actions de recherche"
+        ],
+        "fr": [
+          "mot entier",
+          "requête"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "exact word",
+          "whole word"
+        ],
+        "fr": [
+          "mot entier"
+        ]
+      },
+      "related": [
+        "search",
+        "drop-cap"
+      ],
+      "subcategory": "actions-de-recherche",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "search"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "drop-cap"
+        }
+      ]
+    },
+    {
+      "id": "wrap-text",
+      "labels": {
+        "en": "Wrap text",
+        "fr": "Retour à la ligne"
+      },
+      "meaning": {
+        "fr": "Replier les lignes longues dans la vue."
+      },
+      "usage": {
+        "fr": "Replier les lignes longues dans la vue."
+      },
+      "keywords": {
+        "en": [
+          "word wrap",
+          "wrap text",
+          "typesetting",
+          "typographie"
+        ],
+        "fr": [
+          "renvoi automatique",
+          "retour à la ligne",
+          "mise en forme"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "word wrap",
+          "wrap text"
+        ],
+        "fr": [
+          "renvoi automatique",
+          "retour à la ligne"
+        ]
+      },
+      "related": [
+        "text-field",
+        "text-center"
+      ],
+      "subcategory": "typographie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "text-field"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "text-center"
+        }
+      ]
+    },
+    {
+      "id": "zoom-in",
+      "labels": {
+        "en": "Zoom in",
+        "fr": "Zoom avant"
+      },
+      "meaning": {
+        "fr": "Augmenter le niveau de zoom du contenu."
+      },
+      "usage": {
+        "fr": "Augmenter le niveau de zoom du contenu."
+      },
+      "keywords": {
+        "en": [
+          "magnify",
+          "enlarge"
+        ],
+        "fr": [
+          "grossir",
+          "agrandir"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "magnify",
+          "enlarge"
+        ],
+        "fr": [
+          "grossir",
+          "agrandir"
+        ]
+      },
+      "related": [
+        "search"
+      ]
+    },
+    {
+      "id": "zoom-out",
+      "labels": {
+        "en": "Zoom out",
+        "fr": "Zoom arrière"
+      },
+      "meaning": {
+        "fr": "Diminuer le niveau de zoom du contenu."
+      },
+      "usage": {
+        "fr": "Diminuer le niveau de zoom du contenu."
+      },
+      "keywords": {
+        "en": [
+          "zoom out",
+          "reduce scale"
+        ],
+        "fr": [
+          "dézoomer",
+          "réduire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "zoom out",
+          "reduce scale"
+        ],
+        "fr": [
+          "dézoomer",
+          "réduire"
+        ]
+      },
+      "related": [
+        "search"
+      ]
+    }
+  ]
+}

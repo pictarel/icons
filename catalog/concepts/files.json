@@ -1,0 +1,946 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "files",
+  "concepts": [
+    {
+      "id": "archive-box",
+      "labels": {
+        "en": "Archive box",
+        "fr": "Archiver"
+      },
+      "meaning": {
+        "fr": "Retirer un élément de la vue active tout en le conservant."
+      },
+      "usage": {
+        "fr": "Retirer un élément de la vue active tout en le conservant."
+      },
+      "keywords": {
+        "en": [
+          "archive",
+          "retain"
+        ],
+        "fr": [
+          "archiver",
+          "conserver"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "archive",
+          "retain"
+        ],
+        "fr": [
+          "archiver",
+          "conserver"
+        ]
+      },
+      "related": [
+        "delete-trash"
+      ]
+    },
+    {
+      "id": "book-docs",
+      "labels": {
+        "en": "Book docs",
+        "fr": "Documentation"
+      },
+      "meaning": {
+        "fr": "Ouvrir une documentation de référence ou un manuel."
+      },
+      "usage": {
+        "fr": "Ouvrir une documentation de référence ou un manuel."
+      },
+      "keywords": {
+        "en": [
+          "manual",
+          "docs"
+        ],
+        "fr": [
+          "guide",
+          "référence"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "manual",
+          "docs"
+        ],
+        "fr": [
+          "guide",
+          "référence"
+        ]
+      },
+      "related": [
+        "document-file"
+      ]
+    },
+    {
+      "id": "brand-palette",
+      "labels": {
+        "en": "Brand palette",
+        "fr": "Palette de couleurs"
+      },
+      "meaning": {
+        "fr": "Choisir les couleurs d’une identité visuelle."
+      },
+      "usage": {
+        "fr": "Choisir les couleurs d’une identité visuelle."
+      },
+      "keywords": {
+        "en": [
+          "palette",
+          "color swatches"
+        ],
+        "fr": [
+          "couleurs",
+          "nuancier"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "palette",
+          "color swatches"
+        ],
+        "fr": [
+          "couleurs",
+          "nuancier"
+        ]
+      },
+      "related": [
+        "document-file"
+      ]
+    },
+    {
+      "id": "camera-media",
+      "labels": {
+        "en": "Camera media",
+        "fr": "Appareil photo"
+      },
+      "meaning": {
+        "fr": "Déclencher ou demander une capture photographique."
+      },
+      "usage": {
+        "fr": "Déclencher ou demander une capture photographique."
+      },
+      "keywords": {
+        "en": [
+          "camera",
+          "take photo"
+        ],
+        "fr": [
+          "photographier",
+          "capture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "camera",
+          "take photo"
+        ],
+        "fr": [
+          "photographier",
+          "capture"
+        ]
+      },
+      "related": [
+        "document-file"
+      ]
+    },
+    {
+      "id": "checklist-verify",
+      "labels": {
+        "en": "Checklist verify",
+        "fr": "Liste de vérification"
+      },
+      "meaning": {
+        "fr": "Parcourir les éléments d’une vérification en plusieurs points."
+      },
+      "usage": {
+        "fr": "Parcourir les éléments d’une vérification en plusieurs points."
+      },
+      "keywords": {
+        "en": [
+          "checklist",
+          "verify"
+        ],
+        "fr": [
+          "contrôles",
+          "liste"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "checklist",
+          "verify"
+        ],
+        "fr": [
+          "contrôles",
+          "liste"
+        ]
+      },
+      "related": [
+        "document-file"
+      ]
+    },
+    {
+      "id": "clipboard",
+      "labels": {
+        "en": "Clipboard",
+        "fr": "Presse-papiers"
+      },
+      "meaning": {
+        "fr": "Accéder au contenu du presse-papiers."
+      },
+      "usage": {
+        "fr": "Accéder au contenu du presse-papiers."
+      },
+      "keywords": {
+        "en": [
+          "paste",
+          "clipboard"
+        ],
+        "fr": [
+          "coller",
+          "presse-papiers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "paste",
+          "clipboard"
+        ],
+        "fr": [
+          "coller",
+          "presse-papiers"
+        ]
+      },
+      "related": [
+        "copy"
+      ]
+    },
+    {
+      "id": "copy",
+      "labels": {
+        "en": "Copy",
+        "fr": "Copier"
+      },
+      "meaning": {
+        "fr": "Copier un contenu dans le presse-papiers."
+      },
+      "usage": {
+        "fr": "Copier un contenu dans le presse-papiers."
+      },
+      "keywords": {
+        "en": [
+          "duplicate",
+          "copy"
+        ],
+        "fr": [
+          "dupliquer",
+          "presse-papiers"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "duplicate",
+          "copy"
+        ],
+        "fr": [
+          "dupliquer",
+          "presse-papiers"
+        ]
+      },
+      "related": [
+        "document-file"
+      ]
+    },
+    {
+      "id": "crop",
+      "labels": {
+        "en": "Crop",
+        "fr": "Recadrer"
+      },
+      "meaning": {
+        "fr": "Modifier le cadrage d’une image."
+      },
+      "usage": {
+        "fr": "Modifier le cadrage d’une image."
+      },
+      "keywords": {
+        "en": [
+          "crop image",
+          "trim"
+        ],
+        "fr": [
+          "recadrage",
+          "rogner"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "crop image",
+          "trim"
+        ],
+        "fr": [
+          "recadrage",
+          "rogner"
+        ]
+      },
+      "related": [
+        "expand",
+        "document-file"
+      ]
+    },
+    {
+      "id": "delete-trash",
+      "labels": {
+        "en": "Delete trash",
+        "fr": "Supprimer"
+      },
+      "meaning": {
+        "fr": "Retirer un objet ; préciser la possibilité de récupération dans l’interface."
+      },
+      "usage": {
+        "fr": "Retirer un objet ; préciser la possibilité de récupération dans l’interface."
+      },
+      "keywords": {
+        "en": [
+          "delete",
+          "trash"
+        ],
+        "fr": [
+          "effacer",
+          "corbeille"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "delete",
+          "trash"
+        ],
+        "fr": [
+          "effacer",
+          "corbeille"
+        ]
+      },
+      "related": [
+        "document-file"
+      ]
+    },
+    {
+      "id": "document-file",
+      "labels": {
+        "en": "Document file",
+        "fr": "Document"
+      },
+      "meaning": {
+        "fr": "Ouvrir un fichier de type générique."
+      },
+      "usage": {
+        "fr": "Ouvrir un fichier de type générique."
+      },
+      "keywords": {
+        "en": [
+          "document",
+          "file"
+        ],
+        "fr": [
+          "fichier",
+          "page"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "document",
+          "file"
+        ],
+        "fr": [
+          "fichier",
+          "page"
+        ]
+      },
+      "related": [
+        "book-docs"
+      ]
+    },
+    {
+      "id": "download-export",
+      "labels": {
+        "en": "Download export",
+        "fr": "Télécharger"
+      },
+      "meaning": {
+        "fr": "Récupérer un fichier sur l’appareil de l’utilisateur."
+      },
+      "usage": {
+        "fr": "Récupérer un fichier sur l’appareil de l’utilisateur."
+      },
+      "keywords": {
+        "en": [
+          "download",
+          "export"
+        ],
+        "fr": [
+          "téléchargement",
+          "exporter"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "download",
+          "export"
+        ],
+        "fr": [
+          "téléchargement",
+          "exporter"
+        ]
+      },
+      "related": [
+        "upload-import"
+      ]
+    },
+    {
+      "id": "edit-pencil",
+      "labels": {
+        "en": "Edit pencil",
+        "fr": "Modifier"
+      },
+      "meaning": {
+        "fr": "Passer un objet existant en mode édition."
+      },
+      "usage": {
+        "fr": "Passer un objet existant en mode édition."
+      },
+      "keywords": {
+        "en": [
+          "edit",
+          "write"
+        ],
+        "fr": [
+          "éditer",
+          "crayon"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "edit",
+          "write"
+        ],
+        "fr": [
+          "éditer",
+          "crayon"
+        ]
+      },
+      "related": [
+        "document-file"
+      ]
+    },
+    {
+      "id": "file-add",
+      "labels": {
+        "en": "File add",
+        "fr": "Créer un fichier"
+      },
+      "meaning": {
+        "fr": "Créer un document vierge."
+      },
+      "usage": {
+        "fr": "Créer un document vierge."
+      },
+      "keywords": {
+        "en": [
+          "new file",
+          "create document"
+        ],
+        "fr": [
+          "nouveau document",
+          "créer"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "new file",
+          "create document"
+        ],
+        "fr": [
+          "nouveau document",
+          "créer"
+        ]
+      },
+      "related": [
+        "document-file"
+      ]
+    },
+    {
+      "id": "file-zip",
+      "labels": {
+        "en": "File zip",
+        "fr": "Archive compressée"
+      },
+      "meaning": {
+        "fr": "Identifier un fichier contenant des données compressées."
+      },
+      "usage": {
+        "fr": "Identifier un fichier contenant des données compressées."
+      },
+      "keywords": {
+        "en": [
+          "compressed",
+          "ZIP"
+        ],
+        "fr": [
+          "compression",
+          "archive ZIP"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "compressed",
+          "ZIP"
+        ],
+        "fr": [
+          "compression",
+          "archive ZIP"
+        ]
+      },
+      "related": [
+        "archive-box",
+        "document-file"
+      ]
+    },
+    {
+      "id": "folder-dossier",
+      "labels": {
+        "en": "Folder dossier",
+        "fr": "Dossier"
+      },
+      "meaning": {
+        "fr": "Identifier un dossier dans une arborescence."
+      },
+      "usage": {
+        "fr": "Identifier un dossier dans une arborescence."
+      },
+      "keywords": {
+        "en": [
+          "folder",
+          "directory"
+        ],
+        "fr": [
+          "répertoire",
+          "dossier"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "folder",
+          "directory"
+        ],
+        "fr": [
+          "répertoire",
+          "dossier"
+        ]
+      },
+      "related": [
+        "document-file"
+      ]
+    },
+    {
+      "id": "folder-open",
+      "labels": {
+        "en": "Folder open",
+        "fr": "Dossier ouvert"
+      },
+      "meaning": {
+        "fr": "Identifier le dossier actuellement ouvert."
+      },
+      "usage": {
+        "fr": "Identifier le dossier actuellement ouvert."
+      },
+      "keywords": {
+        "en": [
+          "open directory",
+          "browse"
+        ],
+        "fr": [
+          "parcourir",
+          "répertoire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "open directory",
+          "browse"
+        ],
+        "fr": [
+          "parcourir",
+          "répertoire"
+        ]
+      },
+      "related": [
+        "folder-dossier"
+      ]
+    },
+    {
+      "id": "image",
+      "labels": {
+        "en": "Image",
+        "fr": "Image"
+      },
+      "meaning": {
+        "fr": "Choisir une image existante dans un sélecteur de fichiers."
+      },
+      "usage": {
+        "fr": "Choisir une image existante dans un sélecteur de fichiers."
+      },
+      "keywords": {
+        "en": [
+          "picture",
+          "photo"
+        ],
+        "fr": [
+          "illustration",
+          "photo"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "picture",
+          "photo"
+        ],
+        "fr": [
+          "illustration",
+          "photo"
+        ]
+      },
+      "related": [
+        "camera-media"
+      ]
+    },
+    {
+      "id": "link-broken",
+      "labels": {
+        "en": "Link broken",
+        "fr": "Lien rompu"
+      },
+      "meaning": {
+        "fr": "Indiquer qu’un lien ne mène plus à sa destination."
+      },
+      "usage": {
+        "fr": "Indiquer qu’un lien ne mène plus à sa destination."
+      },
+      "keywords": {
+        "en": [
+          "broken link",
+          "unlink"
+        ],
+        "fr": [
+          "délier",
+          "lien invalide"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "broken link",
+          "unlink"
+        ],
+        "fr": [
+          "délier",
+          "lien invalide"
+        ]
+      },
+      "related": [
+        "document-file"
+      ]
+    },
+    {
+      "id": "link-url",
+      "labels": {
+        "en": "Link url",
+        "fr": "Lien"
+      },
+      "meaning": {
+        "fr": "Insérer ou ouvrir une adresse web."
+      },
+      "usage": {
+        "fr": "Insérer ou ouvrir une adresse web."
+      },
+      "keywords": {
+        "en": [
+          "URL",
+          "hyperlink"
+        ],
+        "fr": [
+          "adresse web",
+          "lien"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "URL",
+          "hyperlink"
+        ],
+        "fr": [
+          "adresse web",
+          "lien"
+        ]
+      },
+      "related": [
+        "document-file"
+      ]
+    },
+    {
+      "id": "pause",
+      "labels": {
+        "en": "Pause",
+        "fr": "Pause"
+      },
+      "meaning": {
+        "fr": "Suspendre une lecture ou un traitement en cours."
+      },
+      "usage": {
+        "fr": "Suspendre une lecture ou un traitement en cours."
+      },
+      "keywords": {
+        "en": [
+          "pause",
+          "suspend"
+        ],
+        "fr": [
+          "suspendre",
+          "interrompre"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "pause",
+          "suspend"
+        ],
+        "fr": [
+          "suspendre",
+          "interrompre"
+        ]
+      },
+      "related": [
+        "document-file"
+      ]
+    },
+    {
+      "id": "play-resume",
+      "labels": {
+        "en": "Play resume",
+        "fr": "Lecture"
+      },
+      "meaning": {
+        "fr": "Démarrer ou reprendre la lecture ou l’exécution."
+      },
+      "usage": {
+        "fr": "Démarrer ou reprendre la lecture ou l’exécution."
+      },
+      "keywords": {
+        "en": [
+          "play",
+          "resume"
+        ],
+        "fr": [
+          "lire",
+          "reprendre"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "play",
+          "resume"
+        ],
+        "fr": [
+          "lire",
+          "reprendre"
+        ]
+      },
+      "related": [
+        "document-file"
+      ]
+    },
+    {
+      "id": "print",
+      "labels": {
+        "en": "Print",
+        "fr": "Imprimer"
+      },
+      "meaning": {
+        "fr": "Lancer l’impression du document affiché."
+      },
+      "usage": {
+        "fr": "Lancer l’impression du document affiché."
+      },
+      "keywords": {
+        "en": [
+          "printer",
+          "hard copy"
+        ],
+        "fr": [
+          "impression",
+          "papier"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "printer",
+          "hard copy"
+        ],
+        "fr": [
+          "impression",
+          "papier"
+        ]
+      },
+      "related": [
+        "document-file"
+      ]
+    },
+    {
+      "id": "save",
+      "labels": {
+        "en": "Save",
+        "fr": "Enregistrer"
+      },
+      "meaning": {
+        "fr": "Écrire les modifications dans le document."
+      },
+      "usage": {
+        "fr": "Écrire les modifications dans le document."
+      },
+      "keywords": {
+        "en": [
+          "persist",
+          "write file"
+        ],
+        "fr": [
+          "sauvegarder",
+          "enregistrer"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "persist",
+          "write file"
+        ],
+        "fr": [
+          "sauvegarder",
+          "enregistrer"
+        ]
+      },
+      "related": [
+        "bookmark",
+        "document-file"
+      ]
+    },
+    {
+      "id": "scissors",
+      "labels": {
+        "en": "Scissors",
+        "fr": "Couper"
+      },
+      "meaning": {
+        "fr": "Couper la sélection pour la déplacer."
+      },
+      "usage": {
+        "fr": "Couper la sélection pour la déplacer."
+      },
+      "keywords": {
+        "en": [
+          "cut",
+          "split selection"
+        ],
+        "fr": [
+          "couper",
+          "ciseaux"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "cut",
+          "split selection"
+        ],
+        "fr": [
+          "couper",
+          "ciseaux"
+        ]
+      },
+      "related": [
+        "crop",
+        "document-file"
+      ]
+    },
+    {
+      "id": "upload-import",
+      "labels": {
+        "en": "Upload import",
+        "fr": "Importer un fichier"
+      },
+      "meaning": {
+        "fr": "Transmettre un fichier local à une application."
+      },
+      "usage": {
+        "fr": "Transmettre un fichier local à une application."
+      },
+      "keywords": {
+        "en": [
+          "upload",
+          "import"
+        ],
+        "fr": [
+          "téléverser",
+          "importer"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "upload",
+          "import"
+        ],
+        "fr": [
+          "téléverser",
+          "importer"
+        ]
+      },
+      "related": [
+        "download-export"
+      ]
+    },
+    {
+      "id": "video",
+      "labels": {
+        "en": "Video",
+        "fr": "Vidéo"
+      },
+      "meaning": {
+        "fr": "Choisir la capture ou la lecture d’une vidéo."
+      },
+      "usage": {
+        "fr": "Choisir la capture ou la lecture d’une vidéo."
+      },
+      "keywords": {
+        "en": [
+          "movie",
+          "video camera"
+        ],
+        "fr": [
+          "film",
+          "caméscope"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "movie",
+          "video camera"
+        ],
+        "fr": [
+          "film",
+          "caméscope"
+        ]
+      },
+      "related": [
+        "camera-media"
+      ]
+    }
+  ]
+}

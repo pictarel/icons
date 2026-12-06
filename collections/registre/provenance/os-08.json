@@ -1,0 +1,267 @@
+{
+  "schema": "pictarel.provenance/1",
+  "collection": "registre",
+  "lot": "os-08",
+  "last_import": {
+    "source": "Pictarel-Registre-1250-Review.zip",
+    "delivery_version": "1250-review"
+  },
+  "archive": {
+    "name": "Pictarel-Registre-1250-Review.zip",
+    "sha256": "c6a510090766a4b735191da5ef7285d6ffaf103c5340e1121309d5e246cce232"
+  },
+  "validated": "strict lot validation: LOT COMPLETE (pictarel validate --strict)",
+  "count": 25,
+  "files": [
+    {
+      "file": "adhesive-bandage.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "b90ee360c28d326b6772b8e88dace5aa57a1cc2e130f47d0325372150ed9f52f",
+      "master_sha256": "b90ee360c28d326b6772b8e88dace5aa57a1cc2e130f47d0325372150ed9f52f",
+      "master_bytes": 437,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "ambulance.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "14ba7a5bd7aed340252ce5370f1372de925bbb3fc0fb11b242c34c15a72bd012",
+      "master_sha256": "14ba7a5bd7aed340252ce5370f1372de925bbb3fc0fb11b242c34c15a72bd012",
+      "master_bytes": 714,
+      "layers": 4,
+      "accent_layers": 1
+    },
+    {
+      "file": "blood-drop.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "873d8e33bb37a0240429ebcc380727c473c36e9d614c3692b3068cfb8978d6c8",
+      "master_sha256": "873d8e33bb37a0240429ebcc380727c473c36e9d614c3692b3068cfb8978d6c8",
+      "master_bytes": 430,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "bone.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "ad109551b9ef24069bcafd583a369d2cc514ac652cb367687e358099b2bbb995",
+      "master_sha256": "ad109551b9ef24069bcafd583a369d2cc514ac652cb367687e358099b2bbb995",
+      "master_bytes": 319,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "crutches.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "4306f0a5c7115188a10a6b810c10d622252a15c5478269561e845afb574001ae",
+      "master_sha256": "4306f0a5c7115188a10a6b810c10d622252a15c5478269561e845afb574001ae",
+      "master_bytes": 449,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "dental-brush.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "5d35a420e2afd32f8d8f5dd942bcc8df4a80144a5afd44196e94c7f8ff879248",
+      "master_sha256": "5d35a420e2afd32f8d8f5dd942bcc8df4a80144a5afd44196e94c7f8ff879248",
+      "master_bytes": 421,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "ear-hearing.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "7fe7467e183890eb35a5fbe7da4fc7e5ec2fd267404dc8dffa5b0824a7aa4cdd",
+      "master_sha256": "7fe7467e183890eb35a5fbe7da4fc7e5ec2fd267404dc8dffa5b0824a7aa4cdd",
+      "master_bytes": 436,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "hearing-aid.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "8b2a84d098df83287d30a4091226471f9b7345e75ab8072bc10626952cae788a",
+      "master_sha256": "8b2a84d098df83287d30a4091226471f9b7345e75ab8072bc10626952cae788a",
+      "master_bytes": 470,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "heart-organ.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "779168d63dbd330776b96060d4700a91e786910af71a705a0c3a3432dfdf79ff",
+      "master_sha256": "779168d63dbd330776b96060d4700a91e786910af71a705a0c3a3432dfdf79ff",
+      "master_bytes": 284,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "hospital-bed.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "7bb4a1a9457471d0a856add61fbfb8ecb0d37b27da37efe8c1082e54badaecb8",
+      "master_sha256": "7bb4a1a9457471d0a856add61fbfb8ecb0d37b27da37efe8c1082e54badaecb8",
+      "master_bytes": 567,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "hospital-building.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "fa96e98eaa1c47ff70e0d5b91ed7aa7265f83415f76c606e4d198c1afc5645ef",
+      "master_sha256": "fa96e98eaa1c47ff70e0d5b91ed7aa7265f83415f76c606e4d198c1afc5645ef",
+      "master_bytes": 497,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "iv-drip.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "e97cc581fb639848ee8b8efd9768985f0fb4986e3a14b88eacd3fb1a6bc4c96b",
+      "master_sha256": "e97cc581fb639848ee8b8efd9768985f0fb4986e3a14b88eacd3fb1a6bc4c96b",
+      "master_bytes": 585,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "lungs.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "d4eee0cad57b642ad917691f14b7e6c1915ec2db6fd7f52fe3dc1f3dbc3b9f0b",
+      "master_sha256": "d4eee0cad57b642ad917691f14b7e6c1915ec2db6fd7f52fe3dc1f3dbc3b9f0b",
+      "master_bytes": 589,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "medical-kit.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "5e63256ab28997bfbf49884838831ef9e301773cc476794ddf87848dad464d07",
+      "master_sha256": "5e63256ab28997bfbf49884838831ef9e301773cc476794ddf87848dad464d07",
+      "master_bytes": 608,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "medical-mask.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "1f7211bbb68eb2e55b8aac8ac5e7776232cf9efab32c8d688bbfd549d12dc784",
+      "master_sha256": "1f7211bbb68eb2e55b8aac8ac5e7776232cf9efab32c8d688bbfd549d12dc784",
+      "master_bytes": 538,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "medicine-bottle.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "82db4c2679c62a2fd50d5ecef601a27c159680457593639f8bfea1a6226f0cee",
+      "master_sha256": "82db4c2679c62a2fd50d5ecef601a27c159680457593639f8bfea1a6226f0cee",
+      "master_bytes": 637,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "patient-chart.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "0c1b0691662366c7aa17547608633cb84057d312cec2a81c55212f247cd8919c",
+      "master_sha256": "0c1b0691662366c7aa17547608633cb84057d312cec2a81c55212f247cd8919c",
+      "master_bytes": 847,
+      "layers": 4,
+      "accent_layers": 1
+    },
+    {
+      "file": "pill-capsule.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "5619c4937655508015892ce6aa1c51d457fa909b5619241087427ee6a11fe708",
+      "master_sha256": "5619c4937655508015892ce6aa1c51d457fa909b5619241087427ee6a11fe708",
+      "master_bytes": 404,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "pulse-oximeter.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "5d486f09cb230056c26a5b426d060fa824d286eccb0cf26de7e2692c8e544b66",
+      "master_sha256": "5d486f09cb230056c26a5b426d060fa824d286eccb0cf26de7e2692c8e544b66",
+      "master_bytes": 643,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "stethoscope.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "21fbfd066b9d49b7b1b3c107165576f74a63ffdaf503ff86e462ca1944daece8",
+      "master_sha256": "21fbfd066b9d49b7b1b3c107165576f74a63ffdaf503ff86e462ca1944daece8",
+      "master_bytes": 473,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "syringe.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "f35a75fe85e2e46c2ecc4f99cbe7f50f86f0873eb002ad0e8a9f4dbdf43564f5",
+      "master_sha256": "f35a75fe85e2e46c2ecc4f99cbe7f50f86f0873eb002ad0e8a9f4dbdf43564f5",
+      "master_bytes": 538,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "tooth.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "2af21feba34da29111d41c6f42d895d125a8e2f295092239a07d87e0994b84e8",
+      "master_sha256": "2af21feba34da29111d41c6f42d895d125a8e2f295092239a07d87e0994b84e8",
+      "master_bytes": 345,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "vision-chart.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "1b77ae0f65fb28a05bf6a7616254e76d52cf63012f587dbc9cee078f4f535311",
+      "master_sha256": "1b77ae0f65fb28a05bf6a7616254e76d52cf63012f587dbc9cee078f4f535311",
+      "master_bytes": 589,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "weight-scale.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "bcb0d7d1847e2c6835a5779475c91146c288a2c1776a596a2133919ba1b528f5",
+      "master_sha256": "bcb0d7d1847e2c6835a5779475c91146c288a2c1776a596a2133919ba1b528f5",
+      "master_bytes": 585,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "wheelchair.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "467a744db9d8c841fb991e03e04a2ebb44ca7836d4654b17ba261ec54d17a937",
+      "master_sha256": "467a744db9d8c841fb991e03e04a2ebb44ca7836d4654b17ba261ec54d17a937",
+      "master_bytes": 656,
+      "layers": 4,
+      "accent_layers": 1
+    }
+  ]
+}

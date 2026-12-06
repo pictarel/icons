@@ -1,0 +1,1775 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "science",
+  "concepts": [
+    {
+      "id": "apoapsis",
+      "labels": {
+        "en": "Apoapsis",
+        "fr": "Apoapside"
+      },
+      "meaning": {
+        "fr": "Marquer le point le plus éloigné de l’orbite."
+      },
+      "usage": {
+        "fr": "Marquer le point le plus éloigné de l’orbite."
+      },
+      "keywords": {
+        "en": [
+          "orbital apoapsis",
+          "apoapsis",
+          "space mission",
+          "mission spatiale"
+        ],
+        "fr": [
+          "point orbital éloigné",
+          "apoapside",
+          "mission spatiale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "orbital apoapsis",
+          "apoapsis"
+        ],
+        "fr": [
+          "point orbital éloigné",
+          "apoapside"
+        ]
+      },
+      "related": [
+        "launch-rocket",
+        "periapsis"
+      ],
+      "subcategory": "mission-spatiale",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "launch-rocket"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "periapsis"
+        }
+      ]
+    },
+    {
+      "id": "asteroid",
+      "labels": {
+        "en": "Asteroid",
+        "fr": "Astéroïde"
+      },
+      "meaning": {
+        "fr": "Classer un corps rocheux irrégulier."
+      },
+      "usage": {
+        "fr": "Classer un corps rocheux irrégulier."
+      },
+      "keywords": {
+        "en": [
+          "minor planet",
+          "asteroid",
+          "observational astronomy",
+          "astronomie"
+        ],
+        "fr": [
+          "petit corps rocheux",
+          "astéroïde",
+          "observation astronomique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "minor planet",
+          "asteroid"
+        ],
+        "fr": [
+          "petit corps rocheux",
+          "astéroïde"
+        ]
+      },
+      "related": [
+        "telescope",
+        "ammeter"
+      ],
+      "subcategory": "astronomie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "telescope"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "ammeter"
+        }
+      ]
+    },
+    {
+      "id": "atom",
+      "labels": {
+        "en": "Atom",
+        "fr": "Atome"
+      },
+      "meaning": {
+        "fr": "Identifier la physique atomique."
+      },
+      "usage": {
+        "fr": "Identifier la physique atomique."
+      },
+      "keywords": {
+        "en": [
+          "atomic structure",
+          "atom"
+        ],
+        "fr": [
+          "structure atomique",
+          "atome"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "atomic structure",
+          "atom"
+        ],
+        "fr": [
+          "structure atomique",
+          "atome"
+        ]
+      },
+      "related": [
+        "model-inference"
+      ]
+    },
+    {
+      "id": "binary-star",
+      "labels": {
+        "en": "Binary star",
+        "fr": "Étoile double"
+      },
+      "meaning": {
+        "fr": "Identifier un couple d’étoiles liées."
+      },
+      "usage": {
+        "fr": "Identifier un couple d’étoiles liées."
+      },
+      "keywords": {
+        "en": [
+          "double star",
+          "binary star",
+          "observational astronomy",
+          "astronomie"
+        ],
+        "fr": [
+          "système binaire",
+          "étoile double",
+          "observation astronomique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "double star",
+          "binary star"
+        ],
+        "fr": [
+          "système binaire",
+          "étoile double"
+        ]
+      },
+      "related": [
+        "telescope",
+        "status-verified-seal"
+      ],
+      "subcategory": "astronomie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "telescope"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-verified-seal"
+        }
+      ]
+    },
+    {
+      "id": "celestial-equator",
+      "labels": {
+        "en": "Celestial equator",
+        "fr": "Équateur céleste"
+      },
+      "meaning": {
+        "fr": "Afficher le grand cercle de référence du ciel."
+      },
+      "usage": {
+        "fr": "Afficher le grand cercle de référence du ciel."
+      },
+      "keywords": {
+        "en": [
+          "celestial sphere",
+          "celestial equator",
+          "observational astronomy",
+          "astronomie"
+        ],
+        "fr": [
+          "sphère céleste",
+          "équateur céleste",
+          "observation astronomique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "celestial sphere",
+          "celestial equator"
+        ],
+        "fr": [
+          "sphère céleste",
+          "équateur céleste"
+        ]
+      },
+      "related": [
+        "telescope",
+        "latitude"
+      ],
+      "subcategory": "astronomie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "telescope"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "latitude"
+        }
+      ]
+    },
+    {
+      "id": "comet",
+      "labels": {
+        "en": "Comet",
+        "fr": "Comète"
+      },
+      "meaning": {
+        "fr": "Identifier une comète visible."
+      },
+      "usage": {
+        "fr": "Identifier une comète visible."
+      },
+      "keywords": {
+        "en": [
+          "comet tail",
+          "comet",
+          "observational astronomy",
+          "astronomie"
+        ],
+        "fr": [
+          "astre à queue",
+          "comète",
+          "observation astronomique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "comet tail",
+          "comet"
+        ],
+        "fr": [
+          "astre à queue",
+          "comète"
+        ]
+      },
+      "related": [
+        "telescope",
+        "attachment"
+      ],
+      "subcategory": "astronomie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "telescope"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "attachment"
+        }
+      ]
+    },
+    {
+      "id": "constellation",
+      "labels": {
+        "en": "Constellation",
+        "fr": "Constellation"
+      },
+      "meaning": {
+        "fr": "Relier les étoiles d’une figure céleste."
+      },
+      "usage": {
+        "fr": "Relier les étoiles d’une figure céleste."
+      },
+      "keywords": {
+        "en": [
+          "star constellation",
+          "constellation",
+          "observational astronomy",
+          "astronomie"
+        ],
+        "fr": [
+          "astérisme",
+          "constellation",
+          "observation astronomique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "star constellation",
+          "constellation"
+        ],
+        "fr": [
+          "astérisme",
+          "constellation"
+        ]
+      },
+      "related": [
+        "telescope",
+        "cap"
+      ],
+      "subcategory": "astronomie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "telescope"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "cap"
+        }
+      ]
+    },
+    {
+      "id": "dna-helix",
+      "labels": {
+        "en": "Dna helix",
+        "fr": "Double hélice"
+      },
+      "meaning": {
+        "fr": "Identifier une séquence génétique."
+      },
+      "usage": {
+        "fr": "Identifier une séquence génétique."
+      },
+      "keywords": {
+        "en": [
+          "DNA",
+          "dna helix"
+        ],
+        "fr": [
+          "ADN",
+          "double hélice"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "DNA",
+          "dna helix"
+        ],
+        "fr": [
+          "ADN",
+          "double hélice"
+        ]
+      },
+      "related": [
+        "molecule"
+      ]
+    },
+    {
+      "id": "flask",
+      "labels": {
+        "en": "Flask",
+        "fr": "Fiole conique"
+      },
+      "meaning": {
+        "fr": "Identifier une manipulation en laboratoire."
+      },
+      "usage": {
+        "fr": "Identifier une manipulation en laboratoire."
+      },
+      "keywords": {
+        "en": [
+          "Erlenmeyer",
+          "flask"
+        ],
+        "fr": [
+          "fiole de laboratoire",
+          "fiole conique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "Erlenmeyer",
+          "flask"
+        ],
+        "fr": [
+          "fiole de laboratoire",
+          "fiole conique"
+        ]
+      },
+      "related": [
+        "test-tube"
+      ]
+    },
+    {
+      "id": "formula",
+      "labels": {
+        "en": "Formula",
+        "fr": "Formule mathématique"
+      },
+      "meaning": {
+        "fr": "Insérer une expression mathématique."
+      },
+      "usage": {
+        "fr": "Insérer une expression mathématique."
+      },
+      "keywords": {
+        "en": [
+          "function notation",
+          "formula"
+        ],
+        "fr": [
+          "fonction mathématique",
+          "formule mathématique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "function notation",
+          "formula"
+        ],
+        "fr": [
+          "fonction mathématique",
+          "formule mathématique"
+        ]
+      },
+      "related": [
+        "code-api"
+      ]
+    },
+    {
+      "id": "galaxy",
+      "labels": {
+        "en": "Galaxy",
+        "fr": "Galaxie spirale"
+      },
+      "meaning": {
+        "fr": "Identifier une galaxie dans un atlas du ciel."
+      },
+      "usage": {
+        "fr": "Identifier une galaxie dans un atlas du ciel."
+      },
+      "keywords": {
+        "en": [
+          "spiral galaxy",
+          "galaxy",
+          "observational astronomy",
+          "astronomie"
+        ],
+        "fr": [
+          "disque galactique",
+          "galaxie spirale",
+          "observation astronomique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "spiral galaxy",
+          "galaxy"
+        ],
+        "fr": [
+          "disque galactique",
+          "galaxie spirale"
+        ]
+      },
+      "related": [
+        "telescope",
+        "ammeter"
+      ],
+      "subcategory": "astronomie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "telescope"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "ammeter"
+        }
+      ]
+    },
+    {
+      "id": "lander",
+      "labels": {
+        "en": "Lander",
+        "fr": "Atterrisseur"
+      },
+      "meaning": {
+        "fr": "Identifier un module posé sur un astre."
+      },
+      "usage": {
+        "fr": "Identifier un module posé sur un astre."
+      },
+      "keywords": {
+        "en": [
+          "planetary lander",
+          "lander",
+          "space mission",
+          "mission spatiale"
+        ],
+        "fr": [
+          "module de descente",
+          "atterrisseur",
+          "mission spatiale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "planetary lander",
+          "lander"
+        ],
+        "fr": [
+          "module de descente",
+          "atterrisseur"
+        ]
+      },
+      "related": [
+        "launch-rocket",
+        "aircraft-chocks"
+      ],
+      "subcategory": "mission-spatiale",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "launch-rocket"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "aircraft-chocks"
+        }
+      ]
+    },
+    {
+      "id": "lunar-eclipse",
+      "labels": {
+        "en": "Lunar eclipse",
+        "fr": "Éclipse de Lune"
+      },
+      "meaning": {
+        "fr": "Identifier le passage de la Lune dans l’ombre."
+      },
+      "usage": {
+        "fr": "Identifier le passage de la Lune dans l’ombre."
+      },
+      "keywords": {
+        "en": [
+          "lunar eclipse",
+          "observational astronomy",
+          "astronomie"
+        ],
+        "fr": [
+          "ombre terrestre",
+          "éclipse de lune",
+          "observation astronomique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "lunar eclipse"
+        ],
+        "fr": [
+          "ombre terrestre",
+          "éclipse de lune"
+        ]
+      },
+      "related": [
+        "telescope",
+        "radio-choice"
+      ],
+      "subcategory": "astronomie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "telescope"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "radio-choice"
+        }
+      ]
+    },
+    {
+      "id": "magnetic-field",
+      "labels": {
+        "en": "Magnetic field",
+        "fr": "Champ magnétique"
+      },
+      "meaning": {
+        "fr": "Visualiser des lignes de champ."
+      },
+      "usage": {
+        "fr": "Visualiser des lignes de champ."
+      },
+      "keywords": {
+        "en": [
+          "magnetic flux",
+          "magnetic field"
+        ],
+        "fr": [
+          "flux magnétique",
+          "champ magnétique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "magnetic flux",
+          "magnetic field"
+        ],
+        "fr": [
+          "flux magnétique",
+          "champ magnétique"
+        ]
+      },
+      "related": [
+        "magnet-snap"
+      ]
+    },
+    {
+      "id": "meteor-shower",
+      "labels": {
+        "en": "Meteor shower",
+        "fr": "Pluie de météores"
+      },
+      "meaning": {
+        "fr": "Repérer la période d’un essaim de météores."
+      },
+      "usage": {
+        "fr": "Repérer la période d’un essaim de météores."
+      },
+      "keywords": {
+        "en": [
+          "meteor shower",
+          "observational astronomy",
+          "astronomie"
+        ],
+        "fr": [
+          "essaim météoritique",
+          "pluie de météores",
+          "observation astronomique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "meteor shower"
+        ],
+        "fr": [
+          "essaim météoritique",
+          "pluie de météores"
+        ]
+      },
+      "related": [
+        "telescope",
+        "domino"
+      ],
+      "subcategory": "astronomie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "telescope"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "domino"
+        }
+      ]
+    },
+    {
+      "id": "microscope",
+      "labels": {
+        "en": "Microscope",
+        "fr": "Microscope"
+      },
+      "meaning": {
+        "fr": "Identifier une observation microscopique."
+      },
+      "usage": {
+        "fr": "Identifier une observation microscopique."
+      },
+      "keywords": {
+        "en": [
+          "microscopy",
+          "microscope"
+        ],
+        "fr": [
+          "microscopie",
+          "microscope"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "microscopy",
+          "microscope"
+        ],
+        "fr": [
+          "microscopie",
+          "microscope"
+        ]
+      },
+      "related": [
+        "test-tube"
+      ]
+    },
+    {
+      "id": "mission-capsule",
+      "labels": {
+        "en": "Mission capsule",
+        "fr": "Capsule spatiale"
+      },
+      "meaning": {
+        "fr": "Identifier un module pressurisé de retour."
+      },
+      "usage": {
+        "fr": "Identifier un module pressurisé de retour."
+      },
+      "keywords": {
+        "en": [
+          "crew capsule",
+          "mission capsule",
+          "space mission",
+          "mission spatiale"
+        ],
+        "fr": [
+          "module habité",
+          "capsule spatiale",
+          "mission spatiale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "crew capsule",
+          "mission capsule"
+        ],
+        "fr": [
+          "module habité",
+          "capsule spatiale"
+        ]
+      },
+      "related": [
+        "launch-rocket",
+        "status-warning--filled"
+      ],
+      "subcategory": "mission-spatiale",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "launch-rocket"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-warning--filled"
+        }
+      ]
+    },
+    {
+      "id": "mission-telemetry",
+      "labels": {
+        "en": "Mission telemetry",
+        "fr": "Télémesure de mission"
+      },
+      "meaning": {
+        "fr": "Suivre les mesures transmises par une sonde."
+      },
+      "usage": {
+        "fr": "Suivre les mesures transmises par une sonde."
+      },
+      "keywords": {
+        "en": [
+          "spacecraft telemetry",
+          "mission telemetry",
+          "space mission",
+          "mission spatiale"
+        ],
+        "fr": [
+          "télémetrie orbitale",
+          "télémesure de mission",
+          "mission spatiale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "spacecraft telemetry",
+          "mission telemetry"
+        ],
+        "fr": [
+          "télémetrie orbitale",
+          "télémesure de mission"
+        ]
+      },
+      "related": [
+        "launch-rocket",
+        "iris-aperture"
+      ],
+      "subcategory": "mission-spatiale",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "launch-rocket"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "iris-aperture"
+        }
+      ]
+    },
+    {
+      "id": "molecule",
+      "labels": {
+        "en": "Molecule",
+        "fr": "Molécule"
+      },
+      "meaning": {
+        "fr": "Représenter une structure moléculaire."
+      },
+      "usage": {
+        "fr": "Représenter une structure moléculaire."
+      },
+      "keywords": {
+        "en": [
+          "chemical bonds",
+          "molecule"
+        ],
+        "fr": [
+          "liaisons chimiques",
+          "molécule"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "chemical bonds",
+          "molecule"
+        ],
+        "fr": [
+          "liaisons chimiques",
+          "molécule"
+        ]
+      },
+      "related": [
+        "network-topology"
+      ]
+    },
+    {
+      "id": "moon-phases",
+      "labels": {
+        "en": "Moon phases",
+        "fr": "Phases lunaires"
+      },
+      "meaning": {
+        "fr": "Consulter le cycle des phases de la Lune."
+      },
+      "usage": {
+        "fr": "Consulter le cycle des phases de la Lune."
+      },
+      "keywords": {
+        "en": [
+          "lunar phases",
+          "moon phases",
+          "observational astronomy",
+          "astronomie"
+        ],
+        "fr": [
+          "cycle lunaire",
+          "phases lunaires",
+          "observation astronomique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "lunar phases",
+          "moon phases"
+        ],
+        "fr": [
+          "cycle lunaire",
+          "phases lunaires"
+        ]
+      },
+      "related": [
+        "telescope",
+        "belt"
+      ],
+      "subcategory": "astronomie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "telescope"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "belt"
+        }
+      ]
+    },
+    {
+      "id": "observatory-dome",
+      "labels": {
+        "en": "Observatory dome",
+        "fr": "Coupole d’observatoire"
+      },
+      "meaning": {
+        "fr": "Localiser un observatoire équipé d’une coupole."
+      },
+      "usage": {
+        "fr": "Localiser un observatoire équipé d’une coupole."
+      },
+      "keywords": {
+        "en": [
+          "observatory dome",
+          "observational astronomy",
+          "astronomie"
+        ],
+        "fr": [
+          "observatoire",
+          "coupole d’observatoire",
+          "observation astronomique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "observatory dome"
+        ],
+        "fr": [
+          "observatoire",
+          "coupole d’observatoire"
+        ]
+      },
+      "related": [
+        "telescope",
+        "stained-glass"
+      ],
+      "subcategory": "astronomie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "telescope"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "stained-glass"
+        }
+      ]
+    },
+    {
+      "id": "orbit-insertion",
+      "labels": {
+        "en": "Orbit insertion",
+        "fr": "Insertion en orbite"
+      },
+      "meaning": {
+        "fr": "Marquer l’entrée d’une sonde sur une trajectoire liée."
+      },
+      "usage": {
+        "fr": "Marquer l’entrée d’une sonde sur une trajectoire liée."
+      },
+      "keywords": {
+        "en": [
+          "orbital insertion",
+          "orbit insertion",
+          "space mission",
+          "mission spatiale"
+        ],
+        "fr": [
+          "capture orbitale",
+          "insertion en orbite",
+          "mission spatiale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "orbital insertion",
+          "orbit insertion"
+        ],
+        "fr": [
+          "capture orbitale",
+          "insertion en orbite"
+        ]
+      },
+      "related": [
+        "launch-rocket",
+        "monochrome-mode"
+      ],
+      "subcategory": "mission-spatiale",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "launch-rocket"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "monochrome-mode"
+        }
+      ]
+    },
+    {
+      "id": "periapsis",
+      "labels": {
+        "en": "Periapsis",
+        "fr": "Périapside"
+      },
+      "meaning": {
+        "fr": "Marquer le passage au plus près du corps central."
+      },
+      "usage": {
+        "fr": "Marquer le passage au plus près du corps central."
+      },
+      "keywords": {
+        "en": [
+          "orbital periapsis",
+          "periapsis",
+          "space mission",
+          "mission spatiale"
+        ],
+        "fr": [
+          "point orbital proche",
+          "périapside",
+          "mission spatiale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "orbital periapsis",
+          "periapsis"
+        ],
+        "fr": [
+          "point orbital proche",
+          "périapside"
+        ]
+      },
+      "related": [
+        "launch-rocket",
+        "apoapsis"
+      ],
+      "subcategory": "mission-spatiale",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "launch-rocket"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "apoapsis"
+        }
+      ]
+    },
+    {
+      "id": "petri-dish",
+      "labels": {
+        "en": "Petri dish",
+        "fr": "Boîte de Petri"
+      },
+      "meaning": {
+        "fr": "Classer des images d’échantillons."
+      },
+      "usage": {
+        "fr": "Classer des images d’échantillons."
+      },
+      "keywords": {
+        "en": [
+          "specimen dish",
+          "petri dish"
+        ],
+        "fr": [
+          "boîte de culture",
+          "boîte de petri"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "specimen dish",
+          "petri dish"
+        ],
+        "fr": [
+          "boîte de culture",
+          "boîte de petri"
+        ]
+      },
+      "related": [
+        "test-tube"
+      ]
+    },
+    {
+      "id": "pipette-lab",
+      "labels": {
+        "en": "Pipette lab",
+        "fr": "Pipette graduée"
+      },
+      "meaning": {
+        "fr": "Identifier un instrument de transfert de liquide."
+      },
+      "usage": {
+        "fr": "Identifier un instrument de transfert de liquide."
+      },
+      "keywords": {
+        "en": [
+          "transfer pipette",
+          "pipette lab"
+        ],
+        "fr": [
+          "pipetage",
+          "pipette graduée"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "transfer pipette",
+          "pipette lab"
+        ],
+        "fr": [
+          "pipetage",
+          "pipette graduée"
+        ]
+      },
+      "related": [
+        "eyedropper"
+      ]
+    },
+    {
+      "id": "planet-rings",
+      "labels": {
+        "en": "Planet rings",
+        "fr": "Planète à anneaux"
+      },
+      "meaning": {
+        "fr": "Identifier un objet planétaire."
+      },
+      "usage": {
+        "fr": "Identifier un objet planétaire."
+      },
+      "keywords": {
+        "en": [
+          "planetary science",
+          "planet rings"
+        ],
+        "fr": [
+          "planétologie",
+          "planète à anneaux"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "planetary science",
+          "planet rings"
+        ],
+        "fr": [
+          "planétologie",
+          "planète à anneaux"
+        ]
+      },
+      "related": [
+        "globe-language"
+      ]
+    },
+    {
+      "id": "radiotelescope",
+      "labels": {
+        "en": "Radiotelescope",
+        "fr": "Radiotélescope"
+      },
+      "meaning": {
+        "fr": "Identifier un instrument d’observation radio."
+      },
+      "usage": {
+        "fr": "Identifier un instrument d’observation radio."
+      },
+      "keywords": {
+        "en": [
+          "radio telescope",
+          "radiotelescope",
+          "space mission",
+          "mission spatiale"
+        ],
+        "fr": [
+          "antenne parabolique scientifique",
+          "radiotélescope",
+          "mission spatiale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "radio telescope",
+          "radiotelescope"
+        ],
+        "fr": [
+          "antenne parabolique scientifique",
+          "radiotélescope"
+        ]
+      },
+      "related": [
+        "launch-rocket",
+        "status-verified-seal"
+      ],
+      "subcategory": "mission-spatiale",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "launch-rocket"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-verified-seal"
+        }
+      ]
+    },
+    {
+      "id": "rover",
+      "labels": {
+        "en": "Rover",
+        "fr": "Robot d’exploration"
+      },
+      "meaning": {
+        "fr": "Afficher les observations d’un véhicule planétaire."
+      },
+      "usage": {
+        "fr": "Afficher les observations d’un véhicule planétaire."
+      },
+      "keywords": {
+        "en": [
+          "planetary rover",
+          "rover",
+          "space mission",
+          "mission spatiale"
+        ],
+        "fr": [
+          "astromobile",
+          "robot d’exploration",
+          "mission spatiale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "planetary rover",
+          "rover"
+        ],
+        "fr": [
+          "astromobile",
+          "robot d’exploration"
+        ]
+      },
+      "related": [
+        "launch-rocket",
+        "status-warning--filled"
+      ],
+      "subcategory": "mission-spatiale",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "launch-rocket"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-warning--filled"
+        }
+      ]
+    },
+    {
+      "id": "satellite",
+      "labels": {
+        "en": "Satellite",
+        "fr": "Satellite artificiel"
+      },
+      "meaning": {
+        "fr": "Identifier une plateforme en orbite."
+      },
+      "usage": {
+        "fr": "Identifier une plateforme en orbite."
+      },
+      "keywords": {
+        "en": [
+          "orbiting satellite",
+          "satellite",
+          "space mission",
+          "mission spatiale"
+        ],
+        "fr": [
+          "engin orbital",
+          "satellite artificiel",
+          "mission spatiale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "orbiting satellite",
+          "satellite"
+        ],
+        "fr": [
+          "engin orbital",
+          "satellite artificiel"
+        ]
+      },
+      "related": [
+        "launch-rocket",
+        "watch-expression"
+      ],
+      "subcategory": "mission-spatiale",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "launch-rocket"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "watch-expression"
+        }
+      ]
+    },
+    {
+      "id": "solar-eclipse",
+      "labels": {
+        "en": "Solar eclipse",
+        "fr": "Éclipse de Soleil"
+      },
+      "meaning": {
+        "fr": "Afficher une occultation du Soleil."
+      },
+      "usage": {
+        "fr": "Afficher une occultation du Soleil."
+      },
+      "keywords": {
+        "en": [
+          "solar eclipse",
+          "observational astronomy",
+          "astronomie"
+        ],
+        "fr": [
+          "occultation solaire",
+          "éclipse de soleil",
+          "observation astronomique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "solar eclipse"
+        ],
+        "fr": [
+          "occultation solaire",
+          "éclipse de soleil"
+        ]
+      },
+      "related": [
+        "telescope",
+        "registration-mark"
+      ],
+      "subcategory": "astronomie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "telescope"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "registration-mark"
+        }
+      ]
+    },
+    {
+      "id": "space-station",
+      "labels": {
+        "en": "Space station",
+        "fr": "Station orbitale"
+      },
+      "meaning": {
+        "fr": "Reconnaître un habitat orbital équipé de panneaux."
+      },
+      "usage": {
+        "fr": "Reconnaître un habitat orbital équipé de panneaux."
+      },
+      "keywords": {
+        "en": [
+          "orbital station",
+          "space station",
+          "space mission",
+          "mission spatiale"
+        ],
+        "fr": [
+          "station spatiale",
+          "station orbitale",
+          "mission spatiale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "orbital station",
+          "space station"
+        ],
+        "fr": [
+          "station spatiale",
+          "station orbitale"
+        ]
+      },
+      "related": [
+        "launch-rocket",
+        "status-info--filled"
+      ],
+      "subcategory": "mission-spatiale",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "launch-rocket"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-info--filled"
+        }
+      ]
+    },
+    {
+      "id": "specimen-slide",
+      "labels": {
+        "en": "Specimen slide",
+        "fr": "Lame étiquetée"
+      },
+      "meaning": {
+        "fr": "Répertorier une lame d’observation."
+      },
+      "usage": {
+        "fr": "Répertorier une lame d’observation."
+      },
+      "keywords": {
+        "en": [
+          "microscope slide",
+          "specimen slide"
+        ],
+        "fr": [
+          "lame de microscope",
+          "lame étiquetée"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "microscope slide",
+          "specimen slide"
+        ],
+        "fr": [
+          "lame de microscope",
+          "lame étiquetée"
+        ]
+      },
+      "related": [
+        "microscope"
+      ]
+    },
+    {
+      "id": "star-catalog",
+      "labels": {
+        "en": "Star catalog",
+        "fr": "Catalogue stellaire"
+      },
+      "meaning": {
+        "fr": "Explorer les objets d’un relevé du ciel."
+      },
+      "usage": {
+        "fr": "Explorer les objets d’un relevé du ciel."
+      },
+      "keywords": {
+        "en": [
+          "stellar catalogue",
+          "star catalog",
+          "observational astronomy",
+          "astronomie"
+        ],
+        "fr": [
+          "répertoire d’étoiles",
+          "catalogue stellaire",
+          "observation astronomique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "stellar catalogue",
+          "star catalog"
+        ],
+        "fr": [
+          "répertoire d’étoiles",
+          "catalogue stellaire"
+        ]
+      },
+      "related": [
+        "telescope",
+        "redaction"
+      ],
+      "subcategory": "astronomie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "telescope"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "redaction"
+        }
+      ]
+    },
+    {
+      "id": "star-trails",
+      "labels": {
+        "en": "Star trails",
+        "fr": "Filés d’étoiles"
+      },
+      "meaning": {
+        "fr": "Reconnaître une pose longue du ciel."
+      },
+      "usage": {
+        "fr": "Reconnaître une pose longue du ciel."
+      },
+      "keywords": {
+        "en": [
+          "star trails",
+          "observational astronomy",
+          "astronomie"
+        ],
+        "fr": [
+          "rotation apparente",
+          "filés d’étoiles",
+          "observation astronomique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "star trails"
+        ],
+        "fr": [
+          "rotation apparente",
+          "filés d’étoiles"
+        ]
+      },
+      "related": [
+        "telescope",
+        "status-error--filled"
+      ],
+      "subcategory": "astronomie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "telescope"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-error--filled"
+        }
+      ]
+    },
+    {
+      "id": "star-transit",
+      "labels": {
+        "en": "Star transit",
+        "fr": "Transit planétaire"
+      },
+      "meaning": {
+        "fr": "Repérer une baisse de luminosité due à un transit."
+      },
+      "usage": {
+        "fr": "Repérer une baisse de luminosité due à un transit."
+      },
+      "keywords": {
+        "en": [
+          "transit light curve",
+          "star transit",
+          "observational astronomy",
+          "astronomie"
+        ],
+        "fr": [
+          "courbe de transit",
+          "transit planétaire",
+          "observation astronomique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "transit light curve",
+          "star transit"
+        ],
+        "fr": [
+          "courbe de transit",
+          "transit planétaire"
+        ]
+      },
+      "related": [
+        "telescope",
+        "irrigation"
+      ],
+      "subcategory": "astronomie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "telescope"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "irrigation"
+        }
+      ]
+    },
+    {
+      "id": "stopwatch",
+      "labels": {
+        "en": "Stopwatch",
+        "fr": "Chronomètre"
+      },
+      "meaning": {
+        "fr": "Mesurer la durée d’un essai."
+      },
+      "usage": {
+        "fr": "Mesurer la durée d’un essai."
+      },
+      "keywords": {
+        "en": [
+          "elapsed time",
+          "stopwatch"
+        ],
+        "fr": [
+          "temps écoulé",
+          "chronomètre"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "elapsed time",
+          "stopwatch"
+        ],
+        "fr": [
+          "temps écoulé",
+          "chronomètre"
+        ]
+      },
+      "related": [
+        "timer-countdown"
+      ]
+    },
+    {
+      "id": "supernova",
+      "labels": {
+        "en": "Supernova",
+        "fr": "Supernova"
+      },
+      "meaning": {
+        "fr": "Signaler un événement de supernova."
+      },
+      "usage": {
+        "fr": "Signaler un événement de supernova."
+      },
+      "keywords": {
+        "en": [
+          "stellar explosion",
+          "supernova",
+          "observational astronomy",
+          "astronomie"
+        ],
+        "fr": [
+          "explosion stellaire",
+          "supernova",
+          "observation astronomique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "stellar explosion",
+          "supernova"
+        ],
+        "fr": [
+          "explosion stellaire",
+          "supernova"
+        ]
+      },
+      "related": [
+        "telescope",
+        "solar-eclipse"
+      ],
+      "subcategory": "astronomie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "telescope"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "solar-eclipse"
+        }
+      ]
+    },
+    {
+      "id": "telescope",
+      "labels": {
+        "en": "Telescope",
+        "fr": "Télescope"
+      },
+      "meaning": {
+        "fr": "Accéder aux observations astronomiques."
+      },
+      "usage": {
+        "fr": "Accéder aux observations astronomiques."
+      },
+      "keywords": {
+        "en": [
+          "astronomy",
+          "telescope"
+        ],
+        "fr": [
+          "astronomie",
+          "télescope"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "astronomy",
+          "telescope"
+        ],
+        "fr": [
+          "astronomie",
+          "télescope"
+        ]
+      },
+      "related": [
+        "microscope"
+      ]
+    },
+    {
+      "id": "thermometer",
+      "labels": {
+        "en": "Thermometer",
+        "fr": "Thermomètre"
+      },
+      "meaning": {
+        "fr": "Afficher un relevé de température."
+      },
+      "usage": {
+        "fr": "Afficher un relevé de température."
+      },
+      "keywords": {
+        "en": [
+          "temperature",
+          "thermometer"
+        ],
+        "fr": [
+          "température",
+          "thermomètre"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "temperature",
+          "thermometer"
+        ],
+        "fr": [
+          "température",
+          "thermomètre"
+        ]
+      },
+      "related": [
+        "diagnostic-health"
+      ]
+    }
+  ]
+}

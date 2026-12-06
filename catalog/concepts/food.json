@@ -1,0 +1,1229 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "food",
+  "concepts": [
+    {
+      "id": "apple-fruit",
+      "labels": {
+        "en": "Apple fruit",
+        "fr": "Pomme"
+      },
+      "meaning": {
+        "fr": "Identifier une récolte de pommes."
+      },
+      "usage": {
+        "fr": "Identifier une récolte de pommes."
+      },
+      "keywords": {
+        "en": [
+          "orchard fruit",
+          "apple fruit",
+          "food item",
+          "aliments"
+        ],
+        "fr": [
+          "pomme",
+          "ingrédient alimentaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "orchard fruit",
+          "apple fruit"
+        ],
+        "fr": [
+          "pomme"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "power-control"
+      ],
+      "subcategory": "aliments",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "power-control"
+        }
+      ]
+    },
+    {
+      "id": "carrot",
+      "labels": {
+        "en": "Carrot",
+        "fr": "Carotte"
+      },
+      "meaning": {
+        "fr": "Classer des légumes-racines."
+      },
+      "usage": {
+        "fr": "Classer des légumes-racines."
+      },
+      "keywords": {
+        "en": [
+          "root vegetable",
+          "carrot",
+          "food item",
+          "aliments"
+        ],
+        "fr": [
+          "carotte",
+          "ingrédient alimentaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "root vegetable",
+          "carrot"
+        ],
+        "fr": [
+          "carotte"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "edit-pencil"
+      ],
+      "subcategory": "aliments",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "edit-pencil"
+        }
+      ]
+    },
+    {
+      "id": "cheese-wedge",
+      "labels": {
+        "en": "Cheese wedge",
+        "fr": "Fromage"
+      },
+      "meaning": {
+        "fr": "Classer les produits fromagers."
+      },
+      "usage": {
+        "fr": "Classer les produits fromagers."
+      },
+      "keywords": {
+        "en": [
+          "cheese wedge",
+          "food item",
+          "aliments"
+        ],
+        "fr": [
+          "fromage",
+          "ingrédient alimentaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "cheese wedge"
+        ],
+        "fr": [
+          "fromage"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "sofa"
+      ],
+      "subcategory": "aliments",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "sofa"
+        }
+      ]
+    },
+    {
+      "id": "cloche",
+      "labels": {
+        "en": "Cloche",
+        "fr": "Cloche de service"
+      },
+      "meaning": {
+        "fr": "Marquer un plat prêt à être servi."
+      },
+      "usage": {
+        "fr": "Marquer un plat prêt à être servi."
+      },
+      "keywords": {
+        "en": [
+          "serving dome",
+          "cloche",
+          "kitchen utensil",
+          "ustensiles"
+        ],
+        "fr": [
+          "cloche de service",
+          "ustensile de cuisine"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "serving dome",
+          "cloche"
+        ],
+        "fr": [
+          "cloche de service"
+        ]
+      },
+      "related": [
+        "weight-scale",
+        "ferry"
+      ],
+      "subcategory": "ustensiles",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "weight-scale"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "ferry"
+        }
+      ]
+    },
+    {
+      "id": "coffee-cup",
+      "labels": {
+        "en": "Coffee cup",
+        "fr": "Café"
+      },
+      "meaning": {
+        "fr": "Afficher une pause café ou une boisson chaude."
+      },
+      "usage": {
+        "fr": "Afficher une pause café ou une boisson chaude."
+      },
+      "keywords": {
+        "en": [
+          "cup of coffee",
+          "coffee cup",
+          "food item",
+          "aliments"
+        ],
+        "fr": [
+          "café",
+          "ingrédient alimentaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "cup of coffee",
+          "coffee cup"
+        ],
+        "fr": [
+          "café"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "status-error--filled"
+      ],
+      "subcategory": "aliments",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-error--filled"
+        }
+      ]
+    },
+    {
+      "id": "colander",
+      "labels": {
+        "en": "Colander",
+        "fr": "Passoire"
+      },
+      "meaning": {
+        "fr": "Égoutter une préparation."
+      },
+      "usage": {
+        "fr": "Égoutter une préparation."
+      },
+      "keywords": {
+        "en": [
+          "strainer",
+          "colander",
+          "kitchen utensil",
+          "ustensiles"
+        ],
+        "fr": [
+          "passoire",
+          "ustensile de cuisine"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "strainer",
+          "colander"
+        ],
+        "fr": [
+          "passoire"
+        ]
+      },
+      "related": [
+        "weight-scale",
+        "medical-mask"
+      ],
+      "subcategory": "ustensiles",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "weight-scale"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "medical-mask"
+        }
+      ]
+    },
+    {
+      "id": "corkscrew",
+      "labels": {
+        "en": "Corkscrew",
+        "fr": "Tire-bouchon"
+      },
+      "meaning": {
+        "fr": "Ouvrir une bouteille bouchée."
+      },
+      "usage": {
+        "fr": "Ouvrir une bouteille bouchée."
+      },
+      "keywords": {
+        "en": [
+          "wine opener",
+          "corkscrew",
+          "kitchen utensil",
+          "ustensiles"
+        ],
+        "fr": [
+          "tire-bouchon",
+          "ustensile de cuisine"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "wine opener",
+          "corkscrew"
+        ],
+        "fr": [
+          "tire-bouchon"
+        ]
+      },
+      "related": [
+        "weight-scale",
+        "funnel-chart"
+      ],
+      "subcategory": "ustensiles",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "weight-scale"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "funnel-chart"
+        }
+      ]
+    },
+    {
+      "id": "cutting-board",
+      "labels": {
+        "en": "Cutting board",
+        "fr": "Planche à découper"
+      },
+      "meaning": {
+        "fr": "Identifier une surface de découpe."
+      },
+      "usage": {
+        "fr": "Identifier une surface de découpe."
+      },
+      "keywords": {
+        "en": [
+          "chopping board",
+          "cutting board",
+          "kitchen utensil",
+          "ustensiles"
+        ],
+        "fr": [
+          "planche à découper",
+          "ustensile de cuisine"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "chopping board",
+          "cutting board"
+        ],
+        "fr": [
+          "planche à découper"
+        ]
+      },
+      "related": [
+        "weight-scale",
+        "backpack"
+      ],
+      "subcategory": "ustensiles",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "weight-scale"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "backpack"
+        }
+      ]
+    },
+    {
+      "id": "dining-cutlery",
+      "labels": {
+        "en": "Dining cutlery",
+        "fr": "Couverts"
+      },
+      "meaning": {
+        "fr": "Indiquer un service de restauration."
+      },
+      "usage": {
+        "fr": "Indiquer un service de restauration."
+      },
+      "keywords": {
+        "en": [
+          "dining service",
+          "dining cutlery",
+          "kitchen utensil",
+          "ustensiles"
+        ],
+        "fr": [
+          "couverts",
+          "ustensile de cuisine"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "dining service",
+          "dining cutlery"
+        ],
+        "fr": [
+          "couverts"
+        ]
+      },
+      "related": [
+        "weight-scale",
+        "pause"
+      ],
+      "subcategory": "ustensiles",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "weight-scale"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "pause"
+        }
+      ]
+    },
+    {
+      "id": "egg",
+      "labels": {
+        "en": "Egg",
+        "fr": "Œuf"
+      },
+      "meaning": {
+        "fr": "Identifier un ingrédient à base d’œuf."
+      },
+      "usage": {
+        "fr": "Identifier un ingrédient à base d’œuf."
+      },
+      "keywords": {
+        "en": [
+          "egg ingredient",
+          "egg",
+          "food item",
+          "aliments"
+        ],
+        "fr": [
+          "œuf",
+          "ingrédient alimentaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "egg ingredient",
+          "egg"
+        ],
+        "fr": [
+          "œuf"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "stopwatch"
+      ],
+      "subcategory": "aliments",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "stopwatch"
+        }
+      ]
+    },
+    {
+      "id": "fish-food",
+      "labels": {
+        "en": "Fish food",
+        "fr": "Poisson"
+      },
+      "meaning": {
+        "fr": "Identifier un produit de poissonnerie."
+      },
+      "usage": {
+        "fr": "Identifier un produit de poissonnerie."
+      },
+      "keywords": {
+        "en": [
+          "fish ingredient",
+          "fish food",
+          "food item",
+          "aliments"
+        ],
+        "fr": [
+          "poisson",
+          "ingrédient alimentaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "fish ingredient",
+          "fish food"
+        ],
+        "fr": [
+          "poisson"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "biometric-iris"
+      ],
+      "subcategory": "aliments",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "biometric-iris"
+        }
+      ]
+    },
+    {
+      "id": "frying-pan",
+      "labels": {
+        "en": "Frying pan",
+        "fr": "Poêle"
+      },
+      "meaning": {
+        "fr": "Sélectionner une cuisson à la poêle."
+      },
+      "usage": {
+        "fr": "Sélectionner une cuisson à la poêle."
+      },
+      "keywords": {
+        "en": [
+          "skillet",
+          "frying pan",
+          "kitchen utensil",
+          "ustensiles"
+        ],
+        "fr": [
+          "poêle",
+          "ustensile de cuisine"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "skillet",
+          "frying pan"
+        ],
+        "fr": [
+          "poêle"
+        ]
+      },
+      "related": [
+        "weight-scale",
+        "status-info--filled"
+      ],
+      "subcategory": "ustensiles",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "weight-scale"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-info--filled"
+        }
+      ]
+    },
+    {
+      "id": "grater",
+      "labels": {
+        "en": "Grater",
+        "fr": "Râpe"
+      },
+      "meaning": {
+        "fr": "Râper un ingrédient."
+      },
+      "usage": {
+        "fr": "Râper un ingrédient."
+      },
+      "keywords": {
+        "en": [
+          "box grater",
+          "grater",
+          "kitchen utensil",
+          "ustensiles"
+        ],
+        "fr": [
+          "râpe",
+          "ustensile de cuisine"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "box grater",
+          "grater"
+        ],
+        "fr": [
+          "râpe"
+        ]
+      },
+      "related": [
+        "weight-scale",
+        "milk-carton"
+      ],
+      "subcategory": "ustensiles",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "weight-scale"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "milk-carton"
+        }
+      ]
+    },
+    {
+      "id": "kettle",
+      "labels": {
+        "en": "Kettle",
+        "fr": "Bouilloire"
+      },
+      "meaning": {
+        "fr": "Faire chauffer l’eau en chambre ou en cuisine."
+      },
+      "usage": {
+        "fr": "Faire chauffer l’eau en chambre ou en cuisine."
+      },
+      "keywords": {
+        "en": [
+          "water boiler",
+          "kettle",
+          "kitchen utensil",
+          "ustensiles"
+        ],
+        "fr": [
+          "bouilloire",
+          "ustensile de cuisine"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "water boiler",
+          "kettle"
+        ],
+        "fr": [
+          "bouilloire"
+        ]
+      },
+      "related": [
+        "weight-scale",
+        "stockpot"
+      ],
+      "subcategory": "ustensiles",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "weight-scale"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "stockpot"
+        }
+      ]
+    },
+    {
+      "id": "ladle",
+      "labels": {
+        "en": "Ladle",
+        "fr": "Louche"
+      },
+      "meaning": {
+        "fr": "Servir une portion de soupe."
+      },
+      "usage": {
+        "fr": "Servir une portion de soupe."
+      },
+      "keywords": {
+        "en": [
+          "soup ladle",
+          "ladle",
+          "kitchen utensil",
+          "ustensiles"
+        ],
+        "fr": [
+          "louche",
+          "ustensile de cuisine"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "soup ladle",
+          "ladle"
+        ],
+        "fr": [
+          "louche"
+        ]
+      },
+      "related": [
+        "weight-scale",
+        "expand"
+      ],
+      "subcategory": "ustensiles",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "weight-scale"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "expand"
+        }
+      ]
+    },
+    {
+      "id": "loaf-bread",
+      "labels": {
+        "en": "Loaf bread",
+        "fr": "Pain en miche"
+      },
+      "meaning": {
+        "fr": "Identifier les produits de boulangerie."
+      },
+      "usage": {
+        "fr": "Identifier les produits de boulangerie."
+      },
+      "keywords": {
+        "en": [
+          "bread loaf",
+          "loaf bread",
+          "food item",
+          "aliments"
+        ],
+        "fr": [
+          "pain en miche",
+          "ingrédient alimentaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "bread loaf",
+          "loaf bread"
+        ],
+        "fr": [
+          "pain en miche"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "toggle-switch"
+      ],
+      "subcategory": "aliments",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "toggle-switch"
+        }
+      ]
+    },
+    {
+      "id": "measuring-jug",
+      "labels": {
+        "en": "Measuring jug",
+        "fr": "Verre doseur"
+      },
+      "meaning": {
+        "fr": "Mesurer le volume d’un ingrédient."
+      },
+      "usage": {
+        "fr": "Mesurer le volume d’un ingrédient."
+      },
+      "keywords": {
+        "en": [
+          "measuring cup",
+          "measuring jug",
+          "kitchen utensil",
+          "ustensiles"
+        ],
+        "fr": [
+          "verre doseur",
+          "ustensile de cuisine"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "measuring cup",
+          "measuring jug"
+        ],
+        "fr": [
+          "verre doseur"
+        ]
+      },
+      "related": [
+        "weight-scale",
+        "status-error--filled"
+      ],
+      "subcategory": "ustensiles",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "weight-scale"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-error--filled"
+        }
+      ]
+    },
+    {
+      "id": "milk-carton",
+      "labels": {
+        "en": "Milk carton",
+        "fr": "Brique de lait"
+      },
+      "meaning": {
+        "fr": "Classer les boissons laitières conditionnées."
+      },
+      "usage": {
+        "fr": "Classer les boissons laitières conditionnées."
+      },
+      "keywords": {
+        "en": [
+          "milk package",
+          "milk carton",
+          "food item",
+          "aliments"
+        ],
+        "fr": [
+          "brique de lait",
+          "ingrédient alimentaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "milk package",
+          "milk carton"
+        ],
+        "fr": [
+          "brique de lait"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "bold"
+      ],
+      "subcategory": "aliments",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "bold"
+        }
+      ]
+    },
+    {
+      "id": "mushroom",
+      "labels": {
+        "en": "Mushroom",
+        "fr": "Champignon"
+      },
+      "meaning": {
+        "fr": "Classer des champignons dans un inventaire alimentaire."
+      },
+      "usage": {
+        "fr": "Classer des champignons dans un inventaire alimentaire."
+      },
+      "keywords": {
+        "en": [
+          "edible mushroom",
+          "mushroom",
+          "food item",
+          "aliments"
+        ],
+        "fr": [
+          "champignon",
+          "ingrédient alimentaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "edible mushroom",
+          "mushroom"
+        ],
+        "fr": [
+          "champignon"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "globe-language"
+      ],
+      "subcategory": "aliments",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "globe-language"
+        }
+      ]
+    },
+    {
+      "id": "oven-mitt",
+      "labels": {
+        "en": "Oven mitt",
+        "fr": "Gant de four"
+      },
+      "meaning": {
+        "fr": "Signaler une manipulation de plat chaud."
+      },
+      "usage": {
+        "fr": "Signaler une manipulation de plat chaud."
+      },
+      "keywords": {
+        "en": [
+          "oven glove",
+          "oven mitt",
+          "kitchen utensil",
+          "ustensiles"
+        ],
+        "fr": [
+          "gant de four",
+          "ustensile de cuisine"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "oven glove",
+          "oven mitt"
+        ],
+        "fr": [
+          "gant de four"
+        ]
+      },
+      "related": [
+        "weight-scale",
+        "status-error--filled"
+      ],
+      "subcategory": "ustensiles",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "weight-scale"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-error--filled"
+        }
+      ]
+    },
+    {
+      "id": "rolling-pin",
+      "labels": {
+        "en": "Rolling pin",
+        "fr": "Rouleau à pâtisserie"
+      },
+      "meaning": {
+        "fr": "Étaler une pâte au rouleau."
+      },
+      "usage": {
+        "fr": "Étaler une pâte au rouleau."
+      },
+      "keywords": {
+        "en": [
+          "dough roller",
+          "rolling pin",
+          "kitchen utensil",
+          "ustensiles"
+        ],
+        "fr": [
+          "rouleau à pâtisserie",
+          "ustensile de cuisine"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "dough roller",
+          "rolling pin"
+        ],
+        "fr": [
+          "rouleau à pâtisserie"
+        ]
+      },
+      "related": [
+        "weight-scale",
+        "edit-pencil"
+      ],
+      "subcategory": "ustensiles",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "weight-scale"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "edit-pencil"
+        }
+      ]
+    },
+    {
+      "id": "spatula",
+      "labels": {
+        "en": "Spatula",
+        "fr": "Spatule"
+      },
+      "meaning": {
+        "fr": "Retourner une préparation en cuisson."
+      },
+      "usage": {
+        "fr": "Retourner une préparation en cuisson."
+      },
+      "keywords": {
+        "en": [
+          "turner",
+          "spatula",
+          "kitchen utensil",
+          "ustensiles"
+        ],
+        "fr": [
+          "spatule",
+          "ustensile de cuisine"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "turner",
+          "spatula"
+        ],
+        "fr": [
+          "spatule"
+        ]
+      },
+      "related": [
+        "weight-scale",
+        "whisk"
+      ],
+      "subcategory": "ustensiles",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "weight-scale"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "whisk"
+        }
+      ]
+    },
+    {
+      "id": "stockpot",
+      "labels": {
+        "en": "Stockpot",
+        "fr": "Marmite"
+      },
+      "meaning": {
+        "fr": "Identifier un récipient de cuisson à grand volume."
+      },
+      "usage": {
+        "fr": "Identifier un récipient de cuisson à grand volume."
+      },
+      "keywords": {
+        "en": [
+          "cooking pot",
+          "stockpot",
+          "kitchen utensil",
+          "ustensiles"
+        ],
+        "fr": [
+          "marmite",
+          "ustensile de cuisine"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "cooking pot",
+          "stockpot"
+        ],
+        "fr": [
+          "marmite"
+        ]
+      },
+      "related": [
+        "weight-scale",
+        "shopping-bag"
+      ],
+      "subcategory": "ustensiles",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "weight-scale"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "shopping-bag"
+        }
+      ]
+    },
+    {
+      "id": "whisk",
+      "labels": {
+        "en": "Whisk",
+        "fr": "Fouet de cuisine"
+      },
+      "meaning": {
+        "fr": "Identifier le matériel pour battre une préparation."
+      },
+      "usage": {
+        "fr": "Identifier le matériel pour battre une préparation."
+      },
+      "keywords": {
+        "en": [
+          "balloon whisk",
+          "whisk",
+          "kitchen utensil",
+          "ustensiles"
+        ],
+        "fr": [
+          "fouet de cuisine",
+          "ustensile de cuisine"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "balloon whisk",
+          "whisk"
+        ],
+        "fr": [
+          "fouet de cuisine"
+        ]
+      },
+      "related": [
+        "weight-scale",
+        "spatula"
+      ],
+      "subcategory": "ustensiles",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "weight-scale"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "spatula"
+        }
+      ]
+    },
+    {
+      "id": "wine-glass",
+      "labels": {
+        "en": "Wine glass",
+        "fr": "Verre à pied"
+      },
+      "meaning": {
+        "fr": "Identifier un service de vin."
+      },
+      "usage": {
+        "fr": "Identifier un service de vin."
+      },
+      "keywords": {
+        "en": [
+          "wine service",
+          "wine glass",
+          "food item",
+          "aliments"
+        ],
+        "fr": [
+          "verre à pied",
+          "ingrédient alimentaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "wine service",
+          "wine glass"
+        ],
+        "fr": [
+          "verre à pied"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "receipt"
+      ],
+      "subcategory": "aliments",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "receipt"
+        }
+      ]
+    }
+  ]
+}

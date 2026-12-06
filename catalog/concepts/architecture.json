@@ -1,0 +1,1227 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "architecture",
+  "concepts": [
+    {
+      "id": "air-duct",
+      "labels": {
+        "en": "Air duct",
+        "fr": "Gaine de ventilation"
+      },
+      "meaning": {
+        "fr": "Identifier un passage d’air dans le bâtiment."
+      },
+      "usage": {
+        "fr": "Identifier un passage d’air dans le bâtiment."
+      },
+      "keywords": {
+        "en": [
+          "ventilation duct",
+          "air duct",
+          "building plan",
+          "plan architectural"
+        ],
+        "fr": [
+          "gaine de ventilation",
+          "plan architectural"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "ventilation duct",
+          "air duct"
+        ],
+        "fr": [
+          "gaine de ventilation"
+        ]
+      },
+      "related": [
+        "ruler",
+        "match-case"
+      ],
+      "subcategory": "plan-architectural",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "match-case"
+        }
+      ]
+    },
+    {
+      "id": "brickwork",
+      "labels": {
+        "en": "Brickwork",
+        "fr": "Mur de briques"
+      },
+      "meaning": {
+        "fr": "Indiquer une maçonnerie en briques."
+      },
+      "usage": {
+        "fr": "Indiquer une maçonnerie en briques."
+      },
+      "keywords": {
+        "en": [
+          "masonry",
+          "brickwork",
+          "building plan",
+          "plan architectural"
+        ],
+        "fr": [
+          "mur de briques",
+          "plan architectural"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "masonry",
+          "brickwork"
+        ],
+        "fr": [
+          "mur de briques"
+        ]
+      },
+      "related": [
+        "ruler",
+        "dataset-split"
+      ],
+      "subcategory": "plan-architectural",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "dataset-split"
+        }
+      ]
+    },
+    {
+      "id": "building-section",
+      "labels": {
+        "en": "Building section",
+        "fr": "Coupe du bâtiment"
+      },
+      "meaning": {
+        "fr": "Lire une coupe verticale de bâtiment."
+      },
+      "usage": {
+        "fr": "Lire une coupe verticale de bâtiment."
+      },
+      "keywords": {
+        "en": [
+          "section drawing",
+          "building section",
+          "building plan",
+          "plan architectural"
+        ],
+        "fr": [
+          "coupe du bâtiment",
+          "plan architectural"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "section drawing",
+          "building section"
+        ],
+        "fr": [
+          "coupe du bâtiment"
+        ]
+      },
+      "related": [
+        "ruler",
+        "home"
+      ],
+      "subcategory": "plan-architectural",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "home"
+        }
+      ]
+    },
+    {
+      "id": "column-pillar",
+      "labels": {
+        "en": "Column pillar",
+        "fr": "Poteau porteur"
+      },
+      "meaning": {
+        "fr": "Repérer un appui vertical structurel."
+      },
+      "usage": {
+        "fr": "Repérer un appui vertical structurel."
+      },
+      "keywords": {
+        "en": [
+          "structural column",
+          "column pillar",
+          "building plan",
+          "plan architectural"
+        ],
+        "fr": [
+          "poteau porteur",
+          "plan architectural"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "structural column",
+          "column pillar"
+        ],
+        "fr": [
+          "poteau porteur"
+        ]
+      },
+      "related": [
+        "ruler",
+        "medicine-bottle"
+      ],
+      "subcategory": "plan-architectural",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "medicine-bottle"
+        }
+      ]
+    },
+    {
+      "id": "concrete-mixer",
+      "labels": {
+        "en": "Concrete mixer",
+        "fr": "Bétonnière"
+      },
+      "meaning": {
+        "fr": "Identifier une machine de préparation du béton."
+      },
+      "usage": {
+        "fr": "Identifier une machine de préparation du béton."
+      },
+      "keywords": {
+        "en": [
+          "cement mixer",
+          "concrete mixer",
+          "building plan",
+          "plan architectural"
+        ],
+        "fr": [
+          "bétonnière",
+          "plan architectural"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "cement mixer",
+          "concrete mixer"
+        ],
+        "fr": [
+          "bétonnière"
+        ]
+      },
+      "related": [
+        "ruler",
+        "status-warning--filled"
+      ],
+      "subcategory": "plan-architectural",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-warning--filled"
+        }
+      ]
+    },
+    {
+      "id": "door-swing",
+      "labels": {
+        "en": "Door swing",
+        "fr": "Sens d’ouverture"
+      },
+      "meaning": {
+        "fr": "Lire le débattement d’une porte sur plan."
+      },
+      "usage": {
+        "fr": "Lire le débattement d’une porte sur plan."
+      },
+      "keywords": {
+        "en": [
+          "hinged door",
+          "door swing",
+          "building plan",
+          "plan architectural"
+        ],
+        "fr": [
+          "sens d’ouverture",
+          "plan architectural"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "hinged door",
+          "door swing"
+        ],
+        "fr": [
+          "sens d’ouverture"
+        ]
+      },
+      "related": [
+        "ruler",
+        "diode"
+      ],
+      "subcategory": "plan-architectural",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "diode"
+        }
+      ]
+    },
+    {
+      "id": "drain",
+      "labels": {
+        "en": "Drain",
+        "fr": "Évacuation au sol"
+      },
+      "meaning": {
+        "fr": "Localiser une évacuation au sol."
+      },
+      "usage": {
+        "fr": "Localiser une évacuation au sol."
+      },
+      "keywords": {
+        "en": [
+          "floor drain",
+          "drain",
+          "building plan",
+          "plan architectural"
+        ],
+        "fr": [
+          "évacuation au sol",
+          "plan architectural"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "floor drain",
+          "drain"
+        ],
+        "fr": [
+          "évacuation au sol"
+        ]
+      },
+      "related": [
+        "ruler",
+        "checkbox"
+      ],
+      "subcategory": "plan-architectural",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "checkbox"
+        }
+      ]
+    },
+    {
+      "id": "elevator",
+      "labels": {
+        "en": "Elevator",
+        "fr": "Ascenseur"
+      },
+      "meaning": {
+        "fr": "Indiquer la circulation verticale par cabine."
+      },
+      "usage": {
+        "fr": "Indiquer la circulation verticale par cabine."
+      },
+      "keywords": {
+        "en": [
+          "lift",
+          "elevator",
+          "building plan",
+          "plan architectural"
+        ],
+        "fr": [
+          "ascenseur",
+          "plan architectural"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "lift",
+          "elevator"
+        ],
+        "fr": [
+          "ascenseur"
+        ]
+      },
+      "related": [
+        "ruler",
+        "margin"
+      ],
+      "subcategory": "plan-architectural",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "margin"
+        }
+      ]
+    },
+    {
+      "id": "excavator",
+      "labels": {
+        "en": "Excavator",
+        "fr": "Pelle mécanique"
+      },
+      "meaning": {
+        "fr": "Identifier un engin de terrassement."
+      },
+      "usage": {
+        "fr": "Identifier un engin de terrassement."
+      },
+      "keywords": {
+        "en": [
+          "excavating machine",
+          "excavator",
+          "building plan",
+          "plan architectural"
+        ],
+        "fr": [
+          "pelle mécanique",
+          "plan architectural"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "excavating machine",
+          "excavator"
+        ],
+        "fr": [
+          "pelle mécanique"
+        ]
+      },
+      "related": [
+        "ruler",
+        "status-error--filled"
+      ],
+      "subcategory": "plan-architectural",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-error--filled"
+        }
+      ]
+    },
+    {
+      "id": "floor-plan",
+      "labels": {
+        "en": "Floor plan",
+        "fr": "Plan d’étage"
+      },
+      "meaning": {
+        "fr": "Explorer la distribution des pièces."
+      },
+      "usage": {
+        "fr": "Explorer la distribution des pièces."
+      },
+      "keywords": {
+        "en": [
+          "floor layout",
+          "floor plan",
+          "building plan",
+          "plan architectural"
+        ],
+        "fr": [
+          "plan d’étage",
+          "plan architectural"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "floor layout",
+          "floor plan"
+        ],
+        "fr": [
+          "plan d’étage"
+        ]
+      },
+      "related": [
+        "ruler",
+        "split-horizontal"
+      ],
+      "subcategory": "plan-architectural",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "split-horizontal"
+        }
+      ]
+    },
+    {
+      "id": "floor-tiles",
+      "labels": {
+        "en": "Floor tiles",
+        "fr": "Carrelage"
+      },
+      "meaning": {
+        "fr": "Repérer une finition de sol par carreaux."
+      },
+      "usage": {
+        "fr": "Repérer une finition de sol par carreaux."
+      },
+      "keywords": {
+        "en": [
+          "tile pattern",
+          "floor tiles",
+          "building plan",
+          "plan architectural"
+        ],
+        "fr": [
+          "carrelage",
+          "plan architectural"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "tile pattern",
+          "floor tiles"
+        ],
+        "fr": [
+          "carrelage"
+        ]
+      },
+      "related": [
+        "ruler",
+        "margin"
+      ],
+      "subcategory": "plan-architectural",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "margin"
+        }
+      ]
+    },
+    {
+      "id": "partition-wall",
+      "labels": {
+        "en": "Partition wall",
+        "fr": "Cloison"
+      },
+      "meaning": {
+        "fr": "Délimiter une séparation intérieure."
+      },
+      "usage": {
+        "fr": "Délimiter une séparation intérieure."
+      },
+      "keywords": {
+        "en": [
+          "partition wall",
+          "building plan",
+          "plan architectural"
+        ],
+        "fr": [
+          "cloison",
+          "plan architectural"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "partition wall"
+        ],
+        "fr": [
+          "cloison"
+        ]
+      },
+      "related": [
+        "ruler",
+        "align-left"
+      ],
+      "subcategory": "plan-architectural",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "align-left"
+        }
+      ]
+    },
+    {
+      "id": "plumb-bob",
+      "labels": {
+        "en": "Plumb bob",
+        "fr": "Fil à plomb"
+      },
+      "meaning": {
+        "fr": "Vérifier la verticalité d’une paroi."
+      },
+      "usage": {
+        "fr": "Vérifier la verticalité d’une paroi."
+      },
+      "keywords": {
+        "en": [
+          "plumb line",
+          "plumb bob",
+          "building plan",
+          "plan architectural"
+        ],
+        "fr": [
+          "fil à plomb",
+          "plan architectural"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "plumb line",
+          "plumb bob"
+        ],
+        "fr": [
+          "fil à plomb"
+        ]
+      },
+      "related": [
+        "ruler",
+        "ground"
+      ],
+      "subcategory": "plan-architectural",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "ground"
+        }
+      ]
+    },
+    {
+      "id": "ramp",
+      "labels": {
+        "en": "Ramp",
+        "fr": "Rampe d’accès"
+      },
+      "meaning": {
+        "fr": "Repérer un accès en pente douce."
+      },
+      "usage": {
+        "fr": "Repérer un accès en pente douce."
+      },
+      "keywords": {
+        "en": [
+          "access ramp",
+          "ramp",
+          "building plan",
+          "plan architectural"
+        ],
+        "fr": [
+          "rampe d’accès",
+          "plan architectural"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "access ramp",
+          "ramp"
+        ],
+        "fr": [
+          "rampe d’accès"
+        ]
+      },
+      "related": [
+        "ruler",
+        "cheese-wedge"
+      ],
+      "subcategory": "plan-architectural",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "cheese-wedge"
+        }
+      ]
+    },
+    {
+      "id": "roof-truss",
+      "labels": {
+        "en": "Roof truss",
+        "fr": "Ferme de charpente"
+      },
+      "meaning": {
+        "fr": "Identifier la structure triangulée d’une toiture."
+      },
+      "usage": {
+        "fr": "Identifier la structure triangulée d’une toiture."
+      },
+      "keywords": {
+        "en": [
+          "roof truss",
+          "building plan",
+          "plan architectural"
+        ],
+        "fr": [
+          "ferme de charpente",
+          "plan architectural"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "roof truss"
+        ],
+        "fr": [
+          "ferme de charpente"
+        ]
+      },
+      "related": [
+        "ruler",
+        "status-warning--filled"
+      ],
+      "subcategory": "plan-architectural",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-warning--filled"
+        }
+      ]
+    },
+    {
+      "id": "scaffold",
+      "labels": {
+        "en": "Scaffold",
+        "fr": "Échafaudage"
+      },
+      "meaning": {
+        "fr": "Identifier une structure de travail temporaire."
+      },
+      "usage": {
+        "fr": "Identifier une structure de travail temporaire."
+      },
+      "keywords": {
+        "en": [
+          "working scaffold",
+          "scaffold",
+          "building plan",
+          "plan architectural"
+        ],
+        "fr": [
+          "échafaudage",
+          "plan architectural"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "working scaffold",
+          "scaffold"
+        ],
+        "fr": [
+          "échafaudage"
+        ]
+      },
+      "related": [
+        "ruler",
+        "e-reader"
+      ],
+      "subcategory": "plan-architectural",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "e-reader"
+        }
+      ]
+    },
+    {
+      "id": "sliding-door",
+      "labels": {
+        "en": "Sliding door",
+        "fr": "Porte coulissante"
+      },
+      "meaning": {
+        "fr": "Identifier une ouverture par translation."
+      },
+      "usage": {
+        "fr": "Identifier une ouverture par translation."
+      },
+      "keywords": {
+        "en": [
+          "sliding entrance",
+          "sliding door",
+          "building plan",
+          "plan architectural"
+        ],
+        "fr": [
+          "porte coulissante",
+          "plan architectural"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "sliding entrance",
+          "sliding door"
+        ],
+        "fr": [
+          "porte coulissante"
+        ]
+      },
+      "related": [
+        "ruler",
+        "bounding-box"
+      ],
+      "subcategory": "plan-architectural",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "bounding-box"
+        }
+      ]
+    },
+    {
+      "id": "spirit-level",
+      "labels": {
+        "en": "Spirit level",
+        "fr": "Niveau à bulle"
+      },
+      "meaning": {
+        "fr": "Vérifier l’horizontalité d’un ouvrage."
+      },
+      "usage": {
+        "fr": "Vérifier l’horizontalité d’un ouvrage."
+      },
+      "keywords": {
+        "en": [
+          "bubble level",
+          "spirit level",
+          "building plan",
+          "plan architectural"
+        ],
+        "fr": [
+          "niveau à bulle",
+          "plan architectural"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "bubble level",
+          "spirit level"
+        ],
+        "fr": [
+          "niveau à bulle"
+        ]
+      },
+      "related": [
+        "ruler",
+        "progress-bar"
+      ],
+      "subcategory": "plan-architectural",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "progress-bar"
+        }
+      ]
+    },
+    {
+      "id": "stairs",
+      "labels": {
+        "en": "Stairs",
+        "fr": "Escalier"
+      },
+      "meaning": {
+        "fr": "Indiquer un changement de niveau par marches."
+      },
+      "usage": {
+        "fr": "Indiquer un changement de niveau par marches."
+      },
+      "keywords": {
+        "en": [
+          "stairway",
+          "stairs",
+          "building plan",
+          "plan architectural"
+        ],
+        "fr": [
+          "escalier",
+          "plan architectural"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "stairway",
+          "stairs"
+        ],
+        "fr": [
+          "escalier"
+        ]
+      },
+      "related": [
+        "ruler",
+        "link-url"
+      ],
+      "subcategory": "plan-architectural",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "link-url"
+        }
+      ]
+    },
+    {
+      "id": "steel-beam",
+      "labels": {
+        "en": "Steel beam",
+        "fr": "Poutrelle en I"
+      },
+      "meaning": {
+        "fr": "Identifier un profilé structurel métallique."
+      },
+      "usage": {
+        "fr": "Identifier un profilé structurel métallique."
+      },
+      "keywords": {
+        "en": [
+          "I beam",
+          "steel beam",
+          "building plan",
+          "plan architectural"
+        ],
+        "fr": [
+          "poutrelle en i",
+          "plan architectural"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "I beam",
+          "steel beam"
+        ],
+        "fr": [
+          "poutrelle en i"
+        ]
+      },
+      "related": [
+        "ruler",
+        "drain"
+      ],
+      "subcategory": "plan-architectural",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "drain"
+        }
+      ]
+    },
+    {
+      "id": "survey-tripod",
+      "labels": {
+        "en": "Survey tripod",
+        "fr": "Station topographique"
+      },
+      "meaning": {
+        "fr": "Relever les points d’un terrain."
+      },
+      "usage": {
+        "fr": "Relever les points d’un terrain."
+      },
+      "keywords": {
+        "en": [
+          "survey instrument",
+          "survey tripod",
+          "building plan",
+          "plan architectural"
+        ],
+        "fr": [
+          "station topographique",
+          "plan architectural"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "survey instrument",
+          "survey tripod"
+        ],
+        "fr": [
+          "station topographique"
+        ]
+      },
+      "related": [
+        "ruler",
+        "smoke-detector"
+      ],
+      "subcategory": "plan-architectural",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "smoke-detector"
+        }
+      ]
+    },
+    {
+      "id": "tape-measure",
+      "labels": {
+        "en": "Tape measure",
+        "fr": "Mètre ruban"
+      },
+      "meaning": {
+        "fr": "Mesurer une longueur sur chantier."
+      },
+      "usage": {
+        "fr": "Mesurer une longueur sur chantier."
+      },
+      "keywords": {
+        "en": [
+          "retractable tape",
+          "tape measure",
+          "building plan",
+          "plan architectural"
+        ],
+        "fr": [
+          "mètre ruban",
+          "plan architectural"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "retractable tape",
+          "tape measure"
+        ],
+        "fr": [
+          "mètre ruban"
+        ]
+      },
+      "related": [
+        "ruler",
+        "conveyor"
+      ],
+      "subcategory": "plan-architectural",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "conveyor"
+        }
+      ]
+    },
+    {
+      "id": "trowel",
+      "labels": {
+        "en": "Trowel",
+        "fr": "Truelle"
+      },
+      "meaning": {
+        "fr": "Identifier un outil de pose de mortier."
+      },
+      "usage": {
+        "fr": "Identifier un outil de pose de mortier."
+      },
+      "keywords": {
+        "en": [
+          "masonry trowel",
+          "trowel",
+          "building plan",
+          "plan architectural"
+        ],
+        "fr": [
+          "truelle",
+          "plan architectural"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "masonry trowel",
+          "trowel"
+        ],
+        "fr": [
+          "truelle"
+        ]
+      },
+      "related": [
+        "ruler",
+        "carrot"
+      ],
+      "subcategory": "plan-architectural",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "carrot"
+        }
+      ]
+    },
+    {
+      "id": "water-pipe",
+      "labels": {
+        "en": "Water pipe",
+        "fr": "Conduite coudée"
+      },
+      "meaning": {
+        "fr": "Repérer un raccord à angle droit."
+      },
+      "usage": {
+        "fr": "Repérer un raccord à angle droit."
+      },
+      "keywords": {
+        "en": [
+          "pipe elbow",
+          "water pipe",
+          "building plan",
+          "plan architectural"
+        ],
+        "fr": [
+          "conduite coudée",
+          "plan architectural"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "pipe elbow",
+          "water pipe"
+        ],
+        "fr": [
+          "conduite coudée"
+        ]
+      },
+      "related": [
+        "ruler",
+        "history-search"
+      ],
+      "subcategory": "plan-architectural",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "history-search"
+        }
+      ]
+    },
+    {
+      "id": "window-opening",
+      "labels": {
+        "en": "Window opening",
+        "fr": "Fenêtre battante"
+      },
+      "meaning": {
+        "fr": "Choisir une menuiserie à ouverture battante."
+      },
+      "usage": {
+        "fr": "Choisir une menuiserie à ouverture battante."
+      },
+      "keywords": {
+        "en": [
+          "casement window",
+          "window opening",
+          "building plan",
+          "plan architectural"
+        ],
+        "fr": [
+          "fenêtre battante",
+          "plan architectural"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "casement window",
+          "window opening"
+        ],
+        "fr": [
+          "fenêtre battante"
+        ]
+      },
+      "related": [
+        "ruler",
+        "sample-size"
+      ],
+      "subcategory": "plan-architectural",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "sample-size"
+        }
+      ]
+    }
+  ]
+}

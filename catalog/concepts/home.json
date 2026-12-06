@@ -1,0 +1,438 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "home",
+  "concepts": [
+    {
+      "id": "ceiling-fan",
+      "labels": {
+        "en": "Ceiling fan",
+        "fr": "Ventilateur de plafond"
+      },
+      "meaning": {
+        "fr": "Régler un ventilateur de plafond."
+      },
+      "usage": {
+        "fr": "Régler un ventilateur de plafond."
+      },
+      "keywords": {
+        "en": [
+          "fan speed",
+          "ceiling fan"
+        ],
+        "fr": [
+          "ventilation",
+          "ventilateur de plafond"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "fan speed",
+          "ceiling fan"
+        ],
+        "fr": [
+          "ventilation",
+          "ventilateur de plafond"
+        ]
+      },
+      "related": [
+        "wind-turbine"
+      ]
+    },
+    {
+      "id": "doorbell",
+      "labels": {
+        "en": "Doorbell",
+        "fr": "Sonnette"
+      },
+      "meaning": {
+        "fr": "Consulter les appels à la porte."
+      },
+      "usage": {
+        "fr": "Consulter les appels à la porte."
+      },
+      "keywords": {
+        "en": [
+          "door chime",
+          "doorbell"
+        ],
+        "fr": [
+          "carillon",
+          "sonnette"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "door chime",
+          "doorbell"
+        ],
+        "fr": [
+          "carillon",
+          "sonnette"
+        ]
+      },
+      "related": [
+        "bell-notifications"
+      ]
+    },
+    {
+      "id": "lightbulb",
+      "labels": {
+        "en": "Lightbulb",
+        "fr": "Ampoule"
+      },
+      "meaning": {
+        "fr": "Commander une lampe individuelle."
+      },
+      "usage": {
+        "fr": "Commander une lampe individuelle."
+      },
+      "keywords": {
+        "en": [
+          "lighting",
+          "lightbulb"
+        ],
+        "fr": [
+          "éclairage",
+          "ampoule"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "lighting",
+          "lightbulb"
+        ],
+        "fr": [
+          "éclairage",
+          "ampoule"
+        ]
+      },
+      "related": [
+        "theme-sun"
+      ]
+    },
+    {
+      "id": "radiator",
+      "labels": {
+        "en": "Radiator",
+        "fr": "Radiateur"
+      },
+      "meaning": {
+        "fr": "Identifier un émetteur de chauffage."
+      },
+      "usage": {
+        "fr": "Identifier un émetteur de chauffage."
+      },
+      "keywords": {
+        "en": [
+          "space heating",
+          "radiator"
+        ],
+        "fr": [
+          "chauffage",
+          "radiateur"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "space heating",
+          "radiator"
+        ],
+        "fr": [
+          "chauffage",
+          "radiateur"
+        ]
+      },
+      "related": [
+        "thermostat"
+      ]
+    },
+    {
+      "id": "refrigerator",
+      "labels": {
+        "en": "Refrigerator",
+        "fr": "Réfrigérateur"
+      },
+      "meaning": {
+        "fr": "Surveiller un appareil frigorifique."
+      },
+      "usage": {
+        "fr": "Surveiller un appareil frigorifique."
+      },
+      "keywords": {
+        "en": [
+          "fridge",
+          "refrigerator"
+        ],
+        "fr": [
+          "réfrigération",
+          "réfrigérateur"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "fridge",
+          "refrigerator"
+        ],
+        "fr": [
+          "réfrigération",
+          "réfrigérateur"
+        ]
+      },
+      "related": [
+        "thermometer"
+      ]
+    },
+    {
+      "id": "security-camera",
+      "labels": {
+        "en": "Security camera",
+        "fr": "Caméra de surveillance"
+      },
+      "meaning": {
+        "fr": "Repérer une caméra fixe dans un bâtiment."
+      },
+      "usage": {
+        "fr": "Repérer une caméra fixe dans un bâtiment."
+      },
+      "keywords": {
+        "en": [
+          "CCTV",
+          "security camera"
+        ],
+        "fr": [
+          "vidéosurveillance",
+          "caméra de surveillance"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "CCTV",
+          "security camera"
+        ],
+        "fr": [
+          "vidéosurveillance",
+          "caméra de surveillance"
+        ]
+      },
+      "related": [
+        "camera-media"
+      ]
+    },
+    {
+      "id": "smart-outlet",
+      "labels": {
+        "en": "Smart outlet",
+        "fr": "Prise connectée"
+      },
+      "meaning": {
+        "fr": "Commander l’alimentation d’une prise."
+      },
+      "usage": {
+        "fr": "Commander l’alimentation d’une prise."
+      },
+      "keywords": {
+        "en": [
+          "smart socket",
+          "smart outlet"
+        ],
+        "fr": [
+          "prise commandée",
+          "prise connectée"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "smart socket",
+          "smart outlet"
+        ],
+        "fr": [
+          "prise commandée",
+          "prise connectée"
+        ]
+      },
+      "related": [
+        "usb-plug"
+      ]
+    },
+    {
+      "id": "smoke-detector",
+      "labels": {
+        "en": "Smoke detector",
+        "fr": "Détecteur de fumée"
+      },
+      "meaning": {
+        "fr": "Suivre un détecteur incendie intérieur."
+      },
+      "usage": {
+        "fr": "Suivre un détecteur incendie intérieur."
+      },
+      "keywords": {
+        "en": [
+          "smoke alarm",
+          "smoke detector"
+        ],
+        "fr": [
+          "alarme incendie",
+          "détecteur de fumée"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "smoke alarm",
+          "smoke detector"
+        ],
+        "fr": [
+          "alarme incendie",
+          "détecteur de fumée"
+        ]
+      },
+      "related": [
+        "incident-siren"
+      ]
+    },
+    {
+      "id": "sofa",
+      "labels": {
+        "en": "Sofa",
+        "fr": "Canapé"
+      },
+      "meaning": {
+        "fr": "Identifier un espace salon dans un plan."
+      },
+      "usage": {
+        "fr": "Identifier un espace salon dans un plan."
+      },
+      "keywords": {
+        "en": [
+          "living room",
+          "sofa"
+        ],
+        "fr": [
+          "salon",
+          "canapé"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "living room",
+          "sofa"
+        ],
+        "fr": [
+          "salon",
+          "canapé"
+        ]
+      },
+      "related": [
+        "home"
+      ]
+    },
+    {
+      "id": "thermostat",
+      "labels": {
+        "en": "Thermostat",
+        "fr": "Thermostat"
+      },
+      "meaning": {
+        "fr": "Régler la température d’une pièce."
+      },
+      "usage": {
+        "fr": "Régler la température d’une pièce."
+      },
+      "keywords": {
+        "en": [
+          "climate control",
+          "thermostat"
+        ],
+        "fr": [
+          "consigne de chauffage",
+          "thermostat"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "climate control",
+          "thermostat"
+        ],
+        "fr": [
+          "consigne de chauffage",
+          "thermostat"
+        ]
+      },
+      "related": [
+        "thermometer"
+      ]
+    },
+    {
+      "id": "washing-machine",
+      "labels": {
+        "en": "Washing machine",
+        "fr": "Lave-linge"
+      },
+      "meaning": {
+        "fr": "Suivre un cycle de lavage."
+      },
+      "usage": {
+        "fr": "Suivre un cycle de lavage."
+      },
+      "keywords": {
+        "en": [
+          "laundry",
+          "washing machine"
+        ],
+        "fr": [
+          "lessive",
+          "lave-linge"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "laundry",
+          "washing machine"
+        ],
+        "fr": [
+          "lessive",
+          "lave-linge"
+        ]
+      },
+      "related": [
+        "power-control"
+      ]
+    },
+    {
+      "id": "window-blinds",
+      "labels": {
+        "en": "Window blinds",
+        "fr": "Stores"
+      },
+      "meaning": {
+        "fr": "Régler l’ouverture de stores motorisés."
+      },
+      "usage": {
+        "fr": "Régler l’ouverture de stores motorisés."
+      },
+      "keywords": {
+        "en": [
+          "window shade",
+          "window blinds"
+        ],
+        "fr": [
+          "volets",
+          "stores"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "window shade",
+          "window blinds"
+        ],
+        "fr": [
+          "volets",
+          "stores"
+        ]
+      },
+      "related": [
+        "sliders"
+      ]
+    }
+  ]
+}

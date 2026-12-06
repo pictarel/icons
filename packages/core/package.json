@@ -1,0 +1,20 @@
+{
+  "name": "@pictarel/core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pictarel core: SVG contract, catalog and collection loaders, validators, deterministic generators and CLI. Zero dependencies.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "pictarel": "./bin/pictarel.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

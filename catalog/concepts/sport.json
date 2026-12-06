@@ -1,0 +1,1231 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "sport",
+  "concepts": [
+    {
+      "id": "badminton",
+      "labels": {
+        "en": "Badminton",
+        "fr": "Volant de badminton"
+      },
+      "meaning": {
+        "fr": "Identifier un créneau de badminton."
+      },
+      "usage": {
+        "fr": "Identifier un créneau de badminton."
+      },
+      "keywords": {
+        "en": [
+          "shuttlecock",
+          "badminton",
+          "sports equipment",
+          "equipement sportif"
+        ],
+        "fr": [
+          "volant de badminton",
+          "équipement sportif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "shuttlecock",
+          "badminton"
+        ],
+        "fr": [
+          "volant de badminton"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "whisk"
+      ],
+      "subcategory": "equipement-sportif",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "whisk"
+        }
+      ]
+    },
+    {
+      "id": "baseball",
+      "labels": {
+        "en": "Baseball",
+        "fr": "Balle de baseball"
+      },
+      "meaning": {
+        "fr": "Identifier une rencontre de baseball."
+      },
+      "usage": {
+        "fr": "Identifier une rencontre de baseball."
+      },
+      "keywords": {
+        "en": [
+          "baseball game",
+          "baseball",
+          "sports equipment",
+          "equipement sportif"
+        ],
+        "fr": [
+          "balle de baseball",
+          "équipement sportif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "baseball game",
+          "baseball"
+        ],
+        "fr": [
+          "balle de baseball"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "status-error"
+      ],
+      "subcategory": "equipement-sportif",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-error"
+        }
+      ]
+    },
+    {
+      "id": "basketball",
+      "labels": {
+        "en": "Basketball",
+        "fr": "Ballon de basket"
+      },
+      "meaning": {
+        "fr": "Identifier une activité de basket."
+      },
+      "usage": {
+        "fr": "Identifier une activité de basket."
+      },
+      "keywords": {
+        "en": [
+          "basketball court sport",
+          "basketball",
+          "sports equipment",
+          "equipement sportif"
+        ],
+        "fr": [
+          "ballon de basket",
+          "équipement sportif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "basketball court sport",
+          "basketball"
+        ],
+        "fr": [
+          "ballon de basket"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "ball-bearing"
+      ],
+      "subcategory": "equipement-sportif",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "ball-bearing"
+        }
+      ]
+    },
+    {
+      "id": "bowling",
+      "labels": {
+        "en": "Bowling",
+        "fr": "Quilles"
+      },
+      "meaning": {
+        "fr": "Indiquer une piste de bowling."
+      },
+      "usage": {
+        "fr": "Indiquer une piste de bowling."
+      },
+      "keywords": {
+        "en": [
+          "tenpin bowling",
+          "bowling",
+          "sports equipment",
+          "equipement sportif"
+        ],
+        "fr": [
+          "quilles",
+          "équipement sportif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "tenpin bowling",
+          "bowling"
+        ],
+        "fr": [
+          "quilles"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "milk-carton"
+      ],
+      "subcategory": "equipement-sportif",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "milk-carton"
+        }
+      ]
+    },
+    {
+      "id": "climbing-hold",
+      "labels": {
+        "en": "Climbing hold",
+        "fr": "Prise d’escalade"
+      },
+      "meaning": {
+        "fr": "Identifier un point d’appui sur une voie."
+      },
+      "usage": {
+        "fr": "Identifier un point d’appui sur une voie."
+      },
+      "keywords": {
+        "en": [
+          "climbing grip",
+          "climbing hold",
+          "sports equipment",
+          "equipement sportif"
+        ],
+        "fr": [
+          "prise d’escalade",
+          "équipement sportif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "climbing grip",
+          "climbing hold"
+        ],
+        "fr": [
+          "prise d’escalade"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "specimen-slide"
+      ],
+      "subcategory": "equipement-sportif",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "specimen-slide"
+        }
+      ]
+    },
+    {
+      "id": "dumbbell",
+      "labels": {
+        "en": "Dumbbell",
+        "fr": "Haltère"
+      },
+      "meaning": {
+        "fr": "Identifier un exercice avec charge libre."
+      },
+      "usage": {
+        "fr": "Identifier un exercice avec charge libre."
+      },
+      "keywords": {
+        "en": [
+          "free weight",
+          "dumbbell",
+          "sports equipment",
+          "equipement sportif"
+        ],
+        "fr": [
+          "haltère",
+          "équipement sportif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "free weight",
+          "dumbbell"
+        ],
+        "fr": [
+          "haltère"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "range-control"
+      ],
+      "subcategory": "equipement-sportif",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "range-control"
+        }
+      ]
+    },
+    {
+      "id": "finish-line",
+      "labels": {
+        "en": "Finish line",
+        "fr": "Ligne d’arrivée"
+      },
+      "meaning": {
+        "fr": "Marquer l’arrivée d’une course."
+      },
+      "usage": {
+        "fr": "Marquer l’arrivée d’une course."
+      },
+      "keywords": {
+        "en": [
+          "race finish",
+          "finish line",
+          "sports equipment",
+          "equipement sportif"
+        ],
+        "fr": [
+          "ligne d’arrivée",
+          "équipement sportif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "race finish",
+          "finish line"
+        ],
+        "fr": [
+          "ligne d’arrivée"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "flag-report"
+      ],
+      "subcategory": "equipement-sportif",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "flag-report"
+        }
+      ]
+    },
+    {
+      "id": "fitness-mat",
+      "labels": {
+        "en": "Fitness mat",
+        "fr": "Tapis d’exercice"
+      },
+      "meaning": {
+        "fr": "Identifier un espace d’entraînement au sol."
+      },
+      "usage": {
+        "fr": "Identifier un espace d’entraînement au sol."
+      },
+      "keywords": {
+        "en": [
+          "yoga mat",
+          "fitness mat",
+          "sports equipment",
+          "equipement sportif"
+        ],
+        "fr": [
+          "tapis d’exercice",
+          "équipement sportif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "yoga mat",
+          "fitness mat"
+        ],
+        "fr": [
+          "tapis d’exercice"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "eyedropper"
+      ],
+      "subcategory": "equipement-sportif",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "eyedropper"
+        }
+      ]
+    },
+    {
+      "id": "football",
+      "labels": {
+        "en": "Football",
+        "fr": "Ballon de football"
+      },
+      "meaning": {
+        "fr": "Identifier un entraînement de football."
+      },
+      "usage": {
+        "fr": "Identifier un entraînement de football."
+      },
+      "keywords": {
+        "en": [
+          "soccer ball",
+          "football",
+          "sports equipment",
+          "equipement sportif"
+        ],
+        "fr": [
+          "ballon de football",
+          "équipement sportif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "soccer ball",
+          "football"
+        ],
+        "fr": [
+          "ballon de football"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "ball-bearing"
+      ],
+      "subcategory": "equipement-sportif",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "ball-bearing"
+        }
+      ]
+    },
+    {
+      "id": "golf-flag",
+      "labels": {
+        "en": "Golf flag",
+        "fr": "Trou de golf"
+      },
+      "meaning": {
+        "fr": "Identifier un trou sur un parcours."
+      },
+      "usage": {
+        "fr": "Identifier un trou sur un parcours."
+      },
+      "keywords": {
+        "en": [
+          "putting green",
+          "golf flag",
+          "sports equipment",
+          "equipement sportif"
+        ],
+        "fr": [
+          "trou de golf",
+          "équipement sportif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "putting green",
+          "golf flag"
+        ],
+        "fr": [
+          "trou de golf"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "crane"
+      ],
+      "subcategory": "equipement-sportif",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "crane"
+        }
+      ]
+    },
+    {
+      "id": "ice-skate",
+      "labels": {
+        "en": "Ice skate",
+        "fr": "Patin à glace"
+      },
+      "meaning": {
+        "fr": "Indiquer une activité sur patinoire."
+      },
+      "usage": {
+        "fr": "Indiquer une activité sur patinoire."
+      },
+      "keywords": {
+        "en": [
+          "ice skating",
+          "ice skate",
+          "sports equipment",
+          "equipement sportif"
+        ],
+        "fr": [
+          "patin à glace",
+          "équipement sportif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "ice skating",
+          "ice skate"
+        ],
+        "fr": [
+          "patin à glace"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "roller-skate"
+      ],
+      "subcategory": "equipement-sportif",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "roller-skate"
+        }
+      ]
+    },
+    {
+      "id": "jump-rope",
+      "labels": {
+        "en": "Jump rope",
+        "fr": "Corde à sauter"
+      },
+      "meaning": {
+        "fr": "Identifier une séance à la corde."
+      },
+      "usage": {
+        "fr": "Identifier une séance à la corde."
+      },
+      "keywords": {
+        "en": [
+          "skipping rope",
+          "jump rope",
+          "sports equipment",
+          "equipement sportif"
+        ],
+        "fr": [
+          "corde à sauter",
+          "équipement sportif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "skipping rope",
+          "jump rope"
+        ],
+        "fr": [
+          "corde à sauter"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "magnet-snap"
+      ],
+      "subcategory": "equipement-sportif",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "magnet-snap"
+        }
+      ]
+    },
+    {
+      "id": "kettlebell",
+      "labels": {
+        "en": "Kettlebell",
+        "fr": "Poids à anse"
+      },
+      "meaning": {
+        "fr": "Sélectionner un exercice avec poids à anse."
+      },
+      "usage": {
+        "fr": "Sélectionner un exercice avec poids à anse."
+      },
+      "keywords": {
+        "en": [
+          "kettlebell weight",
+          "kettlebell",
+          "sports equipment",
+          "equipement sportif"
+        ],
+        "fr": [
+          "poids à anse",
+          "équipement sportif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "kettlebell weight",
+          "kettlebell"
+        ],
+        "fr": [
+          "poids à anse"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "egg"
+      ],
+      "subcategory": "equipement-sportif",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "egg"
+        }
+      ]
+    },
+    {
+      "id": "medal",
+      "labels": {
+        "en": "Medal",
+        "fr": "Médaille"
+      },
+      "meaning": {
+        "fr": "Identifier une récompense de compétition."
+      },
+      "usage": {
+        "fr": "Identifier une récompense de compétition."
+      },
+      "keywords": {
+        "en": [
+          "award medal",
+          "medal",
+          "sports equipment",
+          "equipement sportif"
+        ],
+        "fr": [
+          "médaille",
+          "équipement sportif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "award medal",
+          "medal"
+        ],
+        "fr": [
+          "médaille"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "column-pillar"
+      ],
+      "subcategory": "equipement-sportif",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "column-pillar"
+        }
+      ]
+    },
+    {
+      "id": "podium",
+      "labels": {
+        "en": "Podium",
+        "fr": "Podium"
+      },
+      "meaning": {
+        "fr": "Afficher le classement des trois premiers."
+      },
+      "usage": {
+        "fr": "Afficher le classement des trois premiers."
+      },
+      "keywords": {
+        "en": [
+          "winner standings",
+          "podium",
+          "sports equipment",
+          "equipement sportif"
+        ],
+        "fr": [
+          "podium",
+          "équipement sportif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "winner standings",
+          "podium"
+        ],
+        "fr": [
+          "podium"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "git-stash"
+      ],
+      "subcategory": "equipement-sportif",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "git-stash"
+        }
+      ]
+    },
+    {
+      "id": "roller-skate",
+      "labels": {
+        "en": "Roller skate",
+        "fr": "Patin à roulettes"
+      },
+      "meaning": {
+        "fr": "Indiquer une activité de patinage à roulettes."
+      },
+      "usage": {
+        "fr": "Indiquer une activité de patinage à roulettes."
+      },
+      "keywords": {
+        "en": [
+          "roller skating",
+          "roller skate",
+          "sports equipment",
+          "equipement sportif"
+        ],
+        "fr": [
+          "patin à roulettes",
+          "équipement sportif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "roller skating",
+          "roller skate"
+        ],
+        "fr": [
+          "patin à roulettes"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "ice-skate"
+      ],
+      "subcategory": "equipement-sportif",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "ice-skate"
+        }
+      ]
+    },
+    {
+      "id": "rugby-ball",
+      "labels": {
+        "en": "Rugby ball",
+        "fr": "Ballon de rugby"
+      },
+      "meaning": {
+        "fr": "Identifier un match de rugby."
+      },
+      "usage": {
+        "fr": "Identifier un match de rugby."
+      },
+      "keywords": {
+        "en": [
+          "oval ball",
+          "rugby ball",
+          "sports equipment",
+          "equipement sportif"
+        ],
+        "fr": [
+          "ballon de rugby",
+          "équipement sportif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "oval ball",
+          "rugby ball"
+        ],
+        "fr": [
+          "ballon de rugby"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "leaf"
+      ],
+      "subcategory": "equipement-sportif",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "leaf"
+        }
+      ]
+    },
+    {
+      "id": "running-track",
+      "labels": {
+        "en": "Running track",
+        "fr": "Piste d’athlétisme"
+      },
+      "meaning": {
+        "fr": "Repérer une piste d’athlétisme."
+      },
+      "usage": {
+        "fr": "Repérer une piste d’athlétisme."
+      },
+      "keywords": {
+        "en": [
+          "athletics lanes",
+          "running track",
+          "sports equipment",
+          "equipement sportif"
+        ],
+        "fr": [
+          "piste d’athlétisme",
+          "équipement sportif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "athletics lanes",
+          "running track"
+        ],
+        "fr": [
+          "piste d’athlétisme"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "status-success--filled"
+      ],
+      "subcategory": "equipement-sportif",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-success--filled"
+        }
+      ]
+    },
+    {
+      "id": "skateboard",
+      "labels": {
+        "en": "Skateboard",
+        "fr": "Planche à roulettes"
+      },
+      "meaning": {
+        "fr": "Localiser un espace de skateboard."
+      },
+      "usage": {
+        "fr": "Localiser un espace de skateboard."
+      },
+      "keywords": {
+        "en": [
+          "skate deck",
+          "skateboard",
+          "sports equipment",
+          "equipement sportif"
+        ],
+        "fr": [
+          "planche à roulettes",
+          "équipement sportif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "skate deck",
+          "skateboard"
+        ],
+        "fr": [
+          "planche à roulettes"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "rain"
+      ],
+      "subcategory": "equipement-sportif",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "rain"
+        }
+      ]
+    },
+    {
+      "id": "stopwatch-lap",
+      "labels": {
+        "en": "Stopwatch lap",
+        "fr": "Tour chronométré"
+      },
+      "meaning": {
+        "fr": "Enregistrer un temps de passage."
+      },
+      "usage": {
+        "fr": "Enregistrer un temps de passage."
+      },
+      "keywords": {
+        "en": [
+          "lap split",
+          "stopwatch lap",
+          "sports equipment",
+          "equipement sportif"
+        ],
+        "fr": [
+          "tour chronométré",
+          "équipement sportif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "lap split",
+          "stopwatch lap"
+        ],
+        "fr": [
+          "tour chronométré"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "petty-cash"
+      ],
+      "subcategory": "equipement-sportif",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "petty-cash"
+        }
+      ]
+    },
+    {
+      "id": "swim-goggles",
+      "labels": {
+        "en": "Swim goggles",
+        "fr": "Lunettes de natation"
+      },
+      "meaning": {
+        "fr": "Identifier l’équipement de natation."
+      },
+      "usage": {
+        "fr": "Identifier l’équipement de natation."
+      },
+      "keywords": {
+        "en": [
+          "swimming goggles",
+          "swim goggles",
+          "sports equipment",
+          "equipement sportif"
+        ],
+        "fr": [
+          "lunettes de natation",
+          "équipement sportif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "swimming goggles",
+          "swim goggles"
+        ],
+        "fr": [
+          "lunettes de natation"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "infinity"
+      ],
+      "subcategory": "equipement-sportif",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "table-tennis",
+      "labels": {
+        "en": "Table tennis",
+        "fr": "Raquette de ping-pong"
+      },
+      "meaning": {
+        "fr": "Identifier une table de tennis de table."
+      },
+      "usage": {
+        "fr": "Identifier une table de tennis de table."
+      },
+      "keywords": {
+        "en": [
+          "ping pong paddle",
+          "table tennis",
+          "sports equipment",
+          "equipement sportif"
+        ],
+        "fr": [
+          "raquette de ping-pong",
+          "équipement sportif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "ping pong paddle",
+          "table tennis"
+        ],
+        "fr": [
+          "raquette de ping-pong"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "badminton"
+      ],
+      "subcategory": "equipement-sportif",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "badminton"
+        }
+      ]
+    },
+    {
+      "id": "tennis-ball",
+      "labels": {
+        "en": "Tennis ball",
+        "fr": "Balle de tennis"
+      },
+      "meaning": {
+        "fr": "Identifier un match de tennis."
+      },
+      "usage": {
+        "fr": "Identifier un match de tennis."
+      },
+      "keywords": {
+        "en": [
+          "court tennis",
+          "tennis ball",
+          "sports equipment",
+          "equipement sportif"
+        ],
+        "fr": [
+          "balle de tennis",
+          "équipement sportif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "court tennis",
+          "tennis ball"
+        ],
+        "fr": [
+          "balle de tennis"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "clock-time"
+      ],
+      "subcategory": "equipement-sportif",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "clock-time"
+        }
+      ]
+    },
+    {
+      "id": "trophy",
+      "labels": {
+        "en": "Trophy",
+        "fr": "Coupe"
+      },
+      "meaning": {
+        "fr": "Afficher le titre remporté par le vainqueur."
+      },
+      "usage": {
+        "fr": "Afficher le titre remporté par le vainqueur."
+      },
+      "keywords": {
+        "en": [
+          "winner cup",
+          "trophy",
+          "sports equipment",
+          "equipement sportif"
+        ],
+        "fr": [
+          "coupe",
+          "équipement sportif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "winner cup",
+          "trophy"
+        ],
+        "fr": [
+          "coupe"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "wine-glass"
+      ],
+      "subcategory": "equipement-sportif",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "wine-glass"
+        }
+      ]
+    },
+    {
+      "id": "whistle",
+      "labels": {
+        "en": "Whistle",
+        "fr": "Sifflet"
+      },
+      "meaning": {
+        "fr": "Identifier l’arbitrage sportif."
+      },
+      "usage": {
+        "fr": "Identifier l’arbitrage sportif."
+      },
+      "keywords": {
+        "en": [
+          "referee whistle",
+          "whistle",
+          "sports equipment",
+          "equipement sportif"
+        ],
+        "fr": [
+          "sifflet",
+          "équipement sportif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "referee whistle",
+          "whistle"
+        ],
+        "fr": [
+          "sifflet"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "status-info--filled"
+      ],
+      "subcategory": "equipement-sportif",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-info--filled"
+        }
+      ]
+    }
+  ]
+}

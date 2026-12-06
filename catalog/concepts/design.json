@@ -1,0 +1,2063 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "design",
+  "concepts": [
+    {
+      "id": "align-left",
+      "labels": {
+        "en": "Align left",
+        "fr": "Aligner à gauche"
+      },
+      "meaning": {
+        "fr": "Aligner plusieurs objets sur leur bord gauche."
+      },
+      "usage": {
+        "fr": "Aligner plusieurs objets sur leur bord gauche."
+      },
+      "keywords": {
+        "en": [
+          "left align",
+          "align left"
+        ],
+        "fr": [
+          "alignement au bord",
+          "aligner à gauche"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "left align",
+          "align left"
+        ],
+        "fr": [
+          "alignement au bord",
+          "aligner à gauche"
+        ]
+      },
+      "related": [
+        "layout-columns"
+      ]
+    },
+    {
+      "id": "artboard",
+      "labels": {
+        "en": "Artboard",
+        "fr": "Plan de travail"
+      },
+      "meaning": {
+        "fr": "Définir une surface de conception exportable."
+      },
+      "usage": {
+        "fr": "Définir une surface de conception exportable."
+      },
+      "keywords": {
+        "en": [
+          "art board",
+          "artboard",
+          "canvas editing",
+          "calques et canevas"
+        ],
+        "fr": [
+          "surface d’export",
+          "plan de travail",
+          "composition de calques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "art board",
+          "artboard"
+        ],
+        "fr": [
+          "surface d’export",
+          "plan de travail"
+        ]
+      },
+      "related": [
+        "layers-stack",
+        "crop"
+      ],
+      "subcategory": "calques-et-canevas",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "layers-stack"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "crop"
+        }
+      ]
+    },
+    {
+      "id": "baseline-grid",
+      "labels": {
+        "en": "Baseline grid",
+        "fr": "Grille de ligne de base"
+      },
+      "meaning": {
+        "fr": "Caler les lignes de texte sur un rythme vertical."
+      },
+      "usage": {
+        "fr": "Caler les lignes de texte sur un rythme vertical."
+      },
+      "keywords": {
+        "en": [
+          "baseline grid",
+          "page layout",
+          "mise en page"
+        ],
+        "fr": [
+          "lignes guides",
+          "grille de ligne de base",
+          "composition"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "baseline grid"
+        ],
+        "fr": [
+          "lignes guides",
+          "grille de ligne de base"
+        ]
+      },
+      "related": [
+        "layout-columns",
+        "sliders"
+      ],
+      "subcategory": "mise-en-page",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "layout-columns"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "sliders"
+        }
+      ]
+    },
+    {
+      "id": "bevel-join",
+      "labels": {
+        "en": "Bevel join",
+        "fr": "Jonction biseautée"
+      },
+      "meaning": {
+        "fr": "Aplatir l’angle extérieur d’une jonction."
+      },
+      "usage": {
+        "fr": "Aplatir l’angle extérieur d’une jonction."
+      },
+      "keywords": {
+        "en": [
+          "beveled corner",
+          "bevel join",
+          "path editing",
+          "edition des points"
+        ],
+        "fr": [
+          "angle en biseau",
+          "jonction biseautée",
+          "édition de tracé"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "beveled corner",
+          "bevel join"
+        ],
+        "fr": [
+          "angle en biseau",
+          "jonction biseautée"
+        ]
+      },
+      "related": [
+        "bezier-curve",
+        "round-join"
+      ],
+      "subcategory": "edition-des-points",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "bezier-curve"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "round-join"
+        }
+      ]
+    },
+    {
+      "id": "bezier-curve",
+      "labels": {
+        "en": "Bezier curve",
+        "fr": "Courbe de Bézier"
+      },
+      "meaning": {
+        "fr": "Régler la courbure entre deux points."
+      },
+      "usage": {
+        "fr": "Régler la courbure entre deux points."
+      },
+      "keywords": {
+        "en": [
+          "control handles",
+          "bezier curve"
+        ],
+        "fr": [
+          "poignées de courbe",
+          "courbe de bézier"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "control handles",
+          "bezier curve"
+        ],
+        "fr": [
+          "poignées de courbe",
+          "courbe de bézier"
+        ]
+      },
+      "related": [
+        "pen-nib"
+      ]
+    },
+    {
+      "id": "break-node",
+      "labels": {
+        "en": "Break node",
+        "fr": "Ouvrir un nœud"
+      },
+      "meaning": {
+        "fr": "Ouvrir une courbe à un point donné."
+      },
+      "usage": {
+        "fr": "Ouvrir une courbe à un point donné."
+      },
+      "keywords": {
+        "en": [
+          "break point",
+          "break node",
+          "path editing",
+          "edition des points"
+        ],
+        "fr": [
+          "rompre le tracé",
+          "ouvrir un nœud",
+          "édition de tracé"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "break point",
+          "break node"
+        ],
+        "fr": [
+          "rompre le tracé",
+          "ouvrir un nœud"
+        ]
+      },
+      "related": [
+        "bezier-curve",
+        "stereo-pan"
+      ],
+      "subcategory": "edition-des-points",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "bezier-curve"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "stereo-pan"
+        }
+      ]
+    },
+    {
+      "id": "clip-mask",
+      "labels": {
+        "en": "Clip mask",
+        "fr": "Masque d’écrêtage"
+      },
+      "meaning": {
+        "fr": "Découper une illustration selon une silhouette."
+      },
+      "usage": {
+        "fr": "Découper une illustration selon une silhouette."
+      },
+      "keywords": {
+        "en": [
+          "clipping mask",
+          "clip mask",
+          "canvas editing",
+          "calques et canevas"
+        ],
+        "fr": [
+          "découpe par masque",
+          "masque d’écrêtage",
+          "composition de calques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "clipping mask",
+          "clip mask"
+        ],
+        "fr": [
+          "découpe par masque",
+          "masque d’écrêtage"
+        ]
+      },
+      "related": [
+        "layers-stack",
+        "presentation-easel"
+      ],
+      "subcategory": "calques-et-canevas",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "layers-stack"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "presentation-easel"
+        }
+      ]
+    },
+    {
+      "id": "column-span",
+      "labels": {
+        "en": "Column span",
+        "fr": "Fusion de colonnes de texte"
+      },
+      "meaning": {
+        "fr": "Faire courir un titre sur plusieurs colonnes."
+      },
+      "usage": {
+        "fr": "Faire courir un titre sur plusieurs colonnes."
+      },
+      "keywords": {
+        "en": [
+          "span columns",
+          "column span",
+          "page layout",
+          "mise en page"
+        ],
+        "fr": [
+          "titre transversal",
+          "fusion de colonnes de texte",
+          "composition"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "span columns",
+          "column span"
+        ],
+        "fr": [
+          "titre transversal",
+          "fusion de colonnes de texte"
+        ]
+      },
+      "related": [
+        "layout-columns",
+        "kanban-board"
+      ],
+      "subcategory": "mise-en-page",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "layout-columns"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "kanban-board"
+        }
+      ]
+    },
+    {
+      "id": "compound-path",
+      "labels": {
+        "en": "Compound path",
+        "fr": "Tracé composé"
+      },
+      "meaning": {
+        "fr": "Créer un trou dans un tracé composé."
+      },
+      "usage": {
+        "fr": "Créer un trou dans un tracé composé."
+      },
+      "keywords": {
+        "en": [
+          "compound shape",
+          "compound path",
+          "vector boolean",
+          "operations booleennes"
+        ],
+        "fr": [
+          "évidement",
+          "tracé composé",
+          "géométrie vectorielle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "compound shape",
+          "compound path"
+        ],
+        "fr": [
+          "évidement",
+          "tracé composé"
+        ]
+      },
+      "related": [
+        "layers-stack",
+        "window-opening"
+      ],
+      "subcategory": "operations-booleennes",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "layers-stack"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "window-opening"
+        }
+      ]
+    },
+    {
+      "id": "corner-node",
+      "labels": {
+        "en": "Corner node",
+        "fr": "Point anguleux"
+      },
+      "meaning": {
+        "fr": "Former une rupture de tangente."
+      },
+      "usage": {
+        "fr": "Former une rupture de tangente."
+      },
+      "keywords": {
+        "en": [
+          "cusp node",
+          "corner node",
+          "path editing",
+          "edition des points"
+        ],
+        "fr": [
+          "sommet de tracé",
+          "point anguleux",
+          "édition de tracé"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "cusp node",
+          "corner node"
+        ],
+        "fr": [
+          "sommet de tracé",
+          "point anguleux"
+        ]
+      },
+      "related": [
+        "bezier-curve",
+        "break-node"
+      ],
+      "subcategory": "edition-des-points",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "bezier-curve"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "break-node"
+        }
+      ]
+    },
+    {
+      "id": "crop-marks",
+      "labels": {
+        "en": "Crop marks",
+        "fr": "Traits de coupe"
+      },
+      "meaning": {
+        "fr": "Indiquer le format final à la coupe."
+      },
+      "usage": {
+        "fr": "Indiquer le format final à la coupe."
+      },
+      "keywords": {
+        "en": [
+          "trim marks",
+          "crop marks",
+          "canvas editing",
+          "calques et canevas"
+        ],
+        "fr": [
+          "repères de rognage",
+          "traits de coupe",
+          "composition de calques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "trim marks",
+          "crop marks"
+        ],
+        "fr": [
+          "repères de rognage",
+          "traits de coupe"
+        ]
+      },
+      "related": [
+        "layers-stack",
+        "checkerboard"
+      ],
+      "subcategory": "calques-et-canevas",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "layers-stack"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "checkerboard"
+        }
+      ]
+    },
+    {
+      "id": "distribute-horizontal",
+      "labels": {
+        "en": "Distribute horizontal",
+        "fr": "Distribuer horizontalement"
+      },
+      "meaning": {
+        "fr": "Répartir trois objets sur un axe."
+      },
+      "usage": {
+        "fr": "Répartir trois objets sur un axe."
+      },
+      "keywords": {
+        "en": [
+          "equal spacing",
+          "distribute horizontal"
+        ],
+        "fr": [
+          "espacement égal",
+          "distribuer horizontalement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "equal spacing",
+          "distribute horizontal"
+        ],
+        "fr": [
+          "espacement égal",
+          "distribuer horizontalement"
+        ]
+      },
+      "related": [
+        "align-left"
+      ]
+    },
+    {
+      "id": "drop-cap",
+      "labels": {
+        "en": "Drop cap",
+        "fr": "Lettrine"
+      },
+      "meaning": {
+        "fr": "Composer la première lettre sur plusieurs lignes."
+      },
+      "usage": {
+        "fr": "Composer la première lettre sur plusieurs lignes."
+      },
+      "keywords": {
+        "en": [
+          "drop capital",
+          "drop cap",
+          "page layout",
+          "mise en page"
+        ],
+        "fr": [
+          "initiale ornée",
+          "lettrine",
+          "composition"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "drop capital",
+          "drop cap"
+        ],
+        "fr": [
+          "initiale ornée",
+          "lettrine"
+        ]
+      },
+      "related": [
+        "layout-columns",
+        "letter-spacing"
+      ],
+      "subcategory": "mise-en-page",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "layout-columns"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "letter-spacing"
+        }
+      ]
+    },
+    {
+      "id": "eyedropper",
+      "labels": {
+        "en": "Eyedropper",
+        "fr": "Pipette"
+      },
+      "meaning": {
+        "fr": "Prélever une couleur du canevas."
+      },
+      "usage": {
+        "fr": "Prélever une couleur du canevas."
+      },
+      "keywords": {
+        "en": [
+          "sample color",
+          "eyedropper"
+        ],
+        "fr": [
+          "prélever une couleur",
+          "pipette"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "sample color",
+          "eyedropper"
+        ],
+        "fr": [
+          "prélever une couleur",
+          "pipette"
+        ]
+      },
+      "related": [
+        "brand-palette"
+      ]
+    },
+    {
+      "id": "flip-horizontal",
+      "labels": {
+        "en": "Flip horizontal",
+        "fr": "Retourner horizontalement"
+      },
+      "meaning": {
+        "fr": "Inverser la géométrie autour d’un axe vertical."
+      },
+      "usage": {
+        "fr": "Inverser la géométrie autour d’un axe vertical."
+      },
+      "keywords": {
+        "en": [
+          "mirror object",
+          "flip horizontal"
+        ],
+        "fr": [
+          "symétrie horizontale",
+          "retourner horizontalement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "mirror object",
+          "flip horizontal"
+        ],
+        "fr": [
+          "symétrie horizontale",
+          "retourner horizontalement"
+        ]
+      },
+      "related": [
+        "rotate-object"
+      ]
+    },
+    {
+      "id": "join-nodes",
+      "labels": {
+        "en": "Join nodes",
+        "fr": "Joindre des extrémités"
+      },
+      "meaning": {
+        "fr": "Relier les extrémités de deux tracés ouverts."
+      },
+      "usage": {
+        "fr": "Relier les extrémités de deux tracés ouverts."
+      },
+      "keywords": {
+        "en": [
+          "join endpoints",
+          "join nodes",
+          "path editing",
+          "edition des points"
+        ],
+        "fr": [
+          "raccord de tracés",
+          "joindre des extrémités",
+          "édition de tracé"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "join endpoints",
+          "join nodes"
+        ],
+        "fr": [
+          "raccord de tracés",
+          "joindre des extrémités"
+        ]
+      },
+      "related": [
+        "bezier-curve",
+        "trend-down"
+      ],
+      "subcategory": "edition-des-points",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "bezier-curve"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "trend-down"
+        }
+      ]
+    },
+    {
+      "id": "ligature",
+      "labels": {
+        "en": "Ligature",
+        "fr": "Ligature"
+      },
+      "meaning": {
+        "fr": "Activer les ligatures typographiques."
+      },
+      "usage": {
+        "fr": "Activer les ligatures typographiques."
+      },
+      "keywords": {
+        "en": [
+          "type ligature",
+          "ligature",
+          "page layout",
+          "mise en page"
+        ],
+        "fr": [
+          "lettres liées",
+          "ligature",
+          "composition"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "type ligature",
+          "ligature"
+        ],
+        "fr": [
+          "lettres liées",
+          "ligature"
+        ]
+      },
+      "related": [
+        "layout-columns",
+        "computer-mouse"
+      ],
+      "subcategory": "mise-en-page",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "layout-columns"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "computer-mouse"
+        }
+      ]
+    },
+    {
+      "id": "magnet-snap",
+      "labels": {
+        "en": "Magnet snap",
+        "fr": "Aimantation"
+      },
+      "meaning": {
+        "fr": "Accrocher une sélection aux repères."
+      },
+      "usage": {
+        "fr": "Accrocher une sélection aux repères."
+      },
+      "keywords": {
+        "en": [
+          "snap to guides",
+          "magnet snap"
+        ],
+        "fr": [
+          "accrochage",
+          "aimantation"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "snap to guides",
+          "magnet snap"
+        ],
+        "fr": [
+          "accrochage",
+          "aimantation"
+        ]
+      },
+      "related": [
+        "focus-ring"
+      ]
+    },
+    {
+      "id": "margin",
+      "labels": {
+        "en": "Margin",
+        "fr": "Marges de page"
+      },
+      "meaning": {
+        "fr": "Régler le retrait du contenu par rapport au papier."
+      },
+      "usage": {
+        "fr": "Régler le retrait du contenu par rapport au papier."
+      },
+      "keywords": {
+        "en": [
+          "page margins",
+          "margin",
+          "page layout",
+          "mise en page"
+        ],
+        "fr": [
+          "zone de composition",
+          "marges de page",
+          "composition"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "page margins",
+          "margin"
+        ],
+        "fr": [
+          "zone de composition",
+          "marges de page"
+        ]
+      },
+      "related": [
+        "layout-columns",
+        "smart-outlet"
+      ],
+      "subcategory": "mise-en-page",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "layout-columns"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "smart-outlet"
+        }
+      ]
+    },
+    {
+      "id": "miter-join",
+      "labels": {
+        "en": "Miter join",
+        "fr": "Jonction en pointe"
+      },
+      "meaning": {
+        "fr": "Choisir une jonction à pointe pour des segments."
+      },
+      "usage": {
+        "fr": "Choisir une jonction à pointe pour des segments."
+      },
+      "keywords": {
+        "en": [
+          "miter corner",
+          "miter join",
+          "path editing",
+          "edition des points"
+        ],
+        "fr": [
+          "angle en onglet",
+          "jonction en pointe",
+          "édition de tracé"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "miter corner",
+          "miter join"
+        ],
+        "fr": [
+          "angle en onglet",
+          "jonction en pointe"
+        ]
+      },
+      "related": [
+        "bezier-curve",
+        "status-warning--filled"
+      ],
+      "subcategory": "edition-des-points",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "bezier-curve"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-warning--filled"
+        }
+      ]
+    },
+    {
+      "id": "offset-path",
+      "labels": {
+        "en": "Offset path",
+        "fr": "Décalage du contour"
+      },
+      "meaning": {
+        "fr": "Construire un contour à distance constante."
+      },
+      "usage": {
+        "fr": "Construire un contour à distance constante."
+      },
+      "keywords": {
+        "en": [
+          "offset outline",
+          "offset path",
+          "path editing",
+          "edition des points"
+        ],
+        "fr": [
+          "contour parallèle",
+          "décalage du contour",
+          "édition de tracé"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "offset outline",
+          "offset path"
+        ],
+        "fr": [
+          "contour parallèle",
+          "décalage du contour"
+        ]
+      },
+      "related": [
+        "bezier-curve",
+        "status-warning--filled"
+      ],
+      "subcategory": "edition-des-points",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "bezier-curve"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-warning--filled"
+        }
+      ]
+    },
+    {
+      "id": "onion-skin",
+      "labels": {
+        "en": "Onion skin",
+        "fr": "Pelure d’oignon"
+      },
+      "meaning": {
+        "fr": "Superposer les images voisines d’une animation."
+      },
+      "usage": {
+        "fr": "Superposer les images voisines d’une animation."
+      },
+      "keywords": {
+        "en": [
+          "onion skinning",
+          "onion skin",
+          "canvas editing",
+          "calques et canevas"
+        ],
+        "fr": [
+          "images voisines",
+          "pelure d’oignon",
+          "composition de calques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "onion skinning",
+          "onion skin"
+        ],
+        "fr": [
+          "images voisines",
+          "pelure d’oignon"
+        ]
+      },
+      "related": [
+        "layers-stack",
+        "hay-bale"
+      ],
+      "subcategory": "calques-et-canevas",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "layers-stack"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "hay-bale"
+        }
+      ]
+    },
+    {
+      "id": "paint-bucket",
+      "labels": {
+        "en": "Paint bucket",
+        "fr": "Pot de peinture"
+      },
+      "meaning": {
+        "fr": "Remplir une zone fermée."
+      },
+      "usage": {
+        "fr": "Remplir une zone fermée."
+      },
+      "keywords": {
+        "en": [
+          "flood fill",
+          "paint bucket"
+        ],
+        "fr": [
+          "remplissage",
+          "pot de peinture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "flood fill",
+          "paint bucket"
+        ],
+        "fr": [
+          "remplissage",
+          "pot de peinture"
+        ]
+      },
+      "related": [
+        "paint-roller"
+      ]
+    },
+    {
+      "id": "paint-roller",
+      "labels": {
+        "en": "Paint roller",
+        "fr": "Rouleau"
+      },
+      "meaning": {
+        "fr": "Appliquer une finition de surface."
+      },
+      "usage": {
+        "fr": "Appliquer une finition de surface."
+      },
+      "keywords": {
+        "en": [
+          "paint roller"
+        ],
+        "fr": [
+          "mise en peinture",
+          "rouleau"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "paint roller"
+        ],
+        "fr": [
+          "mise en peinture",
+          "rouleau"
+        ]
+      },
+      "related": [
+        "brand-palette"
+      ]
+    },
+    {
+      "id": "path-dash",
+      "labels": {
+        "en": "Path dash",
+        "fr": "Trait discontinu"
+      },
+      "meaning": {
+        "fr": "Régler le motif d’un contour discontinu."
+      },
+      "usage": {
+        "fr": "Régler le motif d’un contour discontinu."
+      },
+      "keywords": {
+        "en": [
+          "dash pattern",
+          "path dash",
+          "path editing",
+          "edition des points"
+        ],
+        "fr": [
+          "pointillé",
+          "trait discontinu",
+          "édition de tracé"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "dash pattern",
+          "path dash"
+        ],
+        "fr": [
+          "pointillé",
+          "trait discontinu"
+        ]
+      },
+      "related": [
+        "bezier-curve",
+        "clapperboard"
+      ],
+      "subcategory": "edition-des-points",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "bezier-curve"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "clapperboard"
+        }
+      ]
+    },
+    {
+      "id": "pen-nib",
+      "labels": {
+        "en": "Pen nib",
+        "fr": "Plume vectorielle"
+      },
+      "meaning": {
+        "fr": "Éditer une courbe à la plume."
+      },
+      "usage": {
+        "fr": "Éditer une courbe à la plume."
+      },
+      "keywords": {
+        "en": [
+          "fountain pen",
+          "pen nib"
+        ],
+        "fr": [
+          "point de plume",
+          "plume vectorielle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "fountain pen",
+          "pen nib"
+        ],
+        "fr": [
+          "point de plume",
+          "plume vectorielle"
+        ]
+      },
+      "related": [
+        "edit-pencil"
+      ]
+    },
+    {
+      "id": "perspective-grid",
+      "labels": {
+        "en": "Perspective grid",
+        "fr": "Grille perspective"
+      },
+      "meaning": {
+        "fr": "Projeter les repères sur un plan en profondeur."
+      },
+      "usage": {
+        "fr": "Projeter les repères sur un plan en profondeur."
+      },
+      "keywords": {
+        "en": [
+          "vanishing grid",
+          "perspective grid",
+          "canvas editing",
+          "calques et canevas"
+        ],
+        "fr": [
+          "point de fuite",
+          "grille perspective",
+          "composition de calques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "vanishing grid",
+          "perspective grid"
+        ],
+        "fr": [
+          "point de fuite",
+          "grille perspective"
+        ]
+      },
+      "related": [
+        "layers-stack",
+        "status-warning--filled"
+      ],
+      "subcategory": "calques-et-canevas",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "layers-stack"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-warning--filled"
+        }
+      ]
+    },
+    {
+      "id": "pixel-preview",
+      "labels": {
+        "en": "Pixel preview",
+        "fr": "Aperçu pixel"
+      },
+      "meaning": {
+        "fr": "Examiner le contour vectoriel sur une grille de pixels."
+      },
+      "usage": {
+        "fr": "Examiner le contour vectoriel sur une grille de pixels."
+      },
+      "keywords": {
+        "en": [
+          "pixel preview",
+          "canvas editing",
+          "calques et canevas"
+        ],
+        "fr": [
+          "rendu matriciel",
+          "aperçu pixel",
+          "composition de calques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "pixel preview"
+        ],
+        "fr": [
+          "rendu matriciel",
+          "aperçu pixel"
+        ]
+      },
+      "related": [
+        "layers-stack",
+        "proportional"
+      ],
+      "subcategory": "calques-et-canevas",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "layers-stack"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "proportional"
+        }
+      ]
+    },
+    {
+      "id": "registration-mark",
+      "labels": {
+        "en": "Registration mark",
+        "fr": "Repère de calage"
+      },
+      "meaning": {
+        "fr": "Aligner les séparations couleur d’un tirage."
+      },
+      "usage": {
+        "fr": "Aligner les séparations couleur d’un tirage."
+      },
+      "keywords": {
+        "en": [
+          "print registration",
+          "registration mark",
+          "canvas editing",
+          "calques et canevas"
+        ],
+        "fr": [
+          "mire d’impression",
+          "repère de calage",
+          "composition de calques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "print registration",
+          "registration mark"
+        ],
+        "fr": [
+          "mire d’impression",
+          "repère de calage"
+        ]
+      },
+      "related": [
+        "layers-stack",
+        "model-inference"
+      ],
+      "subcategory": "calques-et-canevas",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "layers-stack"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "model-inference"
+        }
+      ]
+    },
+    {
+      "id": "reverse-path",
+      "labels": {
+        "en": "Reverse path",
+        "fr": "Inverser le sens du tracé"
+      },
+      "meaning": {
+        "fr": "Changer le sens de parcours d’un tracé."
+      },
+      "usage": {
+        "fr": "Changer le sens de parcours d’un tracé."
+      },
+      "keywords": {
+        "en": [
+          "reverse contour",
+          "reverse path",
+          "path editing",
+          "edition des points"
+        ],
+        "fr": [
+          "orientation du contour",
+          "inverser le sens du tracé",
+          "édition de tracé"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "reverse contour",
+          "reverse path"
+        ],
+        "fr": [
+          "orientation du contour",
+          "inverser le sens du tracé"
+        ]
+      },
+      "related": [
+        "bezier-curve",
+        "service-level"
+      ],
+      "subcategory": "edition-des-points",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "bezier-curve"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "service-level"
+        }
+      ]
+    },
+    {
+      "id": "rotate-object",
+      "labels": {
+        "en": "Rotate object",
+        "fr": "Rotation d’objet"
+      },
+      "meaning": {
+        "fr": "Faire tourner la sélection."
+      },
+      "usage": {
+        "fr": "Faire tourner la sélection."
+      },
+      "keywords": {
+        "en": [
+          "rotate selection",
+          "rotate object"
+        ],
+        "fr": [
+          "pivoter",
+          "rotation d’objet"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "rotate selection",
+          "rotate object"
+        ],
+        "fr": [
+          "pivoter",
+          "rotation d’objet"
+        ]
+      },
+      "related": [
+        "refresh-sync"
+      ]
+    },
+    {
+      "id": "round-join",
+      "labels": {
+        "en": "Round join",
+        "fr": "Jonction arrondie"
+      },
+      "meaning": {
+        "fr": "Arrondir le raccord entre deux segments."
+      },
+      "usage": {
+        "fr": "Arrondir le raccord entre deux segments."
+      },
+      "keywords": {
+        "en": [
+          "rounded corner",
+          "round join",
+          "path editing",
+          "edition des points"
+        ],
+        "fr": [
+          "arrondi d’angle",
+          "jonction arrondie",
+          "édition de tracé"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "rounded corner",
+          "round join"
+        ],
+        "fr": [
+          "arrondi d’angle",
+          "jonction arrondie"
+        ]
+      },
+      "related": [
+        "bezier-curve",
+        "bevel-join"
+      ],
+      "subcategory": "edition-des-points",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "bezier-curve"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "bevel-join"
+        }
+      ]
+    },
+    {
+      "id": "ruler",
+      "labels": {
+        "en": "Ruler",
+        "fr": "Règle graduée"
+      },
+      "meaning": {
+        "fr": "Mesurer une distance dans le document."
+      },
+      "usage": {
+        "fr": "Mesurer une distance dans le document."
+      },
+      "keywords": {
+        "en": [
+          "measure",
+          "ruler"
+        ],
+        "fr": [
+          "graduations",
+          "règle graduée"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "measure",
+          "ruler"
+        ],
+        "fr": [
+          "graduations",
+          "règle graduée"
+        ]
+      },
+      "related": [
+        "resize-handle"
+      ]
+    },
+    {
+      "id": "safe-area",
+      "labels": {
+        "en": "Safe area",
+        "fr": "Zone de sécurité"
+      },
+      "meaning": {
+        "fr": "Visualiser les réserves autour du contenu."
+      },
+      "usage": {
+        "fr": "Visualiser les réserves autour du contenu."
+      },
+      "keywords": {
+        "en": [
+          "safe margins",
+          "safe area",
+          "canvas editing",
+          "calques et canevas"
+        ],
+        "fr": [
+          "zone utile",
+          "zone de sécurité",
+          "composition de calques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "safe margins",
+          "safe area"
+        ],
+        "fr": [
+          "zone utile",
+          "zone de sécurité"
+        ]
+      },
+      "related": [
+        "layers-stack",
+        "focus-ring"
+      ],
+      "subcategory": "calques-et-canevas",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "layers-stack"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "focus-ring"
+        }
+      ]
+    },
+    {
+      "id": "shape-exclude",
+      "labels": {
+        "en": "Shape exclude",
+        "fr": "Exclusion de formes"
+      },
+      "meaning": {
+        "fr": "Évider la zone commune entre deux contours."
+      },
+      "usage": {
+        "fr": "Évider la zone commune entre deux contours."
+      },
+      "keywords": {
+        "en": [
+          "exclude overlap",
+          "shape exclude",
+          "vector boolean",
+          "operations booleennes"
+        ],
+        "fr": [
+          "différence symétrique",
+          "exclusion de formes",
+          "géométrie vectorielle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "exclude overlap",
+          "shape exclude"
+        ],
+        "fr": [
+          "différence symétrique",
+          "exclusion de formes"
+        ]
+      },
+      "related": [
+        "layers-stack",
+        "shape-intersect"
+      ],
+      "subcategory": "operations-booleennes",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "layers-stack"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "shape-intersect"
+        }
+      ]
+    },
+    {
+      "id": "shape-intersect",
+      "labels": {
+        "en": "Shape intersect",
+        "fr": "Intersection de formes"
+      },
+      "meaning": {
+        "fr": "Conserver uniquement la surface commune de deux formes."
+      },
+      "usage": {
+        "fr": "Conserver uniquement la surface commune de deux formes."
+      },
+      "keywords": {
+        "en": [
+          "intersect paths",
+          "shape intersect",
+          "vector boolean",
+          "operations booleennes"
+        ],
+        "fr": [
+          "zone commune",
+          "intersection de formes",
+          "géométrie vectorielle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "intersect paths",
+          "shape intersect"
+        ],
+        "fr": [
+          "zone commune",
+          "intersection de formes"
+        ]
+      },
+      "related": [
+        "layers-stack",
+        "shape-exclude"
+      ],
+      "subcategory": "operations-booleennes",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "layers-stack"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "shape-exclude"
+        }
+      ]
+    },
+    {
+      "id": "shape-subtract",
+      "labels": {
+        "en": "Shape subtract",
+        "fr": "Soustraction de formes"
+      },
+      "meaning": {
+        "fr": "Soustraire la forme de premier plan."
+      },
+      "usage": {
+        "fr": "Soustraire la forme de premier plan."
+      },
+      "keywords": {
+        "en": [
+          "minus front",
+          "shape subtract",
+          "vector boolean",
+          "operations booleennes"
+        ],
+        "fr": [
+          "différence vectorielle",
+          "soustraction de formes",
+          "géométrie vectorielle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "minus front",
+          "shape subtract"
+        ],
+        "fr": [
+          "différence vectorielle",
+          "soustraction de formes"
+        ]
+      },
+      "related": [
+        "layers-stack",
+        "snapshot-test"
+      ],
+      "subcategory": "operations-booleennes",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "layers-stack"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "snapshot-test"
+        }
+      ]
+    },
+    {
+      "id": "shape-union",
+      "labels": {
+        "en": "Shape union",
+        "fr": "Union de formes"
+      },
+      "meaning": {
+        "fr": "Réunir deux surfaces en un contour continu."
+      },
+      "usage": {
+        "fr": "Réunir deux surfaces en un contour continu."
+      },
+      "keywords": {
+        "en": [
+          "unite paths",
+          "shape union",
+          "vector boolean",
+          "operations booleennes"
+        ],
+        "fr": [
+          "fusion vectorielle",
+          "union de formes",
+          "géométrie vectorielle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "unite paths",
+          "shape union"
+        ],
+        "fr": [
+          "fusion vectorielle",
+          "union de formes"
+        ]
+      },
+      "related": [
+        "layers-stack",
+        "shape-exclude"
+      ],
+      "subcategory": "operations-booleennes",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "layers-stack"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "shape-exclude"
+        }
+      ]
+    },
+    {
+      "id": "slice-path",
+      "labels": {
+        "en": "Slice path",
+        "fr": "Couper un tracé"
+      },
+      "meaning": {
+        "fr": "Séparer un contour à une intersection."
+      },
+      "usage": {
+        "fr": "Séparer un contour à une intersection."
+      },
+      "keywords": {
+        "en": [
+          "cut path",
+          "slice path",
+          "vector boolean",
+          "operations booleennes"
+        ],
+        "fr": [
+          "découpe vectorielle",
+          "couper un tracé",
+          "géométrie vectorielle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "cut path",
+          "slice path"
+        ],
+        "fr": [
+          "découpe vectorielle",
+          "couper un tracé"
+        ]
+      },
+      "related": [
+        "layers-stack",
+        "block-storage"
+      ],
+      "subcategory": "operations-booleennes",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "layers-stack"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "block-storage"
+        }
+      ]
+    },
+    {
+      "id": "smooth-node",
+      "labels": {
+        "en": "Smooth node",
+        "fr": "Point lisse"
+      },
+      "meaning": {
+        "fr": "Lisser la tangente de part et d’autre d’un nœud."
+      },
+      "usage": {
+        "fr": "Lisser la tangente de part et d’autre d’un nœud."
+      },
+      "keywords": {
+        "en": [
+          "smooth point",
+          "smooth node",
+          "path editing",
+          "edition des points"
+        ],
+        "fr": [
+          "tangente continue",
+          "point lisse",
+          "édition de tracé"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "smooth point",
+          "smooth node"
+        ],
+        "fr": [
+          "tangente continue",
+          "point lisse"
+        ]
+      },
+      "related": [
+        "bezier-curve"
+      ],
+      "subcategory": "edition-des-points",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "bezier-curve"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "bezier-curve"
+        }
+      ]
+    },
+    {
+      "id": "stroke-outline",
+      "labels": {
+        "en": "Stroke outline",
+        "fr": "Vectoriser le trait"
+      },
+      "meaning": {
+        "fr": "Transformer l’épaisseur d’un trait en surface éditable."
+      },
+      "usage": {
+        "fr": "Transformer l’épaisseur d’un trait en surface éditable."
+      },
+      "keywords": {
+        "en": [
+          "expand stroke",
+          "stroke outline",
+          "path editing",
+          "edition des points"
+        ],
+        "fr": [
+          "décomposer le contour",
+          "vectoriser le trait",
+          "édition de tracé"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "expand stroke",
+          "stroke outline"
+        ],
+        "fr": [
+          "décomposer le contour",
+          "vectoriser le trait"
+        ]
+      },
+      "related": [
+        "bezier-curve",
+        "violin"
+      ],
+      "subcategory": "edition-des-points",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "bezier-curve"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "violin"
+        }
+      ]
+    },
+    {
+      "id": "swatches",
+      "labels": {
+        "en": "Swatches",
+        "fr": "Nuancier"
+      },
+      "meaning": {
+        "fr": "Parcourir un jeu de teintes."
+      },
+      "usage": {
+        "fr": "Parcourir un jeu de teintes."
+      },
+      "keywords": {
+        "en": [
+          "color chips",
+          "swatches"
+        ],
+        "fr": [
+          "échantillons",
+          "nuancier"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "color chips",
+          "swatches"
+        ],
+        "fr": [
+          "échantillons",
+          "nuancier"
+        ]
+      },
+      "related": [
+        "brand-palette"
+      ]
+    },
+    {
+      "id": "text-cursor",
+      "labels": {
+        "en": "Text cursor",
+        "fr": "Curseur d’insertion"
+      },
+      "meaning": {
+        "fr": "Positionner l’insertion dans un éditeur."
+      },
+      "usage": {
+        "fr": "Positionner l’insertion dans un éditeur."
+      },
+      "keywords": {
+        "en": [
+          "caret",
+          "text cursor",
+          "page layout",
+          "mise en page"
+        ],
+        "fr": [
+          "point d’insertion",
+          "curseur d’insertion",
+          "composition"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "caret",
+          "text cursor"
+        ],
+        "fr": [
+          "point d’insertion",
+          "curseur d’insertion"
+        ]
+      },
+      "related": [
+        "layout-columns",
+        "scroll-to-top"
+      ],
+      "subcategory": "mise-en-page",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "layout-columns"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "scroll-to-top"
+        }
+      ]
+    },
+    {
+      "id": "text-on-path",
+      "labels": {
+        "en": "Text on path",
+        "fr": "Texte sur courbe"
+      },
+      "meaning": {
+        "fr": "Composer des lettres le long d’une courbe."
+      },
+      "usage": {
+        "fr": "Composer des lettres le long d’une courbe."
+      },
+      "keywords": {
+        "en": [
+          "type on a path",
+          "text on path",
+          "page layout",
+          "mise en page"
+        ],
+        "fr": [
+          "composition curviligne",
+          "texte sur courbe",
+          "composition"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "type on a path",
+          "text on path"
+        ],
+        "fr": [
+          "composition curviligne",
+          "texte sur courbe"
+        ]
+      },
+      "related": [
+        "layout-columns",
+        "abacus"
+      ],
+      "subcategory": "mise-en-page",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "layout-columns"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "abacus"
+        }
+      ]
+    }
+  ]
+}

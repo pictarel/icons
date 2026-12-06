@@ -1,0 +1,1229 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "agri",
+  "concepts": [
+    {
+      "id": "barn",
+      "labels": {
+        "en": "Barn",
+        "fr": "Grange"
+      },
+      "meaning": {
+        "fr": "Localiser un bâtiment d’exploitation agricole."
+      },
+      "usage": {
+        "fr": "Localiser un bâtiment d’exploitation agricole."
+      },
+      "keywords": {
+        "en": [
+          "farm building",
+          "barn",
+          "farming",
+          "exploitation agricole"
+        ],
+        "fr": [
+          "grange",
+          "agriculture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "farm building",
+          "barn"
+        ],
+        "fr": [
+          "grange"
+        ]
+      },
+      "related": [
+        "seedling",
+        "warehouse"
+      ],
+      "subcategory": "exploitation-agricole",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "seedling"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "warehouse"
+        }
+      ]
+    },
+    {
+      "id": "beehive",
+      "labels": {
+        "en": "Beehive",
+        "fr": "Ruche"
+      },
+      "meaning": {
+        "fr": "Localiser une ruche dans un rucher."
+      },
+      "usage": {
+        "fr": "Localiser une ruche dans un rucher."
+      },
+      "keywords": {
+        "en": [
+          "apiary hive",
+          "beehive",
+          "farming",
+          "exploitation agricole"
+        ],
+        "fr": [
+          "ruche",
+          "agriculture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "apiary hive",
+          "beehive"
+        ],
+        "fr": [
+          "ruche"
+        ]
+      },
+      "related": [
+        "seedling",
+        "identity-provider"
+      ],
+      "subcategory": "exploitation-agricole",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "seedling"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "identity-provider"
+        }
+      ]
+    },
+    {
+      "id": "compost",
+      "labels": {
+        "en": "Compost",
+        "fr": "Compost"
+      },
+      "meaning": {
+        "fr": "Identifier un bac de compostage."
+      },
+      "usage": {
+        "fr": "Identifier un bac de compostage."
+      },
+      "keywords": {
+        "en": [
+          "organic compost",
+          "compost",
+          "farming",
+          "exploitation agricole"
+        ],
+        "fr": [
+          "compost",
+          "agriculture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "organic compost",
+          "compost"
+        ],
+        "fr": [
+          "compost"
+        ]
+      },
+      "related": [
+        "seedling",
+        "grain-silo"
+      ],
+      "subcategory": "exploitation-agricole",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "seedling"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "grain-silo"
+        }
+      ]
+    },
+    {
+      "id": "corn",
+      "labels": {
+        "en": "Corn",
+        "fr": "Épi de maïs"
+      },
+      "meaning": {
+        "fr": "Identifier une parcelle de maïs."
+      },
+      "usage": {
+        "fr": "Identifier une parcelle de maïs."
+      },
+      "keywords": {
+        "en": [
+          "maize",
+          "corn",
+          "farming",
+          "exploitation agricole"
+        ],
+        "fr": [
+          "épi de maïs",
+          "agriculture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "maize",
+          "corn"
+        ],
+        "fr": [
+          "épi de maïs"
+        ]
+      },
+      "related": [
+        "seedling",
+        "grain-silo"
+      ],
+      "subcategory": "exploitation-agricole",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "seedling"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "grain-silo"
+        }
+      ]
+    },
+    {
+      "id": "field-rows",
+      "labels": {
+        "en": "Field rows",
+        "fr": "Rangs de culture"
+      },
+      "meaning": {
+        "fr": "Identifier les rangs cultivés d’une parcelle."
+      },
+      "usage": {
+        "fr": "Identifier les rangs cultivés d’une parcelle."
+      },
+      "keywords": {
+        "en": [
+          "crop rows",
+          "field rows",
+          "farming",
+          "exploitation agricole"
+        ],
+        "fr": [
+          "rangs de culture",
+          "agriculture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "crop rows",
+          "field rows"
+        ],
+        "fr": [
+          "rangs de culture"
+        ]
+      },
+      "related": [
+        "seedling",
+        "data-residency"
+      ],
+      "subcategory": "exploitation-agricole",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "seedling"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "data-residency"
+        }
+      ]
+    },
+    {
+      "id": "garden-fork",
+      "labels": {
+        "en": "Garden fork",
+        "fr": "Fourche"
+      },
+      "meaning": {
+        "fr": "Identifier un outil de préparation du sol."
+      },
+      "usage": {
+        "fr": "Identifier un outil de préparation du sol."
+      },
+      "keywords": {
+        "en": [
+          "digging fork",
+          "garden fork",
+          "farming",
+          "exploitation agricole"
+        ],
+        "fr": [
+          "fourche",
+          "agriculture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "digging fork",
+          "garden fork"
+        ],
+        "fr": [
+          "fourche"
+        ]
+      },
+      "related": [
+        "seedling",
+        "spatula"
+      ],
+      "subcategory": "exploitation-agricole",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "seedling"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "spatula"
+        }
+      ]
+    },
+    {
+      "id": "grain-silo",
+      "labels": {
+        "en": "Grain silo",
+        "fr": "Silo à grains"
+      },
+      "meaning": {
+        "fr": "Localiser un stockage de céréales en vrac."
+      },
+      "usage": {
+        "fr": "Localiser un stockage de céréales en vrac."
+      },
+      "keywords": {
+        "en": [
+          "grain bin",
+          "grain silo",
+          "farming",
+          "exploitation agricole"
+        ],
+        "fr": [
+          "silo à grains",
+          "agriculture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "grain bin",
+          "grain silo"
+        ],
+        "fr": [
+          "silo à grains"
+        ]
+      },
+      "related": [
+        "seedling",
+        "milk-carton"
+      ],
+      "subcategory": "exploitation-agricole",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "seedling"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "milk-carton"
+        }
+      ]
+    },
+    {
+      "id": "greenhouse",
+      "labels": {
+        "en": "Greenhouse",
+        "fr": "Serre"
+      },
+      "meaning": {
+        "fr": "Identifier une zone de culture sous abri."
+      },
+      "usage": {
+        "fr": "Identifier une zone de culture sous abri."
+      },
+      "keywords": {
+        "en": [
+          "glasshouse",
+          "greenhouse",
+          "farming",
+          "exploitation agricole"
+        ],
+        "fr": [
+          "serre",
+          "agriculture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "glasshouse",
+          "greenhouse"
+        ],
+        "fr": [
+          "serre"
+        ]
+      },
+      "related": [
+        "seedling",
+        "freeze-row"
+      ],
+      "subcategory": "exploitation-agricole",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "seedling"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "freeze-row"
+        }
+      ]
+    },
+    {
+      "id": "harvest-crate",
+      "labels": {
+        "en": "Harvest crate",
+        "fr": "Cagette de récolte"
+      },
+      "meaning": {
+        "fr": "Suivre une unité de récolte transportable."
+      },
+      "usage": {
+        "fr": "Suivre une unité de récolte transportable."
+      },
+      "keywords": {
+        "en": [
+          "produce crate",
+          "harvest crate",
+          "farming",
+          "exploitation agricole"
+        ],
+        "fr": [
+          "cagette de récolte",
+          "agriculture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "produce crate",
+          "harvest crate"
+        ],
+        "fr": [
+          "cagette de récolte"
+        ]
+      },
+      "related": [
+        "seedling",
+        "status-info--filled"
+      ],
+      "subcategory": "exploitation-agricole",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "seedling"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-info--filled"
+        }
+      ]
+    },
+    {
+      "id": "hay-bale",
+      "labels": {
+        "en": "Hay bale",
+        "fr": "Botte de foin"
+      },
+      "meaning": {
+        "fr": "Inventorier le fourrage conditionné."
+      },
+      "usage": {
+        "fr": "Inventorier le fourrage conditionné."
+      },
+      "keywords": {
+        "en": [
+          "baled hay",
+          "hay bale",
+          "farming",
+          "exploitation agricole"
+        ],
+        "fr": [
+          "botte de foin",
+          "agriculture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "baled hay",
+          "hay bale"
+        ],
+        "fr": [
+          "botte de foin"
+        ]
+      },
+      "related": [
+        "seedling",
+        "status-verified-seal"
+      ],
+      "subcategory": "exploitation-agricole",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "seedling"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-verified-seal"
+        }
+      ]
+    },
+    {
+      "id": "honeycomb",
+      "labels": {
+        "en": "Honeycomb",
+        "fr": "Rayon de miel"
+      },
+      "meaning": {
+        "fr": "Identifier les rayons à récolter."
+      },
+      "usage": {
+        "fr": "Identifier les rayons à récolter."
+      },
+      "keywords": {
+        "en": [
+          "honey cells",
+          "honeycomb",
+          "farming",
+          "exploitation agricole"
+        ],
+        "fr": [
+          "rayon de miel",
+          "agriculture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "honey cells",
+          "honeycomb"
+        ],
+        "fr": [
+          "rayon de miel"
+        ]
+      },
+      "related": [
+        "seedling",
+        "funnel-chart"
+      ],
+      "subcategory": "exploitation-agricole",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "seedling"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "funnel-chart"
+        }
+      ]
+    },
+    {
+      "id": "irrigation",
+      "labels": {
+        "en": "Irrigation",
+        "fr": "Irrigation"
+      },
+      "meaning": {
+        "fr": "Programmer l’apport d’eau aux cultures."
+      },
+      "usage": {
+        "fr": "Programmer l’apport d’eau aux cultures."
+      },
+      "keywords": {
+        "en": [
+          "field irrigation",
+          "irrigation",
+          "farming",
+          "exploitation agricole"
+        ],
+        "fr": [
+          "irrigation",
+          "agriculture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "field irrigation",
+          "irrigation"
+        ],
+        "fr": [
+          "irrigation"
+        ]
+      },
+      "related": [
+        "seedling",
+        "limits-gauge"
+      ],
+      "subcategory": "exploitation-agricole",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "seedling"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "limits-gauge"
+        }
+      ]
+    },
+    {
+      "id": "livestock-tag",
+      "labels": {
+        "en": "Livestock tag",
+        "fr": "Boucle d’identification"
+      },
+      "meaning": {
+        "fr": "Associer une fiche à un animal d’élevage."
+      },
+      "usage": {
+        "fr": "Associer une fiche à un animal d’élevage."
+      },
+      "keywords": {
+        "en": [
+          "cattle ear tag",
+          "livestock tag",
+          "farming",
+          "exploitation agricole"
+        ],
+        "fr": [
+          "boucle d’identification",
+          "agriculture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "cattle ear tag",
+          "livestock tag"
+        ],
+        "fr": [
+          "boucle d’identification"
+        ]
+      },
+      "related": [
+        "seedling",
+        "status-error--filled"
+      ],
+      "subcategory": "exploitation-agricole",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "seedling"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-error--filled"
+        }
+      ]
+    },
+    {
+      "id": "milk-churn",
+      "labels": {
+        "en": "Milk churn",
+        "fr": "Bidon de lait"
+      },
+      "meaning": {
+        "fr": "Identifier un contenant de collecte laitière."
+      },
+      "usage": {
+        "fr": "Identifier un contenant de collecte laitière."
+      },
+      "keywords": {
+        "en": [
+          "dairy churn",
+          "milk churn",
+          "farming",
+          "exploitation agricole"
+        ],
+        "fr": [
+          "bidon de lait",
+          "agriculture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "dairy churn",
+          "milk churn"
+        ],
+        "fr": [
+          "bidon de lait"
+        ]
+      },
+      "related": [
+        "seedling",
+        "delete-trash"
+      ],
+      "subcategory": "exploitation-agricole",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "seedling"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "delete-trash"
+        }
+      ]
+    },
+    {
+      "id": "orchard",
+      "labels": {
+        "en": "Orchard",
+        "fr": "Verger"
+      },
+      "meaning": {
+        "fr": "Identifier une parcelle d’arbres fruitiers."
+      },
+      "usage": {
+        "fr": "Identifier une parcelle d’arbres fruitiers."
+      },
+      "keywords": {
+        "en": [
+          "fruit orchard",
+          "orchard",
+          "farming",
+          "exploitation agricole"
+        ],
+        "fr": [
+          "verger",
+          "agriculture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "fruit orchard",
+          "orchard"
+        ],
+        "fr": [
+          "verger"
+        ]
+      },
+      "related": [
+        "seedling",
+        "venn-diagram"
+      ],
+      "subcategory": "exploitation-agricole",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "seedling"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "venn-diagram"
+        }
+      ]
+    },
+    {
+      "id": "pasture",
+      "labels": {
+        "en": "Pasture",
+        "fr": "Pâturage"
+      },
+      "meaning": {
+        "fr": "Identifier une surface affectée au pâturage."
+      },
+      "usage": {
+        "fr": "Identifier une surface affectée au pâturage."
+      },
+      "keywords": {
+        "en": [
+          "grazing field",
+          "pasture",
+          "farming",
+          "exploitation agricole"
+        ],
+        "fr": [
+          "pâturage",
+          "agriculture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "grazing field",
+          "pasture"
+        ],
+        "fr": [
+          "pâturage"
+        ]
+      },
+      "related": [
+        "seedling",
+        "status-warning--filled"
+      ],
+      "subcategory": "exploitation-agricole",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "seedling"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-warning--filled"
+        }
+      ]
+    },
+    {
+      "id": "pruning-shears",
+      "labels": {
+        "en": "Pruning shears",
+        "fr": "Sécateur"
+      },
+      "meaning": {
+        "fr": "Identifier un outil de taille des végétaux."
+      },
+      "usage": {
+        "fr": "Identifier un outil de taille des végétaux."
+      },
+      "keywords": {
+        "en": [
+          "pruners",
+          "pruning shears",
+          "farming",
+          "exploitation agricole"
+        ],
+        "fr": [
+          "sécateur",
+          "agriculture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "pruners",
+          "pruning shears"
+        ],
+        "fr": [
+          "sécateur"
+        ]
+      },
+      "related": [
+        "seedling",
+        "dental-brush"
+      ],
+      "subcategory": "exploitation-agricole",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "seedling"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "dental-brush"
+        }
+      ]
+    },
+    {
+      "id": "seed-packet",
+      "labels": {
+        "en": "Seed packet",
+        "fr": "Sachet de graines"
+      },
+      "meaning": {
+        "fr": "Référencer un lot de semences conditionnées."
+      },
+      "usage": {
+        "fr": "Référencer un lot de semences conditionnées."
+      },
+      "keywords": {
+        "en": [
+          "seed packet",
+          "farming",
+          "exploitation agricole"
+        ],
+        "fr": [
+          "sachet de graines",
+          "agriculture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "seed packet"
+        ],
+        "fr": [
+          "sachet de graines"
+        ]
+      },
+      "related": [
+        "seedling",
+        "redaction"
+      ],
+      "subcategory": "exploitation-agricole",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "seedling"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "redaction"
+        }
+      ]
+    },
+    {
+      "id": "shovel",
+      "labels": {
+        "en": "Shovel",
+        "fr": "Pelle"
+      },
+      "meaning": {
+        "fr": "Identifier un outil de terrassement manuel."
+      },
+      "usage": {
+        "fr": "Identifier un outil de terrassement manuel."
+      },
+      "keywords": {
+        "en": [
+          "digging spade",
+          "shovel",
+          "farming",
+          "exploitation agricole"
+        ],
+        "fr": [
+          "pelle",
+          "agriculture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "digging spade",
+          "shovel"
+        ],
+        "fr": [
+          "pelle"
+        ]
+      },
+      "related": [
+        "seedling",
+        "carrot"
+      ],
+      "subcategory": "exploitation-agricole",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "seedling"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "carrot"
+        }
+      ]
+    },
+    {
+      "id": "soil-layers",
+      "labels": {
+        "en": "Soil layers",
+        "fr": "Horizons du sol"
+      },
+      "meaning": {
+        "fr": "Documenter la coupe d’un sol."
+      },
+      "usage": {
+        "fr": "Documenter la coupe d’un sol."
+      },
+      "keywords": {
+        "en": [
+          "soil profile",
+          "soil layers",
+          "farming",
+          "exploitation agricole"
+        ],
+        "fr": [
+          "horizons du sol",
+          "agriculture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "soil profile",
+          "soil layers"
+        ],
+        "fr": [
+          "horizons du sol"
+        ]
+      },
+      "related": [
+        "seedling",
+        "model-card"
+      ],
+      "subcategory": "exploitation-agricole",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "seedling"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "model-card"
+        }
+      ]
+    },
+    {
+      "id": "soil-moisture",
+      "labels": {
+        "en": "Soil moisture",
+        "fr": "Humidité du sol"
+      },
+      "meaning": {
+        "fr": "Consulter une sonde d’humidité du sol."
+      },
+      "usage": {
+        "fr": "Consulter une sonde d’humidité du sol."
+      },
+      "keywords": {
+        "en": [
+          "soil water content",
+          "soil moisture",
+          "farming",
+          "exploitation agricole"
+        ],
+        "fr": [
+          "humidité du sol",
+          "agriculture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "soil water content",
+          "soil moisture"
+        ],
+        "fr": [
+          "humidité du sol"
+        ]
+      },
+      "related": [
+        "seedling",
+        "status-warning--filled"
+      ],
+      "subcategory": "exploitation-agricole",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "seedling"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-warning--filled"
+        }
+      ]
+    },
+    {
+      "id": "tractor",
+      "labels": {
+        "en": "Tractor",
+        "fr": "Tracteur"
+      },
+      "meaning": {
+        "fr": "Identifier un véhicule de traction agricole."
+      },
+      "usage": {
+        "fr": "Identifier un véhicule de traction agricole."
+      },
+      "keywords": {
+        "en": [
+          "farm tractor",
+          "tractor",
+          "farming",
+          "exploitation agricole"
+        ],
+        "fr": [
+          "tracteur",
+          "agriculture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "farm tractor",
+          "tractor"
+        ],
+        "fr": [
+          "tracteur"
+        ]
+      },
+      "related": [
+        "seedling",
+        "syntax-tree"
+      ],
+      "subcategory": "exploitation-agricole",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "seedling"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "syntax-tree"
+        }
+      ]
+    },
+    {
+      "id": "watering-can",
+      "labels": {
+        "en": "Watering can",
+        "fr": "Arrosoir"
+      },
+      "meaning": {
+        "fr": "Identifier l’arrosage manuel."
+      },
+      "usage": {
+        "fr": "Identifier l’arrosage manuel."
+      },
+      "keywords": {
+        "en": [
+          "watering vessel",
+          "watering can",
+          "farming",
+          "exploitation agricole"
+        ],
+        "fr": [
+          "arrosoir",
+          "agriculture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "watering vessel",
+          "watering can"
+        ],
+        "fr": [
+          "arrosoir"
+        ]
+      },
+      "related": [
+        "seedling",
+        "oven-mitt"
+      ],
+      "subcategory": "exploitation-agricole",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "seedling"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "oven-mitt"
+        }
+      ]
+    },
+    {
+      "id": "wheat",
+      "labels": {
+        "en": "Wheat",
+        "fr": "Épi de blé"
+      },
+      "meaning": {
+        "fr": "Identifier une culture céréalière."
+      },
+      "usage": {
+        "fr": "Identifier une culture céréalière."
+      },
+      "keywords": {
+        "en": [
+          "grain crop",
+          "wheat",
+          "farming",
+          "exploitation agricole"
+        ],
+        "fr": [
+          "épi de blé",
+          "agriculture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "grain crop",
+          "wheat"
+        ],
+        "fr": [
+          "épi de blé"
+        ]
+      },
+      "related": [
+        "seedling",
+        "play-resume"
+      ],
+      "subcategory": "exploitation-agricole",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "seedling"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "play-resume"
+        }
+      ]
+    },
+    {
+      "id": "wheelbarrow",
+      "labels": {
+        "en": "Wheelbarrow",
+        "fr": "Brouette"
+      },
+      "meaning": {
+        "fr": "Identifier le transport manuel de matériaux."
+      },
+      "usage": {
+        "fr": "Identifier le transport manuel de matériaux."
+      },
+      "keywords": {
+        "en": [
+          "garden cart",
+          "wheelbarrow",
+          "farming",
+          "exploitation agricole"
+        ],
+        "fr": [
+          "brouette",
+          "agriculture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "garden cart",
+          "wheelbarrow"
+        ],
+        "fr": [
+          "brouette"
+        ]
+      },
+      "related": [
+        "seedling",
+        "call-stack"
+      ],
+      "subcategory": "exploitation-agricole",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "seedling"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "call-stack"
+        }
+      ]
+    }
+  ]
+}

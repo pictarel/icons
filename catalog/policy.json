@@ -1,0 +1,100 @@
+{
+  "schema": "pictarel.policy/1",
+  "reserved": [
+    {
+      "id": "accessibility-service",
+      "reason": "Historical product-specific concept, archived before Pictarel. Not produced under this identifier; a generic concept needs a catalog decision first."
+    },
+    {
+      "id": "balance-probe",
+      "reason": "Historical product-specific concept, archived before Pictarel. Not produced under this identifier; a generic concept needs a catalog decision first."
+    },
+    {
+      "id": "battery-charging",
+      "reason": "Historical product-specific concept, archived before Pictarel. Not produced under this identifier; a generic concept needs a catalog decision first."
+    },
+    {
+      "id": "battery-level",
+      "reason": "Historical product-specific concept, archived before Pictarel. Not produced under this identifier; a generic concept needs a catalog decision first."
+    },
+    {
+      "id": "cloud-sync",
+      "reason": "Historical product-specific concept, archived before Pictarel. Not produced under this identifier; a generic concept needs a catalog decision first."
+    },
+    {
+      "id": "gateway-device",
+      "reason": "Historical product-specific concept, archived before Pictarel. Not produced under this identifier; a generic concept needs a catalog decision first."
+    },
+    {
+      "id": "gateway-offline-phone",
+      "reason": "Historical product-specific concept, archived before Pictarel. Not produced under this identifier; a generic concept needs a catalog decision first."
+    },
+    {
+      "id": "gateway-update-readiness",
+      "reason": "Historical product-specific concept, archived before Pictarel. Not produced under this identifier; a generic concept needs a catalog decision first."
+    },
+    {
+      "id": "maintenance-wrench",
+      "reason": "Historical product-specific concept, archived before Pictarel. Not produced under this identifier; a generic concept needs a catalog decision first."
+    },
+    {
+      "id": "qr-scan",
+      "reason": "Historical product-specific concept, archived before Pictarel. Not produced under this identifier; a generic concept needs a catalog decision first."
+    },
+    {
+      "id": "sim-card",
+      "reason": "Historical product-specific concept, archived before Pictarel. Not produced under this identifier; a generic concept needs a catalog decision first."
+    },
+    {
+      "id": "sim-dual-slot",
+      "reason": "Historical product-specific concept, archived before Pictarel. Not produced under this identifier; a generic concept needs a catalog decision first."
+    },
+    {
+      "id": "stop-square",
+      "reason": "Historical product-specific concept, archived before Pictarel. Not produced under this identifier; a generic concept needs a catalog decision first."
+    },
+    {
+      "id": "ussd-dialpad",
+      "reason": "Historical product-specific concept, archived before Pictarel. Not produced under this identifier; a generic concept needs a catalog decision first."
+    }
+  ],
+  "reactivations": [
+    {
+      "id": "share",
+      "date": "2026-12-06",
+      "scope": "Generic use: open the sharing options of an item. Reactivated for general-purpose interfaces; this does not reactivate any archived product-specific concept."
+    },
+    {
+      "id": "cloud-connected",
+      "date": "2026-12-06",
+      "scope": "Generic use: a cloud service connection is available. Reactivated for general-purpose interfaces; this does not reactivate any archived product-specific concept."
+    }
+  ],
+  "homonyms": [
+    {
+      "locale": "fr",
+      "label": "Fondu enchaîné",
+      "ids": [
+        "audio-crossfade",
+        "cross-dissolve"
+      ],
+      "note": "Audio crossfade and video cross-dissolve share the French term; families (music, media) and English labels disambiguate."
+    }
+  ],
+  "close_pairs": [
+    {
+      "ids": [
+        "book-docs",
+        "book-open"
+      ],
+      "guidance": "Silhouettes are close and say little about the exact function. book-docs opens reference documentation; book-open reads a chapter. When both commands appear together, keep their functional labels visible."
+    },
+    {
+      "ids": [
+        "shipment",
+        "truck"
+      ],
+      "guidance": "shipment follows the routing of a physical order; truck tracks road freight. When both appear together, keep their functional labels visible."
+    }
+  ]
+}

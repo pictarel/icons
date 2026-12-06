@@ -1,0 +1,2179 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "transport",
+  "concepts": [
+    {
+      "id": "aircraft-chocks",
+      "labels": {
+        "en": "Aircraft chocks",
+        "fr": "Cales de roue avion"
+      },
+      "meaning": {
+        "fr": "Identifier l’équipement de calage sur l’aire de trafic."
+      },
+      "usage": {
+        "fr": "Identifier l’équipement de calage sur l’aire de trafic."
+      },
+      "keywords": {
+        "en": [
+          "wheel chocks",
+          "aircraft chocks",
+          "airport operations",
+          "operations aerogare"
+        ],
+        "fr": [
+          "cales de parc",
+          "cales de roue avion",
+          "exploitation aéroportuaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "wheel chocks",
+          "aircraft chocks"
+        ],
+        "fr": [
+          "cales de parc",
+          "cales de roue avion"
+        ]
+      },
+      "related": [
+        "shipment",
+        "status-warning--filled"
+      ],
+      "subcategory": "operations-aerogare",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shipment"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-warning--filled"
+        }
+      ]
+    },
+    {
+      "id": "aircraft-marshalling",
+      "labels": {
+        "en": "Aircraft marshalling",
+        "fr": "Guidage au sol"
+      },
+      "meaning": {
+        "fr": "Identifier le poste de guidage visuel au sol."
+      },
+      "usage": {
+        "fr": "Identifier le poste de guidage visuel au sol."
+      },
+      "keywords": {
+        "en": [
+          "ramp marshaller",
+          "aircraft marshalling",
+          "airport operations",
+          "operations aerogare"
+        ],
+        "fr": [
+          "signaleur de piste",
+          "guidage au sol",
+          "exploitation aéroportuaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "ramp marshaller",
+          "aircraft marshalling"
+        ],
+        "fr": [
+          "signaleur de piste",
+          "guidage au sol"
+        ]
+      },
+      "related": [
+        "shipment",
+        "lighting-truss"
+      ],
+      "subcategory": "operations-aerogare",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shipment"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "lighting-truss"
+        }
+      ]
+    },
+    {
+      "id": "airplane",
+      "labels": {
+        "en": "Airplane",
+        "fr": "Avion"
+      },
+      "meaning": {
+        "fr": "Indiquer un trajet aérien."
+      },
+      "usage": {
+        "fr": "Indiquer un trajet aérien."
+      },
+      "keywords": {
+        "en": [
+          "aircraft",
+          "airplane"
+        ],
+        "fr": [
+          "transport aérien",
+          "avion"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "aircraft",
+          "airplane"
+        ],
+        "fr": [
+          "transport aérien",
+          "avion"
+        ]
+      },
+      "related": [
+        "launch-rocket"
+      ]
+    },
+    {
+      "id": "anchor",
+      "labels": {
+        "en": "Anchor",
+        "fr": "Ancre"
+      },
+      "meaning": {
+        "fr": "Repérer une zone de mouillage."
+      },
+      "usage": {
+        "fr": "Repérer une zone de mouillage."
+      },
+      "keywords": {
+        "en": [
+          "anchorage",
+          "anchor"
+        ],
+        "fr": [
+          "mouillage",
+          "ancre"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "anchorage",
+          "anchor"
+        ],
+        "fr": [
+          "mouillage",
+          "ancre"
+        ]
+      },
+      "related": [
+        "cargo-ship"
+      ]
+    },
+    {
+      "id": "bicycle",
+      "labels": {
+        "en": "Bicycle",
+        "fr": "Vélo"
+      },
+      "meaning": {
+        "fr": "Indiquer un itinéraire cyclable."
+      },
+      "usage": {
+        "fr": "Indiquer un itinéraire cyclable."
+      },
+      "keywords": {
+        "en": [
+          "bike",
+          "bicycle"
+        ],
+        "fr": [
+          "cycle",
+          "vélo"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "bike",
+          "bicycle"
+        ],
+        "fr": [
+          "cycle",
+          "vélo"
+        ]
+      },
+      "related": [
+        "motorbike"
+      ]
+    },
+    {
+      "id": "boarding-gangway",
+      "labels": {
+        "en": "Boarding gangway",
+        "fr": "Passerelle d’embarquement"
+      },
+      "meaning": {
+        "fr": "Indiquer un accès piéton entre quai et navire."
+      },
+      "usage": {
+        "fr": "Indiquer un accès piéton entre quai et navire."
+      },
+      "keywords": {
+        "en": [
+          "ship gangway",
+          "boarding gangway",
+          "harbor infrastructure",
+          "infrastructure portuaire"
+        ],
+        "fr": [
+          "coupée",
+          "passerelle d’embarquement",
+          "infrastructure portuaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "ship gangway",
+          "boarding gangway"
+        ],
+        "fr": [
+          "coupée",
+          "passerelle d’embarquement"
+        ]
+      },
+      "related": [
+        "cargo-ship",
+        "moving-average"
+      ],
+      "subcategory": "infrastructure-portuaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "cargo-ship"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "moving-average"
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "labels": {
+        "en": "Bridge",
+        "fr": "Pont"
+      },
+      "meaning": {
+        "fr": "Indiquer un franchissement sur une carte."
+      },
+      "usage": {
+        "fr": "Indiquer un franchissement sur une carte."
+      },
+      "keywords": {
+        "en": [
+          "bridge crossing",
+          "bridge"
+        ],
+        "fr": [
+          "ouvrage de franchissement",
+          "pont"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "bridge crossing",
+          "bridge"
+        ],
+        "fr": [
+          "ouvrage de franchissement",
+          "pont"
+        ]
+      },
+      "related": [
+        "road"
+      ]
+    },
+    {
+      "id": "buffer-stop",
+      "labels": {
+        "en": "Buffer stop",
+        "fr": "Heurtoir"
+      },
+      "meaning": {
+        "fr": "Repérer la fin physique d’une voie en impasse."
+      },
+      "usage": {
+        "fr": "Repérer la fin physique d’une voie en impasse."
+      },
+      "keywords": {
+        "en": [
+          "track buffer",
+          "buffer stop",
+          "rail infrastructure",
+          "infrastructure ferroviaire"
+        ],
+        "fr": [
+          "butoir de voie",
+          "heurtoir",
+          "infrastructure ferroviaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "track buffer",
+          "buffer stop"
+        ],
+        "fr": [
+          "butoir de voie",
+          "heurtoir"
+        ]
+      },
+      "related": [
+        "traffic-light",
+        "status-warning--filled"
+      ],
+      "subcategory": "infrastructure-ferroviaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "traffic-light"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-warning--filled"
+        }
+      ]
+    },
+    {
+      "id": "bus",
+      "labels": {
+        "en": "Bus",
+        "fr": "Bus"
+      },
+      "meaning": {
+        "fr": "Afficher un service de transport collectif routier."
+      },
+      "usage": {
+        "fr": "Afficher un service de transport collectif routier."
+      },
+      "keywords": {
+        "en": [
+          "coach",
+          "bus"
+        ],
+        "fr": [
+          "autobus",
+          "bus"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "coach",
+          "bus"
+        ],
+        "fr": [
+          "autobus",
+          "bus"
+        ]
+      },
+      "related": [
+        "train"
+      ]
+    },
+    {
+      "id": "canal-lock",
+      "labels": {
+        "en": "Canal lock",
+        "fr": "Écluse"
+      },
+      "meaning": {
+        "fr": "Signaler un passage entre deux niveaux d’eau."
+      },
+      "usage": {
+        "fr": "Signaler un passage entre deux niveaux d’eau."
+      },
+      "keywords": {
+        "en": [
+          "waterway lock",
+          "canal lock",
+          "harbor infrastructure",
+          "infrastructure portuaire"
+        ],
+        "fr": [
+          "sas de navigation",
+          "écluse",
+          "infrastructure portuaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "waterway lock",
+          "canal lock"
+        ],
+        "fr": [
+          "sas de navigation",
+          "écluse"
+        ]
+      },
+      "related": [
+        "cargo-ship",
+        "pause"
+      ],
+      "subcategory": "infrastructure-portuaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "cargo-ship"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "pause"
+        }
+      ]
+    },
+    {
+      "id": "car",
+      "labels": {
+        "en": "Car",
+        "fr": "Voiture"
+      },
+      "meaning": {
+        "fr": "Choisir un trajet en voiture."
+      },
+      "usage": {
+        "fr": "Choisir un trajet en voiture."
+      },
+      "keywords": {
+        "en": [
+          "automobile",
+          "car"
+        ],
+        "fr": [
+          "véhicule particulier",
+          "voiture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "automobile",
+          "car"
+        ],
+        "fr": [
+          "véhicule particulier",
+          "voiture"
+        ]
+      },
+      "related": [
+        "bus"
+      ]
+    },
+    {
+      "id": "cargo-ship",
+      "labels": {
+        "en": "Cargo ship",
+        "fr": "Cargo"
+      },
+      "meaning": {
+        "fr": "Identifier un transport maritime de marchandises."
+      },
+      "usage": {
+        "fr": "Identifier un transport maritime de marchandises."
+      },
+      "keywords": {
+        "en": [
+          "freighter",
+          "cargo ship"
+        ],
+        "fr": [
+          "fret maritime",
+          "cargo"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "freighter",
+          "cargo ship"
+        ],
+        "fr": [
+          "fret maritime",
+          "cargo"
+        ]
+      },
+      "related": [
+        "truck"
+      ]
+    },
+    {
+      "id": "container-crane",
+      "labels": {
+        "en": "Container crane",
+        "fr": "Portique à conteneurs"
+      },
+      "meaning": {
+        "fr": "Identifier un moyen de manutention portuaire."
+      },
+      "usage": {
+        "fr": "Identifier un moyen de manutention portuaire."
+      },
+      "keywords": {
+        "en": [
+          "ship to shore crane",
+          "container crane",
+          "harbor infrastructure",
+          "infrastructure portuaire"
+        ],
+        "fr": [
+          "grue de quai",
+          "portique à conteneurs",
+          "infrastructure portuaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "ship to shore crane",
+          "container crane"
+        ],
+        "fr": [
+          "grue de quai",
+          "portique à conteneurs"
+        ]
+      },
+      "related": [
+        "cargo-ship",
+        "status-success--filled"
+      ],
+      "subcategory": "infrastructure-portuaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "cargo-ship"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-success--filled"
+        }
+      ]
+    },
+    {
+      "id": "control-tower",
+      "labels": {
+        "en": "Control tower",
+        "fr": "Tour de contrôle"
+      },
+      "meaning": {
+        "fr": "Localiser la vigie sur un plan d’aéroport."
+      },
+      "usage": {
+        "fr": "Localiser la vigie sur un plan d’aéroport."
+      },
+      "keywords": {
+        "en": [
+          "air traffic tower",
+          "control tower",
+          "airport operations",
+          "operations aerogare"
+        ],
+        "fr": [
+          "vigie aéroportuaire",
+          "tour de contrôle",
+          "exploitation aéroportuaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "air traffic tower",
+          "control tower"
+        ],
+        "fr": [
+          "vigie aéroportuaire",
+          "tour de contrôle"
+        ]
+      },
+      "related": [
+        "shipment",
+        "lectern"
+      ],
+      "subcategory": "operations-aerogare",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shipment"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "lectern"
+        }
+      ]
+    },
+    {
+      "id": "dry-dock",
+      "labels": {
+        "en": "Dry dock",
+        "fr": "Cale sèche"
+      },
+      "meaning": {
+        "fr": "Affecter un navire à un bassin de maintenance."
+      },
+      "usage": {
+        "fr": "Affecter un navire à un bassin de maintenance."
+      },
+      "keywords": {
+        "en": [
+          "ship repair dock",
+          "dry dock",
+          "harbor infrastructure",
+          "infrastructure portuaire"
+        ],
+        "fr": [
+          "bassin de radoub",
+          "cale sèche",
+          "infrastructure portuaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "ship repair dock",
+          "dry dock"
+        ],
+        "fr": [
+          "bassin de radoub",
+          "cale sèche"
+        ]
+      },
+      "related": [
+        "cargo-ship",
+        "piano-keys"
+      ],
+      "subcategory": "infrastructure-portuaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "cargo-ship"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "piano-keys"
+        }
+      ]
+    },
+    {
+      "id": "ferry",
+      "labels": {
+        "en": "Ferry",
+        "fr": "Ferry"
+      },
+      "meaning": {
+        "fr": "Afficher une traversée pour passagers."
+      },
+      "usage": {
+        "fr": "Afficher une traversée pour passagers."
+      },
+      "keywords": {
+        "en": [
+          "passenger boat",
+          "ferry"
+        ],
+        "fr": [
+          "bac",
+          "ferry"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "passenger boat",
+          "ferry"
+        ],
+        "fr": [
+          "bac",
+          "ferry"
+        ]
+      },
+      "related": [
+        "cargo-ship"
+      ]
+    },
+    {
+      "id": "forklift",
+      "labels": {
+        "en": "Forklift",
+        "fr": "Chariot élévateur"
+      },
+      "meaning": {
+        "fr": "Identifier un engin de manutention."
+      },
+      "usage": {
+        "fr": "Identifier un engin de manutention."
+      },
+      "keywords": {
+        "en": [
+          "lift truck",
+          "forklift"
+        ],
+        "fr": [
+          "manutention",
+          "chariot élévateur"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "lift truck",
+          "forklift"
+        ],
+        "fr": [
+          "manutention",
+          "chariot élévateur"
+        ]
+      },
+      "related": [
+        "truck"
+      ]
+    },
+    {
+      "id": "freight-wagon",
+      "labels": {
+        "en": "Freight wagon",
+        "fr": "Wagon de marchandises"
+      },
+      "meaning": {
+        "fr": "Choisir un wagon destiné au fret en vrac."
+      },
+      "usage": {
+        "fr": "Choisir un wagon destiné au fret en vrac."
+      },
+      "keywords": {
+        "en": [
+          "gondola wagon",
+          "freight wagon",
+          "rail infrastructure",
+          "infrastructure ferroviaire"
+        ],
+        "fr": [
+          "wagon tombereau",
+          "wagon de marchandises",
+          "infrastructure ferroviaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "gondola wagon",
+          "freight wagon"
+        ],
+        "fr": [
+          "wagon tombereau",
+          "wagon de marchandises"
+        ]
+      },
+      "related": [
+        "traffic-light",
+        "lighting-truss"
+      ],
+      "subcategory": "infrastructure-ferroviaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "traffic-light"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "lighting-truss"
+        }
+      ]
+    },
+    {
+      "id": "fuel-pump",
+      "labels": {
+        "en": "Fuel pump",
+        "fr": "Pompe à essence"
+      },
+      "meaning": {
+        "fr": "Repérer une station de carburant."
+      },
+      "usage": {
+        "fr": "Repérer une station de carburant."
+      },
+      "keywords": {
+        "en": [
+          "gas station",
+          "fuel pump"
+        ],
+        "fr": [
+          "station-service",
+          "pompe à essence"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "gas station",
+          "fuel pump"
+        ],
+        "fr": [
+          "station-service",
+          "pompe à essence"
+        ]
+      },
+      "related": [
+        "car"
+      ]
+    },
+    {
+      "id": "ground-power-unit",
+      "labels": {
+        "en": "Ground power unit",
+        "fr": "Groupe de parc"
+      },
+      "meaning": {
+        "fr": "Affecter une unité électrique à un avion stationné."
+      },
+      "usage": {
+        "fr": "Affecter une unité électrique à un avion stationné."
+      },
+      "keywords": {
+        "en": [
+          "aircraft ground power",
+          "ground power unit",
+          "airport operations",
+          "operations aerogare"
+        ],
+        "fr": [
+          "alimentation avion au sol",
+          "groupe de parc",
+          "exploitation aéroportuaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "aircraft ground power",
+          "ground power unit"
+        ],
+        "fr": [
+          "alimentation avion au sol",
+          "groupe de parc"
+        ]
+      },
+      "related": [
+        "shipment",
+        "hardware-token"
+      ],
+      "subcategory": "operations-aerogare",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shipment"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "hardware-token"
+        }
+      ]
+    },
+    {
+      "id": "hand-truck",
+      "labels": {
+        "en": "Hand truck",
+        "fr": "Diable de manutention"
+      },
+      "meaning": {
+        "fr": "Manutentionner des colis à la livraison."
+      },
+      "usage": {
+        "fr": "Manutentionner des colis à la livraison."
+      },
+      "keywords": {
+        "en": [
+          "dolly",
+          "hand truck"
+        ],
+        "fr": [
+          "chariot à main",
+          "diable de manutention"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "dolly",
+          "hand truck"
+        ],
+        "fr": [
+          "chariot à main",
+          "diable de manutention"
+        ]
+      },
+      "related": [
+        "forklift"
+      ]
+    },
+    {
+      "id": "jet-bridge",
+      "labels": {
+        "en": "Jet bridge",
+        "fr": "Passerelle télescopique"
+      },
+      "meaning": {
+        "fr": "Indiquer un embarquement directement depuis l’aérogare."
+      },
+      "usage": {
+        "fr": "Indiquer un embarquement directement depuis l’aérogare."
+      },
+      "keywords": {
+        "en": [
+          "airbridge",
+          "jet bridge",
+          "airport operations",
+          "operations aerogare"
+        ],
+        "fr": [
+          "passerelle d’aérogare",
+          "passerelle télescopique",
+          "exploitation aéroportuaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "airbridge",
+          "jet bridge"
+        ],
+        "fr": [
+          "passerelle d’aérogare",
+          "passerelle télescopique"
+        ]
+      },
+      "related": [
+        "shipment",
+        "monochrome-mode"
+      ],
+      "subcategory": "operations-aerogare",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shipment"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "monochrome-mode"
+        }
+      ]
+    },
+    {
+      "id": "level-crossing",
+      "labels": {
+        "en": "Level crossing",
+        "fr": "Passage à niveau"
+      },
+      "meaning": {
+        "fr": "Signaler un croisement entre route et voie ferrée."
+      },
+      "usage": {
+        "fr": "Signaler un croisement entre route et voie ferrée."
+      },
+      "keywords": {
+        "en": [
+          "level crossing",
+          "rail infrastructure",
+          "infrastructure ferroviaire"
+        ],
+        "fr": [
+          "barrière ferroviaire",
+          "passage à niveau",
+          "infrastructure ferroviaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "level crossing"
+        ],
+        "fr": [
+          "barrière ferroviaire",
+          "passage à niveau"
+        ]
+      },
+      "related": [
+        "traffic-light",
+        "boarding-gangway"
+      ],
+      "subcategory": "infrastructure-ferroviaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "traffic-light"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "boarding-gangway"
+        }
+      ]
+    },
+    {
+      "id": "lighthouse",
+      "labels": {
+        "en": "Lighthouse",
+        "fr": "Phare côtier"
+      },
+      "meaning": {
+        "fr": "Repérer un phare sur une carte maritime."
+      },
+      "usage": {
+        "fr": "Repérer un phare sur une carte maritime."
+      },
+      "keywords": {
+        "en": [
+          "coastal beacon",
+          "lighthouse",
+          "harbor infrastructure",
+          "infrastructure portuaire"
+        ],
+        "fr": [
+          "feu de côte",
+          "phare côtier",
+          "infrastructure portuaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "coastal beacon",
+          "lighthouse"
+        ],
+        "fr": [
+          "feu de côte",
+          "phare côtier"
+        ]
+      },
+      "related": [
+        "cargo-ship",
+        "game-pawn"
+      ],
+      "subcategory": "infrastructure-portuaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "cargo-ship"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "game-pawn"
+        }
+      ]
+    },
+    {
+      "id": "mooring-bollard",
+      "labels": {
+        "en": "Mooring bollard",
+        "fr": "Bollard d’amarrage"
+      },
+      "meaning": {
+        "fr": "Identifier un point fixe d’amarrage à quai."
+      },
+      "usage": {
+        "fr": "Identifier un point fixe d’amarrage à quai."
+      },
+      "keywords": {
+        "en": [
+          "mooring post",
+          "mooring bollard",
+          "harbor infrastructure",
+          "infrastructure portuaire"
+        ],
+        "fr": [
+          "bitte de quai",
+          "bollard d’amarrage",
+          "infrastructure portuaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "mooring post",
+          "mooring bollard"
+        ],
+        "fr": [
+          "bitte de quai",
+          "bollard d’amarrage"
+        ]
+      },
+      "related": [
+        "cargo-ship",
+        "status-warning--filled"
+      ],
+      "subcategory": "infrastructure-portuaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "cargo-ship"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-warning--filled"
+        }
+      ]
+    },
+    {
+      "id": "motorbike",
+      "labels": {
+        "en": "Motorbike",
+        "fr": "Moto"
+      },
+      "meaning": {
+        "fr": "Sélectionner un coursier à moto."
+      },
+      "usage": {
+        "fr": "Sélectionner un coursier à moto."
+      },
+      "keywords": {
+        "en": [
+          "motorcycle",
+          "motorbike"
+        ],
+        "fr": [
+          "deux-roues motorisé",
+          "moto"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "motorcycle",
+          "motorbike"
+        ],
+        "fr": [
+          "deux-roues motorisé",
+          "moto"
+        ]
+      },
+      "related": [
+        "bicycle"
+      ]
+    },
+    {
+      "id": "navigation-buoy",
+      "labels": {
+        "en": "Navigation buoy",
+        "fr": "Bouée de balisage"
+      },
+      "meaning": {
+        "fr": "Afficher une marque flottante du chenal."
+      },
+      "usage": {
+        "fr": "Afficher une marque flottante du chenal."
+      },
+      "keywords": {
+        "en": [
+          "channel marker",
+          "navigation buoy",
+          "harbor infrastructure",
+          "infrastructure portuaire"
+        ],
+        "fr": [
+          "balise flottante",
+          "bouée de balisage",
+          "infrastructure portuaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "channel marker",
+          "navigation buoy"
+        ],
+        "fr": [
+          "balise flottante",
+          "bouée de balisage"
+        ]
+      },
+      "related": [
+        "cargo-ship",
+        "survey-benchmark"
+      ],
+      "subcategory": "infrastructure-portuaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "cargo-ship"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "survey-benchmark"
+        }
+      ]
+    },
+    {
+      "id": "overhead-catenary",
+      "labels": {
+        "en": "Overhead catenary",
+        "fr": "Caténaire"
+      },
+      "meaning": {
+        "fr": "Localiser l’alimentation électrique aérienne d’une voie."
+      },
+      "usage": {
+        "fr": "Localiser l’alimentation électrique aérienne d’une voie."
+      },
+      "keywords": {
+        "en": [
+          "rail overhead line",
+          "overhead catenary",
+          "rail infrastructure",
+          "infrastructure ferroviaire"
+        ],
+        "fr": [
+          "ligne aérienne de traction",
+          "caténaire",
+          "infrastructure ferroviaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "rail overhead line",
+          "overhead catenary"
+        ],
+        "fr": [
+          "ligne aérienne de traction",
+          "caténaire"
+        ]
+      },
+      "related": [
+        "traffic-light",
+        "weaving-loom"
+      ],
+      "subcategory": "infrastructure-ferroviaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "traffic-light"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "weaving-loom"
+        }
+      ]
+    },
+    {
+      "id": "pallet",
+      "labels": {
+        "en": "Pallet",
+        "fr": "Palette"
+      },
+      "meaning": {
+        "fr": "Identifier une unité de manutention."
+      },
+      "usage": {
+        "fr": "Identifier une unité de manutention."
+      },
+      "keywords": {
+        "en": [
+          "shipping pallet",
+          "pallet"
+        ],
+        "fr": [
+          "palette de transport",
+          "palette"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "shipping pallet",
+          "pallet"
+        ],
+        "fr": [
+          "palette de transport",
+          "palette"
+        ]
+      },
+      "related": [
+        "shipment"
+      ]
+    },
+    {
+      "id": "parking",
+      "labels": {
+        "en": "Parking",
+        "fr": "Stationnement"
+      },
+      "meaning": {
+        "fr": "Repérer une zone de stationnement."
+      },
+      "usage": {
+        "fr": "Repérer une zone de stationnement."
+      },
+      "keywords": {
+        "en": [
+          "car park",
+          "parking"
+        ],
+        "fr": [
+          "parking",
+          "stationnement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "car park",
+          "parking"
+        ],
+        "fr": [
+          "parking",
+          "stationnement"
+        ]
+      },
+      "related": [
+        "car"
+      ]
+    },
+    {
+      "id": "pushback-tug",
+      "labels": {
+        "en": "Pushback tug",
+        "fr": "Tracteur de repoussage"
+      },
+      "meaning": {
+        "fr": "Affecter un tracteur de repoussage au départ."
+      },
+      "usage": {
+        "fr": "Affecter un tracteur de repoussage au départ."
+      },
+      "keywords": {
+        "en": [
+          "aircraft tow tractor",
+          "pushback tug",
+          "airport operations",
+          "operations aerogare"
+        ],
+        "fr": [
+          "tracteur de piste",
+          "tracteur de repoussage",
+          "exploitation aéroportuaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "aircraft tow tractor",
+          "pushback tug"
+        ],
+        "fr": [
+          "tracteur de piste",
+          "tracteur de repoussage"
+        ]
+      },
+      "related": [
+        "shipment",
+        "tile-rack"
+      ],
+      "subcategory": "operations-aerogare",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shipment"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "tile-rack"
+        }
+      ]
+    },
+    {
+      "id": "rail-coupler",
+      "labels": {
+        "en": "Rail coupler",
+        "fr": "Attelage ferroviaire"
+      },
+      "meaning": {
+        "fr": "Identifier la liaison entre deux wagons."
+      },
+      "usage": {
+        "fr": "Identifier la liaison entre deux wagons."
+      },
+      "keywords": {
+        "en": [
+          "wagon coupler",
+          "rail coupler",
+          "rail infrastructure",
+          "infrastructure ferroviaire"
+        ],
+        "fr": [
+          "accouplement de wagons",
+          "attelage ferroviaire",
+          "infrastructure ferroviaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "wagon coupler",
+          "rail coupler"
+        ],
+        "fr": [
+          "accouplement de wagons",
+          "attelage ferroviaire"
+        ]
+      },
+      "related": [
+        "traffic-light",
+        "ticket-roll"
+      ],
+      "subcategory": "infrastructure-ferroviaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "traffic-light"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "ticket-roll"
+        }
+      ]
+    },
+    {
+      "id": "rail-platform",
+      "labels": {
+        "en": "Rail platform",
+        "fr": "Quai ferroviaire"
+      },
+      "meaning": {
+        "fr": "Repérer le quai d’accès aux trains."
+      },
+      "usage": {
+        "fr": "Repérer le quai d’accès aux trains."
+      },
+      "keywords": {
+        "en": [
+          "station platform",
+          "rail platform",
+          "rail infrastructure",
+          "infrastructure ferroviaire"
+        ],
+        "fr": [
+          "quai de gare",
+          "quai ferroviaire",
+          "infrastructure ferroviaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "station platform",
+          "rail platform"
+        ],
+        "fr": [
+          "quai de gare",
+          "quai ferroviaire"
+        ]
+      },
+      "related": [
+        "traffic-light",
+        "rail-sleeper"
+      ],
+      "subcategory": "infrastructure-ferroviaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "traffic-light"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "rail-sleeper"
+        }
+      ]
+    },
+    {
+      "id": "rail-sleeper",
+      "labels": {
+        "en": "Rail sleeper",
+        "fr": "Traverse de voie"
+      },
+      "meaning": {
+        "fr": "Repérer les traverses à inspecter sur un tronçon."
+      },
+      "usage": {
+        "fr": "Repérer les traverses à inspecter sur un tronçon."
+      },
+      "keywords": {
+        "en": [
+          "railroad tie",
+          "rail sleeper",
+          "rail infrastructure",
+          "infrastructure ferroviaire"
+        ],
+        "fr": [
+          "traverse ferroviaire",
+          "traverse de voie",
+          "infrastructure ferroviaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "railroad tie",
+          "rail sleeper"
+        ],
+        "fr": [
+          "traverse ferroviaire",
+          "traverse de voie"
+        ]
+      },
+      "related": [
+        "traffic-light",
+        "artboard"
+      ],
+      "subcategory": "infrastructure-ferroviaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "traffic-light"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "artboard"
+        }
+      ]
+    },
+    {
+      "id": "rail-switch",
+      "labels": {
+        "en": "Rail switch",
+        "fr": "Aiguillage"
+      },
+      "meaning": {
+        "fr": "Localiser un appareil de voie sur un réseau."
+      },
+      "usage": {
+        "fr": "Localiser un appareil de voie sur un réseau."
+      },
+      "keywords": {
+        "en": [
+          "track turnout",
+          "rail switch",
+          "rail infrastructure",
+          "infrastructure ferroviaire"
+        ],
+        "fr": [
+          "bifurcation ferroviaire",
+          "aiguillage",
+          "infrastructure ferroviaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "track turnout",
+          "rail switch"
+        ],
+        "fr": [
+          "bifurcation ferroviaire",
+          "aiguillage"
+        ]
+      },
+      "related": [
+        "traffic-light",
+        "checkerboard"
+      ],
+      "subcategory": "infrastructure-ferroviaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "traffic-light"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "checkerboard"
+        }
+      ]
+    },
+    {
+      "id": "road",
+      "labels": {
+        "en": "Road",
+        "fr": "Route"
+      },
+      "meaning": {
+        "fr": "Représenter une voie carrossable."
+      },
+      "usage": {
+        "fr": "Représenter une voie carrossable."
+      },
+      "keywords": {
+        "en": [
+          "highway",
+          "road"
+        ],
+        "fr": [
+          "chaussée",
+          "route"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "highway",
+          "road"
+        ],
+        "fr": [
+          "chaussée",
+          "route"
+        ]
+      },
+      "related": [
+        "signpost"
+      ]
+    },
+    {
+      "id": "route-itinerary",
+      "labels": {
+        "en": "Route itinerary",
+        "fr": "Itinéraire"
+      },
+      "meaning": {
+        "fr": "Consulter le parcours entre deux arrêts."
+      },
+      "usage": {
+        "fr": "Consulter le parcours entre deux arrêts."
+      },
+      "keywords": {
+        "en": [
+          "trip route",
+          "route itinerary"
+        ],
+        "fr": [
+          "trajet",
+          "itinéraire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "trip route",
+          "route itinerary"
+        ],
+        "fr": [
+          "trajet",
+          "itinéraire"
+        ]
+      },
+      "related": [
+        "location-pin"
+      ]
+    },
+    {
+      "id": "runway",
+      "labels": {
+        "en": "Runway",
+        "fr": "Piste d’atterrissage"
+      },
+      "meaning": {
+        "fr": "Identifier une piste sur un plan d’exploitation."
+      },
+      "usage": {
+        "fr": "Identifier une piste sur un plan d’exploitation."
+      },
+      "keywords": {
+        "en": [
+          "airfield runway",
+          "runway",
+          "airport operations",
+          "operations aerogare"
+        ],
+        "fr": [
+          "piste d’aérodrome",
+          "piste d’atterrissage",
+          "exploitation aéroportuaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "airfield runway",
+          "runway"
+        ],
+        "fr": [
+          "piste d’aérodrome",
+          "piste d’atterrissage"
+        ]
+      },
+      "related": [
+        "shipment",
+        "sandwich-board"
+      ],
+      "subcategory": "operations-aerogare",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shipment"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "sandwich-board"
+        }
+      ]
+    },
+    {
+      "id": "shipping-container",
+      "labels": {
+        "en": "Shipping container",
+        "fr": "Conteneur maritime"
+      },
+      "meaning": {
+        "fr": "Suivre un conteneur intermodal."
+      },
+      "usage": {
+        "fr": "Suivre un conteneur intermodal."
+      },
+      "keywords": {
+        "en": [
+          "freight container",
+          "shipping container"
+        ],
+        "fr": [
+          "caisse de fret",
+          "conteneur maritime"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "freight container",
+          "shipping container"
+        ],
+        "fr": [
+          "caisse de fret",
+          "conteneur maritime"
+        ]
+      },
+      "related": [
+        "container"
+      ]
+    },
+    {
+      "id": "suitcase",
+      "labels": {
+        "en": "Suitcase",
+        "fr": "Valise"
+      },
+      "meaning": {
+        "fr": "Ouvrir les informations bagages."
+      },
+      "usage": {
+        "fr": "Ouvrir les informations bagages."
+      },
+      "keywords": {
+        "en": [
+          "luggage",
+          "suitcase"
+        ],
+        "fr": [
+          "bagage",
+          "valise"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "luggage",
+          "suitcase"
+        ],
+        "fr": [
+          "bagage",
+          "valise"
+        ]
+      },
+      "related": [
+        "backpack"
+      ]
+    },
+    {
+      "id": "taxiway",
+      "labels": {
+        "en": "Taxiway",
+        "fr": "Voie de circulation avion"
+      },
+      "meaning": {
+        "fr": "Afficher la liaison de roulage entre piste et aire de trafic."
+      },
+      "usage": {
+        "fr": "Afficher la liaison de roulage entre piste et aire de trafic."
+      },
+      "keywords": {
+        "en": [
+          "aircraft taxi lane",
+          "taxiway",
+          "airport operations",
+          "operations aerogare"
+        ],
+        "fr": [
+          "taxiway",
+          "voie de circulation avion",
+          "exploitation aéroportuaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "aircraft taxi lane",
+          "taxiway"
+        ],
+        "fr": [
+          "taxiway",
+          "voie de circulation avion"
+        ]
+      },
+      "related": [
+        "shipment",
+        "scaffold"
+      ],
+      "subcategory": "operations-aerogare",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shipment"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "scaffold"
+        }
+      ]
+    },
+    {
+      "id": "ticket",
+      "labels": {
+        "en": "Ticket",
+        "fr": "Billet de transport"
+      },
+      "meaning": {
+        "fr": "Afficher un titre d’accès ou de transport."
+      },
+      "usage": {
+        "fr": "Afficher un titre d’accès ou de transport."
+      },
+      "keywords": {
+        "en": [
+          "boarding ticket",
+          "ticket"
+        ],
+        "fr": [
+          "titre de transport",
+          "billet de transport"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "boarding ticket",
+          "ticket"
+        ],
+        "fr": [
+          "titre de transport",
+          "billet de transport"
+        ]
+      },
+      "related": [
+        "coupon"
+      ]
+    },
+    {
+      "id": "traffic-cone",
+      "labels": {
+        "en": "Traffic cone",
+        "fr": "Cône de chantier"
+      },
+      "meaning": {
+        "fr": "Signaler une zone en travaux."
+      },
+      "usage": {
+        "fr": "Signaler une zone en travaux."
+      },
+      "keywords": {
+        "en": [
+          "roadworks",
+          "traffic cone"
+        ],
+        "fr": [
+          "balise de chantier",
+          "cône de chantier"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "roadworks",
+          "traffic cone"
+        ],
+        "fr": [
+          "balise de chantier",
+          "cône de chantier"
+        ]
+      },
+      "related": [
+        "road"
+      ]
+    },
+    {
+      "id": "traffic-light",
+      "labels": {
+        "en": "Traffic light",
+        "fr": "Feu tricolore"
+      },
+      "meaning": {
+        "fr": "Repérer un feu de circulation."
+      },
+      "usage": {
+        "fr": "Repérer un feu de circulation."
+      },
+      "keywords": {
+        "en": [
+          "traffic signal",
+          "traffic light"
+        ],
+        "fr": [
+          "signalisation routière",
+          "feu tricolore"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "traffic signal",
+          "traffic light"
+        ],
+        "fr": [
+          "signalisation routière",
+          "feu tricolore"
+        ]
+      },
+      "related": [
+        "status-live-pulse"
+      ]
+    },
+    {
+      "id": "train",
+      "labels": {
+        "en": "Train",
+        "fr": "Train"
+      },
+      "meaning": {
+        "fr": "Consulter les départs ferroviaires."
+      },
+      "usage": {
+        "fr": "Consulter les départs ferroviaires."
+      },
+      "keywords": {
+        "en": [
+          "rail",
+          "train"
+        ],
+        "fr": [
+          "chemin de fer",
+          "train"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "rail",
+          "train"
+        ],
+        "fr": [
+          "chemin de fer",
+          "train"
+        ]
+      },
+      "related": [
+        "bus"
+      ]
+    },
+    {
+      "id": "truck",
+      "labels": {
+        "en": "Truck",
+        "fr": "Camion"
+      },
+      "meaning": {
+        "fr": "Suivre un transport de fret routier."
+      },
+      "usage": {
+        "fr": "Suivre un transport de fret routier."
+      },
+      "keywords": {
+        "en": [
+          "lorry",
+          "truck"
+        ],
+        "fr": [
+          "poids lourd",
+          "camion"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "lorry",
+          "truck"
+        ],
+        "fr": [
+          "poids lourd",
+          "camion"
+        ]
+      },
+      "related": [
+        "shipment"
+      ]
+    },
+    {
+      "id": "tugboat",
+      "labels": {
+        "en": "Tugboat",
+        "fr": "Remorqueur portuaire"
+      },
+      "meaning": {
+        "fr": "Planifier l’assistance d’un remorqueur."
+      },
+      "usage": {
+        "fr": "Planifier l’assistance d’un remorqueur."
+      },
+      "keywords": {
+        "en": [
+          "harbor tug",
+          "tugboat",
+          "harbor infrastructure",
+          "infrastructure portuaire"
+        ],
+        "fr": [
+          "bateau d’assistance",
+          "remorqueur portuaire",
+          "infrastructure portuaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "harbor tug",
+          "tugboat"
+        ],
+        "fr": [
+          "bateau d’assistance",
+          "remorqueur portuaire"
+        ]
+      },
+      "related": [
+        "cargo-ship",
+        "status-warning--filled"
+      ],
+      "subcategory": "infrastructure-portuaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "cargo-ship"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-warning--filled"
+        }
+      ]
+    },
+    {
+      "id": "warehouse",
+      "labels": {
+        "en": "Warehouse",
+        "fr": "Entrepôt"
+      },
+      "meaning": {
+        "fr": "Localiser un site de stockage."
+      },
+      "usage": {
+        "fr": "Localiser un site de stockage."
+      },
+      "keywords": {
+        "en": [
+          "depot",
+          "warehouse"
+        ],
+        "fr": [
+          "dépôt logistique",
+          "entrepôt"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "depot",
+          "warehouse"
+        ],
+        "fr": [
+          "dépôt logistique",
+          "entrepôt"
+        ]
+      },
+      "related": [
+        "inventory"
+      ]
+    },
+    {
+      "id": "weighbridge",
+      "labels": {
+        "en": "Weighbridge",
+        "fr": "Pont-bascule"
+      },
+      "meaning": {
+        "fr": "Consulter une pesée de fret."
+      },
+      "usage": {
+        "fr": "Consulter une pesée de fret."
+      },
+      "keywords": {
+        "en": [
+          "vehicle scale",
+          "weighbridge"
+        ],
+        "fr": [
+          "pesage de véhicule",
+          "pont-bascule"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "vehicle scale",
+          "weighbridge"
+        ],
+        "fr": [
+          "pesage de véhicule",
+          "pont-bascule"
+        ]
+      },
+      "related": [
+        "weight-scale"
+      ]
+    },
+    {
+      "id": "windsock",
+      "labels": {
+        "en": "Windsock",
+        "fr": "Manche à air"
+      },
+      "meaning": {
+        "fr": "Repérer l’indicateur visuel de vent sur l’aérodrome."
+      },
+      "usage": {
+        "fr": "Repérer l’indicateur visuel de vent sur l’aérodrome."
+      },
+      "keywords": {
+        "en": [
+          "airfield windsock",
+          "windsock",
+          "airport operations",
+          "operations aerogare"
+        ],
+        "fr": [
+          "indicateur de vent",
+          "manche à air",
+          "exploitation aéroportuaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "airfield windsock",
+          "windsock"
+        ],
+        "fr": [
+          "indicateur de vent",
+          "manche à air"
+        ]
+      },
+      "related": [
+        "shipment",
+        "overhead-catenary"
+      ],
+      "subcategory": "operations-aerogare",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shipment"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "overhead-catenary"
+        }
+      ]
+    }
+  ]
+}

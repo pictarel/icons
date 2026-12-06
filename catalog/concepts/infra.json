@@ -1,0 +1,2681 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "infra",
+  "concepts": [
+    {
+      "id": "active-standby",
+      "labels": {
+        "en": "Active standby",
+        "fr": "Secours actif-passif"
+      },
+      "meaning": {
+        "fr": "Identifier la voie de secours d’un service."
+      },
+      "usage": {
+        "fr": "Identifier la voie de secours d’un service."
+      },
+      "keywords": {
+        "en": [
+          "hot standby",
+          "active standby",
+          "distributed systems",
+          "topologies"
+        ],
+        "fr": [
+          "secours actif-passif",
+          "réseaux distribués"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "hot standby",
+          "active standby"
+        ],
+        "fr": [
+          "secours actif-passif"
+        ]
+      },
+      "related": [
+        "network-topology",
+        "workflow-diamond"
+      ],
+      "subcategory": "topologies",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "network-topology"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "workflow-diamond"
+        }
+      ]
+    },
+    {
+      "id": "autoscale",
+      "labels": {
+        "en": "Autoscale",
+        "fr": "Mise à l’échelle automatique"
+      },
+      "meaning": {
+        "fr": "Ajuster la capacité en fonction de la charge."
+      },
+      "usage": {
+        "fr": "Ajuster la capacité en fonction de la charge."
+      },
+      "keywords": {
+        "en": [
+          "elastic scaling",
+          "autoscale",
+          "cloud operations",
+          "systemes distribues"
+        ],
+        "fr": [
+          "mise à l’échelle automatique",
+          "exploitation de services"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "elastic scaling",
+          "autoscale"
+        ],
+        "fr": [
+          "mise à l’échelle automatique"
+        ]
+      },
+      "related": [
+        "server",
+        "building-section"
+      ],
+      "subcategory": "systemes-distribues",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "server"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "building-section"
+        }
+      ]
+    },
+    {
+      "id": "backup",
+      "labels": {
+        "en": "Backup",
+        "fr": "Sauvegarde de données"
+      },
+      "meaning": {
+        "fr": "Conserver une copie récupérable d’un ensemble de données."
+      },
+      "usage": {
+        "fr": "Conserver une copie récupérable d’un ensemble de données."
+      },
+      "keywords": {
+        "en": [
+          "backup",
+          "snapshot"
+        ],
+        "fr": [
+          "sauvegarde",
+          "copie de sécurité"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "backup",
+          "snapshot"
+        ],
+        "fr": [
+          "sauvegarde",
+          "copie de sécurité"
+        ]
+      },
+      "related": [
+        "database",
+        "network-topology"
+      ]
+    },
+    {
+      "id": "bandwidth",
+      "labels": {
+        "en": "Bandwidth",
+        "fr": "Bande passante"
+      },
+      "meaning": {
+        "fr": "Mesurer une capacité de transmission."
+      },
+      "usage": {
+        "fr": "Mesurer une capacité de transmission."
+      },
+      "keywords": {
+        "en": [
+          "network throughput",
+          "bandwidth",
+          "cloud operations",
+          "systemes distribues"
+        ],
+        "fr": [
+          "bande passante",
+          "exploitation de services"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "network throughput",
+          "bandwidth"
+        ],
+        "fr": [
+          "bande passante"
+        ]
+      },
+      "related": [
+        "server",
+        "message-queue"
+      ],
+      "subcategory": "systemes-distribues",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "server"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "message-queue"
+        }
+      ]
+    },
+    {
+      "id": "block-storage",
+      "labels": {
+        "en": "Block storage",
+        "fr": "Stockage en blocs"
+      },
+      "meaning": {
+        "fr": "Provisionner des volumes adressés par blocs."
+      },
+      "usage": {
+        "fr": "Provisionner des volumes adressés par blocs."
+      },
+      "keywords": {
+        "en": [
+          "block device",
+          "block storage",
+          "cloud operations",
+          "systemes distribues"
+        ],
+        "fr": [
+          "stockage en blocs",
+          "exploitation de services"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "block device",
+          "block storage"
+        ],
+        "fr": [
+          "stockage en blocs"
+        ]
+      },
+      "related": [
+        "server",
+        "firewall"
+      ],
+      "subcategory": "systemes-distribues",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "server"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "firewall"
+        }
+      ]
+    },
+    {
+      "id": "blue-green",
+      "labels": {
+        "en": "Blue green",
+        "fr": "Bascule entre environnements"
+      },
+      "meaning": {
+        "fr": "Basculer entre deux environnements complets."
+      },
+      "usage": {
+        "fr": "Basculer entre deux environnements complets."
+      },
+      "keywords": {
+        "en": [
+          "blue green deployment",
+          "blue green",
+          "cloud operations",
+          "systemes distribues"
+        ],
+        "fr": [
+          "bascule entre environnements",
+          "exploitation de services"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "blue green deployment",
+          "blue green"
+        ],
+        "fr": [
+          "bascule entre environnements"
+        ]
+      },
+      "related": [
+        "server",
+        "share"
+      ],
+      "subcategory": "systemes-distribues",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "server"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "share"
+        }
+      ]
+    },
+    {
+      "id": "cache",
+      "labels": {
+        "en": "Cache",
+        "fr": "Cache applicatif"
+      },
+      "meaning": {
+        "fr": "Identifier une couche de données à accès rapide."
+      },
+      "usage": {
+        "fr": "Identifier une couche de données à accès rapide."
+      },
+      "keywords": {
+        "en": [
+          "fast storage",
+          "cache"
+        ],
+        "fr": [
+          "mémoire cache",
+          "cache applicatif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "fast storage",
+          "cache"
+        ],
+        "fr": [
+          "mémoire cache",
+          "cache applicatif"
+        ]
+      },
+      "related": [
+        "database"
+      ]
+    },
+    {
+      "id": "canary-release",
+      "labels": {
+        "en": "Canary release",
+        "fr": "Déploiement canari"
+      },
+      "meaning": {
+        "fr": "Envoyer une petite fraction du trafic vers une révision."
+      },
+      "usage": {
+        "fr": "Envoyer une petite fraction du trafic vers une révision."
+      },
+      "keywords": {
+        "en": [
+          "canary rollout",
+          "canary release",
+          "cloud operations",
+          "systemes distribues"
+        ],
+        "fr": [
+          "déploiement canari",
+          "exploitation de services"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "canary rollout",
+          "canary release"
+        ],
+        "fr": [
+          "déploiement canari"
+        ]
+      },
+      "related": [
+        "server",
+        "status-success--filled"
+      ],
+      "subcategory": "systemes-distribues",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "server"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-success--filled"
+        }
+      ]
+    },
+    {
+      "id": "circuit-breaker",
+      "labels": {
+        "en": "Circuit breaker",
+        "fr": "Disjoncteur logiciel"
+      },
+      "meaning": {
+        "fr": "Indiquer la suspension temporaire des appels."
+      },
+      "usage": {
+        "fr": "Indiquer la suspension temporaire des appels."
+      },
+      "keywords": {
+        "en": [
+          "open circuit",
+          "circuit breaker",
+          "distributed systems",
+          "topologies"
+        ],
+        "fr": [
+          "disjoncteur logiciel",
+          "réseaux distribués"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "open circuit",
+          "circuit breaker"
+        ],
+        "fr": [
+          "disjoncteur logiciel"
+        ]
+      },
+      "related": [
+        "network-topology",
+        "motorbike"
+      ],
+      "subcategory": "topologies",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "network-topology"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "motorbike"
+        }
+      ]
+    },
+    {
+      "id": "cloud-connected",
+      "labels": {
+        "en": "Cloud connected",
+        "fr": "Cloud en ligne"
+      },
+      "meaning": {
+        "fr": "Afficher une connexion au service cloud disponible."
+      },
+      "usage": {
+        "fr": "Afficher une connexion au service cloud disponible."
+      },
+      "keywords": {
+        "en": [
+          "online",
+          "connected cloud"
+        ],
+        "fr": [
+          "connecté",
+          "nuage"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "online",
+          "connected cloud"
+        ],
+        "fr": [
+          "connecté",
+          "nuage"
+        ]
+      },
+      "related": [
+        "cloud-offline"
+      ]
+    },
+    {
+      "id": "cloud-offline",
+      "labels": {
+        "en": "Cloud offline",
+        "fr": "Cloud hors ligne"
+      },
+      "meaning": {
+        "fr": "Indiquer qu’un service distant est injoignable."
+      },
+      "usage": {
+        "fr": "Indiquer qu’un service distant est injoignable."
+      },
+      "keywords": {
+        "en": [
+          "offline",
+          "disconnected cloud"
+        ],
+        "fr": [
+          "nuage déconnecté",
+          "hors ligne"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "offline",
+          "disconnected cloud"
+        ],
+        "fr": [
+          "nuage déconnecté",
+          "hors ligne"
+        ]
+      },
+      "related": [
+        "server"
+      ]
+    },
+    {
+      "id": "container",
+      "labels": {
+        "en": "Container",
+        "fr": "Conteneur logiciel"
+      },
+      "meaning": {
+        "fr": "Représenter une unité isolée de déploiement."
+      },
+      "usage": {
+        "fr": "Représenter une unité isolée de déploiement."
+      },
+      "keywords": {
+        "en": [
+          "container",
+          "workload"
+        ],
+        "fr": [
+          "conteneur",
+          "charge isolée"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "container",
+          "workload"
+        ],
+        "fr": [
+          "conteneur",
+          "charge isolée"
+        ]
+      },
+      "related": [
+        "sdk-package"
+      ]
+    },
+    {
+      "id": "container-pod",
+      "labels": {
+        "en": "Container pod",
+        "fr": "Groupe de conteneurs"
+      },
+      "meaning": {
+        "fr": "Identifier des conteneurs partageant une unité d’exécution."
+      },
+      "usage": {
+        "fr": "Identifier des conteneurs partageant une unité d’exécution."
+      },
+      "keywords": {
+        "en": [
+          "pod workload",
+          "container pod",
+          "cloud operations",
+          "systemes distribues"
+        ],
+        "fr": [
+          "groupe de conteneurs",
+          "exploitation de services"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "pod workload",
+          "container pod"
+        ],
+        "fr": [
+          "groupe de conteneurs"
+        ]
+      },
+      "related": [
+        "server",
+        "magnetic-field"
+      ],
+      "subcategory": "systemes-distribues",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "server"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "magnetic-field"
+        }
+      ]
+    },
+    {
+      "id": "daisy-chain",
+      "labels": {
+        "en": "Daisy chain",
+        "fr": "Chaînage en série"
+      },
+      "meaning": {
+        "fr": "Identifier des équipements reliés successivement."
+      },
+      "usage": {
+        "fr": "Identifier des équipements reliés successivement."
+      },
+      "keywords": {
+        "en": [
+          "serial chain",
+          "daisy chain",
+          "distributed systems",
+          "topologies"
+        ],
+        "fr": [
+          "chaînage en série",
+          "réseaux distribués"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "serial chain",
+          "daisy chain"
+        ],
+        "fr": [
+          "chaînage en série"
+        ]
+      },
+      "related": [
+        "network-topology",
+        "book-docs"
+      ],
+      "subcategory": "topologies",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "network-topology"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "book-docs"
+        }
+      ]
+    },
+    {
+      "id": "database",
+      "labels": {
+        "en": "Database",
+        "fr": "Base de données"
+      },
+      "meaning": {
+        "fr": "Représenter une base de données persistante."
+      },
+      "usage": {
+        "fr": "Représenter une base de données persistante."
+      },
+      "keywords": {
+        "en": [
+          "storage",
+          "SQL"
+        ],
+        "fr": [
+          "données",
+          "stockage"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "storage",
+          "SQL"
+        ],
+        "fr": [
+          "données",
+          "stockage"
+        ]
+      },
+      "related": [
+        "layers-stack"
+      ]
+    },
+    {
+      "id": "dead-letter-queue",
+      "labels": {
+        "en": "Dead letter queue",
+        "fr": "File de rejets"
+      },
+      "meaning": {
+        "fr": "Consulter les messages dont le traitement a échoué."
+      },
+      "usage": {
+        "fr": "Consulter les messages dont le traitement a échoué."
+      },
+      "keywords": {
+        "en": [
+          "DLQ",
+          "dead letter queue",
+          "cloud operations",
+          "systemes distribues"
+        ],
+        "fr": [
+          "file de rejets",
+          "exploitation de services"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "DLQ",
+          "dead letter queue"
+        ],
+        "fr": [
+          "file de rejets"
+        ]
+      },
+      "related": [
+        "server",
+        "status-success--filled"
+      ],
+      "subcategory": "systemes-distribues",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "server"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-success--filled"
+        }
+      ]
+    },
+    {
+      "id": "diagnostic-health",
+      "labels": {
+        "en": "Diagnostic health",
+        "fr": "Santé système"
+      },
+      "meaning": {
+        "fr": "Consulter les mesures de santé d’un système."
+      },
+      "usage": {
+        "fr": "Consulter les mesures de santé d’un système."
+      },
+      "keywords": {
+        "en": [
+          "health check",
+          "telemetry"
+        ],
+        "fr": [
+          "supervision",
+          "diagnostic"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "health check",
+          "telemetry"
+        ],
+        "fr": [
+          "supervision",
+          "diagnostic"
+        ]
+      },
+      "related": [
+        "server"
+      ]
+    },
+    {
+      "id": "disk-array",
+      "labels": {
+        "en": "Disk array",
+        "fr": "Baie de disques"
+      },
+      "meaning": {
+        "fr": "Gérer un groupe de disques physiques."
+      },
+      "usage": {
+        "fr": "Gérer un groupe de disques physiques."
+      },
+      "keywords": {
+        "en": [
+          "disk array",
+          "cloud operations",
+          "systemes distribues"
+        ],
+        "fr": [
+          "baie de disques",
+          "exploitation de services"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "disk array"
+        ],
+        "fr": [
+          "baie de disques"
+        ]
+      },
+      "related": [
+        "server",
+        "layout-columns"
+      ],
+      "subcategory": "systemes-distribues",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "server"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "layout-columns"
+        }
+      ]
+    },
+    {
+      "id": "distributed-trace",
+      "labels": {
+        "en": "Distributed trace",
+        "fr": "Trace distribuée"
+      },
+      "meaning": {
+        "fr": "Suivre la durée d’une requête entre services."
+      },
+      "usage": {
+        "fr": "Suivre la durée d’une requête entre services."
+      },
+      "keywords": {
+        "en": [
+          "request spans",
+          "distributed trace",
+          "cloud operations",
+          "systemes distribues"
+        ],
+        "fr": [
+          "trace distribuée",
+          "exploitation de services"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "request spans",
+          "distributed trace"
+        ],
+        "fr": [
+          "trace distribuée"
+        ]
+      },
+      "related": [
+        "server",
+        "funnel-chart"
+      ],
+      "subcategory": "systemes-distribues",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "server"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "funnel-chart"
+        }
+      ]
+    },
+    {
+      "id": "dns-zone",
+      "labels": {
+        "en": "Dns zone",
+        "fr": "Zone DNS"
+      },
+      "meaning": {
+        "fr": "Gérer les enregistrements d’une zone de noms."
+      },
+      "usage": {
+        "fr": "Gérer les enregistrements d’une zone de noms."
+      },
+      "keywords": {
+        "en": [
+          "domain records",
+          "dns zone",
+          "cloud operations",
+          "systemes distribues"
+        ],
+        "fr": [
+          "zone dns",
+          "exploitation de services"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "domain records",
+          "dns zone"
+        ],
+        "fr": [
+          "zone dns"
+        ]
+      },
+      "related": [
+        "server",
+        "batch-training"
+      ],
+      "subcategory": "systemes-distribues",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "server"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "batch-training"
+        }
+      ]
+    },
+    {
+      "id": "edge-node",
+      "labels": {
+        "en": "Edge node",
+        "fr": "Nœud de périphérie"
+      },
+      "meaning": {
+        "fr": "Situer le traitement près des terminaux."
+      },
+      "usage": {
+        "fr": "Situer le traitement près des terminaux."
+      },
+      "keywords": {
+        "en": [
+          "edge computing",
+          "edge node",
+          "distributed systems",
+          "topologies"
+        ],
+        "fr": [
+          "nœud de périphérie",
+          "réseaux distribués"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "edge computing",
+          "edge node"
+        ],
+        "fr": [
+          "nœud de périphérie"
+        ]
+      },
+      "related": [
+        "network-topology",
+        "multicast"
+      ],
+      "subcategory": "topologies",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "network-topology"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "multicast"
+        }
+      ]
+    },
+    {
+      "id": "ethernet",
+      "labels": {
+        "en": "Ethernet",
+        "fr": "Port Ethernet"
+      },
+      "meaning": {
+        "fr": "Identifier une interface réseau filaire."
+      },
+      "usage": {
+        "fr": "Identifier une interface réseau filaire."
+      },
+      "keywords": {
+        "en": [
+          "RJ45",
+          "ethernet"
+        ],
+        "fr": [
+          "prise réseau",
+          "port ethernet"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "RJ45",
+          "ethernet"
+        ],
+        "fr": [
+          "prise réseau",
+          "port ethernet"
+        ]
+      },
+      "related": [
+        "usb-plug"
+      ]
+    },
+    {
+      "id": "failover",
+      "labels": {
+        "en": "Failover",
+        "fr": "Basculement de secours"
+      },
+      "meaning": {
+        "fr": "Acheminer le trafic vers une instance de secours."
+      },
+      "usage": {
+        "fr": "Acheminer le trafic vers une instance de secours."
+      },
+      "keywords": {
+        "en": [
+          "failover route",
+          "failover",
+          "cloud operations",
+          "systemes distribues"
+        ],
+        "fr": [
+          "basculement de secours",
+          "exploitation de services"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "failover route",
+          "failover"
+        ],
+        "fr": [
+          "basculement de secours"
+        ]
+      },
+      "related": [
+        "server",
+        "pause"
+      ],
+      "subcategory": "systemes-distribues",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "server"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "pause"
+        }
+      ]
+    },
+    {
+      "id": "fan-in",
+      "labels": {
+        "en": "Fan in",
+        "fr": "Convergence des flux"
+      },
+      "meaning": {
+        "fr": "Rassembler plusieurs flux dans une même sortie."
+      },
+      "usage": {
+        "fr": "Rassembler plusieurs flux dans une même sortie."
+      },
+      "keywords": {
+        "en": [
+          "fan in",
+          "distributed systems",
+          "topologies"
+        ],
+        "fr": [
+          "convergence des flux",
+          "réseaux distribués"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "fan in"
+        ],
+        "fr": [
+          "convergence des flux"
+        ]
+      },
+      "related": [
+        "network-topology",
+        "rooted-tree"
+      ],
+      "subcategory": "topologies",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "network-topology"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "rooted-tree"
+        }
+      ]
+    },
+    {
+      "id": "firewall",
+      "labels": {
+        "en": "Firewall",
+        "fr": "Pare-feu"
+      },
+      "meaning": {
+        "fr": "Identifier un point de filtrage réseau."
+      },
+      "usage": {
+        "fr": "Identifier un point de filtrage réseau."
+      },
+      "keywords": {
+        "en": [
+          "packet filter",
+          "firewall"
+        ],
+        "fr": [
+          "filtrage réseau",
+          "pare-feu"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "packet filter",
+          "firewall"
+        ],
+        "fr": [
+          "filtrage réseau",
+          "pare-feu"
+        ]
+      },
+      "related": [
+        "shield-policy"
+      ]
+    },
+    {
+      "id": "hypervisor",
+      "labels": {
+        "en": "Hypervisor",
+        "fr": "Hyperviseur"
+      },
+      "meaning": {
+        "fr": "Identifier l’hôte de plusieurs machines virtuelles."
+      },
+      "usage": {
+        "fr": "Identifier l’hôte de plusieurs machines virtuelles."
+      },
+      "keywords": {
+        "en": [
+          "virtual host",
+          "hypervisor",
+          "cloud operations",
+          "systemes distribues"
+        ],
+        "fr": [
+          "hyperviseur",
+          "exploitation de services"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "virtual host",
+          "hypervisor"
+        ],
+        "fr": [
+          "hyperviseur"
+        ]
+      },
+      "related": [
+        "server",
+        "segmentation-mask"
+      ],
+      "subcategory": "systemes-distribues",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "server"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "segmentation-mask"
+        }
+      ]
+    },
+    {
+      "id": "incident-siren",
+      "labels": {
+        "en": "Incident siren",
+        "fr": "Incident déclaré"
+      },
+      "meaning": {
+        "fr": "Signaler la présence d’un incident déclaré."
+      },
+      "usage": {
+        "fr": "Signaler la présence d’un incident déclaré."
+      },
+      "keywords": {
+        "en": [
+          "incident",
+          "alarm"
+        ],
+        "fr": [
+          "alarme",
+          "incident"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "incident",
+          "alarm"
+        ],
+        "fr": [
+          "alarme",
+          "incident"
+        ]
+      },
+      "related": [
+        "server"
+      ]
+    },
+    {
+      "id": "leader-election",
+      "labels": {
+        "en": "Leader election",
+        "fr": "Élection du chef"
+      },
+      "meaning": {
+        "fr": "Identifier le pair élu par les autres nœuds."
+      },
+      "usage": {
+        "fr": "Identifier le pair élu par les autres nœuds."
+      },
+      "keywords": {
+        "en": [
+          "leader selection",
+          "leader election",
+          "distributed systems",
+          "topologies"
+        ],
+        "fr": [
+          "élection du chef",
+          "réseaux distribués"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "leader selection",
+          "leader election"
+        ],
+        "fr": [
+          "élection du chef"
+        ]
+      },
+      "related": [
+        "network-topology",
+        "anchor"
+      ],
+      "subcategory": "topologies",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "network-topology"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "anchor"
+        }
+      ]
+    },
+    {
+      "id": "load-balancer",
+      "labels": {
+        "en": "Load balancer",
+        "fr": "Répartiteur de charge"
+      },
+      "meaning": {
+        "fr": "Distribuer le trafic entrant entre plusieurs hôtes."
+      },
+      "usage": {
+        "fr": "Distribuer le trafic entrant entre plusieurs hôtes."
+      },
+      "keywords": {
+        "en": [
+          "balancer",
+          "distribute traffic"
+        ],
+        "fr": [
+          "répartition",
+          "trafic"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "balancer",
+          "distribute traffic"
+        ],
+        "fr": [
+          "répartition",
+          "trafic"
+        ]
+      },
+      "related": [
+        "network-topology"
+      ]
+    },
+    {
+      "id": "log-tail",
+      "labels": {
+        "en": "Log tail",
+        "fr": "Suivi des journaux"
+      },
+      "meaning": {
+        "fr": "Afficher les dernières lignes ajoutées en continu."
+      },
+      "usage": {
+        "fr": "Afficher les dernières lignes ajoutées en continu."
+      },
+      "keywords": {
+        "en": [
+          "live tail",
+          "log tail",
+          "cloud operations",
+          "systemes distribues"
+        ],
+        "fr": [
+          "suivi des journaux",
+          "exploitation de services"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "live tail",
+          "log tail"
+        ],
+        "fr": [
+          "suivi des journaux"
+        ]
+      },
+      "related": [
+        "server",
+        "speech-synthesis"
+      ],
+      "subcategory": "systemes-distribues",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "server"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "speech-synthesis"
+        }
+      ]
+    },
+    {
+      "id": "maintenance-window",
+      "labels": {
+        "en": "Maintenance window",
+        "fr": "Plage de maintenance"
+      },
+      "meaning": {
+        "fr": "Programmer une période d’intervention."
+      },
+      "usage": {
+        "fr": "Programmer une période d’intervention."
+      },
+      "keywords": {
+        "en": [
+          "maintenance slot",
+          "maintenance window",
+          "cloud operations",
+          "systemes distribues"
+        ],
+        "fr": [
+          "plage de maintenance",
+          "exploitation de services"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "maintenance slot",
+          "maintenance window"
+        ],
+        "fr": [
+          "plage de maintenance"
+        ]
+      },
+      "related": [
+        "server",
+        "fiscal-year"
+      ],
+      "subcategory": "systemes-distribues",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "server"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "fiscal-year"
+        }
+      ]
+    },
+    {
+      "id": "mesh-topology",
+      "labels": {
+        "en": "Mesh topology",
+        "fr": "Réseau maillé"
+      },
+      "meaning": {
+        "fr": "Afficher des chemins redondants entre pairs."
+      },
+      "usage": {
+        "fr": "Afficher des chemins redondants entre pairs."
+      },
+      "keywords": {
+        "en": [
+          "mesh network",
+          "mesh topology",
+          "distributed systems",
+          "topologies"
+        ],
+        "fr": [
+          "réseau maillé",
+          "réseaux distribués"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "mesh network",
+          "mesh topology"
+        ],
+        "fr": [
+          "réseau maillé"
+        ]
+      },
+      "related": [
+        "network-topology",
+        "bounding-box"
+      ],
+      "subcategory": "topologies",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "network-topology"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "bounding-box"
+        }
+      ]
+    },
+    {
+      "id": "message-queue",
+      "labels": {
+        "en": "Message queue",
+        "fr": "File de messages"
+      },
+      "meaning": {
+        "fr": "Identifier les messages en attente de consommation."
+      },
+      "usage": {
+        "fr": "Identifier les messages en attente de consommation."
+      },
+      "keywords": {
+        "en": [
+          "message broker",
+          "message queue"
+        ],
+        "fr": [
+          "file d’attente asynchrone",
+          "file de messages"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "message broker",
+          "message queue"
+        ],
+        "fr": [
+          "file d’attente asynchrone",
+          "file de messages"
+        ]
+      },
+      "related": [
+        "inbox-queue"
+      ]
+    },
+    {
+      "id": "multicast",
+      "labels": {
+        "en": "Multicast",
+        "fr": "Multidiffusion"
+      },
+      "meaning": {
+        "fr": "Distribuer un flux aux abonnés d’un groupe."
+      },
+      "usage": {
+        "fr": "Distribuer un flux aux abonnés d’un groupe."
+      },
+      "keywords": {
+        "en": [
+          "multicast group",
+          "multicast",
+          "distributed systems",
+          "topologies"
+        ],
+        "fr": [
+          "multidiffusion",
+          "réseaux distribués"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "multicast group",
+          "multicast"
+        ],
+        "fr": [
+          "multidiffusion"
+        ]
+      },
+      "related": [
+        "network-topology",
+        "edge-node"
+      ],
+      "subcategory": "topologies",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "network-topology"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "edge-node"
+        }
+      ]
+    },
+    {
+      "id": "network-backbone",
+      "labels": {
+        "en": "Network backbone",
+        "fr": "Dorsale réseau"
+      },
+      "meaning": {
+        "fr": "Repérer le tronc entre des réseaux d’accès."
+      },
+      "usage": {
+        "fr": "Repérer le tronc entre des réseaux d’accès."
+      },
+      "keywords": {
+        "en": [
+          "network trunk",
+          "network backbone",
+          "distributed systems",
+          "topologies"
+        ],
+        "fr": [
+          "dorsale réseau",
+          "réseaux distribués"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "network trunk",
+          "network backbone"
+        ],
+        "fr": [
+          "dorsale réseau"
+        ]
+      },
+      "related": [
+        "network-topology",
+        "rooted-tree"
+      ],
+      "subcategory": "topologies",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "network-topology"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "rooted-tree"
+        }
+      ]
+    },
+    {
+      "id": "network-egress",
+      "labels": {
+        "en": "Network egress",
+        "fr": "Trafic sortant"
+      },
+      "meaning": {
+        "fr": "Identifier les flux quittant une zone réseau."
+      },
+      "usage": {
+        "fr": "Identifier les flux quittant une zone réseau."
+      },
+      "keywords": {
+        "en": [
+          "outbound traffic",
+          "network egress",
+          "cloud operations",
+          "systemes distribues"
+        ],
+        "fr": [
+          "trafic sortant",
+          "exploitation de services"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "outbound traffic",
+          "network egress"
+        ],
+        "fr": [
+          "trafic sortant"
+        ]
+      },
+      "related": [
+        "server",
+        "logout"
+      ],
+      "subcategory": "systemes-distribues",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "server"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "logout"
+        }
+      ]
+    },
+    {
+      "id": "network-ingress",
+      "labels": {
+        "en": "Network ingress",
+        "fr": "Trafic entrant"
+      },
+      "meaning": {
+        "fr": "Identifier le point d’entrée d’un service."
+      },
+      "usage": {
+        "fr": "Identifier le point d’entrée d’un service."
+      },
+      "keywords": {
+        "en": [
+          "inbound traffic",
+          "network ingress",
+          "cloud operations",
+          "systemes distribues"
+        ],
+        "fr": [
+          "trafic entrant",
+          "exploitation de services"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "inbound traffic",
+          "network ingress"
+        ],
+        "fr": [
+          "trafic entrant"
+        ]
+      },
+      "related": [
+        "server",
+        "redaction"
+      ],
+      "subcategory": "systemes-distribues",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "server"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "redaction"
+        }
+      ]
+    },
+    {
+      "id": "network-latency",
+      "labels": {
+        "en": "Network latency",
+        "fr": "Latence réseau"
+      },
+      "meaning": {
+        "fr": "Suivre le temps de réponse d’un service."
+      },
+      "usage": {
+        "fr": "Suivre le temps de réponse d’un service."
+      },
+      "keywords": {
+        "en": [
+          "round trip time",
+          "network latency"
+        ],
+        "fr": [
+          "délai de réponse",
+          "latence réseau"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "round trip time",
+          "network latency"
+        ],
+        "fr": [
+          "délai de réponse",
+          "latence réseau"
+        ]
+      },
+      "related": [
+        "limits-gauge"
+      ]
+    },
+    {
+      "id": "network-partition",
+      "labels": {
+        "en": "Network partition",
+        "fr": "Partition réseau"
+      },
+      "meaning": {
+        "fr": "Indiquer des groupes temporairement isolés."
+      },
+      "usage": {
+        "fr": "Indiquer des groupes temporairement isolés."
+      },
+      "keywords": {
+        "en": [
+          "split network",
+          "network partition",
+          "distributed systems",
+          "topologies"
+        ],
+        "fr": [
+          "partition réseau",
+          "réseaux distribués"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "split network",
+          "network partition"
+        ],
+        "fr": [
+          "partition réseau"
+        ]
+      },
+      "related": [
+        "network-topology",
+        "status-info--filled"
+      ],
+      "subcategory": "topologies",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "network-topology"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-info--filled"
+        }
+      ]
+    },
+    {
+      "id": "network-topology",
+      "labels": {
+        "en": "Network topology",
+        "fr": "Topologie réseau"
+      },
+      "meaning": {
+        "fr": "Afficher les relations entre les nœuds d’un réseau."
+      },
+      "usage": {
+        "fr": "Afficher les relations entre les nœuds d’un réseau."
+      },
+      "keywords": {
+        "en": [
+          "network",
+          "topology"
+        ],
+        "fr": [
+          "réseau",
+          "topologie"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "network",
+          "topology"
+        ],
+        "fr": [
+          "réseau",
+          "topologie"
+        ]
+      },
+      "related": [
+        "server"
+      ]
+    },
+    {
+      "id": "object-storage",
+      "labels": {
+        "en": "Object storage",
+        "fr": "Stockage d’objets"
+      },
+      "meaning": {
+        "fr": "Parcourir les objets d’un compartiment."
+      },
+      "usage": {
+        "fr": "Parcourir les objets d’un compartiment."
+      },
+      "keywords": {
+        "en": [
+          "storage bucket",
+          "object storage",
+          "cloud operations",
+          "systemes distribues"
+        ],
+        "fr": [
+          "stockage d’objets",
+          "exploitation de services"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "storage bucket",
+          "object storage"
+        ],
+        "fr": [
+          "stockage d’objets"
+        ]
+      },
+      "related": [
+        "server",
+        "sliding-door"
+      ],
+      "subcategory": "systemes-distribues",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "server"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "sliding-door"
+        }
+      ]
+    },
+    {
+      "id": "packet-loss",
+      "labels": {
+        "en": "Packet loss",
+        "fr": "Perte de paquets"
+      },
+      "meaning": {
+        "fr": "Afficher les paquets non reçus."
+      },
+      "usage": {
+        "fr": "Afficher les paquets non reçus."
+      },
+      "keywords": {
+        "en": [
+          "dropped packets",
+          "packet loss",
+          "cloud operations",
+          "systemes distribues"
+        ],
+        "fr": [
+          "perte de paquets",
+          "exploitation de services"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "dropped packets",
+          "packet loss"
+        ],
+        "fr": [
+          "perte de paquets"
+        ]
+      },
+      "related": [
+        "server",
+        "watch-expression"
+      ],
+      "subcategory": "systemes-distribues",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "server"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "watch-expression"
+        }
+      ]
+    },
+    {
+      "id": "peer-to-peer",
+      "labels": {
+        "en": "Peer to peer",
+        "fr": "Réseau pair à pair"
+      },
+      "meaning": {
+        "fr": "Représenter une communication directe entre pairs."
+      },
+      "usage": {
+        "fr": "Représenter une communication directe entre pairs."
+      },
+      "keywords": {
+        "en": [
+          "distributed peers",
+          "peer to peer",
+          "distributed systems",
+          "topologies"
+        ],
+        "fr": [
+          "réseau pair à pair",
+          "réseaux distribués"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "distributed peers",
+          "peer to peer"
+        ],
+        "fr": [
+          "réseau pair à pair"
+        ]
+      },
+      "related": [
+        "network-topology",
+        "status-verified-seal"
+      ],
+      "subcategory": "topologies",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "network-topology"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-verified-seal"
+        }
+      ]
+    },
+    {
+      "id": "power-control",
+      "labels": {
+        "en": "Power control",
+        "fr": "Alimentation"
+      },
+      "meaning": {
+        "fr": "Commander ou représenter la mise sous tension d’un équipement."
+      },
+      "usage": {
+        "fr": "Commander ou représenter la mise sous tension d’un équipement."
+      },
+      "keywords": {
+        "en": [
+          "power",
+          "on off"
+        ],
+        "fr": [
+          "allumer",
+          "éteindre"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "power",
+          "on off"
+        ],
+        "fr": [
+          "allumer",
+          "éteindre"
+        ]
+      },
+      "related": [
+        "server"
+      ]
+    },
+    {
+      "id": "proxy",
+      "labels": {
+        "en": "Proxy",
+        "fr": "Serveur mandataire"
+      },
+      "meaning": {
+        "fr": "Identifier un intermédiaire de communication."
+      },
+      "usage": {
+        "fr": "Identifier un intermédiaire de communication."
+      },
+      "keywords": {
+        "en": [
+          "forward proxy",
+          "proxy",
+          "cloud operations",
+          "systemes distribues"
+        ],
+        "fr": [
+          "serveur mandataire",
+          "exploitation de services"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "forward proxy",
+          "proxy"
+        ],
+        "fr": [
+          "serveur mandataire"
+        ]
+      },
+      "related": [
+        "server",
+        "status-success--filled"
+      ],
+      "subcategory": "systemes-distribues",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "server"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-success--filled"
+        }
+      ]
+    },
+    {
+      "id": "quorum",
+      "labels": {
+        "en": "Quorum",
+        "fr": "Quorum distribué"
+      },
+      "meaning": {
+        "fr": "Signaler la majorité de participants requise."
+      },
+      "usage": {
+        "fr": "Signaler la majorité de participants requise."
+      },
+      "keywords": {
+        "en": [
+          "majority agreement",
+          "quorum",
+          "distributed systems",
+          "topologies"
+        ],
+        "fr": [
+          "quorum distribué",
+          "réseaux distribués"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "majority agreement",
+          "quorum"
+        ],
+        "fr": [
+          "quorum distribué"
+        ]
+      },
+      "related": [
+        "network-topology",
+        "funnel-chart"
+      ],
+      "subcategory": "topologies",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "network-topology"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "funnel-chart"
+        }
+      ]
+    },
+    {
+      "id": "rack-server",
+      "labels": {
+        "en": "Rack server",
+        "fr": "Baie informatique"
+      },
+      "meaning": {
+        "fr": "Localiser un meuble d’équipements."
+      },
+      "usage": {
+        "fr": "Localiser un meuble d’équipements."
+      },
+      "keywords": {
+        "en": [
+          "equipment rack",
+          "rack server"
+        ],
+        "fr": [
+          "baie serveur",
+          "baie informatique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "equipment rack",
+          "rack server"
+        ],
+        "fr": [
+          "baie serveur",
+          "baie informatique"
+        ]
+      },
+      "related": [
+        "server"
+      ]
+    },
+    {
+      "id": "replication",
+      "labels": {
+        "en": "Replication",
+        "fr": "Réplication"
+      },
+      "meaning": {
+        "fr": "Afficher la réplication entre deux volumes."
+      },
+      "usage": {
+        "fr": "Afficher la réplication entre deux volumes."
+      },
+      "keywords": {
+        "en": [
+          "data replica",
+          "replication"
+        ],
+        "fr": [
+          "copie de données",
+          "réplication"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "data replica",
+          "replication"
+        ],
+        "fr": [
+          "copie de données",
+          "réplication"
+        ]
+      },
+      "related": [
+        "backup"
+      ]
+    },
+    {
+      "id": "retry-backoff",
+      "labels": {
+        "en": "Retry backoff",
+        "fr": "Temporisation des reprises"
+      },
+      "meaning": {
+        "fr": "Visualiser l’espacement croissant des tentatives."
+      },
+      "usage": {
+        "fr": "Visualiser l’espacement croissant des tentatives."
+      },
+      "keywords": {
+        "en": [
+          "retry backoff",
+          "cloud operations",
+          "systemes distribues"
+        ],
+        "fr": [
+          "temporisation des reprises",
+          "exploitation de services"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "retry backoff"
+        ],
+        "fr": [
+          "temporisation des reprises"
+        ]
+      },
+      "related": [
+        "server",
+        "radiator"
+      ],
+      "subcategory": "systemes-distribues",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "server"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "radiator"
+        }
+      ]
+    },
+    {
+      "id": "ring-topology",
+      "labels": {
+        "en": "Ring topology",
+        "fr": "Réseau en anneau"
+      },
+      "meaning": {
+        "fr": "Repérer une boucle de liaisons de proche en proche."
+      },
+      "usage": {
+        "fr": "Repérer une boucle de liaisons de proche en proche."
+      },
+      "keywords": {
+        "en": [
+          "network ring",
+          "ring topology",
+          "distributed systems",
+          "topologies"
+        ],
+        "fr": [
+          "réseau en anneau",
+          "réseaux distribués"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "network ring",
+          "ring topology"
+        ],
+        "fr": [
+          "réseau en anneau"
+        ]
+      },
+      "related": [
+        "network-topology",
+        "home"
+      ],
+      "subcategory": "topologies",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "network-topology"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "home"
+        }
+      ]
+    },
+    {
+      "id": "rolling-update",
+      "labels": {
+        "en": "Rolling update",
+        "fr": "Déploiement progressif"
+      },
+      "meaning": {
+        "fr": "Remplacer les instances successivement."
+      },
+      "usage": {
+        "fr": "Remplacer les instances successivement."
+      },
+      "keywords": {
+        "en": [
+          "rolling release",
+          "rolling update",
+          "cloud operations",
+          "systemes distribues"
+        ],
+        "fr": [
+          "déploiement progressif",
+          "exploitation de services"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "rolling release",
+          "rolling update"
+        ],
+        "fr": [
+          "déploiement progressif"
+        ]
+      },
+      "related": [
+        "server",
+        "installments"
+      ],
+      "subcategory": "systemes-distribues",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "server"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "installments"
+        }
+      ]
+    },
+    {
+      "id": "router",
+      "labels": {
+        "en": "Router",
+        "fr": "Routeur"
+      },
+      "meaning": {
+        "fr": "Identifier un équipement de routage local."
+      },
+      "usage": {
+        "fr": "Identifier un équipement de routage local."
+      },
+      "keywords": {
+        "en": [
+          "network router",
+          "router"
+        ],
+        "fr": [
+          "routeur réseau",
+          "routeur"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "network router",
+          "router"
+        ],
+        "fr": [
+          "routeur réseau",
+          "routeur"
+        ]
+      },
+      "related": [
+        "wifi"
+      ]
+    },
+    {
+      "id": "server",
+      "labels": {
+        "en": "Server",
+        "fr": "Serveur"
+      },
+      "meaning": {
+        "fr": "Identifier un hôte dans un inventaire d’infrastructure."
+      },
+      "usage": {
+        "fr": "Identifier un hôte dans un inventaire d’infrastructure."
+      },
+      "keywords": {
+        "en": [
+          "host",
+          "rack"
+        ],
+        "fr": [
+          "hôte",
+          "serveur"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "host",
+          "rack"
+        ],
+        "fr": [
+          "hôte",
+          "serveur"
+        ]
+      },
+      "related": [
+        "diagnostic-health"
+      ]
+    },
+    {
+      "id": "server-region",
+      "labels": {
+        "en": "Server region",
+        "fr": "Région cloud"
+      },
+      "meaning": {
+        "fr": "Choisir une région d’hébergement."
+      },
+      "usage": {
+        "fr": "Choisir une région d’hébergement."
+      },
+      "keywords": {
+        "en": [
+          "cloud region",
+          "server region"
+        ],
+        "fr": [
+          "région d’hébergement",
+          "région cloud"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "cloud region",
+          "server region"
+        ],
+        "fr": [
+          "région d’hébergement",
+          "région cloud"
+        ]
+      },
+      "related": [
+        "globe-language"
+      ]
+    },
+    {
+      "id": "service-discovery",
+      "labels": {
+        "en": "Service discovery",
+        "fr": "Découverte de services"
+      },
+      "meaning": {
+        "fr": "Rechercher une destination dans un registre de services."
+      },
+      "usage": {
+        "fr": "Rechercher une destination dans un registre de services."
+      },
+      "keywords": {
+        "en": [
+          "service directory",
+          "service discovery",
+          "distributed systems",
+          "topologies"
+        ],
+        "fr": [
+          "découverte de services",
+          "réseaux distribués"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "service directory",
+          "service discovery"
+        ],
+        "fr": [
+          "découverte de services"
+        ]
+      },
+      "related": [
+        "network-topology",
+        "neural-network"
+      ],
+      "subcategory": "topologies",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "network-topology"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "neural-network"
+        }
+      ]
+    },
+    {
+      "id": "service-level",
+      "labels": {
+        "en": "Service level",
+        "fr": "Objectif de service"
+      },
+      "meaning": {
+        "fr": "Afficher l’objectif de disponibilité de service."
+      },
+      "usage": {
+        "fr": "Afficher l’objectif de disponibilité de service."
+      },
+      "keywords": {
+        "en": [
+          "SLO target",
+          "service level",
+          "cloud operations",
+          "systemes distribues"
+        ],
+        "fr": [
+          "objectif de service",
+          "exploitation de services"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "SLO target",
+          "service level"
+        ],
+        "fr": [
+          "objectif de service"
+        ]
+      },
+      "related": [
+        "server",
+        "calibration"
+      ],
+      "subcategory": "systemes-distribues",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "server"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "calibration"
+        }
+      ]
+    },
+    {
+      "id": "service-restart",
+      "labels": {
+        "en": "Service restart",
+        "fr": "Redémarrer un service"
+      },
+      "meaning": {
+        "fr": "Relancer une instance de service."
+      },
+      "usage": {
+        "fr": "Relancer une instance de service."
+      },
+      "keywords": {
+        "en": [
+          "restart service",
+          "service restart",
+          "cloud operations",
+          "systemes distribues"
+        ],
+        "fr": [
+          "redémarrer un service",
+          "exploitation de services"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "restart service",
+          "service restart"
+        ],
+        "fr": [
+          "redémarrer un service"
+        ]
+      },
+      "related": [
+        "server",
+        "ferry"
+      ],
+      "subcategory": "systemes-distribues",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "server"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "ferry"
+        }
+      ]
+    },
+    {
+      "id": "star-topology",
+      "labels": {
+        "en": "Star topology",
+        "fr": "Topologie en étoile"
+      },
+      "meaning": {
+        "fr": "Identifier un concentrateur commun."
+      },
+      "usage": {
+        "fr": "Identifier un concentrateur commun."
+      },
+      "keywords": {
+        "en": [
+          "hub and spoke",
+          "star topology",
+          "distributed systems",
+          "topologies"
+        ],
+        "fr": [
+          "topologie en étoile",
+          "réseaux distribués"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "hub and spoke",
+          "star topology"
+        ],
+        "fr": [
+          "topologie en étoile"
+        ]
+      },
+      "related": [
+        "network-topology",
+        "accessibility"
+      ],
+      "subcategory": "topologies",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "network-topology"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "accessibility"
+        }
+      ]
+    },
+    {
+      "id": "storage-snapshot",
+      "labels": {
+        "en": "Storage snapshot",
+        "fr": "Instantané de volume"
+      },
+      "meaning": {
+        "fr": "Retrouver l’état ponctuel d’un volume."
+      },
+      "usage": {
+        "fr": "Retrouver l’état ponctuel d’un volume."
+      },
+      "keywords": {
+        "en": [
+          "volume snapshot",
+          "storage snapshot",
+          "cloud operations",
+          "systemes distribues"
+        ],
+        "fr": [
+          "instantané de volume",
+          "exploitation de services"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "volume snapshot",
+          "storage snapshot"
+        ],
+        "fr": [
+          "instantané de volume"
+        ]
+      },
+      "related": [
+        "server",
+        "encrypted-storage"
+      ],
+      "subcategory": "systemes-distribues",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "server"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "encrypted-storage"
+        }
+      ]
+    },
+    {
+      "id": "virtual-machine",
+      "labels": {
+        "en": "Virtual machine",
+        "fr": "Machine virtuelle"
+      },
+      "meaning": {
+        "fr": "Sélectionner une machine invitée."
+      },
+      "usage": {
+        "fr": "Sélectionner une machine invitée."
+      },
+      "keywords": {
+        "en": [
+          "guest VM",
+          "virtual machine",
+          "cloud operations",
+          "systemes distribues"
+        ],
+        "fr": [
+          "machine virtuelle",
+          "exploitation de services"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "guest VM",
+          "virtual machine"
+        ],
+        "fr": [
+          "machine virtuelle"
+        ]
+      },
+      "related": [
+        "server",
+        "modal-dialog"
+      ],
+      "subcategory": "systemes-distribues",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "server"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "modal-dialog"
+        }
+      ]
+    }
+  ]
+}

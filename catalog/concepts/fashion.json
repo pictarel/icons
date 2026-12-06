@@ -1,0 +1,1224 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "fashion",
+  "concepts": [
+    {
+      "id": "belt",
+      "labels": {
+        "en": "Belt",
+        "fr": "Ceinture"
+      },
+      "meaning": {
+        "fr": "Identifier une ceinture et sa boucle."
+      },
+      "usage": {
+        "fr": "Identifier une ceinture et sa boucle."
+      },
+      "keywords": {
+        "en": [
+          "waist belt",
+          "belt",
+          "clothing",
+          "vestiaire"
+        ],
+        "fr": [
+          "ceinture",
+          "habillement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "waist belt",
+          "belt"
+        ],
+        "fr": [
+          "ceinture"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "spirit-level"
+      ],
+      "subcategory": "vestiaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "spirit-level"
+        }
+      ]
+    },
+    {
+      "id": "boot",
+      "labels": {
+        "en": "Boot",
+        "fr": "Botte"
+      },
+      "meaning": {
+        "fr": "Classer les chaussures à tige haute."
+      },
+      "usage": {
+        "fr": "Classer les chaussures à tige haute."
+      },
+      "keywords": {
+        "en": [
+          "boot footwear",
+          "boot",
+          "clothing",
+          "vestiaire"
+        ],
+        "fr": [
+          "botte",
+          "habillement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "boot footwear",
+          "boot"
+        ],
+        "fr": [
+          "botte"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "ice-skate"
+      ],
+      "subcategory": "vestiaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "ice-skate"
+        }
+      ]
+    },
+    {
+      "id": "bow-tie",
+      "labels": {
+        "en": "Bow tie",
+        "fr": "Nœud papillon"
+      },
+      "meaning": {
+        "fr": "Classer un nœud papillon."
+      },
+      "usage": {
+        "fr": "Classer un nœud papillon."
+      },
+      "keywords": {
+        "en": [
+          "bow tie",
+          "clothing",
+          "vestiaire"
+        ],
+        "fr": [
+          "nœud papillon",
+          "habillement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "bow tie"
+        ],
+        "fr": [
+          "nœud papillon"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "swim-goggles"
+      ],
+      "subcategory": "vestiaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "swim-goggles"
+        }
+      ]
+    },
+    {
+      "id": "button-fastener",
+      "labels": {
+        "en": "Button fastener",
+        "fr": "Bouton à coudre"
+      },
+      "meaning": {
+        "fr": "Choisir un bouton de fermeture."
+      },
+      "usage": {
+        "fr": "Choisir un bouton de fermeture."
+      },
+      "keywords": {
+        "en": [
+          "sew through button",
+          "button fastener",
+          "sewing notions",
+          "couture"
+        ],
+        "fr": [
+          "bouton à coudre",
+          "matériel de couture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "sew through button",
+          "button fastener"
+        ],
+        "fr": [
+          "bouton à coudre"
+        ]
+      },
+      "related": [
+        "ruler",
+        "clock-time"
+      ],
+      "subcategory": "couture",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "clock-time"
+        }
+      ]
+    },
+    {
+      "id": "cap",
+      "labels": {
+        "en": "Cap",
+        "fr": "Casquette"
+      },
+      "meaning": {
+        "fr": "Identifier une casquette à visière."
+      },
+      "usage": {
+        "fr": "Identifier une casquette à visière."
+      },
+      "keywords": {
+        "en": [
+          "baseball cap",
+          "cap",
+          "clothing",
+          "vestiaire"
+        ],
+        "fr": [
+          "casquette",
+          "habillement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "baseball cap",
+          "cap"
+        ],
+        "fr": [
+          "casquette"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "box-plot"
+      ],
+      "subcategory": "vestiaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "box-plot"
+        }
+      ]
+    },
+    {
+      "id": "dress",
+      "labels": {
+        "en": "Dress",
+        "fr": "Robe"
+      },
+      "meaning": {
+        "fr": "Classer une robe dans un catalogue de vêtements."
+      },
+      "usage": {
+        "fr": "Classer une robe dans un catalogue de vêtements."
+      },
+      "keywords": {
+        "en": [
+          "dress garment",
+          "dress",
+          "clothing",
+          "vestiaire"
+        ],
+        "fr": [
+          "robe",
+          "habillement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "dress garment",
+          "dress"
+        ],
+        "fr": [
+          "robe"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "notary-stamp"
+      ],
+      "subcategory": "vestiaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "notary-stamp"
+        }
+      ]
+    },
+    {
+      "id": "fabric-roll",
+      "labels": {
+        "en": "Fabric roll",
+        "fr": "Rouleau de tissu"
+      },
+      "meaning": {
+        "fr": "Identifier une pièce de tissu vendue au mètre."
+      },
+      "usage": {
+        "fr": "Identifier une pièce de tissu vendue au mètre."
+      },
+      "keywords": {
+        "en": [
+          "bolt of fabric",
+          "fabric roll",
+          "sewing notions",
+          "couture"
+        ],
+        "fr": [
+          "rouleau de tissu",
+          "matériel de couture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "bolt of fabric",
+          "fabric roll"
+        ],
+        "fr": [
+          "rouleau de tissu"
+        ]
+      },
+      "related": [
+        "ruler",
+        "safety-pin"
+      ],
+      "subcategory": "couture",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "safety-pin"
+        }
+      ]
+    },
+    {
+      "id": "glove",
+      "labels": {
+        "en": "Glove",
+        "fr": "Gant à doigts"
+      },
+      "meaning": {
+        "fr": "Identifier une paire de gants."
+      },
+      "usage": {
+        "fr": "Identifier une paire de gants."
+      },
+      "keywords": {
+        "en": [
+          "finger glove",
+          "glove",
+          "clothing",
+          "vestiaire"
+        ],
+        "fr": [
+          "gant à doigts",
+          "habillement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "finger glove",
+          "glove"
+        ],
+        "fr": [
+          "gant à doigts"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "corn"
+      ],
+      "subcategory": "vestiaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "corn"
+        }
+      ]
+    },
+    {
+      "id": "handbag",
+      "labels": {
+        "en": "Handbag",
+        "fr": "Sac à main"
+      },
+      "meaning": {
+        "fr": "Distinguer un sac porté à la main."
+      },
+      "usage": {
+        "fr": "Distinguer un sac porté à la main."
+      },
+      "keywords": {
+        "en": [
+          "purse bag",
+          "handbag",
+          "clothing",
+          "vestiaire"
+        ],
+        "fr": [
+          "sac à main",
+          "habillement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "purse bag",
+          "handbag"
+        ],
+        "fr": [
+          "sac à main"
+        ]
+      },
+      "related": [
+        "shopping-bag"
+      ],
+      "subcategory": "vestiaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "shopping-bag"
+        }
+      ]
+    },
+    {
+      "id": "hanger",
+      "labels": {
+        "en": "Hanger",
+        "fr": "Cintre"
+      },
+      "meaning": {
+        "fr": "Repérer un espace penderie."
+      },
+      "usage": {
+        "fr": "Repérer un espace penderie."
+      },
+      "keywords": {
+        "en": [
+          "clothes hanger",
+          "hanger",
+          "clothing",
+          "vestiaire"
+        ],
+        "fr": [
+          "cintre",
+          "habillement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "clothes hanger",
+          "hanger"
+        ],
+        "fr": [
+          "cintre"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "decision-tree"
+      ],
+      "subcategory": "vestiaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "decision-tree"
+        }
+      ]
+    },
+    {
+      "id": "hoodie",
+      "labels": {
+        "en": "Hoodie",
+        "fr": "Sweat à capuche"
+      },
+      "meaning": {
+        "fr": "Identifier un sweat à capuche."
+      },
+      "usage": {
+        "fr": "Identifier un sweat à capuche."
+      },
+      "keywords": {
+        "en": [
+          "hooded sweatshirt",
+          "hoodie",
+          "clothing",
+          "vestiaire"
+        ],
+        "fr": [
+          "sweat à capuche",
+          "habillement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "hooded sweatshirt",
+          "hoodie"
+        ],
+        "fr": [
+          "sweat à capuche"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "status-success--filled"
+      ],
+      "subcategory": "vestiaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-success--filled"
+        }
+      ]
+    },
+    {
+      "id": "jacket",
+      "labels": {
+        "en": "Jacket",
+        "fr": "Veste"
+      },
+      "meaning": {
+        "fr": "Identifier une veste ouverte ou zippée."
+      },
+      "usage": {
+        "fr": "Identifier une veste ouverte ou zippée."
+      },
+      "keywords": {
+        "en": [
+          "outerwear jacket",
+          "jacket",
+          "clothing",
+          "vestiaire"
+        ],
+        "fr": [
+          "veste",
+          "habillement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "outerwear jacket",
+          "jacket"
+        ],
+        "fr": [
+          "veste"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "status-success--filled"
+      ],
+      "subcategory": "vestiaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-success--filled"
+        }
+      ]
+    },
+    {
+      "id": "necktie",
+      "labels": {
+        "en": "Necktie",
+        "fr": "Cravate"
+      },
+      "meaning": {
+        "fr": "Identifier une cravate dans les accessoires."
+      },
+      "usage": {
+        "fr": "Identifier une cravate dans les accessoires."
+      },
+      "keywords": {
+        "en": [
+          "neck tie",
+          "necktie",
+          "clothing",
+          "vestiaire"
+        ],
+        "fr": [
+          "cravate",
+          "habillement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "neck tie",
+          "necktie"
+        ],
+        "fr": [
+          "cravate"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "zipper"
+      ],
+      "subcategory": "vestiaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "zipper"
+        }
+      ]
+    },
+    {
+      "id": "safety-pin",
+      "labels": {
+        "en": "Safety pin",
+        "fr": "Épingle de sûreté"
+      },
+      "meaning": {
+        "fr": "Identifier une attache textile provisoire."
+      },
+      "usage": {
+        "fr": "Identifier une attache textile provisoire."
+      },
+      "keywords": {
+        "en": [
+          "safety pin",
+          "sewing notions",
+          "couture"
+        ],
+        "fr": [
+          "épingle de sûreté",
+          "matériel de couture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "safety pin"
+        ],
+        "fr": [
+          "épingle de sûreté"
+        ]
+      },
+      "related": [
+        "ruler",
+        "edit-pencil"
+      ],
+      "subcategory": "couture",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "edit-pencil"
+        }
+      ]
+    },
+    {
+      "id": "scarf",
+      "labels": {
+        "en": "Scarf",
+        "fr": "Écharpe"
+      },
+      "meaning": {
+        "fr": "Identifier un accessoire de cou en textile."
+      },
+      "usage": {
+        "fr": "Identifier un accessoire de cou en textile."
+      },
+      "keywords": {
+        "en": [
+          "neck scarf",
+          "scarf",
+          "clothing",
+          "vestiaire"
+        ],
+        "fr": [
+          "écharpe",
+          "habillement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "neck scarf",
+          "scarf"
+        ],
+        "fr": [
+          "écharpe"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "column-pillar"
+      ],
+      "subcategory": "vestiaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "column-pillar"
+        }
+      ]
+    },
+    {
+      "id": "sewing-needle",
+      "labels": {
+        "en": "Sewing needle",
+        "fr": "Aiguille à coudre"
+      },
+      "meaning": {
+        "fr": "Identifier une aiguille de couture manuelle."
+      },
+      "usage": {
+        "fr": "Identifier une aiguille de couture manuelle."
+      },
+      "keywords": {
+        "en": [
+          "sewing needle",
+          "sewing notions",
+          "couture"
+        ],
+        "fr": [
+          "aiguille à coudre",
+          "matériel de couture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "sewing needle"
+        ],
+        "fr": [
+          "aiguille à coudre"
+        ]
+      },
+      "related": [
+        "ruler",
+        "logic-probe"
+      ],
+      "subcategory": "couture",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "logic-probe"
+        }
+      ]
+    },
+    {
+      "id": "sewing-pattern",
+      "labels": {
+        "en": "Sewing pattern",
+        "fr": "Patron de couture"
+      },
+      "meaning": {
+        "fr": "Consulter les pièces d’un patron textile."
+      },
+      "usage": {
+        "fr": "Consulter les pièces d’un patron textile."
+      },
+      "keywords": {
+        "en": [
+          "garment pattern",
+          "sewing pattern",
+          "sewing notions",
+          "couture"
+        ],
+        "fr": [
+          "patron de couture",
+          "matériel de couture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "garment pattern",
+          "sewing pattern"
+        ],
+        "fr": [
+          "patron de couture"
+        ]
+      },
+      "related": [
+        "ruler",
+        "status-error--filled"
+      ],
+      "subcategory": "couture",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-error--filled"
+        }
+      ]
+    },
+    {
+      "id": "shirt",
+      "labels": {
+        "en": "Shirt",
+        "fr": "Chemise"
+      },
+      "meaning": {
+        "fr": "Classer une chemise à col dans un catalogue."
+      },
+      "usage": {
+        "fr": "Classer une chemise à col dans un catalogue."
+      },
+      "keywords": {
+        "en": [
+          "button shirt",
+          "shirt",
+          "clothing",
+          "vestiaire"
+        ],
+        "fr": [
+          "chemise",
+          "habillement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "button shirt",
+          "shirt"
+        ],
+        "fr": [
+          "chemise"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "laundry-service"
+      ],
+      "subcategory": "vestiaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "laundry-service"
+        }
+      ]
+    },
+    {
+      "id": "shoe",
+      "labels": {
+        "en": "Shoe",
+        "fr": "Chaussure basse"
+      },
+      "meaning": {
+        "fr": "Identifier des chaussures de ville ou de sport."
+      },
+      "usage": {
+        "fr": "Identifier des chaussures de ville ou de sport."
+      },
+      "keywords": {
+        "en": [
+          "shoe footwear",
+          "shoe",
+          "clothing",
+          "vestiaire"
+        ],
+        "fr": [
+          "chaussure basse",
+          "habillement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "shoe footwear",
+          "shoe"
+        ],
+        "fr": [
+          "chaussure basse"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "ice-skate"
+      ],
+      "subcategory": "vestiaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "ice-skate"
+        }
+      ]
+    },
+    {
+      "id": "skirt",
+      "labels": {
+        "en": "Skirt",
+        "fr": "Jupe"
+      },
+      "meaning": {
+        "fr": "Classer une jupe."
+      },
+      "usage": {
+        "fr": "Classer une jupe."
+      },
+      "keywords": {
+        "en": [
+          "skirt garment",
+          "skirt",
+          "clothing",
+          "vestiaire"
+        ],
+        "fr": [
+          "jupe",
+          "habillement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "skirt garment",
+          "skirt"
+        ],
+        "fr": [
+          "jupe"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "grater"
+      ],
+      "subcategory": "vestiaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "grater"
+        }
+      ]
+    },
+    {
+      "id": "sock",
+      "labels": {
+        "en": "Sock",
+        "fr": "Chaussette"
+      },
+      "meaning": {
+        "fr": "Classer les chaussettes."
+      },
+      "usage": {
+        "fr": "Classer les chaussettes."
+      },
+      "keywords": {
+        "en": [
+          "hosiery",
+          "sock",
+          "clothing",
+          "vestiaire"
+        ],
+        "fr": [
+          "chaussette",
+          "habillement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "hosiery",
+          "sock"
+        ],
+        "fr": [
+          "chaussette"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "carrot"
+      ],
+      "subcategory": "vestiaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "carrot"
+        }
+      ]
+    },
+    {
+      "id": "sun-hat",
+      "labels": {
+        "en": "Sun hat",
+        "fr": "Chapeau de soleil"
+      },
+      "meaning": {
+        "fr": "Choisir un chapeau à large bord."
+      },
+      "usage": {
+        "fr": "Choisir un chapeau à large bord."
+      },
+      "keywords": {
+        "en": [
+          "brimmed hat",
+          "sun hat",
+          "clothing",
+          "vestiaire"
+        ],
+        "fr": [
+          "chapeau de soleil",
+          "habillement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "brimmed hat",
+          "sun hat"
+        ],
+        "fr": [
+          "chapeau de soleil"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "weighbridge"
+      ],
+      "subcategory": "vestiaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "weighbridge"
+        }
+      ]
+    },
+    {
+      "id": "thread-spool",
+      "labels": {
+        "en": "Thread spool",
+        "fr": "Bobine de fil"
+      },
+      "meaning": {
+        "fr": "Identifier le fil utilisé sur un ouvrage."
+      },
+      "usage": {
+        "fr": "Identifier le fil utilisé sur un ouvrage."
+      },
+      "keywords": {
+        "en": [
+          "sewing thread",
+          "thread spool",
+          "sewing notions",
+          "couture"
+        ],
+        "fr": [
+          "bobine de fil",
+          "matériel de couture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "sewing thread",
+          "thread spool"
+        ],
+        "fr": [
+          "bobine de fil"
+        ]
+      },
+      "related": [
+        "ruler",
+        "scarf"
+      ],
+      "subcategory": "couture",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "scarf"
+        }
+      ]
+    },
+    {
+      "id": "trousers",
+      "labels": {
+        "en": "Trousers",
+        "fr": "Pantalon"
+      },
+      "meaning": {
+        "fr": "Classer un pantalon long."
+      },
+      "usage": {
+        "fr": "Classer un pantalon long."
+      },
+      "keywords": {
+        "en": [
+          "pants",
+          "trousers",
+          "clothing",
+          "vestiaire"
+        ],
+        "fr": [
+          "pantalon",
+          "habillement"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "pants",
+          "trousers"
+        ],
+        "fr": [
+          "pantalon"
+        ]
+      },
+      "related": [
+        "shopping-bag",
+        "grater"
+      ],
+      "subcategory": "vestiaire",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shopping-bag"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "grater"
+        }
+      ]
+    },
+    {
+      "id": "zipper",
+      "labels": {
+        "en": "Zipper",
+        "fr": "Fermeture à glissière"
+      },
+      "meaning": {
+        "fr": "Identifier une fermeture zippée."
+      },
+      "usage": {
+        "fr": "Identifier une fermeture zippée."
+      },
+      "keywords": {
+        "en": [
+          "zip fastener",
+          "zipper",
+          "sewing notions",
+          "couture"
+        ],
+        "fr": [
+          "fermeture à glissière",
+          "matériel de couture"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "zip fastener",
+          "zipper"
+        ],
+        "fr": [
+          "fermeture à glissière"
+        ]
+      },
+      "related": [
+        "ruler",
+        "necktie"
+      ],
+      "subcategory": "couture",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ruler"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "necktie"
+        }
+      ]
+    }
+  ]
+}

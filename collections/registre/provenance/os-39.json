@@ -1,0 +1,271 @@
+{
+  "schema": "pictarel.provenance/1",
+  "collection": "registre",
+  "lot": "os-39",
+  "last_import": {
+    "source": "Pictarel-Registre-1250-Review.zip",
+    "delivery_version": "1250-review"
+  },
+  "archive": {
+    "name": "Pictarel-Registre-1250-Review.zip",
+    "sha256": "c6a510090766a4b735191da5ef7285d6ffaf103c5340e1121309d5e246cce232"
+  },
+  "lot_archive": {
+    "name": "Pictarel-Registre-OS-39.zip",
+    "sha256": "4464a4cebb9fa08bb563e11bd87faf16a0c21adcd933858615f9432fde94b378"
+  },
+  "validated": "strict lot validation: LOT COMPLETE (pictarel validate --strict)",
+  "count": 25,
+  "files": [
+    {
+      "file": "boom-mic.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "952eb6d95de97fff0bb30285a5d0571ade316d1ee8995921f1db9d5af6f41a3d",
+      "master_sha256": "952eb6d95de97fff0bb30285a5d0571ade316d1ee8995921f1db9d5af6f41a3d",
+      "master_bytes": 513,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "bounce-reflector.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "7f680c988f415b804a322074fa04e5b3f6ff87ebe89c23ffd2e07515578d5f9e",
+      "master_sha256": "7f680c988f415b804a322074fa04e5b3f6ff87ebe89c23ffd2e07515578d5f9e",
+      "master_bytes": 393,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "burst-shooting.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "0abf3a4d65b58bcd8e96ad7bcad5b2bde403a7a4ed4224fbbfa1b6f6aacd8056",
+      "master_sha256": "0abf3a4d65b58bcd8e96ad7bcad5b2bde403a7a4ed4224fbbfa1b6f6aacd8056",
+      "master_bytes": 613,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "camera-dolly.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "2ee0eeedcdae2760110b21475d9b29c75ecb5567d9d7c693513883e158441961",
+      "master_sha256": "2ee0eeedcdae2760110b21475d9b29c75ecb5567d9d7c693513883e158441961",
+      "master_bytes": 744,
+      "layers": 4,
+      "accent_layers": 1
+    },
+    {
+      "file": "camera-flash.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "c189c255c66ce7e17b3cdf53338f2564ef04b4a28311b778a902a87084f44971",
+      "master_sha256": "c189c255c66ce7e17b3cdf53338f2564ef04b4a28311b778a902a87084f44971",
+      "master_bytes": 427,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "camera-sensor.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "b47af9047fab83cb754b1e0d3a0890c485a8a45a5cccd24e209775e68b2d266c",
+      "master_sha256": "b47af9047fab83cb754b1e0d3a0890c485a8a45a5cccd24e209775e68b2d266c",
+      "master_bytes": 642,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "camera-tripod.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "337b7bc855f9ddbb76d35e22e3d3d467d25d56f79735d286f05c52860bd99ec8",
+      "master_sha256": "337b7bc855f9ddbb76d35e22e3d3d467d25d56f79735d286f05c52860bd99ec8",
+      "master_bytes": 578,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "color-bars.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "f373af1e91dc5d492cc21a40a3beb90ee9d49bb0ec6f88227de8f058ad966b84",
+      "master_sha256": "f373af1e91dc5d492cc21a40a3beb90ee9d49bb0ec6f88227de8f058ad966b84",
+      "master_bytes": 612,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "contact-sheet.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "3277fe4313418d3126787180107a423f266cda7e2476a8c8ed6aa5358588bffc",
+      "master_sha256": "3277fe4313418d3126787180107a423f266cda7e2476a8c8ed6aa5358588bffc",
+      "master_bytes": 514,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "cross-dissolve.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "af783ddd3eb9e1a9ed36e91eb4872bdf7bfe523b63cb1e448add19dbfcb1f96b",
+      "master_sha256": "af783ddd3eb9e1a9ed36e91eb4872bdf7bfe523b63cb1e448add19dbfcb1f96b",
+      "master_bytes": 355,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "exposure-compensation.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "f35f61759218ae5f2d260d184d6227573e52f1641d16dae19ce4b9c08a340da9",
+      "master_sha256": "f35f61759218ae5f2d260d184d6227573e52f1641d16dae19ce4b9c08a340da9",
+      "master_bytes": 700,
+      "layers": 4,
+      "accent_layers": 1
+    },
+    {
+      "file": "film-canister.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "b460c20adb3ad530100a2ba7c11bb997af53ae38788b9aa1a1947d8128bacc32",
+      "master_sha256": "b460c20adb3ad530100a2ba7c11bb997af53ae38788b9aa1a1947d8128bacc32",
+      "master_bytes": 607,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "film-splice.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "97bc16e94982c1bd6a348443cc1f44621d1b8a0ffff474c71b4fd23371d7d729",
+      "master_sha256": "97bc16e94982c1bd6a348443cc1f44621d1b8a0ffff474c71b4fd23371d7d729",
+      "master_bytes": 400,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "focus-peaking.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "b4589179c7d41348d05ac6afa905e8640209c897435b1244e4784500322e9487",
+      "master_sha256": "b4589179c7d41348d05ac6afa905e8640209c897435b1244e4784500322e9487",
+      "master_bytes": 413,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "iris-aperture.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "61c30d2a9f10bc97bf2332d8a5460d96c6a969924f7e9c99c7496fd9d469cbcd",
+      "master_sha256": "61c30d2a9f10bc97bf2332d8a5460d96c6a969924f7e9c99c7496fd9d469cbcd",
+      "master_bytes": 453,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "lens-hood.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "17a5196b8d6cd6975f6342d04551a0013637513fbee924448a4ad1e7dcea47b0",
+      "master_sha256": "17a5196b8d6cd6975f6342d04551a0013637513fbee924448a4ad1e7dcea47b0",
+      "master_bytes": 405,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "letterbox.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "2f10d45e1fd108e719f4b9ae39d491ad37912671290ba34bbf22f7eeb9f32d7a",
+      "master_sha256": "2f10d45e1fd108e719f4b9ae39d491ad37912671290ba34bbf22f7eeb9f32d7a",
+      "master_bytes": 625,
+      "layers": 3,
+      "accent_layers": 2
+    },
+    {
+      "file": "safe-title.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "df558246505267bbc2afa29f937739aa7d6c1fee323f45eb1d1367c8b2ead47c",
+      "master_sha256": "df558246505267bbc2afa29f937739aa7d6c1fee323f45eb1d1367c8b2ead47c",
+      "master_bytes": 396,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "softbox.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "8cf678852e08676cb5529245b4dd9a6c661e257a2ba20d9a3341f66b0acbb40d",
+      "master_sha256": "8cf678852e08676cb5529245b4dd9a6c661e257a2ba20d9a3341f66b0acbb40d",
+      "master_bytes": 408,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "speed-ramp.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "157723a64b13305fc25b445f05d56499cbdd544433804d679150bbcb96c5b967",
+      "master_sha256": "157723a64b13305fc25b445f05d56499cbdd544433804d679150bbcb96c5b967",
+      "master_bytes": 430,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "split-screen.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "47d36e17bb93da99bb014b34866ba8f75de0c5a5453554828700bdd41056bf60",
+      "master_sha256": "47d36e17bb93da99bb014b34866ba8f75de0c5a5453554828700bdd41056bf60",
+      "master_bytes": 721,
+      "layers": 4,
+      "accent_layers": 1
+    },
+    {
+      "file": "teleprompter.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "ddd6f8f06108efe0b81227d6bab6e9fbae13a0e50a870faf9d934255947d7daf",
+      "master_sha256": "ddd6f8f06108efe0b81227d6bab6e9fbae13a0e50a870faf9d934255947d7daf",
+      "master_bytes": 421,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "trim-in.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "e71652f2a343f27cb688b1f9abde370e0a790d02aadf4de1f9fae227c0d5bcdd",
+      "master_sha256": "e71652f2a343f27cb688b1f9abde370e0a790d02aadf4de1f9fae227c0d5bcdd",
+      "master_bytes": 374,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "trim-out.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "3ed97c9c5442f20bc2ea28273b39b04776a11054f71b54d77956ee00bce667e7",
+      "master_sha256": "3ed97c9c5442f20bc2ea28273b39b04776a11054f71b54d77956ee00bce667e7",
+      "master_bytes": 378,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "white-balance.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "ffce88a56aac8889b18dcb750072f570ce1137d4ba345793961df0f26bc547b7",
+      "master_sha256": "ffce88a56aac8889b18dcb750072f570ce1137d4ba345793961df0f26bc547b7",
+      "master_bytes": 382,
+      "layers": 2,
+      "accent_layers": 1
+    }
+  ]
+}

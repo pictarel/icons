@@ -1,0 +1,1281 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "market",
+  "concepts": [
+    {
+      "id": "ad-slot",
+      "labels": {
+        "en": "Ad slot",
+        "fr": "Emplacement publicitaire"
+      },
+      "meaning": {
+        "fr": "Réserver un emplacement dans une page."
+      },
+      "usage": {
+        "fr": "Réserver un emplacement dans une page."
+      },
+      "keywords": {
+        "en": [
+          "display ad slot",
+          "ad slot",
+          "advertising display",
+          "supports publicitaires"
+        ],
+        "fr": [
+          "inventaire d’annonce",
+          "emplacement publicitaire",
+          "support publicitaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "display ad slot",
+          "ad slot"
+        ],
+        "fr": [
+          "inventaire d’annonce",
+          "emplacement publicitaire"
+        ]
+      },
+      "related": [
+        "storefront-awning",
+        "freeze-row"
+      ],
+      "subcategory": "supports-publicitaires",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "storefront-awning"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "freeze-row"
+        }
+      ]
+    },
+    {
+      "id": "brand-recall",
+      "labels": {
+        "en": "Brand recall",
+        "fr": "Mémorisation de marque"
+      },
+      "meaning": {
+        "fr": "Suivre un indicateur de reconnaissance de marque."
+      },
+      "usage": {
+        "fr": "Suivre un indicateur de reconnaissance de marque."
+      },
+      "keywords": {
+        "en": [
+          "brand recognition",
+          "brand recall",
+          "customer retention",
+          "fidelisation"
+        ],
+        "fr": [
+          "notoriété assistée",
+          "mémorisation de marque",
+          "fidélisation commerciale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "brand recognition",
+          "brand recall"
+        ],
+        "fr": [
+          "notoriété assistée",
+          "mémorisation de marque"
+        ]
+      },
+      "related": [
+        "coupon",
+        "sliding-door"
+      ],
+      "subcategory": "fidelisation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "coupon"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "sliding-door"
+        }
+      ]
+    },
+    {
+      "id": "brochure-fold",
+      "labels": {
+        "en": "Brochure fold",
+        "fr": "Dépliant"
+      },
+      "meaning": {
+        "fr": "Choisir un support imprimé à trois volets."
+      },
+      "usage": {
+        "fr": "Choisir un support imprimé à trois volets."
+      },
+      "keywords": {
+        "en": [
+          "tri fold brochure",
+          "brochure fold",
+          "advertising display",
+          "supports publicitaires"
+        ],
+        "fr": [
+          "brochure à volets",
+          "dépliant",
+          "support publicitaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "tri fold brochure",
+          "brochure fold"
+        ],
+        "fr": [
+          "brochure à volets",
+          "dépliant"
+        ]
+      },
+      "related": [
+        "storefront-awning",
+        "folded-map"
+      ],
+      "subcategory": "supports-publicitaires",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "storefront-awning"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "folded-map"
+        }
+      ]
+    },
+    {
+      "id": "conversion-goal",
+      "labels": {
+        "en": "Conversion goal",
+        "fr": "Conversion cible"
+      },
+      "meaning": {
+        "fr": "Marquer l’action finale mesurée pour une campagne."
+      },
+      "usage": {
+        "fr": "Marquer l’action finale mesurée pour une campagne."
+      },
+      "keywords": {
+        "en": [
+          "conversion target",
+          "conversion goal",
+          "campaign measurement",
+          "acquisition"
+        ],
+        "fr": [
+          "objectif de conversion",
+          "conversion cible",
+          "acquisition marketing"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "conversion target",
+          "conversion goal"
+        ],
+        "fr": [
+          "objectif de conversion",
+          "conversion cible"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "filter-reset"
+      ],
+      "subcategory": "acquisition",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "filter-reset"
+        }
+      ]
+    },
+    {
+      "id": "customer-journey",
+      "labels": {
+        "en": "Customer journey",
+        "fr": "Parcours client"
+      },
+      "meaning": {
+        "fr": "Relier les étapes successives d’un parcours client."
+      },
+      "usage": {
+        "fr": "Relier les étapes successives d’un parcours client."
+      },
+      "keywords": {
+        "en": [
+          "journey map",
+          "customer journey",
+          "customer retention",
+          "fidelisation"
+        ],
+        "fr": [
+          "étapes client",
+          "parcours client",
+          "fidélisation commerciale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "journey map",
+          "customer journey"
+        ],
+        "fr": [
+          "étapes client",
+          "parcours client"
+        ]
+      },
+      "related": [
+        "coupon",
+        "link-attribution"
+      ],
+      "subcategory": "fidelisation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "coupon"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "link-attribution"
+        }
+      ]
+    },
+    {
+      "id": "endcap-display",
+      "labels": {
+        "en": "Endcap display",
+        "fr": "Tête de gondole"
+      },
+      "meaning": {
+        "fr": "Planifier une mise en avant en bout de rayon."
+      },
+      "usage": {
+        "fr": "Planifier une mise en avant en bout de rayon."
+      },
+      "keywords": {
+        "en": [
+          "aisle end display",
+          "endcap display",
+          "advertising display",
+          "supports publicitaires"
+        ],
+        "fr": [
+          "présentoir de rayon",
+          "tête de gondole",
+          "support publicitaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "aisle end display",
+          "endcap display"
+        ],
+        "fr": [
+          "présentoir de rayon",
+          "tête de gondole"
+        ]
+      },
+      "related": [
+        "storefront-awning",
+        "identity-provider"
+      ],
+      "subcategory": "supports-publicitaires",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "storefront-awning"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "identity-provider"
+        }
+      ]
+    },
+    {
+      "id": "feather-flag",
+      "labels": {
+        "en": "Feather flag",
+        "fr": "Drapeau publicitaire"
+      },
+      "meaning": {
+        "fr": "Indiquer un drapeau de signalement extérieur."
+      },
+      "usage": {
+        "fr": "Indiquer un drapeau de signalement extérieur."
+      },
+      "keywords": {
+        "en": [
+          "feather banner",
+          "feather flag",
+          "advertising display",
+          "supports publicitaires"
+        ],
+        "fr": [
+          "oriflamme",
+          "drapeau publicitaire",
+          "support publicitaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "feather banner",
+          "feather flag"
+        ],
+        "fr": [
+          "oriflamme",
+          "drapeau publicitaire"
+        ]
+      },
+      "related": [
+        "storefront-awning",
+        "crane"
+      ],
+      "subcategory": "supports-publicitaires",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "storefront-awning"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "crane"
+        }
+      ]
+    },
+    {
+      "id": "feedback-kiosk",
+      "labels": {
+        "en": "Feedback kiosk",
+        "fr": "Borne de satisfaction"
+      },
+      "meaning": {
+        "fr": "Recueillir une appréciation à la sortie d’un lieu."
+      },
+      "usage": {
+        "fr": "Recueillir une appréciation à la sortie d’un lieu."
+      },
+      "keywords": {
+        "en": [
+          "visitor rating terminal",
+          "feedback kiosk",
+          "customer retention",
+          "fidelisation"
+        ],
+        "fr": [
+          "sondage sur borne",
+          "borne de satisfaction",
+          "fidélisation commerciale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "visitor rating terminal",
+          "feedback kiosk"
+        ],
+        "fr": [
+          "sondage sur borne",
+          "borne de satisfaction"
+        ]
+      },
+      "related": [
+        "coupon",
+        "artifact-id"
+      ],
+      "subcategory": "fidelisation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "coupon"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "artifact-id"
+        }
+      ]
+    },
+    {
+      "id": "frequency-cap",
+      "labels": {
+        "en": "Frequency cap",
+        "fr": "Plafond de diffusion"
+      },
+      "meaning": {
+        "fr": "Limiter les expositions répétées à un message."
+      },
+      "usage": {
+        "fr": "Limiter les expositions répétées à un message."
+      },
+      "keywords": {
+        "en": [
+          "impression cap",
+          "frequency cap",
+          "campaign measurement",
+          "acquisition"
+        ],
+        "fr": [
+          "limite de répétition",
+          "plafond de diffusion",
+          "acquisition marketing"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "impression cap",
+          "frequency cap"
+        ],
+        "fr": [
+          "limite de répétition",
+          "plafond de diffusion"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "skills-matrix"
+      ],
+      "subcategory": "acquisition",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "skills-matrix"
+        }
+      ]
+    },
+    {
+      "id": "lead-magnet",
+      "labels": {
+        "en": "Lead magnet",
+        "fr": "Ressource d’acquisition"
+      },
+      "meaning": {
+        "fr": "Associer un contenu téléchargeable à une collecte de contacts."
+      },
+      "usage": {
+        "fr": "Associer un contenu téléchargeable à une collecte de contacts."
+      },
+      "keywords": {
+        "en": [
+          "gated resource",
+          "lead magnet",
+          "campaign measurement",
+          "acquisition"
+        ],
+        "fr": [
+          "contenu à télécharger",
+          "ressource d’acquisition",
+          "acquisition marketing"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "gated resource",
+          "lead magnet"
+        ],
+        "fr": [
+          "contenu à télécharger",
+          "ressource d’acquisition"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "certificate-expiry"
+      ],
+      "subcategory": "acquisition",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "certificate-expiry"
+        }
+      ]
+    },
+    {
+      "id": "lead-scoring",
+      "labels": {
+        "en": "Lead scoring",
+        "fr": "Notation des prospects"
+      },
+      "meaning": {
+        "fr": "Classer les prospects selon leur niveau d’intérêt."
+      },
+      "usage": {
+        "fr": "Classer les prospects selon leur niveau d’intérêt."
+      },
+      "keywords": {
+        "en": [
+          "prospect score",
+          "lead scoring",
+          "campaign measurement",
+          "acquisition"
+        ],
+        "fr": [
+          "score commercial",
+          "notation des prospects",
+          "acquisition marketing"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "prospect score",
+          "lead scoring"
+        ],
+        "fr": [
+          "score commercial",
+          "notation des prospects"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "human-review"
+      ],
+      "subcategory": "acquisition",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "human-review"
+        }
+      ]
+    },
+    {
+      "id": "link-attribution",
+      "labels": {
+        "en": "Link attribution",
+        "fr": "Attribution de campagne"
+      },
+      "meaning": {
+        "fr": "Attribuer une conversion aux points de contact."
+      },
+      "usage": {
+        "fr": "Attribuer une conversion aux points de contact."
+      },
+      "keywords": {
+        "en": [
+          "touchpoint attribution",
+          "link attribution",
+          "campaign measurement",
+          "acquisition"
+        ],
+        "fr": [
+          "crédit de conversion",
+          "attribution de campagne",
+          "acquisition marketing"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "touchpoint attribution",
+          "link attribution"
+        ],
+        "fr": [
+          "crédit de conversion",
+          "attribution de campagne"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "square-wave"
+      ],
+      "subcategory": "acquisition",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "square-wave"
+        }
+      ]
+    },
+    {
+      "id": "loyalty-stamps",
+      "labels": {
+        "en": "Loyalty stamps",
+        "fr": "Carte à tampons"
+      },
+      "meaning": {
+        "fr": "Enregistrer une visite dans un programme de fidélité."
+      },
+      "usage": {
+        "fr": "Enregistrer une visite dans un programme de fidélité."
+      },
+      "keywords": {
+        "en": [
+          "stamp card",
+          "loyalty stamps",
+          "customer retention",
+          "fidelisation"
+        ],
+        "fr": [
+          "carte de fidélité",
+          "carte à tampons",
+          "fidélisation commerciale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "stamp card",
+          "loyalty stamps"
+        ],
+        "fr": [
+          "carte de fidélité",
+          "carte à tampons"
+        ]
+      },
+      "related": [
+        "coupon",
+        "claim-dispute"
+      ],
+      "subcategory": "fidelisation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "coupon"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "claim-dispute"
+        }
+      ]
+    },
+    {
+      "id": "organic-reach",
+      "labels": {
+        "en": "Organic reach",
+        "fr": "Portée organique"
+      },
+      "meaning": {
+        "fr": "Distinguer la portée issue de la diffusion organique."
+      },
+      "usage": {
+        "fr": "Distinguer la portée issue de la diffusion organique."
+      },
+      "keywords": {
+        "en": [
+          "unpaid reach",
+          "organic reach",
+          "campaign measurement",
+          "acquisition"
+        ],
+        "fr": [
+          "audience naturelle",
+          "portée organique",
+          "acquisition marketing"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "unpaid reach",
+          "organic reach"
+        ],
+        "fr": [
+          "audience naturelle",
+          "portée organique"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "quill"
+      ],
+      "subcategory": "acquisition",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "quill"
+        }
+      ]
+    },
+    {
+      "id": "paid-reach",
+      "labels": {
+        "en": "Paid reach",
+        "fr": "Portée payante"
+      },
+      "meaning": {
+        "fr": "Identifier l’audience touchée par achat média."
+      },
+      "usage": {
+        "fr": "Identifier l’audience touchée par achat média."
+      },
+      "keywords": {
+        "en": [
+          "paid impressions",
+          "paid reach",
+          "campaign measurement",
+          "acquisition"
+        ],
+        "fr": [
+          "audience achetée",
+          "portée payante",
+          "acquisition marketing"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "paid impressions",
+          "paid reach"
+        ],
+        "fr": [
+          "audience achetée",
+          "portée payante"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "status-verified-seal"
+      ],
+      "subcategory": "acquisition",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-verified-seal"
+        }
+      ]
+    },
+    {
+      "id": "points-redeem",
+      "labels": {
+        "en": "Points redeem",
+        "fr": "Échange de points"
+      },
+      "meaning": {
+        "fr": "Transformer un solde de points en avantage."
+      },
+      "usage": {
+        "fr": "Transformer un solde de points en avantage."
+      },
+      "keywords": {
+        "en": [
+          "redeem points",
+          "points redeem",
+          "customer retention",
+          "fidelisation"
+        ],
+        "fr": [
+          "utilisation des points",
+          "échange de points",
+          "fidélisation commerciale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "redeem points",
+          "points redeem"
+        ],
+        "fr": [
+          "utilisation des points",
+          "échange de points"
+        ]
+      },
+      "related": [
+        "coupon",
+        "court-hearing"
+      ],
+      "subcategory": "fidelisation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "coupon"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "court-hearing"
+        }
+      ]
+    },
+    {
+      "id": "product-sample",
+      "labels": {
+        "en": "Product sample",
+        "fr": "Échantillon produit"
+      },
+      "meaning": {
+        "fr": "Attribuer un échantillon à une opération promotionnelle."
+      },
+      "usage": {
+        "fr": "Attribuer un échantillon à une opération promotionnelle."
+      },
+      "keywords": {
+        "en": [
+          "sample sachet",
+          "product sample",
+          "advertising display",
+          "supports publicitaires"
+        ],
+        "fr": [
+          "sachet d’essai",
+          "échantillon produit",
+          "support publicitaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "sample sachet",
+          "product sample"
+        ],
+        "fr": [
+          "sachet d’essai",
+          "échantillon produit"
+        ]
+      },
+      "related": [
+        "storefront-awning",
+        "bounding-box"
+      ],
+      "subcategory": "supports-publicitaires",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "storefront-awning"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "bounding-box"
+        }
+      ]
+    },
+    {
+      "id": "punch-coupon",
+      "labels": {
+        "en": "Punch coupon",
+        "fr": "Coupon à perforer"
+      },
+      "meaning": {
+        "fr": "Enregistrer l’utilisation d’un coupon physique."
+      },
+      "usage": {
+        "fr": "Enregistrer l’utilisation d’un coupon physique."
+      },
+      "keywords": {
+        "en": [
+          "punch voucher",
+          "punch coupon",
+          "customer retention",
+          "fidelisation"
+        ],
+        "fr": [
+          "bon poinçonné",
+          "coupon à perforer",
+          "fidélisation commerciale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "punch voucher",
+          "punch coupon"
+        ],
+        "fr": [
+          "bon poinçonné",
+          "coupon à perforer"
+        ]
+      },
+      "related": [
+        "coupon",
+        "claim-dispute"
+      ],
+      "subcategory": "fidelisation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "coupon"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "claim-dispute"
+        }
+      ]
+    },
+    {
+      "id": "referral-link",
+      "labels": {
+        "en": "Referral link",
+        "fr": "Lien de parrainage"
+      },
+      "meaning": {
+        "fr": "Identifier un lien d’invitation attribué à un parrain."
+      },
+      "usage": {
+        "fr": "Identifier un lien d’invitation attribué à un parrain."
+      },
+      "keywords": {
+        "en": [
+          "refer a friend",
+          "referral link",
+          "campaign measurement",
+          "acquisition"
+        ],
+        "fr": [
+          "invitation partenaire",
+          "lien de parrainage",
+          "acquisition marketing"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "refer a friend",
+          "referral link"
+        ],
+        "fr": [
+          "invitation partenaire",
+          "lien de parrainage"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "delegated-access"
+      ],
+      "subcategory": "acquisition",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "delegated-access"
+        }
+      ]
+    },
+    {
+      "id": "retargeting",
+      "labels": {
+        "en": "Retargeting",
+        "fr": "Reciblage"
+      },
+      "meaning": {
+        "fr": "Retrouver les visiteurs ayant déjà interagi avec une offre."
+      },
+      "usage": {
+        "fr": "Retrouver les visiteurs ayant déjà interagi avec une offre."
+      },
+      "keywords": {
+        "en": [
+          "remarketing",
+          "retargeting",
+          "campaign measurement",
+          "acquisition"
+        ],
+        "fr": [
+          "relance publicitaire",
+          "reciblage",
+          "acquisition marketing"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "remarketing",
+          "retargeting"
+        ],
+        "fr": [
+          "relance publicitaire",
+          "reciblage"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "field-rows"
+      ],
+      "subcategory": "acquisition",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "field-rows"
+        }
+      ]
+    },
+    {
+      "id": "reward-tier",
+      "labels": {
+        "en": "Reward tier",
+        "fr": "Palier de récompense"
+      },
+      "meaning": {
+        "fr": "Indiquer le niveau de récompense d’un membre."
+      },
+      "usage": {
+        "fr": "Indiquer le niveau de récompense d’un membre."
+      },
+      "keywords": {
+        "en": [
+          "loyalty level",
+          "reward tier",
+          "customer retention",
+          "fidelisation"
+        ],
+        "fr": [
+          "niveau de fidélité",
+          "palier de récompense",
+          "fidélisation commerciale"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "loyalty level",
+          "reward tier"
+        ],
+        "fr": [
+          "niveau de fidélité",
+          "palier de récompense"
+        ]
+      },
+      "related": [
+        "coupon",
+        "factory"
+      ],
+      "subcategory": "fidelisation",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "coupon"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "factory"
+        }
+      ]
+    },
+    {
+      "id": "roadside-billboard",
+      "labels": {
+        "en": "Roadside billboard",
+        "fr": "Panneau publicitaire"
+      },
+      "meaning": {
+        "fr": "Localiser un panneau grand format en bord de route."
+      },
+      "usage": {
+        "fr": "Localiser un panneau grand format en bord de route."
+      },
+      "keywords": {
+        "en": [
+          "billboard advertising",
+          "roadside billboard",
+          "advertising display",
+          "supports publicitaires"
+        ],
+        "fr": [
+          "affichage routier",
+          "panneau publicitaire",
+          "support publicitaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "billboard advertising",
+          "roadside billboard"
+        ],
+        "fr": [
+          "affichage routier",
+          "panneau publicitaire"
+        ]
+      },
+      "related": [
+        "storefront-awning",
+        "tooltip"
+      ],
+      "subcategory": "supports-publicitaires",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "storefront-awning"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "tooltip"
+        }
+      ]
+    },
+    {
+      "id": "roll-up-banner",
+      "labels": {
+        "en": "Roll up banner",
+        "fr": "Bannière enroulable"
+      },
+      "meaning": {
+        "fr": "Préparer une bannière verticale pour un salon."
+      },
+      "usage": {
+        "fr": "Préparer une bannière verticale pour un salon."
+      },
+      "keywords": {
+        "en": [
+          "retractable banner",
+          "roll up banner",
+          "advertising display",
+          "supports publicitaires"
+        ],
+        "fr": [
+          "kakémono sur pied",
+          "bannière enroulable",
+          "support publicitaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "retractable banner",
+          "roll up banner"
+        ],
+        "fr": [
+          "kakémono sur pied",
+          "bannière enroulable"
+        ]
+      },
+      "related": [
+        "storefront-awning",
+        "traffic-light"
+      ],
+      "subcategory": "supports-publicitaires",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "storefront-awning"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "traffic-light"
+        }
+      ]
+    },
+    {
+      "id": "sandwich-board",
+      "labels": {
+        "en": "Sandwich board",
+        "fr": "Chevalet de trottoir"
+      },
+      "meaning": {
+        "fr": "Répertorier un support de communication de proximité."
+      },
+      "usage": {
+        "fr": "Répertorier un support de communication de proximité."
+      },
+      "keywords": {
+        "en": [
+          "pavement sign",
+          "sandwich board",
+          "advertising display",
+          "supports publicitaires"
+        ],
+        "fr": [
+          "stop-trottoir",
+          "chevalet de trottoir",
+          "support publicitaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "pavement sign",
+          "sandwich board"
+        ],
+        "fr": [
+          "stop-trottoir",
+          "chevalet de trottoir"
+        ]
+      },
+      "related": [
+        "storefront-awning",
+        "milk-carton"
+      ],
+      "subcategory": "supports-publicitaires",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "storefront-awning"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "milk-carton"
+        }
+      ]
+    },
+    {
+      "id": "unsubscribe",
+      "labels": {
+        "en": "Unsubscribe",
+        "fr": "Désinscription marketing"
+      },
+      "meaning": {
+        "fr": "Accéder au retrait d’une liste de diffusion."
+      },
+      "usage": {
+        "fr": "Accéder au retrait d’une liste de diffusion."
+      },
+      "keywords": {
+        "en": [
+          "mail opt out",
+          "unsubscribe",
+          "campaign measurement",
+          "acquisition"
+        ],
+        "fr": [
+          "retrait de liste",
+          "désinscription marketing",
+          "acquisition marketing"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "mail opt out",
+          "unsubscribe"
+        ],
+        "fr": [
+          "retrait de liste",
+          "désinscription marketing"
+        ]
+      },
+      "related": [
+        "target-goal",
+        "cross-dissolve"
+      ],
+      "subcategory": "acquisition",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "target-goal"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "cross-dissolve"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "@pictarel/svg",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pictarel native SVG distribution: one SVG per icon, a symbol sprite, metadata and the node representation used by future framework packages.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    "./registre/*.svg": "./dist/registre/svg/*.svg",
+    "./registre/sprite.svg": "./dist/registre/sprite.svg",
+    "./registre/icons.json": "./dist/registre/icons.json",
+    "./registre/nodes.json": "./dist/registre/nodes.json",
+    "./families.json": "./dist/families.json",
+    "./index.json": "./dist/index.json"
+  },
+  "scripts": {
+    "build": "node ../core/bin/pictarel.mjs build"
+  }
+}

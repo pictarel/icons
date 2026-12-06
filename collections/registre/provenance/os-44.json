@@ -1,0 +1,271 @@
+{
+  "schema": "pictarel.provenance/1",
+  "collection": "registre",
+  "lot": "os-44",
+  "last_import": {
+    "source": "Pictarel-Registre-1250-Review.zip",
+    "delivery_version": "1250-review"
+  },
+  "archive": {
+    "name": "Pictarel-Registre-1250-Review.zip",
+    "sha256": "c6a510090766a4b735191da5ef7285d6ffaf103c5340e1121309d5e246cce232"
+  },
+  "lot_archive": {
+    "name": "Pictarel-Registre-OS-44.zip",
+    "sha256": "89f119b5a8bdc92ccefe4dcf46da6895fcbe1f15473340d42e5d18ed3e8bf2cd"
+  },
+  "validated": "strict lot validation: LOT COMPLETE (pictarel validate --strict)",
+  "count": 25,
+  "files": [
+    {
+      "file": "aeration-basin.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "69ea4106ea3b8d14468597007c6817b83560aa66c267f313f0758eaf8dce6b37",
+      "master_sha256": "69ea4106ea3b8d14468597007c6817b83560aa66c267f313f0758eaf8dce6b37",
+      "master_bytes": 759,
+      "layers": 4,
+      "accent_layers": 1
+    },
+    {
+      "file": "battery-rack.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "1d11359c859fc95a8fd4331a3c55d706248f99fd57a92558b0f5f10ad0be078f",
+      "master_sha256": "1d11359c859fc95a8fd4331a3c55d706248f99fd57a92558b0f5f10ad0be078f",
+      "master_bytes": 683,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "biogas-digester.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "f0a0eae8dd923da0265d268a76bdf1a5fde19baa47eeae80f1fce42f7b6bce94",
+      "master_sha256": "f0a0eae8dd923da0265d268a76bdf1a5fde19baa47eeae80f1fce42f7b6bce94",
+      "master_bytes": 408,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "bioswale.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "6823145fc407decf7dfdf00a1f5d40ae96ac7aab504c127f985daa77fc1f4e78",
+      "master_sha256": "6823145fc407decf7dfdf00a1f5d40ae96ac7aab504c127f985daa77fc1f4e78",
+      "master_bytes": 446,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "cable-vault.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "069b1e28f3120d80c3f9e76680371c2b8d81c5b75bf497df14761c18fbc82300",
+      "master_sha256": "069b1e28f3120d80c3f9e76680371c2b8d81c5b75bf497df14761c18fbc82300",
+      "master_bytes": 431,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "check-valve.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "ca81208fa41711330d337942bdaa6ba2ddeeb25ac12f8a89317d38c8cb8a84c8",
+      "master_sha256": "ca81208fa41711330d337942bdaa6ba2ddeeb25ac12f8a89317d38c8cb8a84c8",
+      "master_bytes": 427,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "clarifier.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "a38cb4f8ffbd00771e69c4cbba9c3f070dd7f4b8174f2aef491e0d0db651cfee",
+      "master_sha256": "a38cb4f8ffbd00771e69c4cbba9c3f070dd7f4b8174f2aef491e0d0db651cfee",
+      "master_bytes": 567,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "cooling-tower.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "3100a16eb724c0e5bd30931087534f01eda501e2f06999166ef7ebde2efd2b62",
+      "master_sha256": "3100a16eb724c0e5bd30931087534f01eda501e2f06999166ef7ebde2efd2b62",
+      "master_bytes": 422,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "distribution-cabinet.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "edb149740d5a1abf5b4da7126436fabafc4d9636bc1ed236b124fe2c30d2e4a1",
+      "master_sha256": "edb149740d5a1abf5b4da7126436fabafc4d9636bc1ed236b124fe2c30d2e4a1",
+      "master_bytes": 575,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "district-heating.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "03d38267a9aafd2b1899ab4e02203fba2e4c145fcfc1299c756c68d23d703137",
+      "master_sha256": "03d38267a9aafd2b1899ab4e02203fba2e4c145fcfc1299c756c68d23d703137",
+      "master_bytes": 422,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "fire-hydrant.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "01b0f55045a934425cece2b180a66c02d2c5c4ff0d012008d060ea0163a271b4",
+      "master_sha256": "01b0f55045a934425cece2b180a66c02d2c5c4ff0d012008d060ea0163a271b4",
+      "master_bytes": 423,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "geothermal-loop.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "3cad022f5716e9debcd021cee7a04f892f39a5dfd4f0628d23bc1b0a1df93523",
+      "master_sha256": "3cad022f5716e9debcd021cee7a04f892f39a5dfd4f0628d23bc1b0a1df93523",
+      "master_bytes": 453,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "heat-exchanger.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "a6338ed60711ac8a7d1aaa627e44d3a37368d5d14ecbb9401898d568c2c3c8da",
+      "master_sha256": "a6338ed60711ac8a7d1aaa627e44d3a37368d5d14ecbb9401898d568c2c3c8da",
+      "master_bytes": 601,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "line-insulator.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "6e909ec2b39dbac1280cc94becb61aa5ecdd88596bdbdd56c50b081ec8058316",
+      "master_sha256": "6e909ec2b39dbac1280cc94becb61aa5ecdd88596bdbdd56c50b081ec8058316",
+      "master_bytes": 428,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "manhole-cover.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "f42fb4f0ce4c6813dbe83c22aed6880552373aa92bc9d48955ed09ed21ad8c66",
+      "master_sha256": "f42fb4f0ce4c6813dbe83c22aed6880552373aa92bc9d48955ed09ed21ad8c66",
+      "master_bytes": 524,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "pipe-leak.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "a82a3f06cb07ab71d65c9765bdb89e541b914a7eb8c3fb9b1c4f1d77fb0b6c01",
+      "master_sha256": "a82a3f06cb07ab71d65c9765bdb89e541b914a7eb8c3fb9b1c4f1d77fb0b6c01",
+      "master_bytes": 443,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "pressure-reducer.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "5d0afcf9a76f03e7c76a09e00bded8c6973af92cde9e70300f575448376c6046",
+      "master_sha256": "5d0afcf9a76f03e7c76a09e00bded8c6973af92cde9e70300f575448376c6046",
+      "master_bytes": 420,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "rainwater-cistern.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "476fa2adf2b1b5f4407e9532958c940f0c135b7d3030dd33ed1d8cfcdebb003d",
+      "master_sha256": "476fa2adf2b1b5f4407e9532958c940f0c135b7d3030dd33ed1d8cfcdebb003d",
+      "master_bytes": 429,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "septic-tank.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "0e359d563943d30a71b9ecd9a07e43ad43b18dd84163e1a99dd199cfacb2a459",
+      "master_sha256": "0e359d563943d30a71b9ecd9a07e43ad43b18dd84163e1a99dd199cfacb2a459",
+      "master_bytes": 417,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "standpipe.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "4a9bedfc32b0af781fcc060372d273f768683f253a90b23f91958de5bf76f1ad",
+      "master_sha256": "4a9bedfc32b0af781fcc060372d273f768683f253a90b23f91958de5bf76f1ad",
+      "master_bytes": 504,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "storm-inlet.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "a692532c102db979f7aa262e32fa24856cd4d01e4127f10627049afd4cc2c63d",
+      "master_sha256": "a692532c102db979f7aa262e32fa24856cd4d01e4127f10627049afd4cc2c63d",
+      "master_bytes": 427,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "transmission-pylon.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "f17a6fb2d28af40e60ea33b0a20c840c4ec5efbad957b1db3c5ea4f8821ae96a",
+      "master_sha256": "f17a6fb2d28af40e60ea33b0a20c840c4ec5efbad957b1db3c5ea4f8821ae96a",
+      "master_bytes": 452,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "water-meter.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "be0ed9b561786b5dd2515e09bb532feeb014f718abb91d6c1c91e9ca91050cb4",
+      "master_sha256": "be0ed9b561786b5dd2515e09bb532feeb014f718abb91d6c1c91e9ca91050cb4",
+      "master_bytes": 575,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "water-tower.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "ec01f841380be45ca6bb45fd08d16de48535105f7e769dbc645bd341829d00a3",
+      "master_sha256": "ec01f841380be45ca6bb45fd08d16de48535105f7e769dbc645bd341829d00a3",
+      "master_bytes": 424,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "wellhead.svg",
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "delivery_version": "1250-review",
+      "delivered_sha256": "51618353a9b7c6ffa0711f2727a3e3b3b5485f431aabe2bfe182ba005cebbeb8",
+      "master_sha256": "51618353a9b7c6ffa0711f2727a3e3b3b5485f431aabe2bfe182ba005cebbeb8",
+      "master_bytes": 414,
+      "layers": 2,
+      "accent_layers": 1
+    }
+  ]
+}

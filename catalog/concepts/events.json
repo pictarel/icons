@@ -1,0 +1,1281 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "events",
+  "concepts": [
+    {
+      "id": "auditorium",
+      "labels": {
+        "en": "Auditorium",
+        "fr": "Amphithéâtre"
+      },
+      "meaning": {
+        "fr": "Afficher les places en gradins d’une salle."
+      },
+      "usage": {
+        "fr": "Afficher les places en gradins d’une salle."
+      },
+      "keywords": {
+        "en": [
+          "tiered seating",
+          "auditorium",
+          "performance venue",
+          "salle spectacle"
+        ],
+        "fr": [
+          "salle en gradins",
+          "amphithéâtre",
+          "salle de spectacle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "tiered seating",
+          "auditorium"
+        ],
+        "fr": [
+          "salle en gradins",
+          "amphithéâtre"
+        ]
+      },
+      "related": [
+        "stage-curtain",
+        "cache"
+      ],
+      "subcategory": "salle-spectacle",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "stage-curtain"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "cache"
+        }
+      ]
+    },
+    {
+      "id": "backstage-pass",
+      "labels": {
+        "en": "Backstage pass",
+        "fr": "Accès aux coulisses"
+      },
+      "meaning": {
+        "fr": "Identifier un droit d’accès aux coulisses."
+      },
+      "usage": {
+        "fr": "Identifier un droit d’accès aux coulisses."
+      },
+      "keywords": {
+        "en": [
+          "crew pass",
+          "backstage pass",
+          "performance venue",
+          "salle spectacle"
+        ],
+        "fr": [
+          "badge technique",
+          "accès aux coulisses",
+          "salle de spectacle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "crew pass",
+          "backstage pass"
+        ],
+        "fr": [
+          "badge technique",
+          "accès aux coulisses"
+        ]
+      },
+      "related": [
+        "stage-curtain",
+        "milk-churn"
+      ],
+      "subcategory": "salle-spectacle",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "stage-curtain"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "milk-churn"
+        }
+      ]
+    },
+    {
+      "id": "badge-lanyard",
+      "labels": {
+        "en": "Badge lanyard",
+        "fr": "Tour de cou"
+      },
+      "meaning": {
+        "fr": "Préparer les badges à porter autour du cou."
+      },
+      "usage": {
+        "fr": "Préparer les badges à porter autour du cou."
+      },
+      "keywords": {
+        "en": [
+          "conference lanyard",
+          "badge lanyard",
+          "event admission",
+          "billetterie"
+        ],
+        "fr": [
+          "cordon de badge",
+          "tour de cou",
+          "accueil du public"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "conference lanyard",
+          "badge lanyard"
+        ],
+        "fr": [
+          "cordon de badge",
+          "tour de cou"
+        ]
+      },
+      "related": [
+        "ticket",
+        "medal"
+      ],
+      "subcategory": "billetterie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ticket"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "medal"
+        }
+      ]
+    },
+    {
+      "id": "banquet-table",
+      "labels": {
+        "en": "Banquet table",
+        "fr": "Table de banquet"
+      },
+      "meaning": {
+        "fr": "Organiser le placement d’un repas de groupe."
+      },
+      "usage": {
+        "fr": "Organiser le placement d’un repas de groupe."
+      },
+      "keywords": {
+        "en": [
+          "banquet seating",
+          "banquet table",
+          "event floor plan",
+          "salon logistique"
+        ],
+        "fr": [
+          "table de réception",
+          "table de banquet",
+          "salon professionnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "banquet seating",
+          "banquet table"
+        ],
+        "fr": [
+          "table de réception",
+          "table de banquet"
+        ]
+      },
+      "related": [
+        "display-case",
+        "running-track"
+      ],
+      "subcategory": "salon-logistique",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "display-case"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "running-track"
+        }
+      ]
+    },
+    {
+      "id": "box-office",
+      "labels": {
+        "en": "Box office",
+        "fr": "Guichet de billetterie"
+      },
+      "meaning": {
+        "fr": "Trouver le guichet de vente sur place."
+      },
+      "usage": {
+        "fr": "Trouver le guichet de vente sur place."
+      },
+      "keywords": {
+        "en": [
+          "ticket window",
+          "box office",
+          "event admission",
+          "billetterie"
+        ],
+        "fr": [
+          "caisse de salle",
+          "guichet de billetterie",
+          "accueil du public"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "ticket window",
+          "box office"
+        ],
+        "fr": [
+          "caisse de salle",
+          "guichet de billetterie"
+        ]
+      },
+      "related": [
+        "ticket",
+        "color-bars"
+      ],
+      "subcategory": "billetterie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ticket"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "color-bars"
+        }
+      ]
+    },
+    {
+      "id": "catering-tray",
+      "labels": {
+        "en": "Catering tray",
+        "fr": "Plateau de réception"
+      },
+      "meaning": {
+        "fr": "Localiser le service de boissons lors d’une réception."
+      },
+      "usage": {
+        "fr": "Localiser le service de boissons lors d’une réception."
+      },
+      "keywords": {
+        "en": [
+          "drinks tray",
+          "catering tray",
+          "event floor plan",
+          "salon logistique"
+        ],
+        "fr": [
+          "service traiteur",
+          "plateau de réception",
+          "salon professionnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "drinks tray",
+          "catering tray"
+        ],
+        "fr": [
+          "service traiteur",
+          "plateau de réception"
+        ]
+      },
+      "related": [
+        "display-case",
+        "artboard"
+      ],
+      "subcategory": "salon-logistique",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "display-case"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "artboard"
+        }
+      ]
+    },
+    {
+      "id": "cloakroom",
+      "labels": {
+        "en": "Cloakroom",
+        "fr": "Vestiaire public"
+      },
+      "meaning": {
+        "fr": "Indiquer où déposer un manteau."
+      },
+      "usage": {
+        "fr": "Indiquer où déposer un manteau."
+      },
+      "keywords": {
+        "en": [
+          "coat check",
+          "cloakroom",
+          "event admission",
+          "billetterie"
+        ],
+        "fr": [
+          "consigne à vêtements",
+          "vestiaire public",
+          "accueil du public"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "coat check",
+          "cloakroom"
+        ],
+        "fr": [
+          "consigne à vêtements",
+          "vestiaire public"
+        ]
+      },
+      "related": [
+        "ticket",
+        "sunrise"
+      ],
+      "subcategory": "billetterie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ticket"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "sunrise"
+        }
+      ]
+    },
+    {
+      "id": "dance-floor",
+      "labels": {
+        "en": "Dance floor",
+        "fr": "Piste de danse"
+      },
+      "meaning": {
+        "fr": "Délimiter une zone de danse sur le plan."
+      },
+      "usage": {
+        "fr": "Délimiter une zone de danse sur le plan."
+      },
+      "keywords": {
+        "en": [
+          "dance area",
+          "dance floor",
+          "event floor plan",
+          "salon logistique"
+        ],
+        "fr": [
+          "parquet de bal",
+          "piste de danse",
+          "salon professionnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "dance area",
+          "dance floor"
+        ],
+        "fr": [
+          "parquet de bal",
+          "piste de danse"
+        ]
+      },
+      "related": [
+        "display-case",
+        "ferry"
+      ],
+      "subcategory": "salon-logistique",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "display-case"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "ferry"
+        }
+      ]
+    },
+    {
+      "id": "event-tent",
+      "labels": {
+        "en": "Event tent",
+        "fr": "Chapiteau"
+      },
+      "meaning": {
+        "fr": "Placer un chapiteau sur un site événementiel."
+      },
+      "usage": {
+        "fr": "Placer un chapiteau sur un site événementiel."
+      },
+      "keywords": {
+        "en": [
+          "marquee tent",
+          "event tent",
+          "event floor plan",
+          "salon logistique"
+        ],
+        "fr": [
+          "tente de réception",
+          "chapiteau",
+          "salon professionnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "marquee tent",
+          "event tent"
+        ],
+        "fr": [
+          "tente de réception",
+          "chapiteau"
+        ]
+      },
+      "related": [
+        "display-case",
+        "home"
+      ],
+      "subcategory": "salon-logistique",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "display-case"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "home"
+        }
+      ]
+    },
+    {
+      "id": "exhibition-booth",
+      "labels": {
+        "en": "Exhibition booth",
+        "fr": "Stand d’exposition"
+      },
+      "meaning": {
+        "fr": "Réserver un emplacement d’exposant."
+      },
+      "usage": {
+        "fr": "Réserver un emplacement d’exposant."
+      },
+      "keywords": {
+        "en": [
+          "trade fair booth",
+          "exhibition booth",
+          "event floor plan",
+          "salon logistique"
+        ],
+        "fr": [
+          "kiosque de salon",
+          "stand d’exposition",
+          "salon professionnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "trade fair booth",
+          "exhibition booth"
+        ],
+        "fr": [
+          "kiosque de salon",
+          "stand d’exposition"
+        ]
+      },
+      "related": [
+        "display-case",
+        "storefront-awning"
+      ],
+      "subcategory": "salon-logistique",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "display-case"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "storefront-awning"
+        }
+      ]
+    },
+    {
+      "id": "follow-spot",
+      "labels": {
+        "en": "Follow spot",
+        "fr": "Poursuite de scène"
+      },
+      "meaning": {
+        "fr": "Assigner un projecteur de poursuite au spectacle."
+      },
+      "usage": {
+        "fr": "Assigner un projecteur de poursuite au spectacle."
+      },
+      "keywords": {
+        "en": [
+          "followspot",
+          "follow spot",
+          "performance venue",
+          "salle spectacle"
+        ],
+        "fr": [
+          "projecteur de poursuite",
+          "poursuite de scène",
+          "salle de spectacle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "followspot",
+          "follow spot"
+        ],
+        "fr": [
+          "projecteur de poursuite",
+          "poursuite de scène"
+        ]
+      },
+      "related": [
+        "stage-curtain",
+        "telescope"
+      ],
+      "subcategory": "salle-spectacle",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "stage-curtain"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "telescope"
+        }
+      ]
+    },
+    {
+      "id": "guest-list",
+      "labels": {
+        "en": "Guest list",
+        "fr": "Liste d’invités"
+      },
+      "meaning": {
+        "fr": "Contrôler les invités attendus à l’accueil."
+      },
+      "usage": {
+        "fr": "Contrôler les invités attendus à l’accueil."
+      },
+      "keywords": {
+        "en": [
+          "guest roster",
+          "guest list",
+          "event admission",
+          "billetterie"
+        ],
+        "fr": [
+          "feuille d’admission",
+          "liste d’invités",
+          "accueil du public"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "guest roster",
+          "guest list"
+        ],
+        "fr": [
+          "feuille d’admission",
+          "liste d’invités"
+        ]
+      },
+      "related": [
+        "ticket",
+        "game-cartridge"
+      ],
+      "subcategory": "billetterie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ticket"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "game-cartridge"
+        }
+      ]
+    },
+    {
+      "id": "lectern",
+      "labels": {
+        "en": "Lectern",
+        "fr": "Pupitre de conférence"
+      },
+      "meaning": {
+        "fr": "Affecter un emplacement de prise de parole."
+      },
+      "usage": {
+        "fr": "Affecter un emplacement de prise de parole."
+      },
+      "keywords": {
+        "en": [
+          "speaker podium",
+          "lectern",
+          "performance venue",
+          "salle spectacle"
+        ],
+        "fr": [
+          "lutrin",
+          "pupitre de conférence",
+          "salle de spectacle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "speaker podium",
+          "lectern"
+        ],
+        "fr": [
+          "lutrin",
+          "pupitre de conférence"
+        ]
+      },
+      "related": [
+        "stage-curtain",
+        "control-tower"
+      ],
+      "subcategory": "salle-spectacle",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "stage-curtain"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "control-tower"
+        }
+      ]
+    },
+    {
+      "id": "lighting-truss",
+      "labels": {
+        "en": "Lighting truss",
+        "fr": "Pont lumière"
+      },
+      "meaning": {
+        "fr": "Dessiner un pont d’accrochage scénique."
+      },
+      "usage": {
+        "fr": "Dessiner un pont d’accrochage scénique."
+      },
+      "keywords": {
+        "en": [
+          "stage truss",
+          "lighting truss",
+          "performance venue",
+          "salle spectacle"
+        ],
+        "fr": [
+          "structure scénique",
+          "pont lumière",
+          "salle de spectacle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "stage truss",
+          "lighting truss"
+        ],
+        "fr": [
+          "structure scénique",
+          "pont lumière"
+        ]
+      },
+      "related": [
+        "stage-curtain",
+        "status-info--filled"
+      ],
+      "subcategory": "salle-spectacle",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "stage-curtain"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-info--filled"
+        }
+      ]
+    },
+    {
+      "id": "loading-bay",
+      "labels": {
+        "en": "Loading bay",
+        "fr": "Quai de livraison"
+      },
+      "meaning": {
+        "fr": "Indiquer l’accès réservé aux livraisons."
+      },
+      "usage": {
+        "fr": "Indiquer l’accès réservé aux livraisons."
+      },
+      "keywords": {
+        "en": [
+          "loading dock",
+          "loading bay",
+          "event floor plan",
+          "salon logistique"
+        ],
+        "fr": [
+          "accès fournisseurs",
+          "quai de livraison",
+          "salon professionnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "loading dock",
+          "loading bay"
+        ],
+        "fr": [
+          "accès fournisseurs",
+          "quai de livraison"
+        ]
+      },
+      "related": [
+        "display-case",
+        "double-bed"
+      ],
+      "subcategory": "salon-logistique",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "display-case"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "double-bed"
+        }
+      ]
+    },
+    {
+      "id": "orchestra-pit",
+      "labels": {
+        "en": "Orchestra pit",
+        "fr": "Fosse d’orchestre"
+      },
+      "meaning": {
+        "fr": "Repérer la fosse entre la scène et le public."
+      },
+      "usage": {
+        "fr": "Repérer la fosse entre la scène et le public."
+      },
+      "keywords": {
+        "en": [
+          "musicians pit",
+          "orchestra pit",
+          "performance venue",
+          "salle spectacle"
+        ],
+        "fr": [
+          "fosse scénique",
+          "fosse d’orchestre",
+          "salle de spectacle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "musicians pit",
+          "orchestra pit"
+        ],
+        "fr": [
+          "fosse scénique",
+          "fosse d’orchestre"
+        ]
+      },
+      "related": [
+        "stage-curtain",
+        "cpu"
+      ],
+      "subcategory": "salle-spectacle",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "stage-curtain"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "cpu"
+        }
+      ]
+    },
+    {
+      "id": "portable-restroom",
+      "labels": {
+        "en": "Portable restroom",
+        "fr": "Sanitaires mobiles"
+      },
+      "meaning": {
+        "fr": "Localiser une cabine sanitaire temporaire."
+      },
+      "usage": {
+        "fr": "Localiser une cabine sanitaire temporaire."
+      },
+      "keywords": {
+        "en": [
+          "portable toilet",
+          "portable restroom",
+          "event floor plan",
+          "salon logistique"
+        ],
+        "fr": [
+          "cabine sanitaire",
+          "sanitaires mobiles",
+          "salon professionnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "portable toilet",
+          "portable restroom"
+        ],
+        "fr": [
+          "cabine sanitaire",
+          "sanitaires mobiles"
+        ]
+      },
+      "related": [
+        "display-case",
+        "milk-carton"
+      ],
+      "subcategory": "salon-logistique",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "display-case"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "milk-carton"
+        }
+      ]
+    },
+    {
+      "id": "queue-barrier",
+      "labels": {
+        "en": "Queue barrier",
+        "fr": "File en serpentin"
+      },
+      "meaning": {
+        "fr": "Aménager une file d’attente sur le plan."
+      },
+      "usage": {
+        "fr": "Aménager une file d’attente sur le plan."
+      },
+      "keywords": {
+        "en": [
+          "queue lanes",
+          "queue barrier",
+          "event admission",
+          "billetterie"
+        ],
+        "fr": [
+          "guidage de file",
+          "file en serpentin",
+          "accueil du public"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "queue lanes",
+          "queue barrier"
+        ],
+        "fr": [
+          "guidage de file",
+          "file en serpentin"
+        ]
+      },
+      "related": [
+        "ticket",
+        "list-view"
+      ],
+      "subcategory": "billetterie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ticket"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "list-view"
+        }
+      ]
+    },
+    {
+      "id": "seat-aisle",
+      "labels": {
+        "en": "Seat aisle",
+        "fr": "Place côté allée"
+      },
+      "meaning": {
+        "fr": "Repérer le bord d’une rangée."
+      },
+      "usage": {
+        "fr": "Repérer le bord d’une rangée."
+      },
+      "keywords": {
+        "en": [
+          "aisle seating",
+          "seat aisle",
+          "performance venue",
+          "salle spectacle"
+        ],
+        "fr": [
+          "passage latéral",
+          "place côté allée",
+          "salle de spectacle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "aisle seating",
+          "seat aisle"
+        ],
+        "fr": [
+          "passage latéral",
+          "place côté allée"
+        ]
+      },
+      "related": [
+        "stage-curtain",
+        "active-learning"
+      ],
+      "subcategory": "salle-spectacle",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "stage-curtain"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "active-learning"
+        }
+      ]
+    },
+    {
+      "id": "seat-row",
+      "labels": {
+        "en": "Seat row",
+        "fr": "Rangée de fauteuils"
+      },
+      "meaning": {
+        "fr": "Choisir un rang sur un plan de salle."
+      },
+      "usage": {
+        "fr": "Choisir un rang sur un plan de salle."
+      },
+      "keywords": {
+        "en": [
+          "seat bank",
+          "seat row",
+          "performance venue",
+          "salle spectacle"
+        ],
+        "fr": [
+          "rang de sièges",
+          "rangée de fauteuils",
+          "salle de spectacle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "seat bank",
+          "seat row"
+        ],
+        "fr": [
+          "rang de sièges",
+          "rangée de fauteuils"
+        ]
+      },
+      "related": [
+        "stage-curtain",
+        "keyboard-navigation"
+      ],
+      "subcategory": "salle-spectacle",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "stage-curtain"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "keyboard-navigation"
+        }
+      ]
+    },
+    {
+      "id": "stage-monitor",
+      "labels": {
+        "en": "Stage monitor",
+        "fr": "Retour de scène"
+      },
+      "meaning": {
+        "fr": "Placer un retour sonore orienté vers l’artiste."
+      },
+      "usage": {
+        "fr": "Placer un retour sonore orienté vers l’artiste."
+      },
+      "keywords": {
+        "en": [
+          "monitor wedge",
+          "stage monitor",
+          "performance venue",
+          "salle spectacle"
+        ],
+        "fr": [
+          "enceinte de retour",
+          "retour de scène",
+          "salle de spectacle"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "monitor wedge",
+          "stage monitor"
+        ],
+        "fr": [
+          "enceinte de retour",
+          "retour de scène"
+        ]
+      },
+      "related": [
+        "stage-curtain",
+        "flip-horizontal"
+      ],
+      "subcategory": "salle-spectacle",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "stage-curtain"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "flip-horizontal"
+        }
+      ]
+    },
+    {
+      "id": "ticket-roll",
+      "labels": {
+        "en": "Ticket roll",
+        "fr": "Rouleau de billets"
+      },
+      "meaning": {
+        "fr": "Suivre le stock de billets à souche."
+      },
+      "usage": {
+        "fr": "Suivre le stock de billets à souche."
+      },
+      "keywords": {
+        "en": [
+          "ticket spool",
+          "ticket roll",
+          "event admission",
+          "billetterie"
+        ],
+        "fr": [
+          "souche de tickets",
+          "rouleau de billets",
+          "accueil du public"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "ticket spool",
+          "ticket roll"
+        ],
+        "fr": [
+          "souche de tickets",
+          "rouleau de billets"
+        ]
+      },
+      "related": [
+        "ticket",
+        "filter-chip"
+      ],
+      "subcategory": "billetterie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ticket"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "filter-chip"
+        }
+      ]
+    },
+    {
+      "id": "turnstile",
+      "labels": {
+        "en": "Turnstile",
+        "fr": "Tourniquet"
+      },
+      "meaning": {
+        "fr": "Localiser un contrôle d’entrée à tourniquet."
+      },
+      "usage": {
+        "fr": "Localiser un contrôle d’entrée à tourniquet."
+      },
+      "keywords": {
+        "en": [
+          "admission gate",
+          "turnstile",
+          "event admission",
+          "billetterie"
+        ],
+        "fr": [
+          "portillon rotatif",
+          "tourniquet",
+          "accueil du public"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "admission gate",
+          "turnstile"
+        ],
+        "fr": [
+          "portillon rotatif",
+          "tourniquet"
+        ]
+      },
+      "related": [
+        "ticket",
+        "onboarding"
+      ],
+      "subcategory": "billetterie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ticket"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "onboarding"
+        }
+      ]
+    },
+    {
+      "id": "waste-station",
+      "labels": {
+        "en": "Waste station",
+        "fr": "Point de tri"
+      },
+      "meaning": {
+        "fr": "Indiquer où trier les déchets d’un événement."
+      },
+      "usage": {
+        "fr": "Indiquer où trier les déchets d’un événement."
+      },
+      "keywords": {
+        "en": [
+          "sorting station",
+          "waste station",
+          "event floor plan",
+          "salon logistique"
+        ],
+        "fr": [
+          "îlot de tri",
+          "point de tri",
+          "salon professionnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "sorting station",
+          "waste station"
+        ],
+        "fr": [
+          "îlot de tri",
+          "point de tri"
+        ]
+      },
+      "related": [
+        "display-case",
+        "sliding-door"
+      ],
+      "subcategory": "salon-logistique",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "display-case"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "sliding-door"
+        }
+      ]
+    },
+    {
+      "id": "wristband",
+      "labels": {
+        "en": "Wristband",
+        "fr": "Bracelet d’accès"
+      },
+      "meaning": {
+        "fr": "Attribuer un bracelet à un participant."
+      },
+      "usage": {
+        "fr": "Attribuer un bracelet à un participant."
+      },
+      "keywords": {
+        "en": [
+          "entry wrist strap",
+          "wristband",
+          "event admission",
+          "billetterie"
+        ],
+        "fr": [
+          "bracelet événementiel",
+          "bracelet d’accès",
+          "accueil du public"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "entry wrist strap",
+          "wristband"
+        ],
+        "fr": [
+          "bracelet événementiel",
+          "bracelet d’accès"
+        ]
+      },
+      "related": [
+        "ticket",
+        "hammer"
+      ],
+      "subcategory": "billetterie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "ticket"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "hammer"
+        }
+      ]
+    }
+  ]
+}

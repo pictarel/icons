@@ -1,0 +1,802 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "devices",
+  "concepts": [
+    {
+      "id": "bluetooth",
+      "labels": {
+        "en": "Bluetooth",
+        "fr": "Bluetooth"
+      },
+      "meaning": {
+        "fr": "Appairer un accessoire sans fil compatible."
+      },
+      "usage": {
+        "fr": "Appairer un accessoire sans fil compatible."
+      },
+      "keywords": {
+        "en": [
+          "wireless pairing",
+          "bluetooth"
+        ],
+        "fr": [
+          "appairage Bluetooth",
+          "bluetooth"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "wireless pairing",
+          "bluetooth"
+        ],
+        "fr": [
+          "appairage Bluetooth",
+          "bluetooth"
+        ]
+      },
+      "related": [
+        "wifi"
+      ]
+    },
+    {
+      "id": "capslock",
+      "labels": {
+        "en": "Capslock",
+        "fr": "Verrouillage majuscules"
+      },
+      "meaning": {
+        "fr": "Signaler que le verrouillage des majuscules est actif."
+      },
+      "usage": {
+        "fr": "Signaler que le verrouillage des majuscules est actif."
+      },
+      "keywords": {
+        "en": [
+          "caps lock",
+          "uppercase"
+        ],
+        "fr": [
+          "majuscules",
+          "clavier"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "caps lock",
+          "uppercase"
+        ],
+        "fr": [
+          "majuscules",
+          "clavier"
+        ]
+      },
+      "related": [
+        "user-devices"
+      ]
+    },
+    {
+      "id": "computer-mouse",
+      "labels": {
+        "en": "Computer mouse",
+        "fr": "Souris"
+      },
+      "meaning": {
+        "fr": "Configurer un périphérique de pointage."
+      },
+      "usage": {
+        "fr": "Configurer un périphérique de pointage."
+      },
+      "keywords": {
+        "en": [
+          "pointing device",
+          "computer mouse"
+        ],
+        "fr": [
+          "périphérique de pointage",
+          "souris"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "pointing device",
+          "computer mouse"
+        ],
+        "fr": [
+          "périphérique de pointage",
+          "souris"
+        ]
+      },
+      "related": [
+        "cursor-select"
+      ]
+    },
+    {
+      "id": "cpu",
+      "labels": {
+        "en": "Cpu",
+        "fr": "Processeur"
+      },
+      "meaning": {
+        "fr": "Identifier la ressource de calcul d’un appareil."
+      },
+      "usage": {
+        "fr": "Identifier la ressource de calcul d’un appareil."
+      },
+      "keywords": {
+        "en": [
+          "processor",
+          "chip"
+        ],
+        "fr": [
+          "processeur",
+          "puce"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "processor",
+          "chip"
+        ],
+        "fr": [
+          "processeur",
+          "puce"
+        ]
+      },
+      "related": [
+        "server",
+        "user-devices"
+      ]
+    },
+    {
+      "id": "e-reader",
+      "labels": {
+        "en": "E reader",
+        "fr": "Liseuse"
+      },
+      "meaning": {
+        "fr": "Sélectionner une liseuse à encre électronique."
+      },
+      "usage": {
+        "fr": "Sélectionner une liseuse à encre électronique."
+      },
+      "keywords": {
+        "en": [
+          "e-book reader",
+          "e reader"
+        ],
+        "fr": [
+          "livre électronique",
+          "liseuse"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "e-book reader",
+          "e reader"
+        ],
+        "fr": [
+          "livre électronique",
+          "liseuse"
+        ]
+      },
+      "related": [
+        "tablet"
+      ]
+    },
+    {
+      "id": "gamepad",
+      "labels": {
+        "en": "Gamepad",
+        "fr": "Manette"
+      },
+      "meaning": {
+        "fr": "Sélectionner un périphérique de jeu."
+      },
+      "usage": {
+        "fr": "Sélectionner un périphérique de jeu."
+      },
+      "keywords": {
+        "en": [
+          "game controller",
+          "gamepad"
+        ],
+        "fr": [
+          "contrôleur de jeu",
+          "manette"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "game controller",
+          "gamepad"
+        ],
+        "fr": [
+          "contrôleur de jeu",
+          "manette"
+        ]
+      },
+      "related": [
+        "keyboard"
+      ]
+    },
+    {
+      "id": "hard-drive",
+      "labels": {
+        "en": "Hard drive",
+        "fr": "Disque de stockage"
+      },
+      "meaning": {
+        "fr": "Identifier un support de stockage physique."
+      },
+      "usage": {
+        "fr": "Identifier un support de stockage physique."
+      },
+      "keywords": {
+        "en": [
+          "disk",
+          "drive"
+        ],
+        "fr": [
+          "disque",
+          "stockage local"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "disk",
+          "drive"
+        ],
+        "fr": [
+          "disque",
+          "stockage local"
+        ]
+      },
+      "related": [
+        "database",
+        "user-devices"
+      ]
+    },
+    {
+      "id": "headphones",
+      "labels": {
+        "en": "Headphones",
+        "fr": "Casque audio"
+      },
+      "meaning": {
+        "fr": "Choisir une sortie audio au casque."
+      },
+      "usage": {
+        "fr": "Choisir une sortie audio au casque."
+      },
+      "keywords": {
+        "en": [
+          "headset",
+          "headphones"
+        ],
+        "fr": [
+          "casque",
+          "écouteurs"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "headset",
+          "headphones"
+        ],
+        "fr": [
+          "casque",
+          "écouteurs"
+        ]
+      },
+      "related": [
+        "speaker-volume",
+        "user-devices"
+      ]
+    },
+    {
+      "id": "keyboard",
+      "labels": {
+        "en": "Keyboard",
+        "fr": "Clavier"
+      },
+      "meaning": {
+        "fr": "Afficher les réglages de saisie au clavier."
+      },
+      "usage": {
+        "fr": "Afficher les réglages de saisie au clavier."
+      },
+      "keywords": {
+        "en": [
+          "typing",
+          "keys"
+        ],
+        "fr": [
+          "saisie",
+          "clavier"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "typing",
+          "keys"
+        ],
+        "fr": [
+          "saisie",
+          "clavier"
+        ]
+      },
+      "related": [
+        "password-pin"
+      ]
+    },
+    {
+      "id": "laptop",
+      "labels": {
+        "en": "Laptop",
+        "fr": "Ordinateur portable"
+      },
+      "meaning": {
+        "fr": "Sélectionner un ordinateur portable."
+      },
+      "usage": {
+        "fr": "Sélectionner un ordinateur portable."
+      },
+      "keywords": {
+        "en": [
+          "notebook computer",
+          "laptop"
+        ],
+        "fr": [
+          "portable à clavier",
+          "ordinateur portable"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "notebook computer",
+          "laptop"
+        ],
+        "fr": [
+          "portable à clavier",
+          "ordinateur portable"
+        ]
+      },
+      "related": [
+        "monitor"
+      ]
+    },
+    {
+      "id": "microphone",
+      "labels": {
+        "en": "Microphone",
+        "fr": "Microphone"
+      },
+      "meaning": {
+        "fr": "Activer une entrée vocale."
+      },
+      "usage": {
+        "fr": "Activer une entrée vocale."
+      },
+      "keywords": {
+        "en": [
+          "mic",
+          "voice input"
+        ],
+        "fr": [
+          "micro",
+          "voix"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "mic",
+          "voice input"
+        ],
+        "fr": [
+          "micro",
+          "voix"
+        ]
+      },
+      "related": [
+        "camera-media"
+      ]
+    },
+    {
+      "id": "monitor",
+      "labels": {
+        "en": "Monitor",
+        "fr": "Moniteur"
+      },
+      "meaning": {
+        "fr": "Choisir un écran de bureau comme format d’affichage."
+      },
+      "usage": {
+        "fr": "Choisir un écran de bureau comme format d’affichage."
+      },
+      "keywords": {
+        "en": [
+          "display",
+          "desktop"
+        ],
+        "fr": [
+          "écran",
+          "ordinateur fixe"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "display",
+          "desktop"
+        ],
+        "fr": [
+          "écran",
+          "ordinateur fixe"
+        ]
+      },
+      "related": [
+        "user-devices"
+      ]
+    },
+    {
+      "id": "nfc-tap",
+      "labels": {
+        "en": "Nfc tap",
+        "fr": "Lecture sans contact"
+      },
+      "meaning": {
+        "fr": "Présenter un appareil à un lecteur de proximité."
+      },
+      "usage": {
+        "fr": "Présenter un appareil à un lecteur de proximité."
+      },
+      "keywords": {
+        "en": [
+          "near field communication",
+          "nfc tap"
+        ],
+        "fr": [
+          "lecture NFC",
+          "lecture sans contact"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "near field communication",
+          "nfc tap"
+        ],
+        "fr": [
+          "lecture NFC",
+          "lecture sans contact"
+        ]
+      },
+      "related": [
+        "pos-terminal"
+      ]
+    },
+    {
+      "id": "phone",
+      "labels": {
+        "en": "Phone",
+        "fr": "Téléphone"
+      },
+      "meaning": {
+        "fr": "Prévisualiser une interface au format téléphone."
+      },
+      "usage": {
+        "fr": "Prévisualiser une interface au format téléphone."
+      },
+      "keywords": {
+        "en": [
+          "mobile",
+          "handset"
+        ],
+        "fr": [
+          "téléphone",
+          "portable"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "mobile",
+          "handset"
+        ],
+        "fr": [
+          "téléphone",
+          "portable"
+        ]
+      },
+      "related": [
+        "mobile-money"
+      ]
+    },
+    {
+      "id": "qr-code",
+      "labels": {
+        "en": "Qr code",
+        "fr": "Code QR"
+      },
+      "meaning": {
+        "fr": "Identifier un code QR dans une interface ; fournir un vrai code pour le scan."
+      },
+      "usage": {
+        "fr": "Identifier un code QR dans une interface ; fournir un vrai code pour le scan."
+      },
+      "keywords": {
+        "en": [
+          "QR",
+          "matrix code"
+        ],
+        "fr": [
+          "code matriciel",
+          "QR"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "QR",
+          "matrix code"
+        ],
+        "fr": [
+          "code matriciel",
+          "QR"
+        ]
+      },
+      "related": [
+        "user-devices"
+      ]
+    },
+    {
+      "id": "signal-cellular",
+      "labels": {
+        "en": "Signal cellular",
+        "fr": "Réseau cellulaire"
+      },
+      "meaning": {
+        "fr": "Présenter la qualité d’un signal de réseau mobile."
+      },
+      "usage": {
+        "fr": "Présenter la qualité d’un signal de réseau mobile."
+      },
+      "keywords": {
+        "en": [
+          "cellular signal",
+          "mobile network"
+        ],
+        "fr": [
+          "réseau mobile",
+          "signal"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "cellular signal",
+          "mobile network"
+        ],
+        "fr": [
+          "réseau mobile",
+          "signal"
+        ]
+      },
+      "related": [
+        "user-devices"
+      ]
+    },
+    {
+      "id": "smartwatch",
+      "labels": {
+        "en": "Smartwatch",
+        "fr": "Montre connectée"
+      },
+      "meaning": {
+        "fr": "Sélectionner une montre portée au poignet."
+      },
+      "usage": {
+        "fr": "Sélectionner une montre portée au poignet."
+      },
+      "keywords": {
+        "en": [
+          "wearable",
+          "smartwatch"
+        ],
+        "fr": [
+          "montre intelligente",
+          "montre connectée"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "wearable",
+          "smartwatch"
+        ],
+        "fr": [
+          "montre intelligente",
+          "montre connectée"
+        ]
+      },
+      "related": [
+        "clock-time"
+      ]
+    },
+    {
+      "id": "speaker-volume",
+      "labels": {
+        "en": "Speaker volume",
+        "fr": "Volume sonore"
+      },
+      "meaning": {
+        "fr": "Régler le volume de sortie."
+      },
+      "usage": {
+        "fr": "Régler le volume de sortie."
+      },
+      "keywords": {
+        "en": [
+          "volume",
+          "audio"
+        ],
+        "fr": [
+          "speaker",
+          "son"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "volume",
+          "audio"
+        ],
+        "fr": [
+          "speaker",
+          "son"
+        ]
+      },
+      "related": [
+        "vibrate-push"
+      ]
+    },
+    {
+      "id": "tablet",
+      "labels": {
+        "en": "Tablet",
+        "fr": "Tablette"
+      },
+      "meaning": {
+        "fr": "Prévisualiser une interface au format tablette."
+      },
+      "usage": {
+        "fr": "Prévisualiser une interface au format tablette."
+      },
+      "keywords": {
+        "en": [
+          "tablet",
+          "medium viewport"
+        ],
+        "fr": [
+          "ardoise",
+          "tablette"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "tablet",
+          "medium viewport"
+        ],
+        "fr": [
+          "ardoise",
+          "tablette"
+        ]
+      },
+      "related": [
+        "phone",
+        "user-devices"
+      ]
+    },
+    {
+      "id": "usb-plug",
+      "labels": {
+        "en": "Usb plug",
+        "fr": "Connecteur USB"
+      },
+      "meaning": {
+        "fr": "Identifier une connexion physique USB."
+      },
+      "usage": {
+        "fr": "Identifier une connexion physique USB."
+      },
+      "keywords": {
+        "en": [
+          "USB cable",
+          "connector"
+        ],
+        "fr": [
+          "câble USB",
+          "prise"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "USB cable",
+          "connector"
+        ],
+        "fr": [
+          "câble USB",
+          "prise"
+        ]
+      },
+      "related": [
+        "plugin-extension"
+      ]
+    },
+    {
+      "id": "vibrate-push",
+      "labels": {
+        "en": "Vibrate push",
+        "fr": "Vibration du téléphone"
+      },
+      "meaning": {
+        "fr": "Indiquer une notification tactile ou une vibration de l’appareil."
+      },
+      "usage": {
+        "fr": "Indiquer une notification tactile ou une vibration de l’appareil."
+      },
+      "keywords": {
+        "en": [
+          "vibration",
+          "haptic alert"
+        ],
+        "fr": [
+          "vibreur",
+          "notification tactile"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "vibration",
+          "haptic alert"
+        ],
+        "fr": [
+          "vibreur",
+          "notification tactile"
+        ]
+      },
+      "related": [
+        "user-devices"
+      ]
+    },
+    {
+      "id": "wifi",
+      "labels": {
+        "en": "Wifi",
+        "fr": "Réseau Wi-Fi"
+      },
+      "meaning": {
+        "fr": "Afficher la disponibilité du réseau sans fil."
+      },
+      "usage": {
+        "fr": "Afficher la disponibilité du réseau sans fil."
+      },
+      "keywords": {
+        "en": [
+          "wireless",
+          "WLAN"
+        ],
+        "fr": [
+          "sans fil",
+          "wifi"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "wireless",
+          "WLAN"
+        ],
+        "fr": [
+          "sans fil",
+          "wifi"
+        ]
+      },
+      "related": [
+        "signal-cellular"
+      ]
+    }
+  ]
+}

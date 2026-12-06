@@ -1,0 +1,397 @@
+{
+  "schema": "pictarel.collection/1",
+  "id": "registre",
+  "name": "Registre",
+  "status": "active",
+  "coverage": "complete",
+  "description": "Precise line icons: 1.75 stroke on a 24 grid, square caps, round joins, small solid anchors that carry the meaning, optional accent layer.",
+  "contract": {
+    "grid": 24,
+    "stroke": {
+      "width": 1.75,
+      "linecap": "square",
+      "linejoin": "round"
+    },
+    "liveArea": {
+      "target": [
+        2,
+        22
+      ],
+      "optical": [
+        1,
+        23
+      ]
+    },
+    "maxMasterBytes": 2048,
+    "toneAttribute": "data-kz-tone",
+    "accentLayerPrefix": "accent",
+    "minGap": 1.75,
+    "anchorRadius": [
+      0.4,
+      0.7
+    ],
+    "minRenderSize": 16
+  },
+  "variants": {
+    "drawn": {
+      "filled": {
+        "accent": false,
+        "description": "Solid version of a status glyph, drawn as an independent master."
+      },
+      "signal": {
+        "accent": false,
+        "fill": false,
+        "renderStrokeWidth": 2.25,
+        "description": "The sign alone, strokes only, rendered at 14 to 16 px with the 2.25 weight; color comes from the state."
+      }
+    },
+    "generated": {
+      "accent": {
+        "description": "Layers marked with the tone attribute take the accent color; monochrome stays legible."
+      },
+      "bold": {
+        "strokeWidth": 2.25,
+        "fill": false,
+        "description": "Heavier weight computed for a few glyphs; strokes only."
+      },
+      "mirror": {
+        "axis": "x",
+        "description": "Exact horizontal mirror computed at build time; never drawn."
+      },
+      "pulse": {
+        "description": "CSS animation of the accent layer, disabled under prefers-reduced-motion."
+      }
+    }
+  },
+  "lots": [
+    {
+      "id": "lot-1",
+      "title": {
+        "en": "Lot 1: product interface foundations"
+      },
+      "origin": "Kadryza Icons 1.0.0 to 1.1.0 (historical name)"
+    },
+    {
+      "id": "lot-2",
+      "title": {
+        "en": "Lot 2: product interface extension"
+      },
+      "origin": "Kadryza Icons 1.1.0 (historical name)"
+    },
+    {
+      "id": "lot-3",
+      "title": {
+        "en": "Lot 3: security, identity and state signals"
+      },
+      "origin": "Kadryza Icons 1.2.0 (historical name)"
+    },
+    {
+      "id": "os-01",
+      "title": {
+        "en": "OS-01: Open-source extension 01"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-02",
+      "title": {
+        "en": "OS-02: Open-source extension 02"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-03",
+      "title": {
+        "en": "OS-03: Open-source extension 03"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-04",
+      "title": {
+        "en": "OS-04: Open-source extension 04"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-05",
+      "title": {
+        "en": "OS-05: Advanced navigation and forms"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-06",
+      "title": {
+        "en": "OS-06: Creative tools and media playback"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-07",
+      "title": {
+        "en": "OS-07: Learning, laboratory and research"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-08",
+      "title": {
+        "en": "OS-08: Health, care pathways and equipment"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-09",
+      "title": {
+        "en": "OS-09: Mobility and supply chain"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-10",
+      "title": {
+        "en": "OS-10: Maps, weather and resources"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-11",
+      "title": {
+        "en": "OS-11: Engineering, buildings and smart home"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-12",
+      "title": {
+        "en": "OS-12: Development, infrastructure and security"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-13",
+      "title": {
+        "en": "OS-13: Artificial intelligence, data and visualization"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-14",
+      "title": {
+        "en": "OS-14: Teamwork, personal equipment and accessibility"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-15",
+      "title": {
+        "en": "OS-15: Text editing and typesetting"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-16",
+      "title": {
+        "en": "OS-16: Spreadsheets and cell operations"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-17",
+      "title": {
+        "en": "OS-17: Topologies, distributed systems and graphs"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-18",
+      "title": {
+        "en": "OS-18: Statistical analysis and series tracking"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-19",
+      "title": {
+        "en": "OS-19: Electronics and schematics"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-20",
+      "title": {
+        "en": "OS-20: Mathematics and geometry instruments"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-21",
+      "title": {
+        "en": "OS-21: Cooking, service and food preparation"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-22",
+      "title": {
+        "en": "OS-22: Building, plans and construction"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-23",
+      "title": {
+        "en": "OS-23: Accounting and business management"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-24",
+      "title": {
+        "en": "OS-24: Instruments, stage and sound production"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-25",
+      "title": {
+        "en": "OS-25: Compilation, testing and developer tools"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-26",
+      "title": {
+        "en": "OS-26: Identity, privacy and access governance"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-27",
+      "title": {
+        "en": "OS-27: Model training and operations"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-28",
+      "title": {
+        "en": "OS-28: Services, storage and observability"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-29",
+      "title": {
+        "en": "OS-29: Sport, training and active leisure"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-30",
+      "title": {
+        "en": "OS-30: Agriculture, livestock and crop production"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-31",
+      "title": {
+        "en": "OS-31: Hospitality and traveller services"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-32",
+      "title": {
+        "en": "OS-32: Administration, law and human resources"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-33",
+      "title": {
+        "en": "OS-33: Clothing, textiles and accessories"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-34",
+      "title": {
+        "en": "OS-34: Board games and play"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-35",
+      "title": {
+        "en": "OS-35: Vector operations and path finishing"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-36",
+      "title": {
+        "en": "OS-36: Navigation, surveying and map reading"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-37",
+      "title": {
+        "en": "OS-37: Astronomy, observation and space missions"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-38",
+      "title": {
+        "en": "OS-38: Museums, collections and heritage"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-39",
+      "title": {
+        "en": "OS-39: Photography, set and editing"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-40",
+      "title": {
+        "en": "OS-40: Events and venue operations"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-41",
+      "title": {
+        "en": "OS-41: Marketing, distribution and customer journey"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-42",
+      "title": {
+        "en": "OS-42: Metrology, tooling and manufacturing"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-43",
+      "title": {
+        "en": "OS-43: Ports, railways and terminals"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    },
+    {
+      "id": "os-44",
+      "title": {
+        "en": "OS-44: Water, power and heat networks"
+      },
+      "origin": "Pictarel-Registre-1250-Review.zip (design review, December 2026)"
+    }
+  ]
+}

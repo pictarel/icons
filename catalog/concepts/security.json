@@ -1,0 +1,2380 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "security",
+  "concepts": [
+    {
+      "id": "access-expiry",
+      "labels": {
+        "en": "Access expiry",
+        "fr": "Expiration d’accès"
+      },
+      "meaning": {
+        "fr": "Indiquer qu’une permission expire."
+      },
+      "usage": {
+        "fr": "Indiquer qu’une permission expire."
+      },
+      "keywords": {
+        "en": [
+          "expiring entitlement",
+          "access expiry",
+          "identity governance",
+          "controle acces"
+        ],
+        "fr": [
+          "expiration d’accès",
+          "gouvernance des accès"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "expiring entitlement",
+          "access expiry"
+        ],
+        "fr": [
+          "expiration d’accès"
+        ]
+      },
+      "related": [
+        "shield-policy",
+        "certificate-expiry"
+      ],
+      "subcategory": "controle-acces",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shield-policy"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "certificate-expiry"
+        }
+      ]
+    },
+    {
+      "id": "access-recertification",
+      "labels": {
+        "en": "Access recertification",
+        "fr": "Revue des habilitations"
+      },
+      "meaning": {
+        "fr": "Réexaminer périodiquement les accès accordés."
+      },
+      "usage": {
+        "fr": "Réexaminer périodiquement les accès accordés."
+      },
+      "keywords": {
+        "en": [
+          "access recertification",
+          "identity governance",
+          "controle acces"
+        ],
+        "fr": [
+          "revue des habilitations",
+          "gouvernance des accès"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "access recertification"
+        ],
+        "fr": [
+          "revue des habilitations"
+        ]
+      },
+      "related": [
+        "shield-policy",
+        "call-stack"
+      ],
+      "subcategory": "controle-acces",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shield-policy"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "call-stack"
+        }
+      ]
+    },
+    {
+      "id": "access-request",
+      "labels": {
+        "en": "Access request",
+        "fr": "Demande d’accès"
+      },
+      "meaning": {
+        "fr": "Demander une permission pour une ressource."
+      },
+      "usage": {
+        "fr": "Demander une permission pour une ressource."
+      },
+      "keywords": {
+        "en": [
+          "access petition",
+          "access request",
+          "identity governance",
+          "controle acces"
+        ],
+        "fr": [
+          "demande d’accès",
+          "gouvernance des accès"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "access petition",
+          "access request"
+        ],
+        "fr": [
+          "demande d’accès"
+        ]
+      },
+      "related": [
+        "shield-policy",
+        "contrast"
+      ],
+      "subcategory": "controle-acces",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shield-policy"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "contrast"
+        }
+      ]
+    },
+    {
+      "id": "account-locked",
+      "labels": {
+        "en": "Account locked",
+        "fr": "Compte verrouillé"
+      },
+      "meaning": {
+        "fr": "Afficher l’état d’un compte dont l’accès est verrouillé."
+      },
+      "usage": {
+        "fr": "Afficher l’état d’un compte dont l’accès est verrouillé."
+      },
+      "keywords": {
+        "en": [
+          "locked user",
+          "restricted login"
+        ],
+        "fr": [
+          "compte bloqué",
+          "verrouillage"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "locked user",
+          "restricted login"
+        ],
+        "fr": [
+          "compte bloqué",
+          "verrouillage"
+        ]
+      },
+      "related": [
+        "account-restore"
+      ]
+    },
+    {
+      "id": "account-restore",
+      "labels": {
+        "en": "Account restore",
+        "fr": "Restauration du compte"
+      },
+      "meaning": {
+        "fr": "Rouvrir un compte précédemment fermé."
+      },
+      "usage": {
+        "fr": "Rouvrir un compte précédemment fermé."
+      },
+      "keywords": {
+        "en": [
+          "restore account",
+          "reopen"
+        ],
+        "fr": [
+          "rouvrir",
+          "restaurer"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "restore account",
+          "reopen"
+        ],
+        "fr": [
+          "rouvrir",
+          "restaurer"
+        ]
+      },
+      "related": [
+        "user-profile"
+      ]
+    },
+    {
+      "id": "anonymization",
+      "labels": {
+        "en": "Anonymization",
+        "fr": "Anonymisation"
+      },
+      "meaning": {
+        "fr": "Signaler un enregistrement anonymisé."
+      },
+      "usage": {
+        "fr": "Signaler un enregistrement anonymisé."
+      },
+      "keywords": {
+        "en": [
+          "identity removal",
+          "anonymization",
+          "identity governance",
+          "controle acces"
+        ],
+        "fr": [
+          "anonymisation",
+          "gouvernance des accès"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "identity removal",
+          "anonymization"
+        ],
+        "fr": [
+          "anonymisation"
+        ]
+      },
+      "related": [
+        "shield-policy",
+        "merge-cells"
+      ],
+      "subcategory": "controle-acces",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shield-policy"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "merge-cells"
+        }
+      ]
+    },
+    {
+      "id": "api-key",
+      "labels": {
+        "en": "Api key",
+        "fr": "Clé API"
+      },
+      "meaning": {
+        "fr": "Créer, consulter ou révoquer un identifiant d’accès à une API."
+      },
+      "usage": {
+        "fr": "Créer, consulter ou révoquer un identifiant d’accès à une API."
+      },
+      "keywords": {
+        "en": [
+          "API credential",
+          "secret key"
+        ],
+        "fr": [
+          "identifiant API",
+          "clé secrète"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "API credential",
+          "secret key"
+        ],
+        "fr": [
+          "identifiant API",
+          "clé secrète"
+        ]
+      },
+      "related": [
+        "passkey"
+      ]
+    },
+    {
+      "id": "attribute-policy",
+      "labels": {
+        "en": "Attribute policy",
+        "fr": "Règle par attribut"
+      },
+      "meaning": {
+        "fr": "Définir une condition d’accès fondée sur des attributs."
+      },
+      "usage": {
+        "fr": "Définir une condition d’accès fondée sur des attributs."
+      },
+      "keywords": {
+        "en": [
+          "ABAC",
+          "attribute policy",
+          "identity governance",
+          "controle acces"
+        ],
+        "fr": [
+          "règle par attribut",
+          "gouvernance des accès"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "ABAC",
+          "attribute policy"
+        ],
+        "fr": [
+          "règle par attribut"
+        ]
+      },
+      "related": [
+        "shield-policy",
+        "data-classification"
+      ],
+      "subcategory": "controle-acces",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shield-policy"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "data-classification"
+        }
+      ]
+    },
+    {
+      "id": "audit-sample",
+      "labels": {
+        "en": "Audit sample",
+        "fr": "Échantillon d’audit"
+      },
+      "meaning": {
+        "fr": "Isoler une pièce parmi des éléments de contrôle."
+      },
+      "usage": {
+        "fr": "Isoler une pièce parmi des éléments de contrôle."
+      },
+      "keywords": {
+        "en": [
+          "audit sampling",
+          "audit sample",
+          "identity governance",
+          "controle acces"
+        ],
+        "fr": [
+          "échantillon d’audit",
+          "gouvernance des accès"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "audit sampling",
+          "audit sample"
+        ],
+        "fr": [
+          "échantillon d’audit"
+        ]
+      },
+      "related": [
+        "shield-policy",
+        "reading-guide"
+      ],
+      "subcategory": "controle-acces",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shield-policy"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "reading-guide"
+        }
+      ]
+    },
+    {
+      "id": "audit-trail",
+      "labels": {
+        "en": "Audit trail",
+        "fr": "Piste d’audit"
+      },
+      "meaning": {
+        "fr": "Parcourir les événements attribués à des acteurs."
+      },
+      "usage": {
+        "fr": "Parcourir les événements attribués à des acteurs."
+      },
+      "keywords": {
+        "en": [
+          "event trail",
+          "audit trail"
+        ],
+        "fr": [
+          "trace d’audit",
+          "piste d’audit"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "event trail",
+          "audit trail"
+        ],
+        "fr": [
+          "trace d’audit",
+          "piste d’audit"
+        ]
+      },
+      "related": [
+        "journal-history"
+      ]
+    },
+    {
+      "id": "authenticator-app",
+      "labels": {
+        "en": "Authenticator app",
+        "fr": "Application d’authentification"
+      },
+      "meaning": {
+        "fr": "Ouvrir la configuration de l’application qui fournit le second facteur."
+      },
+      "usage": {
+        "fr": "Ouvrir la configuration de l’application qui fournit le second facteur."
+      },
+      "keywords": {
+        "en": [
+          "TOTP",
+          "authenticator"
+        ],
+        "fr": [
+          "second facteur",
+          "code temporaire"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "TOTP",
+          "authenticator"
+        ],
+        "fr": [
+          "second facteur",
+          "code temporaire"
+        ]
+      },
+      "related": [
+        "mobile-money"
+      ]
+    },
+    {
+      "id": "biometric-iris",
+      "labels": {
+        "en": "Biometric iris",
+        "fr": "Iris biométrique"
+      },
+      "meaning": {
+        "fr": "Identifier un facteur biométrique oculaire."
+      },
+      "usage": {
+        "fr": "Identifier un facteur biométrique oculaire."
+      },
+      "keywords": {
+        "en": [
+          "iris recognition",
+          "biometric iris"
+        ],
+        "fr": [
+          "reconnaissance de l’iris",
+          "iris biométrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "iris recognition",
+          "biometric iris"
+        ],
+        "fr": [
+          "reconnaissance de l’iris",
+          "iris biométrique"
+        ]
+      },
+      "related": [
+        "face-scan"
+      ]
+    },
+    {
+      "id": "break-glass-access",
+      "labels": {
+        "en": "Break glass access",
+        "fr": "Accès d’urgence"
+      },
+      "meaning": {
+        "fr": "Identifier un accès exceptionnel à tracer."
+      },
+      "usage": {
+        "fr": "Identifier un accès exceptionnel à tracer."
+      },
+      "keywords": {
+        "en": [
+          "emergency access",
+          "break glass access",
+          "identity governance",
+          "controle acces"
+        ],
+        "fr": [
+          "accès d’urgence",
+          "gouvernance des accès"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "emergency access",
+          "break glass access"
+        ],
+        "fr": [
+          "accès d’urgence"
+        ]
+      },
+      "related": [
+        "shield-policy",
+        "floor-plan"
+      ],
+      "subcategory": "controle-acces",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shield-policy"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "floor-plan"
+        }
+      ]
+    },
+    {
+      "id": "certificate",
+      "labels": {
+        "en": "Certificate",
+        "fr": "Certificat"
+      },
+      "meaning": {
+        "fr": "Consulter un document certifiant une qualité ou une identité."
+      },
+      "usage": {
+        "fr": "Consulter un document certifiant une qualité ou une identité."
+      },
+      "keywords": {
+        "en": [
+          "credential",
+          "attestation"
+        ],
+        "fr": [
+          "certificat",
+          "attestation"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "credential",
+          "attestation"
+        ],
+        "fr": [
+          "certificat",
+          "attestation"
+        ]
+      },
+      "related": [
+        "status-verified-seal"
+      ]
+    },
+    {
+      "id": "certificate-chain",
+      "labels": {
+        "en": "Certificate chain",
+        "fr": "Chaîne de certificats"
+      },
+      "meaning": {
+        "fr": "Parcourir les autorités et le certificat final."
+      },
+      "usage": {
+        "fr": "Parcourir les autorités et le certificat final."
+      },
+      "keywords": {
+        "en": [
+          "trust chain",
+          "certificate chain",
+          "identity governance",
+          "controle acces"
+        ],
+        "fr": [
+          "chaîne de certificats",
+          "gouvernance des accès"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "trust chain",
+          "certificate chain"
+        ],
+        "fr": [
+          "chaîne de certificats"
+        ]
+      },
+      "related": [
+        "shield-policy",
+        "heatmap"
+      ],
+      "subcategory": "controle-acces",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shield-policy"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "heatmap"
+        }
+      ]
+    },
+    {
+      "id": "certificate-expiry",
+      "labels": {
+        "en": "Certificate expiry",
+        "fr": "Échéance de certificat"
+      },
+      "meaning": {
+        "fr": "Consulter l’échéance d’un certificat."
+      },
+      "usage": {
+        "fr": "Consulter l’échéance d’un certificat."
+      },
+      "keywords": {
+        "en": [
+          "certificate lifetime",
+          "certificate expiry",
+          "identity governance",
+          "controle acces"
+        ],
+        "fr": [
+          "échéance de certificat",
+          "gouvernance des accès"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "certificate lifetime",
+          "certificate expiry"
+        ],
+        "fr": [
+          "échéance de certificat"
+        ]
+      },
+      "related": [
+        "shield-policy",
+        "encrypted-storage"
+      ],
+      "subcategory": "controle-acces",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shield-policy"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "encrypted-storage"
+        }
+      ]
+    },
+    {
+      "id": "consent-record",
+      "labels": {
+        "en": "Consent record",
+        "fr": "Trace de consentement"
+      },
+      "meaning": {
+        "fr": "Consulter la preuve d’un consentement donné."
+      },
+      "usage": {
+        "fr": "Consulter la preuve d’un consentement donné."
+      },
+      "keywords": {
+        "en": [
+          "consent receipt",
+          "consent record",
+          "identity governance",
+          "controle acces"
+        ],
+        "fr": [
+          "trace de consentement",
+          "gouvernance des accès"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "consent receipt",
+          "consent record"
+        ],
+        "fr": [
+          "trace de consentement"
+        ]
+      },
+      "related": [
+        "shield-policy",
+        "purchase-order"
+      ],
+      "subcategory": "controle-acces",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shield-policy"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "purchase-order"
+        }
+      ]
+    },
+    {
+      "id": "data-classification",
+      "labels": {
+        "en": "Data classification",
+        "fr": "Classification des données"
+      },
+      "meaning": {
+        "fr": "Attribuer un niveau de sensibilité."
+      },
+      "usage": {
+        "fr": "Attribuer un niveau de sensibilité."
+      },
+      "keywords": {
+        "en": [
+          "sensitivity labels",
+          "data classification",
+          "identity governance",
+          "controle acces"
+        ],
+        "fr": [
+          "classification des données",
+          "gouvernance des accès"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "sensitivity labels",
+          "data classification"
+        ],
+        "fr": [
+          "classification des données"
+        ]
+      },
+      "related": [
+        "shield-policy",
+        "status-error--filled"
+      ],
+      "subcategory": "controle-acces",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shield-policy"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-error--filled"
+        }
+      ]
+    },
+    {
+      "id": "data-residency",
+      "labels": {
+        "en": "Data residency",
+        "fr": "Résidence des données"
+      },
+      "meaning": {
+        "fr": "Indiquer le territoire de stockage désigné."
+      },
+      "usage": {
+        "fr": "Indiquer le territoire de stockage désigné."
+      },
+      "keywords": {
+        "en": [
+          "data locality",
+          "data residency",
+          "identity governance",
+          "controle acces"
+        ],
+        "fr": [
+          "résidence des données",
+          "gouvernance des accès"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "data locality",
+          "data residency"
+        ],
+        "fr": [
+          "résidence des données"
+        ]
+      },
+      "related": [
+        "shield-policy",
+        "server-region"
+      ],
+      "subcategory": "controle-acces",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shield-policy"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "server-region"
+        }
+      ]
+    },
+    {
+      "id": "data-retention",
+      "labels": {
+        "en": "Data retention",
+        "fr": "Durée de conservation"
+      },
+      "meaning": {
+        "fr": "Définir la durée de conservation des données."
+      },
+      "usage": {
+        "fr": "Définir la durée de conservation des données."
+      },
+      "keywords": {
+        "en": [
+          "retention period",
+          "data retention",
+          "identity governance",
+          "controle acces"
+        ],
+        "fr": [
+          "durée de conservation",
+          "gouvernance des accès"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "retention period",
+          "data retention"
+        ],
+        "fr": [
+          "durée de conservation"
+        ]
+      },
+      "related": [
+        "shield-policy",
+        "certificate-expiry"
+      ],
+      "subcategory": "controle-acces",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shield-policy"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "certificate-expiry"
+        }
+      ]
+    },
+    {
+      "id": "delegated-access",
+      "labels": {
+        "en": "Delegated access",
+        "fr": "Délégation d’accès"
+      },
+      "meaning": {
+        "fr": "Autoriser un tiers à agir dans un périmètre défini."
+      },
+      "usage": {
+        "fr": "Autoriser un tiers à agir dans un périmètre défini."
+      },
+      "keywords": {
+        "en": [
+          "delegated authority",
+          "delegated access",
+          "identity governance",
+          "controle acces"
+        ],
+        "fr": [
+          "délégation d’accès",
+          "gouvernance des accès"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "delegated authority",
+          "delegated access"
+        ],
+        "fr": [
+          "délégation d’accès"
+        ]
+      },
+      "related": [
+        "shield-policy",
+        "status-error--filled"
+      ],
+      "subcategory": "controle-acces",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shield-policy"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-error--filled"
+        }
+      ]
+    },
+    {
+      "id": "device-trust",
+      "labels": {
+        "en": "Device trust",
+        "fr": "Appareil approuvé"
+      },
+      "meaning": {
+        "fr": "Consulter le statut de confiance d’un terminal."
+      },
+      "usage": {
+        "fr": "Consulter le statut de confiance d’un terminal."
+      },
+      "keywords": {
+        "en": [
+          "trusted device",
+          "device trust",
+          "identity governance",
+          "controle acces"
+        ],
+        "fr": [
+          "appareil approuvé",
+          "gouvernance des accès"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "trusted device",
+          "device trust"
+        ],
+        "fr": [
+          "appareil approuvé"
+        ]
+      },
+      "related": [
+        "shield-policy",
+        "picture-in-picture"
+      ],
+      "subcategory": "controle-acces",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shield-policy"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "picture-in-picture"
+        }
+      ]
+    },
+    {
+      "id": "encrypted-storage",
+      "labels": {
+        "en": "Encrypted storage",
+        "fr": "Stockage chiffré"
+      },
+      "meaning": {
+        "fr": "Identifier un volume protégé par chiffrement."
+      },
+      "usage": {
+        "fr": "Identifier un volume protégé par chiffrement."
+      },
+      "keywords": {
+        "en": [
+          "encrypted volume",
+          "encrypted storage",
+          "identity governance",
+          "controle acces"
+        ],
+        "fr": [
+          "stockage chiffré",
+          "gouvernance des accès"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "encrypted volume",
+          "encrypted storage"
+        ],
+        "fr": [
+          "stockage chiffré"
+        ]
+      },
+      "related": [
+        "shield-policy",
+        "certificate-expiry"
+      ],
+      "subcategory": "controle-acces",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shield-policy"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "certificate-expiry"
+        }
+      ]
+    },
+    {
+      "id": "eye-blink",
+      "labels": {
+        "en": "Eye blink",
+        "fr": "Clignement des yeux"
+      },
+      "meaning": {
+        "fr": "Inviter la personne à cligner des yeux pendant une vérification de présence."
+      },
+      "usage": {
+        "fr": "Inviter la personne à cligner des yeux pendant une vérification de présence."
+      },
+      "keywords": {
+        "en": [
+          "blink",
+          "liveness gesture"
+        ],
+        "fr": [
+          "cligner",
+          "présence"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "blink",
+          "liveness gesture"
+        ],
+        "fr": [
+          "cligner",
+          "présence"
+        ]
+      },
+      "related": [
+        "eye-hide"
+      ]
+    },
+    {
+      "id": "eye-hide",
+      "labels": {
+        "en": "Eye hide",
+        "fr": "Masquer"
+      },
+      "meaning": {
+        "fr": "Masquer une valeur sensible déjà visible."
+      },
+      "usage": {
+        "fr": "Masquer une valeur sensible déjà visible."
+      },
+      "keywords": {
+        "en": [
+          "hide",
+          "conceal"
+        ],
+        "fr": [
+          "cacher",
+          "secret masqué"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "hide",
+          "conceal"
+        ],
+        "fr": [
+          "cacher",
+          "secret masqué"
+        ]
+      },
+      "related": [
+        "eye-show",
+        "eye-blink"
+      ]
+    },
+    {
+      "id": "eye-show",
+      "labels": {
+        "en": "Eye show",
+        "fr": "Afficher"
+      },
+      "meaning": {
+        "fr": "Révéler une valeur masquée sur demande explicite."
+      },
+      "usage": {
+        "fr": "Révéler une valeur masquée sur demande explicite."
+      },
+      "keywords": {
+        "en": [
+          "reveal",
+          "visible"
+        ],
+        "fr": [
+          "montrer",
+          "visible"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "reveal",
+          "visible"
+        ],
+        "fr": [
+          "montrer",
+          "visible"
+        ]
+      },
+      "related": [
+        "eye-hide"
+      ]
+    },
+    {
+      "id": "face-scan",
+      "labels": {
+        "en": "Face scan",
+        "fr": "Visage cadré"
+      },
+      "meaning": {
+        "fr": "Inviter la personne à cadrer son visage devant la caméra."
+      },
+      "usage": {
+        "fr": "Inviter la personne à cadrer son visage devant la caméra."
+      },
+      "keywords": {
+        "en": [
+          "face capture",
+          "selfie"
+        ],
+        "fr": [
+          "selfie",
+          "cadrage du visage"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "face capture",
+          "selfie"
+        ],
+        "fr": [
+          "selfie",
+          "cadrage du visage"
+        ]
+      },
+      "related": [
+        "lock"
+      ]
+    },
+    {
+      "id": "fingerprint",
+      "labels": {
+        "en": "Fingerprint",
+        "fr": "Empreinte digitale"
+      },
+      "meaning": {
+        "fr": "Choisir un contrôle par empreinte digitale."
+      },
+      "usage": {
+        "fr": "Choisir un contrôle par empreinte digitale."
+      },
+      "keywords": {
+        "en": [
+          "biometrics",
+          "touch ID"
+        ],
+        "fr": [
+          "empreinte",
+          "biométrie"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "biometrics",
+          "touch ID"
+        ],
+        "fr": [
+          "empreinte",
+          "biométrie"
+        ]
+      },
+      "related": [
+        "passkey"
+      ]
+    },
+    {
+      "id": "hardware-token",
+      "labels": {
+        "en": "Hardware token",
+        "fr": "Jeton matériel"
+      },
+      "meaning": {
+        "fr": "Identifier un facteur d’authentification matériel."
+      },
+      "usage": {
+        "fr": "Identifier un facteur d’authentification matériel."
+      },
+      "keywords": {
+        "en": [
+          "security token",
+          "hardware token"
+        ],
+        "fr": [
+          "clé physique",
+          "jeton matériel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "security token",
+          "hardware token"
+        ],
+        "fr": [
+          "clé physique",
+          "jeton matériel"
+        ]
+      },
+      "related": [
+        "passkey"
+      ]
+    },
+    {
+      "id": "identity-provider",
+      "labels": {
+        "en": "Identity provider",
+        "fr": "Fournisseur d’identité"
+      },
+      "meaning": {
+        "fr": "Désigner l’autorité émettrice d’identités."
+      },
+      "usage": {
+        "fr": "Désigner l’autorité émettrice d’identités."
+      },
+      "keywords": {
+        "en": [
+          "IdP",
+          "identity provider",
+          "identity governance",
+          "controle acces"
+        ],
+        "fr": [
+          "fournisseur d’identité",
+          "gouvernance des accès"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "IdP",
+          "identity provider"
+        ],
+        "fr": [
+          "fournisseur d’identité"
+        ]
+      },
+      "related": [
+        "shield-policy",
+        "milk-carton"
+      ],
+      "subcategory": "controle-acces",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shield-policy"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "milk-carton"
+        }
+      ]
+    },
+    {
+      "id": "incident-timeline",
+      "labels": {
+        "en": "Incident timeline",
+        "fr": "Chronologie d’incident"
+      },
+      "meaning": {
+        "fr": "Examiner l’ordre des événements d’un incident."
+      },
+      "usage": {
+        "fr": "Examiner l’ordre des événements d’un incident."
+      },
+      "keywords": {
+        "en": [
+          "incident chronology",
+          "incident timeline",
+          "identity governance",
+          "controle acces"
+        ],
+        "fr": [
+          "chronologie d’incident",
+          "gouvernance des accès"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "incident chronology",
+          "incident timeline"
+        ],
+        "fr": [
+          "chronologie d’incident"
+        ]
+      },
+      "related": [
+        "shield-policy",
+        "pallet"
+      ],
+      "subcategory": "controle-acces",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shield-policy"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "pallet"
+        }
+      ]
+    },
+    {
+      "id": "key-escrow",
+      "labels": {
+        "en": "Key escrow",
+        "fr": "Séquestre de clé"
+      },
+      "meaning": {
+        "fr": "Identifier une clé de récupération placée en dépôt."
+      },
+      "usage": {
+        "fr": "Identifier une clé de récupération placée en dépôt."
+      },
+      "keywords": {
+        "en": [
+          "escrowed key",
+          "key escrow",
+          "identity governance",
+          "controle acces"
+        ],
+        "fr": [
+          "séquestre de clé",
+          "gouvernance des accès"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "escrowed key",
+          "key escrow"
+        ],
+        "fr": [
+          "séquestre de clé"
+        ]
+      },
+      "related": [
+        "shield-policy",
+        "git-stash"
+      ],
+      "subcategory": "controle-acces",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shield-policy"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "git-stash"
+        }
+      ]
+    },
+    {
+      "id": "key-rotation",
+      "labels": {
+        "en": "Key rotation",
+        "fr": "Rotation de clé"
+      },
+      "meaning": {
+        "fr": "Remplacer une clé d’accès pendant son cycle de vie."
+      },
+      "usage": {
+        "fr": "Remplacer une clé d’accès pendant son cycle de vie."
+      },
+      "keywords": {
+        "en": [
+          "rotate credentials",
+          "rekey"
+        ],
+        "fr": [
+          "renouvellement",
+          "rotation"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "rotate credentials",
+          "rekey"
+        ],
+        "fr": [
+          "renouvellement",
+          "rotation"
+        ]
+      },
+      "related": [
+        "api-key"
+      ]
+    },
+    {
+      "id": "kyc-identity",
+      "labels": {
+        "en": "Kyc identity",
+        "fr": "Vérification d’identité"
+      },
+      "meaning": {
+        "fr": "Représenter une vérification d’identité ou la pièce associée."
+      },
+      "usage": {
+        "fr": "Représenter une vérification d’identité ou la pièce associée."
+      },
+      "keywords": {
+        "en": [
+          "identity check",
+          "KYC"
+        ],
+        "fr": [
+          "identité",
+          "justificatif"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "identity check",
+          "KYC"
+        ],
+        "fr": [
+          "identité",
+          "justificatif"
+        ]
+      },
+      "related": [
+        "lock"
+      ]
+    },
+    {
+      "id": "lock",
+      "labels": {
+        "en": "Lock",
+        "fr": "Verrouillé"
+      },
+      "meaning": {
+        "fr": "Indiquer qu’une ressource est protégée ou verrouillée."
+      },
+      "usage": {
+        "fr": "Indiquer qu’une ressource est protégée ou verrouillée."
+      },
+      "keywords": {
+        "en": [
+          "lock",
+          "protected"
+        ],
+        "fr": [
+          "verrou",
+          "protégé"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "lock",
+          "protected"
+        ],
+        "fr": [
+          "verrou",
+          "protégé"
+        ]
+      },
+      "related": [
+        "lock-open"
+      ]
+    },
+    {
+      "id": "lock-open",
+      "labels": {
+        "en": "Lock open",
+        "fr": "Déverrouillé"
+      },
+      "meaning": {
+        "fr": "Indiquer qu’une ressource est déverrouillée."
+      },
+      "usage": {
+        "fr": "Indiquer qu’une ressource est déverrouillée."
+      },
+      "keywords": {
+        "en": [
+          "unlock",
+          "unlocked"
+        ],
+        "fr": [
+          "débloqué",
+          "déverrouiller"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "unlock",
+          "unlocked"
+        ],
+        "fr": [
+          "débloqué",
+          "déverrouiller"
+        ]
+      },
+      "related": [
+        "lock"
+      ]
+    },
+    {
+      "id": "logout",
+      "labels": {
+        "en": "Logout",
+        "fr": "Déconnexion"
+      },
+      "meaning": {
+        "fr": "Mettre fin à la session active."
+      },
+      "usage": {
+        "fr": "Mettre fin à la session active."
+      },
+      "keywords": {
+        "en": [
+          "sign out",
+          "logout"
+        ],
+        "fr": [
+          "quitter",
+          "fermer la session"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "sign out",
+          "logout"
+        ],
+        "fr": [
+          "quitter",
+          "fermer la session"
+        ]
+      },
+      "related": [
+        "lock"
+      ]
+    },
+    {
+      "id": "passkey",
+      "labels": {
+        "en": "Passkey",
+        "fr": "Clé d’accès"
+      },
+      "meaning": {
+        "fr": "Proposer une connexion ou une confirmation par clé d’accès."
+      },
+      "usage": {
+        "fr": "Proposer une connexion ou une confirmation par clé d’accès."
+      },
+      "keywords": {
+        "en": [
+          "passkey",
+          "WebAuthn"
+        ],
+        "fr": [
+          "clé d’accès",
+          "authentification"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "passkey",
+          "WebAuthn"
+        ],
+        "fr": [
+          "clé d’accès",
+          "authentification"
+        ]
+      },
+      "related": [
+        "api-key"
+      ]
+    },
+    {
+      "id": "password-pin",
+      "labels": {
+        "en": "Password pin",
+        "fr": "Code secret"
+      },
+      "meaning": {
+        "fr": "Accompagner la saisie d’un code ou d’un secret."
+      },
+      "usage": {
+        "fr": "Accompagner la saisie d’un code ou d’un secret."
+      },
+      "keywords": {
+        "en": [
+          "password",
+          "PIN"
+        ],
+        "fr": [
+          "mot de passe",
+          "code confidentiel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "password",
+          "PIN"
+        ],
+        "fr": [
+          "mot de passe",
+          "code confidentiel"
+        ]
+      },
+      "related": [
+        "recovery-codes"
+      ]
+    },
+    {
+      "id": "privacy-screen",
+      "labels": {
+        "en": "Privacy screen",
+        "fr": "Écran confidentiel"
+      },
+      "meaning": {
+        "fr": "Indiquer une vue à diffusion restreinte."
+      },
+      "usage": {
+        "fr": "Indiquer une vue à diffusion restreinte."
+      },
+      "keywords": {
+        "en": [
+          "privacy filter",
+          "privacy screen"
+        ],
+        "fr": [
+          "filtre de confidentialité",
+          "écran confidentiel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "privacy filter",
+          "privacy screen"
+        ],
+        "fr": [
+          "filtre de confidentialité",
+          "écran confidentiel"
+        ]
+      },
+      "related": [
+        "eye-hide"
+      ]
+    },
+    {
+      "id": "quarantine",
+      "labels": {
+        "en": "Quarantine",
+        "fr": "Mise en quarantaine"
+      },
+      "meaning": {
+        "fr": "Repérer une ressource isolée pour examen."
+      },
+      "usage": {
+        "fr": "Repérer une ressource isolée pour examen."
+      },
+      "keywords": {
+        "en": [
+          "isolated item",
+          "quarantine",
+          "identity governance",
+          "controle acces"
+        ],
+        "fr": [
+          "mise en quarantaine",
+          "gouvernance des accès"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "isolated item",
+          "quarantine"
+        ],
+        "fr": [
+          "mise en quarantaine"
+        ]
+      },
+      "related": [
+        "shield-policy",
+        "focus-ring"
+      ],
+      "subcategory": "controle-acces",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shield-policy"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "focus-ring"
+        }
+      ]
+    },
+    {
+      "id": "recovery-codes",
+      "labels": {
+        "en": "Recovery codes",
+        "fr": "Codes de secours"
+      },
+      "meaning": {
+        "fr": "Afficher ou renouveler des codes de secours à usage unique."
+      },
+      "usage": {
+        "fr": "Afficher ou renouveler des codes de secours à usage unique."
+      },
+      "keywords": {
+        "en": [
+          "backup codes",
+          "recovery codes"
+        ],
+        "fr": [
+          "récupération",
+          "codes à usage unique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "backup codes",
+          "recovery codes"
+        ],
+        "fr": [
+          "récupération",
+          "codes à usage unique"
+        ]
+      },
+      "related": [
+        "password-pin"
+      ]
+    },
+    {
+      "id": "redaction",
+      "labels": {
+        "en": "Redaction",
+        "fr": "Occultation"
+      },
+      "meaning": {
+        "fr": "Masquer un passage avant communication."
+      },
+      "usage": {
+        "fr": "Masquer un passage avant communication."
+      },
+      "keywords": {
+        "en": [
+          "document redaction",
+          "redaction",
+          "identity governance",
+          "controle acces"
+        ],
+        "fr": [
+          "occultation",
+          "gouvernance des accès"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "document redaction",
+          "redaction"
+        ],
+        "fr": [
+          "occultation"
+        ]
+      },
+      "related": [
+        "shield-policy",
+        "exam-paper"
+      ],
+      "subcategory": "controle-acces",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shield-policy"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "exam-paper"
+        }
+      ]
+    },
+    {
+      "id": "role-based-access",
+      "labels": {
+        "en": "Role based access",
+        "fr": "Accès par rôle"
+      },
+      "meaning": {
+        "fr": "Associer des autorisations à un rôle."
+      },
+      "usage": {
+        "fr": "Associer des autorisations à un rôle."
+      },
+      "keywords": {
+        "en": [
+          "RBAC",
+          "role based access",
+          "identity governance",
+          "controle acces"
+        ],
+        "fr": [
+          "accès par rôle",
+          "gouvernance des accès"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "RBAC",
+          "role based access"
+        ],
+        "fr": [
+          "accès par rôle"
+        ]
+      },
+      "related": [
+        "shield-policy",
+        "monochrome-mode"
+      ],
+      "subcategory": "controle-acces",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shield-policy"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "monochrome-mode"
+        }
+      ]
+    },
+    {
+      "id": "secret-vault",
+      "labels": {
+        "en": "Secret vault",
+        "fr": "Coffre de secrets"
+      },
+      "meaning": {
+        "fr": "Sélectionner un magasin de secrets applicatifs."
+      },
+      "usage": {
+        "fr": "Sélectionner un magasin de secrets applicatifs."
+      },
+      "keywords": {
+        "en": [
+          "secret store",
+          "secret vault"
+        ],
+        "fr": [
+          "coffre d’identifiants",
+          "coffre de secrets"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "secret store",
+          "secret vault"
+        ],
+        "fr": [
+          "coffre d’identifiants",
+          "coffre de secrets"
+        ]
+      },
+      "related": [
+        "bank-vault"
+      ]
+    },
+    {
+      "id": "security-event",
+      "labels": {
+        "en": "Security event",
+        "fr": "Événement de sécurité"
+      },
+      "meaning": {
+        "fr": "Identifier une entrée de journal de sécurité."
+      },
+      "usage": {
+        "fr": "Identifier une entrée de journal de sécurité."
+      },
+      "keywords": {
+        "en": [
+          "security log event",
+          "security event",
+          "identity governance",
+          "controle acces"
+        ],
+        "fr": [
+          "événement de sécurité",
+          "gouvernance des accès"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "security log event",
+          "security event"
+        ],
+        "fr": [
+          "événement de sécurité"
+        ]
+      },
+      "related": [
+        "shield-policy",
+        "trial-balance"
+      ],
+      "subcategory": "controle-acces",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shield-policy"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "trial-balance"
+        }
+      ]
+    },
+    {
+      "id": "session-closed-door",
+      "labels": {
+        "en": "Session closed door",
+        "fr": "Clôture de compte"
+      },
+      "meaning": {
+        "fr": "Indiquer qu’un compte est fermé ou qu’une session a pris fin."
+      },
+      "usage": {
+        "fr": "Indiquer qu’un compte est fermé ou qu’une session a pris fin."
+      },
+      "keywords": {
+        "en": [
+          "close account",
+          "session ended"
+        ],
+        "fr": [
+          "compte fermé",
+          "fin de session"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "close account",
+          "session ended"
+        ],
+        "fr": [
+          "compte fermé",
+          "fin de session"
+        ]
+      },
+      "related": [
+        "lock"
+      ]
+    },
+    {
+      "id": "session-timeout",
+      "labels": {
+        "en": "Session timeout",
+        "fr": "Expiration de session"
+      },
+      "meaning": {
+        "fr": "Indiquer la limite de durée d’une session."
+      },
+      "usage": {
+        "fr": "Indiquer la limite de durée d’une session."
+      },
+      "keywords": {
+        "en": [
+          "session expiry",
+          "session timeout"
+        ],
+        "fr": [
+          "délai de session",
+          "expiration de session"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "session expiry",
+          "session timeout"
+        ],
+        "fr": [
+          "délai de session",
+          "expiration de session"
+        ]
+      },
+      "related": [
+        "timer-countdown"
+      ]
+    },
+    {
+      "id": "shield-alert",
+      "labels": {
+        "en": "Shield alert",
+        "fr": "Alerte de sécurité"
+      },
+      "meaning": {
+        "fr": "Signaler un événement nécessitant une revue de sécurité."
+      },
+      "usage": {
+        "fr": "Signaler un événement nécessitant une revue de sécurité."
+      },
+      "keywords": {
+        "en": [
+          "security alert",
+          "threat"
+        ],
+        "fr": [
+          "menace",
+          "alerte"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "security alert",
+          "threat"
+        ],
+        "fr": [
+          "menace",
+          "alerte"
+        ]
+      },
+      "related": [
+        "lock"
+      ]
+    },
+    {
+      "id": "shield-off",
+      "labels": {
+        "en": "Shield off",
+        "fr": "Protection désactivée"
+      },
+      "meaning": {
+        "fr": "Montrer qu’un mécanisme de protection est désactivé."
+      },
+      "usage": {
+        "fr": "Montrer qu’un mécanisme de protection est désactivé."
+      },
+      "keywords": {
+        "en": [
+          "unprotected",
+          "shield off"
+        ],
+        "fr": [
+          "sans protection",
+          "désactivé"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "unprotected",
+          "shield off"
+        ],
+        "fr": [
+          "sans protection",
+          "désactivé"
+        ]
+      },
+      "related": [
+        "lock"
+      ]
+    },
+    {
+      "id": "shield-policy",
+      "labels": {
+        "en": "Shield policy",
+        "fr": "Politique de sécurité"
+      },
+      "meaning": {
+        "fr": "Consulter les règles appliquées à une ressource."
+      },
+      "usage": {
+        "fr": "Consulter les règles appliquées à une ressource."
+      },
+      "keywords": {
+        "en": [
+          "policy",
+          "access rules"
+        ],
+        "fr": [
+          "politique",
+          "règles"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "policy",
+          "access rules"
+        ],
+        "fr": [
+          "politique",
+          "règles"
+        ]
+      },
+      "related": [
+        "shield-protection"
+      ]
+    },
+    {
+      "id": "shield-protection",
+      "labels": {
+        "en": "Shield protection",
+        "fr": "Protection"
+      },
+      "meaning": {
+        "fr": "Représenter une protection active dans un écran de sécurité."
+      },
+      "usage": {
+        "fr": "Représenter une protection active dans un écran de sécurité."
+      },
+      "keywords": {
+        "en": [
+          "protection",
+          "shield"
+        ],
+        "fr": [
+          "bouclier",
+          "sécurité"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "protection",
+          "shield"
+        ],
+        "fr": [
+          "bouclier",
+          "sécurité"
+        ]
+      },
+      "related": [
+        "lock"
+      ]
+    },
+    {
+      "id": "signature-hmac",
+      "labels": {
+        "en": "Signature hmac",
+        "fr": "Signature cryptographique"
+      },
+      "meaning": {
+        "fr": "Identifier la signature d’intégrité d’une requête ou d’un événement."
+      },
+      "usage": {
+        "fr": "Identifier la signature d’intégrité d’une requête ou d’un événement."
+      },
+      "keywords": {
+        "en": [
+          "signature",
+          "HMAC"
+        ],
+        "fr": [
+          "authenticité",
+          "signature"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "signature",
+          "HMAC"
+        ],
+        "fr": [
+          "authenticité",
+          "signature"
+        ]
+      },
+      "related": [
+        "lock"
+      ]
+    },
+    {
+      "id": "single-sign-on",
+      "labels": {
+        "en": "Single sign on",
+        "fr": "Connexion fédérée"
+      },
+      "meaning": {
+        "fr": "Accéder à plusieurs services avec une identité."
+      },
+      "usage": {
+        "fr": "Accéder à plusieurs services avec une identité."
+      },
+      "keywords": {
+        "en": [
+          "single sign on",
+          "identity governance",
+          "controle acces"
+        ],
+        "fr": [
+          "connexion fédérée",
+          "gouvernance des accès"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "single sign on"
+        ],
+        "fr": [
+          "connexion fédérée"
+        ]
+      },
+      "related": [
+        "shield-policy",
+        "monochrome-mode"
+      ],
+      "subcategory": "controle-acces",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shield-policy"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "monochrome-mode"
+        }
+      ]
+    },
+    {
+      "id": "status-verified-seal",
+      "labels": {
+        "en": "Status verified seal",
+        "fr": "Statut vérifié"
+      },
+      "meaning": {
+        "fr": "Distinguer un élément dont la vérification a été confirmée."
+      },
+      "usage": {
+        "fr": "Distinguer un élément dont la vérification a été confirmée."
+      },
+      "keywords": {
+        "en": [
+          "verified",
+          "certified"
+        ],
+        "fr": [
+          "certifié",
+          "sceau"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "verified",
+          "certified"
+        ],
+        "fr": [
+          "certifié",
+          "sceau"
+        ]
+      },
+      "related": [
+        "lock"
+      ]
+    },
+    {
+      "id": "step-up-auth",
+      "labels": {
+        "en": "Step up auth",
+        "fr": "Vérification renforcée"
+      },
+      "meaning": {
+        "fr": "Déclencher une vérification supplémentaire."
+      },
+      "usage": {
+        "fr": "Déclencher une vérification supplémentaire."
+      },
+      "keywords": {
+        "en": [
+          "step up authentication",
+          "step up auth",
+          "identity governance",
+          "controle acces"
+        ],
+        "fr": [
+          "vérification renforcée",
+          "gouvernance des accès"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "step up authentication",
+          "step up auth"
+        ],
+        "fr": [
+          "vérification renforcée"
+        ]
+      },
+      "related": [
+        "shield-policy",
+        "dental-brush"
+      ],
+      "subcategory": "controle-acces",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "shield-policy"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "dental-brush"
+        }
+      ]
+    },
+    {
+      "id": "user-devices",
+      "labels": {
+        "en": "User devices",
+        "fr": "Appareils associés"
+      },
+      "meaning": {
+        "fr": "Lister les appareils associés et leurs sessions."
+      },
+      "usage": {
+        "fr": "Lister les appareils associés et leurs sessions."
+      },
+      "keywords": {
+        "en": [
+          "trusted devices",
+          "sessions"
+        ],
+        "fr": [
+          "appareils connectés",
+          "sessions"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "trusted devices",
+          "sessions"
+        ],
+        "fr": [
+          "appareils connectés",
+          "sessions"
+        ]
+      },
+      "related": [
+        "lock"
+      ]
+    }
+  ]
+}

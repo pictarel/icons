@@ -1,0 +1,701 @@
+{
+  "schema": "pictarel.provenance/1",
+  "collection": "registre",
+  "lot": "lot-2",
+  "last_import": {
+    "source": "Kadryza-Icons-Registre-Lot-02.zip",
+    "delivery_version": "0.1.0-rc.1"
+  },
+  "validated": "contrôle strict : LOT COMPLET",
+  "count": 68,
+  "recorded_by": "Kadryza Icons 1.2.0 (historical name)",
+  "verified_against": [
+    {
+      "source": "Pictarel-Registre-1250-Review.zip",
+      "sha256": "c6a510090766a4b735191da5ef7285d6ffaf103c5340e1121309d5e246cce232",
+      "result": "masters byte-identical after LF normalization"
+    }
+  ],
+  "files": [
+    {
+      "file": "announcement-megaphone.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "bf1f148b6bf2f799dddd28e709a5185845a092bea88f5c5c64d41d4383717284",
+      "master_sha256": "bf1f148b6bf2f799dddd28e709a5185845a092bea88f5c5c64d41d4383717284",
+      "master_bytes": 384,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "bell-off.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "9f76c6a4e06ce6c67904ea22f668a81cc8cb0769b3ee5a76c1886a3e67fadeb8",
+      "master_sha256": "9f76c6a4e06ce6c67904ea22f668a81cc8cb0769b3ee5a76c1886a3e67fadeb8",
+      "master_bytes": 384,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "bolt-quick-action.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "4553e9d73282781afd97256f5ceae55326eca29520016b98d14285b2f1f6bbea",
+      "master_sha256": "2277cef88024eaac50922673c6bebcda9ecbad35d16c62e717e2107099379c39",
+      "master_bytes": 388,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "book-docs.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "f661426773408073d698bcd27516b51ee61be30fe47545d14448322a0a774a99",
+      "master_sha256": "f661426773408073d698bcd27516b51ee61be30fe47545d14448322a0a774a99",
+      "master_bytes": 286,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "brand-palette.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "2881c3e99744919be53c6d625b0613a515067ce72de60cba2fe51e19ae4bd57f",
+      "master_sha256": "d977f147787fa53dc8033562160c31647f16efc00b84920ed39b7c82ed473801",
+      "master_bytes": 607,
+      "layers": 3,
+      "accent_layers": 0
+    },
+    {
+      "file": "browser-page.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "77a588ac57ab6da38576421afa3efb66144e455ca0b109ca97cab29f4752e88b",
+      "master_sha256": "e8b1d233aa7f13309549492ef72fc00b35699e164d84264e9fe08e8832da8ec8",
+      "master_bytes": 525,
+      "layers": 3,
+      "accent_layers": 0
+    },
+    {
+      "file": "calendar-date.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "1e21753e6cad89ca80341cbdf2c6c7eb034628b48df8e825883e2dc2759ab71b",
+      "master_sha256": "4c83d2c14ca81186ae60f30c14fe291a064f93f28b64e4781be98a5af57622b9",
+      "master_bytes": 645,
+      "layers": 4,
+      "accent_layers": 0
+    },
+    {
+      "file": "camera-media.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "247af05d0b86ac7379357945c6028de521cb36af1bfab009e6ceb55eb17b6d29",
+      "master_sha256": "da6a91981384116132f590688face2635bac629f965e48f8c370e9a13733bda0",
+      "master_bytes": 472,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "capslock.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "bab36f54616d1fc255631149e17788bd51a003d19ca5b1780c7c357b2ccb6f57",
+      "master_sha256": "995a91419a49d98b0c95d9166393b0839089c11a0cd1c30f4beb601e45ec15d0",
+      "master_bytes": 379,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "check-double.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "c51eb2963f41ded5b73ad7791fa8cedc4c6c1cf57e5110521cf89d2b91f2eb1b",
+      "master_sha256": "c51eb2963f41ded5b73ad7791fa8cedc4c6c1cf57e5110521cf89d2b91f2eb1b",
+      "master_bytes": 247,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "checklist-verify.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "6c285c7a30ff4b738f783da15c4eef3b5c625dd7b7b560f06dd8b8d63a9bc611",
+      "master_sha256": "6c285c7a30ff4b738f783da15c4eef3b5c625dd7b7b560f06dd8b8d63a9bc611",
+      "master_bytes": 274,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "chevron-left.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "9ba0e388d540773c88bb3f7a26b921efe1fe9ab83c91dedae162a02cfe7d8ab1",
+      "master_sha256": "9ba0e388d540773c88bb3f7a26b921efe1fe9ab83c91dedae162a02cfe7d8ab1",
+      "master_bytes": 210,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "chevron-sort.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "65af01aca59d2f7f90d03309c269f8ece0529958a6fdc0a1d1c075770a03f488",
+      "master_sha256": "65af01aca59d2f7f90d03309c269f8ece0529958a6fdc0a1d1c075770a03f488",
+      "master_bytes": 236,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "claim-dispute.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "a61d14209509ec1521c201c54f8ae75c5fe6846a1a08829e730afcdade97f398",
+      "master_sha256": "0a0d3ee6455f2ca970aacd618d850956805cad2cd49d5250723b6ed8d70861ed",
+      "master_bytes": 532,
+      "layers": 3,
+      "accent_layers": 0
+    },
+    {
+      "file": "click-engagement.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "daa2bd3a55990b937155884dae6e5ffeab8765379cbcb82d88c3bb22f7de9625",
+      "master_sha256": "daa2bd3a55990b937155884dae6e5ffeab8765379cbcb82d88c3bb22f7de9625",
+      "master_bytes": 419,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "cloud-offline.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "03c5f9cfd9a25599b50da2908ac58c9c63fd326e868185d6906fe795f2ce15ae",
+      "master_sha256": "03c5f9cfd9a25599b50da2908ac58c9c63fd326e868185d6906fe795f2ce15ae",
+      "master_bytes": 340,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "conversation-thread.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "a3a699d273309ef8f737742a40195a31fab8243061ffd5cdaca3d089db0a7640",
+      "master_sha256": "a3a699d273309ef8f737742a40195a31fab8243061ffd5cdaca3d089db0a7640",
+      "master_bytes": 441,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "decision-gavel.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "363fbfd955bfb2411e4d3bd3e4b89ecff473f171854dbec1e9f7daf6fbd37b54",
+      "master_sha256": "6bb0da36c7fb67238ac370e02a93e5822b29df6b729ea1dcb20ea603a70e0f8b",
+      "master_bytes": 494,
+      "layers": 3,
+      "accent_layers": 0
+    },
+    {
+      "file": "document-file.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "bed93245415848d77ec4550cb9cc2b1d81248aa70e4e70e63014808228a03797",
+      "master_sha256": "bed93245415848d77ec4550cb9cc2b1d81248aa70e4e70e63014808228a03797",
+      "master_bytes": 382,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "download-export.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "3dec2b2b80a8261eb73fc382bec7e49a7a8e3017b0062a0256b56a643a55bedd",
+      "master_sha256": "6986f8b2d6d9681382043d16af93fd4c632f3cd44217506e4551ea786b94803e",
+      "master_bytes": 421,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "edit-pencil.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "6e140d717dbd9758d6ac67c3dd599af2a4206d1fd2036764f5f9e62a5aa70453",
+      "master_sha256": "6e140d717dbd9758d6ac67c3dd599af2a4206d1fd2036764f5f9e62a5aa70453",
+      "master_bytes": 465,
+      "layers": 3,
+      "accent_layers": 0
+    },
+    {
+      "file": "eye-hide.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "12f48e8468a0f5fff40f34339649bc69c62e460c60d3b88d56793c8b3321c3a9",
+      "master_sha256": "12f48e8468a0f5fff40f34339649bc69c62e460c60d3b88d56793c8b3321c3a9",
+      "master_bytes": 299,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "eye-show.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "c2dcb700756cd4088c720578f1c9c4d0313df37da7dbccf9b6f9f0b720b55b8d",
+      "master_sha256": "1f073dbd81bd4a4ce48c8d00b87532cea7f4ef5be1cd286b82733d2be9616f68",
+      "master_bytes": 327,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "filter.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "cc7cbb3b2ff3a0018c4d35da7663f4e8d29b012406fde3eca17fd050a715390c",
+      "master_sha256": "cc7cbb3b2ff3a0018c4d35da7663f4e8d29b012406fde3eca17fd050a715390c",
+      "master_bytes": 228,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "flag-golive.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "f7cf12772a32c936e9f95f9b7483c36986835f93bb76c1966803303713a5b9ab",
+      "master_sha256": "8cc15fcfabd773d0164acf2fb77c911a6be5bc937f357ea1cbfe8bad693fae99",
+      "master_bytes": 372,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "flag-report.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "ccd065243b5a38530017b00c95e2aff739602455d64060043daa37d3de8c653f",
+      "master_sha256": "e8e81352143930293a685f5fa2e42c038efa2ec5abcc2eb7844a2e6fc75f4ae0",
+      "master_bytes": 380,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "flow-lifecycle.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "8628492ad74f2a6afa958451ac205ada36852bcc8c0797043f1a03b4ad7612ae",
+      "master_sha256": "62e5e7a6f745ba64c11b04f4b1ee4056eac14f4e0da94838957956dd0f74ef6e",
+      "master_bytes": 603,
+      "layers": 3,
+      "accent_layers": 0
+    },
+    {
+      "file": "folder-dossier.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "d85844f99957ce6e0f837ce0c76b1e17db226cd6db763faaf60e47f9d3c87347",
+      "master_sha256": "d85844f99957ce6e0f837ce0c76b1e17db226cd6db763faaf60e47f9d3c87347",
+      "master_bytes": 419,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "globe-language.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "373a0a4d9586371272e43da3010386045f77c888c96b19e116f2470ecbd00577",
+      "master_sha256": "ff1cc3e219faf8efdb450f8ae5f04b600af44465645ae4b2ef8a7923155b4052",
+      "master_bytes": 412,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "hand-tap.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "60aa8ae17e27529b0bd1d690dc36f2912c6df24e59cff05585875181d28a96e8",
+      "master_sha256": "60aa8ae17e27529b0bd1d690dc36f2912c6df24e59cff05585875181d28a96e8",
+      "master_bytes": 468,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "hash-reference.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "2a1a97f9e1d32c1d90adbd0561b0bd45b302a8d10befabf662f9ad173e75c6ff",
+      "master_sha256": "2a1a97f9e1d32c1d90adbd0561b0bd45b302a8d10befabf662f9ad173e75c6ff",
+      "master_bytes": 255,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "inbox-queue.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "693e7ec82b802aa2680273ea03470e1ef14cf5ff632396cee265bbb5ec47cacd",
+      "master_sha256": "693e7ec82b802aa2680273ea03470e1ef14cf5ff632396cee265bbb5ec47cacd",
+      "master_bytes": 313,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "incident-siren.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "a789acdb84e953c80bd717714abd64ae80acb22cdd2a8a1aed6f19ece43a6441",
+      "master_sha256": "801fd340d55194c8b6b435866ad70d6c9c88c0c6aab67cc8a80f25f06c999d22",
+      "master_bytes": 428,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "json-brackets.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "1058ece5323faf4065cd7c120fdc6bc7e89521791e7f4c8242835188fe39aee7",
+      "master_sha256": "1058ece5323faf4065cd7c120fdc6bc7e89521791e7f4c8242835188fe39aee7",
+      "master_bytes": 418,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "launch-rocket.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "c385789d297e821ba597000174c8b6b64eb6613d878411c224555ab2825c8599",
+      "master_sha256": "c385789d297e821ba597000174c8b6b64eb6613d878411c224555ab2825c8599",
+      "master_bytes": 379,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "layers-stack.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "eca57636507b4e9f1dbd00123d2b977b25ae9c6e6152ebe2869bcf8a652a156c",
+      "master_sha256": "2352488b88596f86a22041d60c3dc3e1f7e668be92434f213e289cba51a9bd90",
+      "master_bytes": 398,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "link-broken.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "5762e0be3996816c82326d9e17fcd55670acdaa3dc33f1b952c1f338d9f1e3c0",
+      "master_sha256": "5762e0be3996816c82326d9e17fcd55670acdaa3dc33f1b952c1f338d9f1e3c0",
+      "master_bytes": 380,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "location-pin.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "de0a9ae0823f60a6499d12a9a33070154b4d19eb0150831db26b6db73f132789",
+      "master_sha256": "ee8a19e1049fa219dfcef6b1a6d11ad40075287a169bbd5e796a6a1b30405308",
+      "master_bytes": 441,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "lock-open.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "8b1c660c523be16deeb76c048efe04beafc27fc9e5bf42609ad1590568673f8c",
+      "master_sha256": "b488092d2807079d3531c1cb348d2dfbca2f8ee581853ebb1bbdb8e09dc00b2c",
+      "master_bytes": 594,
+      "layers": 3,
+      "accent_layers": 0
+    },
+    {
+      "file": "logout.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "672776f645189769a47c8a1b6cfdff956d376cbe2c712b3568b5eb1f1f4a94f9",
+      "master_sha256": "672776f645189769a47c8a1b6cfdff956d376cbe2c712b3568b5eb1f1f4a94f9",
+      "master_bytes": 291,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "mail-bounced.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "8d0e1e89b54ce59b58ab18d7dbb757b4a7bd683b3d171b678eb0fc9342edf86e",
+      "master_sha256": "8d0e1e89b54ce59b58ab18d7dbb757b4a7bd683b3d171b678eb0fc9342edf86e",
+      "master_bytes": 429,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "mail-opened.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "405cbf9f3b631af36b0681abc9a70ddeee76938fc16ae9ebb8498dffb9581f26",
+      "master_sha256": "405cbf9f3b631af36b0681abc9a70ddeee76938fc16ae9ebb8498dffb9581f26",
+      "master_bytes": 460,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "more-overflow.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "3b56eeabad6a215b1278b25b71b7c4534951bba1b35e7edfb0e96ee0071ff600",
+      "master_sha256": "397149d14278ca683bc7418657d144f08a362c4b1410429d8ed30f1afe47128d",
+      "master_bytes": 469,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "organization-building.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "ac01c65969850e070977b6933624826fbdb2d2a2b7ed3bb2121ad7849a15495a",
+      "master_sha256": "8935ea5453ce689065ae73d798e95a383146be59bc7465d44d3f2e29c67cbad0",
+      "master_bytes": 490,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "pause.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "c2337e60cc926214a9d3c7d6a9eee38ebf64606563ea3538f5665d797c7000d2",
+      "master_sha256": "7377369009f782785fb4095b60ca98d3797c50645bf7922e2171c0a118a50e98",
+      "master_bytes": 338,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "play-resume.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "9f04708353d4b0b231755e4d3c5e1a3874391326426dbab3826c8a8b48642ca5",
+      "master_sha256": "9f04708353d4b0b231755e4d3c5e1a3874391326426dbab3826c8a8b48642ca5",
+      "master_bytes": 203,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "review-scale.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "0a4c38b03e94cf803680182cb2fa553035b93826a2c77bbab819acdf6352d8bf",
+      "master_sha256": "573dac87be28c08282c581b9dd4bb23caa7609fca0110d5fc17e4f04634dac14",
+      "master_bytes": 415,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "sdk-package.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "f5cb35bd13c873b390aa45cfae5fc410665dea19aec2b4bb173da784b53075f2",
+      "master_sha256": "f5cb35bd13c873b390aa45cfae5fc410665dea19aec2b4bb173da784b53075f2",
+      "master_bytes": 414,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "session-closed-door.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "a16dbb8885b1b3764218fa7f85c5dc772507944f2b59d057cb94314f01f9f095",
+      "master_sha256": "488e141b7ac8902d5f89b9dd4db28127567c4e58dff762a2d2fc75fa3630080a",
+      "master_bytes": 412,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "shield-off.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "8b46553bc12f77365b80f934aba61e4377904244d63f8763b3cab7935501fe40",
+      "master_sha256": "8b46553bc12f77365b80f934aba61e4377904244d63f8763b3cab7935501fe40",
+      "master_bytes": 290,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "signal-cellular.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "fbe7891ecda46dda57b0238efaa1aa43f7f7b54cff7f5d2f01a8aaff7dbdf133",
+      "master_sha256": "acddc5521a014073d502421b700534fcb18317159011b39b9f4216960e8feb95",
+      "master_bytes": 498,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "signature-hmac.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "ccec462d0a66d058445c5e2c4ccdd7f83f4cfd40b8d09733d435e2801a5f96f8",
+      "master_sha256": "cfb9a82f57099f934abb4c232cf4d8d72245f6830bb047c08cffc2855cbcd433",
+      "master_bytes": 479,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "sms-message.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "feda24a2ed22bfed1ecbc540d901aac600b83e73a39bb1619e6bed01d6ec52fe",
+      "master_sha256": "feda24a2ed22bfed1ecbc540d901aac600b83e73a39bb1619e6bed01d6ec52fe",
+      "master_bytes": 437,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "sparkle-empty.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "889966702bbf0d11094760a9937126e049ed8bb5cfa0e73b94023ed413ea36a7",
+      "master_sha256": "889966702bbf0d11094760a9937126e049ed8bb5cfa0e73b94023ed413ea36a7",
+      "master_bytes": 395,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "support-lifebuoy.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "e642b955924f637ef2e996d51bd32a000a2f1a25be43a22a9d44d1ba9806c2fe",
+      "master_sha256": "7882025428c7d1457aa90a5dbfa77c761e5e8dc6c3f348d5a2cbc8b8c842e002",
+      "master_bytes": 539,
+      "layers": 3,
+      "accent_layers": 0
+    },
+    {
+      "file": "terminal.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "72ae7b2a97e5e143e4a97e16a1fd5782973028cbeb0a2389bd386cf59e237ce1",
+      "master_sha256": "b2458fc36d8040f8cffb93b22706afecb07c580c0558dd65eb41c7fa59bd5c51",
+      "master_bytes": 572,
+      "layers": 3,
+      "accent_layers": 0
+    },
+    {
+      "file": "theme-auto.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "f00751f56986b356f2e326d038897119aaa51315de4f39be32fd985528c5ec7e",
+      "master_sha256": "6a3af5169c79a0c0fc85cf2c6655eec9ee67b454729b6edaf21727e7fb8e26f3",
+      "master_bytes": 301,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "theme-moon.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "cef0cc289df1ea079c495dd3a962097f27df9cdd0ea914f1b3d8dcb12c0d9079",
+      "master_sha256": "cef0cc289df1ea079c495dd3a962097f27df9cdd0ea914f1b3d8dcb12c0d9079",
+      "master_bytes": 249,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "theme-sun.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "d1780fd9227b256ec70f7c033f1f950c174881ffacf4ec78fe3fbb2871697734",
+      "master_sha256": "0027983e9878932502607b8c04297bfcdd9b5ba8ddc7b80a25002dae493da72a",
+      "master_bytes": 469,
+      "layers": 2,
+      "accent_layers": 0
+    },
+    {
+      "file": "toggle-switch.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "5242b4b8d7176a0a220dcf3b38548e9ff8b51c19ff8fff8c4decf959b308587d",
+      "master_sha256": "ff77fc9edfe0d95618e4040069005faf162e5f47ab29d9b41b9177d42805a21a",
+      "master_bytes": 464,
+      "layers": 2,
+      "accent_layers": 1
+    },
+    {
+      "file": "trend-down.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "bd73dc61f5968132f9e6a463a05f83181ea3cb5528eedf05356d2bdf368e09ac",
+      "master_sha256": "bd73dc61f5968132f9e6a463a05f83181ea3cb5528eedf05356d2bdf368e09ac",
+      "master_bytes": 247,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "trend-up.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "8763dc1fd4a77bc4afdd0e5d797fe77515e2913c9e80785dc2267905fef80e08",
+      "master_sha256": "8763dc1fd4a77bc4afdd0e5d797fe77515e2913c9e80785dc2267905fef80e08",
+      "master_bytes": 247,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "upload-import.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "f35db512c33a06d4b81ff1b38349634f4283218f2eb78ca1b1f89890696ddb72",
+      "master_sha256": "f35db512c33a06d4b81ff1b38349634f4283218f2eb78ca1b1f89890696ddb72",
+      "master_bytes": 243,
+      "layers": 1,
+      "accent_layers": 0
+    },
+    {
+      "file": "user-devices.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "d79446ccba1f27ac8cb0e956b9b06dcce5bdaa68d55dab78f88aab2f8e51fcf0",
+      "master_sha256": "00d34657421b6a19fe7c7cd627a061a2d85f21c05b8d98d024edd89cb445cd93",
+      "master_bytes": 667,
+      "layers": 3,
+      "accent_layers": 1
+    },
+    {
+      "file": "user-edit.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "970cd82326188a6fea4055ff50b24969d13c3a5ec27ff656935ef7ffc4d1893a",
+      "master_sha256": "3f0b5377e649d20018bb42e3089c0f21843463ba723887f622b034a65c5b7c8e",
+      "master_bytes": 575,
+      "layers": 3,
+      "accent_layers": 0
+    },
+    {
+      "file": "user-invite.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "353ef8feac70d7538d077a6c1ea0fa01d1e4739fbfd16afd3bed2147210e3c3b",
+      "master_sha256": "12ac1317cbe6dd46659752731e28948c28158ebc8c067d0a799a0cba11d1a8b9",
+      "master_bytes": 553,
+      "layers": 3,
+      "accent_layers": 0
+    },
+    {
+      "file": "user-remove.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "8e3c2fb653347346024857b0e5a7a2a999073f8ec5475ad723cc925523b90759",
+      "master_sha256": "1211b91c7a2eaaee96b6c313db16bd4fbbd4f139351244929da8b1c46d4f8004",
+      "master_bytes": 567,
+      "layers": 3,
+      "accent_layers": 0
+    },
+    {
+      "file": "vibrate-push.svg",
+      "source": "Kadryza-Icons-Registre-Lot-02.zip",
+      "delivery_version": "0.1.0-rc.1",
+      "delivered_sha256": "c3ca82e3f6e353a82024a9aa7f94f557d59713483fba65fe7cdc369cbbf90476",
+      "master_sha256": "4a9a881af24921f8933a44b2ecb48118554a197d25187ec775221ff6ec088c0f",
+      "master_bytes": 600,
+      "layers": 3,
+      "accent_layers": 0
+    }
+  ]
+}

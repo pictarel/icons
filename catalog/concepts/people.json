@@ -1,0 +1,643 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "people",
+  "concepts": [
+    {
+      "id": "employee-badge",
+      "labels": {
+        "en": "Employee badge",
+        "fr": "Badge du personnel"
+      },
+      "meaning": {
+        "fr": "Afficher un identifiant professionnel interne."
+      },
+      "usage": {
+        "fr": "Afficher un identifiant professionnel interne."
+      },
+      "keywords": {
+        "en": [
+          "staff badge",
+          "employee badge",
+          "human resources",
+          "parcours collaborateur"
+        ],
+        "fr": [
+          "badge du personnel",
+          "gestion du personnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "staff badge",
+          "employee badge"
+        ],
+        "fr": [
+          "badge du personnel"
+        ]
+      },
+      "related": [
+        "team-users",
+        "exam-paper"
+      ],
+      "subcategory": "parcours-collaborateur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "team-users"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "exam-paper"
+        }
+      ]
+    },
+    {
+      "id": "interview",
+      "labels": {
+        "en": "Interview",
+        "fr": "Entretien de recrutement"
+      },
+      "meaning": {
+        "fr": "Programmer un échange entre recruteur et candidat."
+      },
+      "usage": {
+        "fr": "Programmer un échange entre recruteur et candidat."
+      },
+      "keywords": {
+        "en": [
+          "candidate interview",
+          "interview",
+          "human resources",
+          "parcours collaborateur"
+        ],
+        "fr": [
+          "entretien de recrutement",
+          "gestion du personnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "candidate interview",
+          "interview"
+        ],
+        "fr": [
+          "entretien de recrutement"
+        ]
+      },
+      "related": [
+        "team-users",
+        "status-error--filled"
+      ],
+      "subcategory": "parcours-collaborateur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "team-users"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-error--filled"
+        }
+      ]
+    },
+    {
+      "id": "job-opening",
+      "labels": {
+        "en": "Job opening",
+        "fr": "Poste à pourvoir"
+      },
+      "meaning": {
+        "fr": "Consulter un poste ouvert au recrutement."
+      },
+      "usage": {
+        "fr": "Consulter un poste ouvert au recrutement."
+      },
+      "keywords": {
+        "en": [
+          "job vacancy",
+          "job opening",
+          "human resources",
+          "parcours collaborateur"
+        ],
+        "fr": [
+          "poste à pourvoir",
+          "gestion du personnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "job vacancy",
+          "job opening"
+        ],
+        "fr": [
+          "poste à pourvoir"
+        ]
+      },
+      "related": [
+        "team-users",
+        "investment-portfolio"
+      ],
+      "subcategory": "parcours-collaborateur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "team-users"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "investment-portfolio"
+        }
+      ]
+    },
+    {
+      "id": "leave-request",
+      "labels": {
+        "en": "Leave request",
+        "fr": "Demande de congé"
+      },
+      "meaning": {
+        "fr": "Demander une période d’absence."
+      },
+      "usage": {
+        "fr": "Demander une période d’absence."
+      },
+      "keywords": {
+        "en": [
+          "time off request",
+          "leave request",
+          "human resources",
+          "parcours collaborateur"
+        ],
+        "fr": [
+          "demande de congé",
+          "gestion du personnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "time off request",
+          "leave request"
+        ],
+        "fr": [
+          "demande de congé"
+        ]
+      },
+      "related": [
+        "team-users",
+        "monochrome-mode"
+      ],
+      "subcategory": "parcours-collaborateur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "team-users"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "monochrome-mode"
+        }
+      ]
+    },
+    {
+      "id": "onboarding",
+      "labels": {
+        "en": "Onboarding",
+        "fr": "Accueil d’un collaborateur"
+      },
+      "meaning": {
+        "fr": "Afficher les étapes d’arrivée d’un collaborateur."
+      },
+      "usage": {
+        "fr": "Afficher les étapes d’arrivée d’un collaborateur."
+      },
+      "keywords": {
+        "en": [
+          "new hire induction",
+          "onboarding",
+          "human resources",
+          "parcours collaborateur"
+        ],
+        "fr": [
+          "accueil d’un collaborateur",
+          "gestion du personnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "new hire induction",
+          "onboarding"
+        ],
+        "fr": [
+          "accueil d’un collaborateur"
+        ]
+      },
+      "related": [
+        "team-users",
+        "logout"
+      ],
+      "subcategory": "parcours-collaborateur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "team-users"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "logout"
+        }
+      ]
+    },
+    {
+      "id": "org-chart",
+      "labels": {
+        "en": "Org chart",
+        "fr": "Organigramme"
+      },
+      "meaning": {
+        "fr": "Consulter les liens hiérarchiques de l’organisation."
+      },
+      "usage": {
+        "fr": "Consulter les liens hiérarchiques de l’organisation."
+      },
+      "keywords": {
+        "en": [
+          "reporting lines",
+          "org chart",
+          "human resources",
+          "parcours collaborateur"
+        ],
+        "fr": [
+          "organigramme",
+          "gestion du personnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "reporting lines",
+          "org chart"
+        ],
+        "fr": [
+          "organigramme"
+        ]
+      },
+      "related": [
+        "team-users",
+        "decision-tree"
+      ],
+      "subcategory": "parcours-collaborateur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "team-users"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "decision-tree"
+        }
+      ]
+    },
+    {
+      "id": "payroll",
+      "labels": {
+        "en": "Payroll",
+        "fr": "Paie"
+      },
+      "meaning": {
+        "fr": "Consulter un cycle de paie du personnel."
+      },
+      "usage": {
+        "fr": "Consulter un cycle de paie du personnel."
+      },
+      "keywords": {
+        "en": [
+          "payroll run",
+          "payroll",
+          "human resources",
+          "parcours collaborateur"
+        ],
+        "fr": [
+          "paie",
+          "gestion du personnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "payroll run",
+          "payroll"
+        ],
+        "fr": [
+          "paie"
+        ]
+      },
+      "related": [
+        "team-users",
+        "certificate-expiry"
+      ],
+      "subcategory": "parcours-collaborateur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "team-users"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "certificate-expiry"
+        }
+      ]
+    },
+    {
+      "id": "resume",
+      "labels": {
+        "en": "Resume",
+        "fr": "Curriculum vitæ"
+      },
+      "meaning": {
+        "fr": "Examiner le parcours d’une candidature."
+      },
+      "usage": {
+        "fr": "Examiner le parcours d’une candidature."
+      },
+      "keywords": {
+        "en": [
+          "CV profile",
+          "resume",
+          "human resources",
+          "parcours collaborateur"
+        ],
+        "fr": [
+          "curriculum vitæ",
+          "gestion du personnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "CV profile",
+          "resume"
+        ],
+        "fr": [
+          "curriculum vitæ"
+        ]
+      },
+      "related": [
+        "team-users",
+        "redaction"
+      ],
+      "subcategory": "parcours-collaborateur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "team-users"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "redaction"
+        }
+      ]
+    },
+    {
+      "id": "shift-schedule",
+      "labels": {
+        "en": "Shift schedule",
+        "fr": "Planning de service"
+      },
+      "meaning": {
+        "fr": "Affecter des personnes à des créneaux de travail."
+      },
+      "usage": {
+        "fr": "Affecter des personnes à des créneaux de travail."
+      },
+      "keywords": {
+        "en": [
+          "shift roster",
+          "shift schedule",
+          "human resources",
+          "parcours collaborateur"
+        ],
+        "fr": [
+          "planning de service",
+          "gestion du personnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "shift roster",
+          "shift schedule"
+        ],
+        "fr": [
+          "planning de service"
+        ]
+      },
+      "related": [
+        "team-users",
+        "maintenance-window"
+      ],
+      "subcategory": "parcours-collaborateur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "team-users"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "maintenance-window"
+        }
+      ]
+    },
+    {
+      "id": "skills-matrix",
+      "labels": {
+        "en": "Skills matrix",
+        "fr": "Matrice de compétences"
+      },
+      "meaning": {
+        "fr": "Comparer les compétences à un profil attendu."
+      },
+      "usage": {
+        "fr": "Comparer les compétences à un profil attendu."
+      },
+      "keywords": {
+        "en": [
+          "competency grid",
+          "skills matrix",
+          "human resources",
+          "parcours collaborateur"
+        ],
+        "fr": [
+          "matrice de compétences",
+          "gestion du personnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "competency grid",
+          "skills matrix"
+        ],
+        "fr": [
+          "matrice de compétences"
+        ]
+      },
+      "related": [
+        "team-users",
+        "bandwidth"
+      ],
+      "subcategory": "parcours-collaborateur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "team-users"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "bandwidth"
+        }
+      ]
+    },
+    {
+      "id": "staff-turnover",
+      "labels": {
+        "en": "Staff turnover",
+        "fr": "Rotation du personnel"
+      },
+      "meaning": {
+        "fr": "Consulter les mouvements d’effectif."
+      },
+      "usage": {
+        "fr": "Consulter les mouvements d’effectif."
+      },
+      "keywords": {
+        "en": [
+          "employee turnover",
+          "staff turnover",
+          "human resources",
+          "parcours collaborateur"
+        ],
+        "fr": [
+          "rotation du personnel",
+          "gestion du personnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "employee turnover",
+          "staff turnover"
+        ],
+        "fr": [
+          "rotation du personnel"
+        ]
+      },
+      "related": [
+        "team-users",
+        "access-recertification"
+      ],
+      "subcategory": "parcours-collaborateur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "team-users"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "access-recertification"
+        }
+      ]
+    },
+    {
+      "id": "timesheet",
+      "labels": {
+        "en": "Timesheet",
+        "fr": "Feuille de temps"
+      },
+      "meaning": {
+        "fr": "Déclarer le temps passé sur des activités."
+      },
+      "usage": {
+        "fr": "Déclarer le temps passé sur des activités."
+      },
+      "keywords": {
+        "en": [
+          "time entry",
+          "timesheet",
+          "human resources",
+          "parcours collaborateur"
+        ],
+        "fr": [
+          "feuille de temps",
+          "gestion du personnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "time entry",
+          "timesheet"
+        ],
+        "fr": [
+          "feuille de temps"
+        ]
+      },
+      "related": [
+        "team-users",
+        "certificate-expiry"
+      ],
+      "subcategory": "parcours-collaborateur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "team-users"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "certificate-expiry"
+        }
+      ]
+    },
+    {
+      "id": "training-plan",
+      "labels": {
+        "en": "Training plan",
+        "fr": "Plan de formation"
+      },
+      "meaning": {
+        "fr": "Planifier des formations par collaborateur."
+      },
+      "usage": {
+        "fr": "Planifier des formations par collaborateur."
+      },
+      "keywords": {
+        "en": [
+          "staff development",
+          "training plan",
+          "human resources",
+          "parcours collaborateur"
+        ],
+        "fr": [
+          "plan de formation",
+          "gestion du personnel"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "staff development",
+          "training plan"
+        ],
+        "fr": [
+          "plan de formation"
+        ]
+      },
+      "related": [
+        "team-users",
+        "batch-training"
+      ],
+      "subcategory": "parcours-collaborateur",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "team-users"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "batch-training"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,590 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "law",
+  "concepts": [
+    {
+      "id": "ballot-box",
+      "labels": {
+        "en": "Ballot box",
+        "fr": "Urne"
+      },
+      "meaning": {
+        "fr": "Identifier le dépôt d’un bulletin de vote."
+      },
+      "usage": {
+        "fr": "Identifier le dépôt d’un bulletin de vote."
+      },
+      "keywords": {
+        "en": [
+          "ballot box",
+          "legal workflow",
+          "procedure"
+        ],
+        "fr": [
+          "urne",
+          "procédure juridique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "ballot box"
+        ],
+        "fr": [
+          "urne"
+        ]
+      },
+      "related": [
+        "decision-gavel",
+        "petty-cash"
+      ],
+      "subcategory": "procedure",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "decision-gavel"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "petty-cash"
+        }
+      ]
+    },
+    {
+      "id": "case-folder",
+      "labels": {
+        "en": "Case folder",
+        "fr": "Dossier d’affaire"
+      },
+      "meaning": {
+        "fr": "Ouvrir les pièces d’une procédure."
+      },
+      "usage": {
+        "fr": "Ouvrir les pièces d’une procédure."
+      },
+      "keywords": {
+        "en": [
+          "case file",
+          "case folder",
+          "legal workflow",
+          "procedure"
+        ],
+        "fr": [
+          "dossier d’affaire",
+          "procédure juridique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "case file",
+          "case folder"
+        ],
+        "fr": [
+          "dossier d’affaire"
+        ]
+      },
+      "related": [
+        "decision-gavel",
+        "soil-layers"
+      ],
+      "subcategory": "procedure",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "decision-gavel"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "soil-layers"
+        }
+      ]
+    },
+    {
+      "id": "contract-sign",
+      "labels": {
+        "en": "Contract sign",
+        "fr": "Signature de contrat"
+      },
+      "meaning": {
+        "fr": "Signer un engagement contractuel."
+      },
+      "usage": {
+        "fr": "Signer un engagement contractuel."
+      },
+      "keywords": {
+        "en": [
+          "contract execution",
+          "contract sign",
+          "legal workflow",
+          "procedure"
+        ],
+        "fr": [
+          "signature de contrat",
+          "procédure juridique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "contract execution",
+          "contract sign"
+        ],
+        "fr": [
+          "signature de contrat"
+        ]
+      },
+      "related": [
+        "decision-gavel",
+        "consent-record"
+      ],
+      "subcategory": "procedure",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "decision-gavel"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "consent-record"
+        }
+      ]
+    },
+    {
+      "id": "court-hearing",
+      "labels": {
+        "en": "Court hearing",
+        "fr": "Audience"
+      },
+      "meaning": {
+        "fr": "Consulter une audience inscrite au rôle."
+      },
+      "usage": {
+        "fr": "Consulter une audience inscrite au rôle."
+      },
+      "keywords": {
+        "en": [
+          "court hearing",
+          "legal workflow",
+          "procedure"
+        ],
+        "fr": [
+          "audience",
+          "procédure juridique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "court hearing"
+        ],
+        "fr": [
+          "audience"
+        ]
+      },
+      "related": [
+        "decision-gavel",
+        "reception-desk"
+      ],
+      "subcategory": "procedure",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "decision-gavel"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "reception-desk"
+        }
+      ]
+    },
+    {
+      "id": "courthouse",
+      "labels": {
+        "en": "Courthouse",
+        "fr": "Palais de justice"
+      },
+      "meaning": {
+        "fr": "Identifier une juridiction."
+      },
+      "usage": {
+        "fr": "Identifier une juridiction."
+      },
+      "keywords": {
+        "en": [
+          "court building",
+          "courthouse",
+          "legal workflow",
+          "procedure"
+        ],
+        "fr": [
+          "palais de justice",
+          "procédure juridique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "court building",
+          "courthouse"
+        ],
+        "fr": [
+          "palais de justice"
+        ]
+      },
+      "related": [
+        "decision-gavel",
+        "identity-provider"
+      ],
+      "subcategory": "procedure",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "decision-gavel"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "identity-provider"
+        }
+      ]
+    },
+    {
+      "id": "land-parcel",
+      "labels": {
+        "en": "Land parcel",
+        "fr": "Parcelle cadastrale"
+      },
+      "meaning": {
+        "fr": "Identifier une unité foncière sur un plan."
+      },
+      "usage": {
+        "fr": "Identifier une unité foncière sur un plan."
+      },
+      "keywords": {
+        "en": [
+          "cadastral parcel",
+          "land parcel",
+          "legal workflow",
+          "procedure"
+        ],
+        "fr": [
+          "parcelle cadastrale",
+          "procédure juridique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "cadastral parcel",
+          "land parcel"
+        ],
+        "fr": [
+          "parcelle cadastrale"
+        ]
+      },
+      "related": [
+        "decision-gavel",
+        "sdk-package"
+      ],
+      "subcategory": "procedure",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "decision-gavel"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "sdk-package"
+        }
+      ]
+    },
+    {
+      "id": "legal-clause",
+      "labels": {
+        "en": "Legal clause",
+        "fr": "Clause"
+      },
+      "meaning": {
+        "fr": "Référencer une disposition précise d’un contrat."
+      },
+      "usage": {
+        "fr": "Référencer une disposition précise d’un contrat."
+      },
+      "keywords": {
+        "en": [
+          "contract clause",
+          "legal clause",
+          "legal workflow",
+          "procedure"
+        ],
+        "fr": [
+          "clause",
+          "procédure juridique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "contract clause",
+          "legal clause"
+        ],
+        "fr": [
+          "clause"
+        ]
+      },
+      "related": [
+        "decision-gavel",
+        "steel-beam"
+      ],
+      "subcategory": "procedure",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "decision-gavel"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "steel-beam"
+        }
+      ]
+    },
+    {
+      "id": "legal-code",
+      "labels": {
+        "en": "Legal code",
+        "fr": "Code juridique"
+      },
+      "meaning": {
+        "fr": "Consulter un recueil de textes de loi."
+      },
+      "usage": {
+        "fr": "Consulter un recueil de textes de loi."
+      },
+      "keywords": {
+        "en": [
+          "statute book",
+          "legal code",
+          "legal workflow",
+          "procedure"
+        ],
+        "fr": [
+          "code juridique",
+          "procédure juridique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "statute book",
+          "legal code"
+        ],
+        "fr": [
+          "code juridique"
+        ]
+      },
+      "related": [
+        "decision-gavel",
+        "certificate"
+      ],
+      "subcategory": "procedure",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "decision-gavel"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "certificate"
+        }
+      ]
+    },
+    {
+      "id": "legal-deadline",
+      "labels": {
+        "en": "Legal deadline",
+        "fr": "Délai procédural"
+      },
+      "meaning": {
+        "fr": "Identifier une date limite de procédure."
+      },
+      "usage": {
+        "fr": "Identifier une date limite de procédure."
+      },
+      "keywords": {
+        "en": [
+          "filing deadline",
+          "legal deadline",
+          "legal workflow",
+          "procedure"
+        ],
+        "fr": [
+          "délai procédural",
+          "procédure juridique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "filing deadline",
+          "legal deadline"
+        ],
+        "fr": [
+          "délai procédural"
+        ]
+      },
+      "related": [
+        "decision-gavel",
+        "backup"
+      ],
+      "subcategory": "procedure",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "decision-gavel"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "backup"
+        }
+      ]
+    },
+    {
+      "id": "notary-stamp",
+      "labels": {
+        "en": "Notary stamp",
+        "fr": "Cachet officiel"
+      },
+      "meaning": {
+        "fr": "Identifier une pièce authentifiée au guichet."
+      },
+      "usage": {
+        "fr": "Identifier une pièce authentifiée au guichet."
+      },
+      "keywords": {
+        "en": [
+          "official stamp",
+          "notary stamp",
+          "legal workflow",
+          "procedure"
+        ],
+        "fr": [
+          "cachet officiel",
+          "procédure juridique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "official stamp",
+          "notary stamp"
+        ],
+        "fr": [
+          "cachet officiel"
+        ]
+      },
+      "related": [
+        "decision-gavel",
+        "user-profile"
+      ],
+      "subcategory": "procedure",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "decision-gavel"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "user-profile"
+        }
+      ]
+    },
+    {
+      "id": "public-counter",
+      "labels": {
+        "en": "Public counter",
+        "fr": "Guichet"
+      },
+      "meaning": {
+        "fr": "Localiser le comptoir d’un service administratif."
+      },
+      "usage": {
+        "fr": "Localiser le comptoir d’un service administratif."
+      },
+      "keywords": {
+        "en": [
+          "public service counter",
+          "public counter",
+          "legal workflow",
+          "procedure"
+        ],
+        "fr": [
+          "guichet",
+          "procédure juridique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "public service counter",
+          "public counter"
+        ],
+        "fr": [
+          "guichet"
+        ]
+      },
+      "related": [
+        "decision-gavel",
+        "dataset-split"
+      ],
+      "subcategory": "procedure",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "decision-gavel"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "dataset-split"
+        }
+      ]
+    },
+    {
+      "id": "public-notice",
+      "labels": {
+        "en": "Public notice",
+        "fr": "Avis public"
+      },
+      "meaning": {
+        "fr": "Consulter un avis administratif affiché."
+      },
+      "usage": {
+        "fr": "Consulter un avis administratif affiché."
+      },
+      "keywords": {
+        "en": [
+          "public posting",
+          "public notice",
+          "legal workflow",
+          "procedure"
+        ],
+        "fr": [
+          "avis public",
+          "procédure juridique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "public posting",
+          "public notice"
+        ],
+        "fr": [
+          "avis public"
+        ]
+      },
+      "related": [
+        "decision-gavel",
+        "block-storage"
+      ],
+      "subcategory": "procedure",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "decision-gavel"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "block-storage"
+        }
+      ]
+    }
+  ]
+}

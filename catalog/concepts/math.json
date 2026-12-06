@@ -1,0 +1,1219 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "math",
+  "concepts": [
+    {
+      "id": "acute-angle",
+      "labels": {
+        "en": "Acute angle",
+        "fr": "Angle aigu"
+      },
+      "meaning": {
+        "fr": "Mesurer l’ouverture de deux demi-droites."
+      },
+      "usage": {
+        "fr": "Mesurer l’ouverture de deux demi-droites."
+      },
+      "keywords": {
+        "en": [
+          "acute angle",
+          "geometric construction",
+          "geometrie"
+        ],
+        "fr": [
+          "angle aigu",
+          "construction géométrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "acute angle"
+        ],
+        "fr": [
+          "angle aigu"
+        ]
+      },
+      "related": [
+        "set-square",
+        "status-warning--filled"
+      ],
+      "subcategory": "geometrie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "set-square"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-warning--filled"
+        }
+      ]
+    },
+    {
+      "id": "approximately-equal",
+      "labels": {
+        "en": "Approximately equal",
+        "fr": "Égalité approchée"
+      },
+      "meaning": {
+        "fr": "Exprimer une équivalence numérique approchée."
+      },
+      "usage": {
+        "fr": "Exprimer une équivalence numérique approchée."
+      },
+      "keywords": {
+        "en": [
+          "approximately equal",
+          "math notation",
+          "notations"
+        ],
+        "fr": [
+          "égalité approchée",
+          "notation scientifique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "approximately equal"
+        ],
+        "fr": [
+          "égalité approchée"
+        ]
+      },
+      "related": [
+        "formula",
+        "api-key"
+      ],
+      "subcategory": "notations",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "formula"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "api-key"
+        }
+      ]
+    },
+    {
+      "id": "coordinate-origin",
+      "labels": {
+        "en": "Coordinate origin",
+        "fr": "Origine du repère"
+      },
+      "meaning": {
+        "fr": "Définir le point zéro d’un repère plan."
+      },
+      "usage": {
+        "fr": "Définir le point zéro d’un repère plan."
+      },
+      "keywords": {
+        "en": [
+          "coordinate origin",
+          "geometric construction",
+          "geometrie"
+        ],
+        "fr": [
+          "origine du repère",
+          "construction géométrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "coordinate origin"
+        ],
+        "fr": [
+          "origine du repère"
+        ]
+      },
+      "related": [
+        "set-square",
+        "transfer"
+      ],
+      "subcategory": "geometrie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "set-square"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "diameter",
+      "labels": {
+        "en": "Diameter",
+        "fr": "Diamètre"
+      },
+      "meaning": {
+        "fr": "Coter le diamètre complet d’un cercle."
+      },
+      "usage": {
+        "fr": "Coter le diamètre complet d’un cercle."
+      },
+      "keywords": {
+        "en": [
+          "across circle",
+          "diameter",
+          "geometric construction",
+          "geometrie"
+        ],
+        "fr": [
+          "diamètre",
+          "construction géométrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "across circle",
+          "diameter"
+        ],
+        "fr": [
+          "diamètre"
+        ]
+      },
+      "related": [
+        "set-square",
+        "radius"
+      ],
+      "subcategory": "geometrie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "set-square"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "radius"
+        }
+      ]
+    },
+    {
+      "id": "drawing-compass",
+      "labels": {
+        "en": "Drawing compass",
+        "fr": "Compas de tracé"
+      },
+      "meaning": {
+        "fr": "Tracer un cercle de rayon réglé."
+      },
+      "usage": {
+        "fr": "Tracer un cercle de rayon réglé."
+      },
+      "keywords": {
+        "en": [
+          "drafting compass",
+          "drawing compass",
+          "geometric construction",
+          "geometrie"
+        ],
+        "fr": [
+          "compas de tracé",
+          "construction géométrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "drafting compass",
+          "drawing compass"
+        ],
+        "fr": [
+          "compas de tracé"
+        ]
+      },
+      "related": [
+        "set-square",
+        "traffic-cone"
+      ],
+      "subcategory": "geometrie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "set-square"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "traffic-cone"
+        }
+      ]
+    },
+    {
+      "id": "element-of",
+      "labels": {
+        "en": "Element of",
+        "fr": "Appartenance"
+      },
+      "meaning": {
+        "fr": "Insérer la relation d’appartenance."
+      },
+      "usage": {
+        "fr": "Insérer la relation d’appartenance."
+      },
+      "keywords": {
+        "en": [
+          "set membership",
+          "element of",
+          "math notation",
+          "notations"
+        ],
+        "fr": [
+          "appartenance",
+          "notation scientifique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "set membership",
+          "element of"
+        ],
+        "fr": [
+          "appartenance"
+        ]
+      },
+      "related": [
+        "formula",
+        "journal-history"
+      ],
+      "subcategory": "notations",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "formula"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "journal-history"
+        }
+      ]
+    },
+    {
+      "id": "empty-set",
+      "labels": {
+        "en": "Empty set",
+        "fr": "Ensemble vide"
+      },
+      "meaning": {
+        "fr": "Indiquer qu’un ensemble ne contient aucun élément."
+      },
+      "usage": {
+        "fr": "Indiquer qu’un ensemble ne contient aucun élément."
+      },
+      "keywords": {
+        "en": [
+          "null set",
+          "empty set",
+          "math notation",
+          "notations"
+        ],
+        "fr": [
+          "ensemble vide",
+          "notation scientifique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "null set",
+          "empty set"
+        ],
+        "fr": [
+          "ensemble vide"
+        ]
+      },
+      "related": [
+        "formula",
+        "dc-source"
+      ],
+      "subcategory": "notations",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "formula"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "dc-source"
+        }
+      ]
+    },
+    {
+      "id": "factorial",
+      "labels": {
+        "en": "Factorial",
+        "fr": "Factorielle"
+      },
+      "meaning": {
+        "fr": "Exprimer le produit des entiers successifs."
+      },
+      "usage": {
+        "fr": "Exprimer le produit des entiers successifs."
+      },
+      "keywords": {
+        "en": [
+          "factorial notation",
+          "factorial",
+          "math notation",
+          "notations"
+        ],
+        "fr": [
+          "factorielle",
+          "notation scientifique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "factorial notation",
+          "factorial"
+        ],
+        "fr": [
+          "factorielle"
+        ]
+      },
+      "related": [
+        "formula",
+        "square-wave"
+      ],
+      "subcategory": "notations",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "formula"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "square-wave"
+        }
+      ]
+    },
+    {
+      "id": "fraction",
+      "labels": {
+        "en": "Fraction",
+        "fr": "Fraction"
+      },
+      "meaning": {
+        "fr": "Composer numérateur et dénominateur."
+      },
+      "usage": {
+        "fr": "Composer numérateur et dénominateur."
+      },
+      "keywords": {
+        "en": [
+          "ratio notation",
+          "fraction",
+          "math notation",
+          "notations"
+        ],
+        "fr": [
+          "fraction",
+          "notation scientifique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "ratio notation",
+          "fraction"
+        ],
+        "fr": [
+          "fraction"
+        ]
+      },
+      "related": [
+        "formula",
+        "ground"
+      ],
+      "subcategory": "notations",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "formula"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "ground"
+        }
+      ]
+    },
+    {
+      "id": "infinity",
+      "labels": {
+        "en": "Infinity",
+        "fr": "Infini"
+      },
+      "meaning": {
+        "fr": "Insérer le symbole d’infini."
+      },
+      "usage": {
+        "fr": "Insérer le symbole d’infini."
+      },
+      "keywords": {
+        "en": [
+          "unbounded",
+          "infinity",
+          "math notation",
+          "notations"
+        ],
+        "fr": [
+          "infini",
+          "notation scientifique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "unbounded",
+          "infinity"
+        ],
+        "fr": [
+          "infini"
+        ]
+      },
+      "related": [
+        "formula",
+        "progress-bar"
+      ],
+      "subcategory": "notations",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "formula"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "progress-bar"
+        }
+      ]
+    },
+    {
+      "id": "integral",
+      "labels": {
+        "en": "Integral",
+        "fr": "Intégrale"
+      },
+      "meaning": {
+        "fr": "Insérer une intégrale dans un éditeur scientifique."
+      },
+      "usage": {
+        "fr": "Insérer une intégrale dans un éditeur scientifique."
+      },
+      "keywords": {
+        "en": [
+          "integration",
+          "integral",
+          "math notation",
+          "notations"
+        ],
+        "fr": [
+          "intégrale",
+          "notation scientifique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "integration",
+          "integral"
+        ],
+        "fr": [
+          "intégrale"
+        ]
+      },
+      "related": [
+        "formula",
+        "text-cursor"
+      ],
+      "subcategory": "notations",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "formula"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "text-cursor"
+        }
+      ]
+    },
+    {
+      "id": "matrix",
+      "labels": {
+        "en": "Matrix",
+        "fr": "Matrice"
+      },
+      "meaning": {
+        "fr": "Insérer une matrice à plusieurs coefficients."
+      },
+      "usage": {
+        "fr": "Insérer une matrice à plusieurs coefficients."
+      },
+      "keywords": {
+        "en": [
+          "matrix array",
+          "matrix",
+          "math notation",
+          "notations"
+        ],
+        "fr": [
+          "matrice",
+          "notation scientifique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "matrix array",
+          "matrix"
+        ],
+        "fr": [
+          "matrice"
+        ]
+      },
+      "related": [
+        "formula",
+        "unit-test"
+      ],
+      "subcategory": "notations",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "formula"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "unit-test"
+        }
+      ]
+    },
+    {
+      "id": "not-equal",
+      "labels": {
+        "en": "Not equal",
+        "fr": "Inégalité"
+      },
+      "meaning": {
+        "fr": "Comparer deux valeurs différentes."
+      },
+      "usage": {
+        "fr": "Comparer deux valeurs différentes."
+      },
+      "keywords": {
+        "en": [
+          "not equal",
+          "math notation",
+          "notations"
+        ],
+        "fr": [
+          "inégalité",
+          "notation scientifique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "not equal"
+        ],
+        "fr": [
+          "inégalité"
+        ]
+      },
+      "related": [
+        "formula",
+        "hash-reference"
+      ],
+      "subcategory": "notations",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "formula"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "hash-reference"
+        }
+      ]
+    },
+    {
+      "id": "parallel-lines",
+      "labels": {
+        "en": "Parallel lines",
+        "fr": "Parallèles"
+      },
+      "meaning": {
+        "fr": "Contraindre deux droites à rester parallèles."
+      },
+      "usage": {
+        "fr": "Contraindre deux droites à rester parallèles."
+      },
+      "keywords": {
+        "en": [
+          "parallel constraint",
+          "parallel lines",
+          "geometric construction",
+          "geometrie"
+        ],
+        "fr": [
+          "parallèles",
+          "construction géométrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "parallel constraint",
+          "parallel lines"
+        ],
+        "fr": [
+          "parallèles"
+        ]
+      },
+      "related": [
+        "set-square",
+        "edit-pencil"
+      ],
+      "subcategory": "geometrie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "set-square"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "edit-pencil"
+        }
+      ]
+    },
+    {
+      "id": "perpendicular",
+      "labels": {
+        "en": "Perpendicular",
+        "fr": "Perpendiculaires"
+      },
+      "meaning": {
+        "fr": "Contraindre deux directions à angle droit."
+      },
+      "usage": {
+        "fr": "Contraindre deux directions à angle droit."
+      },
+      "keywords": {
+        "en": [
+          "right angle",
+          "perpendicular",
+          "geometric construction",
+          "geometrie"
+        ],
+        "fr": [
+          "perpendiculaires",
+          "construction géométrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "right angle",
+          "perpendicular"
+        ],
+        "fr": [
+          "perpendiculaires"
+        ]
+      },
+      "related": [
+        "set-square",
+        "population-pyramid"
+      ],
+      "subcategory": "geometrie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "set-square"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "population-pyramid"
+        }
+      ]
+    },
+    {
+      "id": "polygon",
+      "labels": {
+        "en": "Polygon",
+        "fr": "Polygone irrégulier"
+      },
+      "meaning": {
+        "fr": "Dessiner un contour polygonal fermé."
+      },
+      "usage": {
+        "fr": "Dessiner un contour polygonal fermé."
+      },
+      "keywords": {
+        "en": [
+          "polygon geometry",
+          "polygon",
+          "geometric construction",
+          "geometrie"
+        ],
+        "fr": [
+          "polygone irrégulier",
+          "construction géométrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "polygon geometry",
+          "polygon"
+        ],
+        "fr": [
+          "polygone irrégulier"
+        ]
+      },
+      "related": [
+        "set-square",
+        "ring-topology"
+      ],
+      "subcategory": "geometrie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "set-square"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "ring-topology"
+        }
+      ]
+    },
+    {
+      "id": "product-operator",
+      "labels": {
+        "en": "Product operator",
+        "fr": "Produit indicé"
+      },
+      "meaning": {
+        "fr": "Insérer un produit de termes indexés."
+      },
+      "usage": {
+        "fr": "Insérer un produit de termes indexés."
+      },
+      "keywords": {
+        "en": [
+          "product notation",
+          "product operator",
+          "math notation",
+          "notations"
+        ],
+        "fr": [
+          "produit indicé",
+          "notation scientifique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "product notation",
+          "product operator"
+        ],
+        "fr": [
+          "produit indicé"
+        ]
+      },
+      "related": [
+        "formula",
+        "pause"
+      ],
+      "subcategory": "notations",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "formula"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "pause"
+        }
+      ]
+    },
+    {
+      "id": "proportional",
+      "labels": {
+        "en": "Proportional",
+        "fr": "Proportionnalité"
+      },
+      "meaning": {
+        "fr": "Indiquer une relation proportionnelle."
+      },
+      "usage": {
+        "fr": "Indiquer une relation proportionnelle."
+      },
+      "keywords": {
+        "en": [
+          "direct proportion",
+          "proportional",
+          "math notation",
+          "notations"
+        ],
+        "fr": [
+          "proportionnalité",
+          "notation scientifique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "direct proportion",
+          "proportional"
+        ],
+        "fr": [
+          "proportionnalité"
+        ]
+      },
+      "related": [
+        "formula",
+        "skip-next"
+      ],
+      "subcategory": "notations",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "formula"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "skip-next"
+        }
+      ]
+    },
+    {
+      "id": "protractor",
+      "labels": {
+        "en": "Protractor",
+        "fr": "Rapporteur"
+      },
+      "meaning": {
+        "fr": "Mesurer un angle sur un dessin."
+      },
+      "usage": {
+        "fr": "Mesurer un angle sur un dessin."
+      },
+      "keywords": {
+        "en": [
+          "angle gauge",
+          "protractor",
+          "geometric construction",
+          "geometrie"
+        ],
+        "fr": [
+          "rapporteur",
+          "construction géométrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "angle gauge",
+          "protractor"
+        ],
+        "fr": [
+          "rapporteur"
+        ]
+      },
+      "related": [
+        "set-square",
+        "flip-horizontal"
+      ],
+      "subcategory": "geometrie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "set-square"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "flip-horizontal"
+        }
+      ]
+    },
+    {
+      "id": "radius",
+      "labels": {
+        "en": "Radius",
+        "fr": "Rayon"
+      },
+      "meaning": {
+        "fr": "Coter la distance du centre à la circonférence."
+      },
+      "usage": {
+        "fr": "Coter la distance du centre à la circonférence."
+      },
+      "keywords": {
+        "en": [
+          "radial dimension",
+          "radius",
+          "geometric construction",
+          "geometrie"
+        ],
+        "fr": [
+          "rayon",
+          "construction géométrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "radial dimension",
+          "radius"
+        ],
+        "fr": [
+          "rayon"
+        ]
+      },
+      "related": [
+        "set-square",
+        "diameter"
+      ],
+      "subcategory": "geometrie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "set-square"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "diameter"
+        }
+      ]
+    },
+    {
+      "id": "set-intersection",
+      "labels": {
+        "en": "Set intersection",
+        "fr": "Intersection d’ensembles"
+      },
+      "meaning": {
+        "fr": "Retenir les éléments communs à deux ensembles."
+      },
+      "usage": {
+        "fr": "Retenir les éléments communs à deux ensembles."
+      },
+      "keywords": {
+        "en": [
+          "set intersection",
+          "math notation",
+          "notations"
+        ],
+        "fr": [
+          "intersection d’ensembles",
+          "notation scientifique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "set intersection"
+        ],
+        "fr": [
+          "intersection d’ensembles"
+        ]
+      },
+      "related": [
+        "formula",
+        "bell-notifications"
+      ],
+      "subcategory": "notations",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "formula"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "bell-notifications"
+        }
+      ]
+    },
+    {
+      "id": "set-union",
+      "labels": {
+        "en": "Set union",
+        "fr": "Union d’ensembles"
+      },
+      "meaning": {
+        "fr": "Réunir les éléments de deux ensembles."
+      },
+      "usage": {
+        "fr": "Réunir les éléments de deux ensembles."
+      },
+      "keywords": {
+        "en": [
+          "set union",
+          "math notation",
+          "notations"
+        ],
+        "fr": [
+          "union d’ensembles",
+          "notation scientifique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "set union"
+        ],
+        "fr": [
+          "union d’ensembles"
+        ]
+      },
+      "related": [
+        "formula",
+        "flip-flop"
+      ],
+      "subcategory": "notations",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "formula"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "flip-flop"
+        }
+      ]
+    },
+    {
+      "id": "square-root",
+      "labels": {
+        "en": "Square root",
+        "fr": "Racine carrée"
+      },
+      "meaning": {
+        "fr": "Écrire une racine carrée."
+      },
+      "usage": {
+        "fr": "Écrire une racine carrée."
+      },
+      "keywords": {
+        "en": [
+          "radical",
+          "square root",
+          "math notation",
+          "notations"
+        ],
+        "fr": [
+          "racine carrée",
+          "notation scientifique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "radical",
+          "square root"
+        ],
+        "fr": [
+          "racine carrée"
+        ]
+      },
+      "related": [
+        "formula",
+        "theme-auto"
+      ],
+      "subcategory": "notations",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "formula"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "theme-auto"
+        }
+      ]
+    },
+    {
+      "id": "summation",
+      "labels": {
+        "en": "Summation",
+        "fr": "Somme indicée"
+      },
+      "meaning": {
+        "fr": "Insérer une somme sur un indice."
+      },
+      "usage": {
+        "fr": "Insérer une somme sur un indice."
+      },
+      "keywords": {
+        "en": [
+          "summation sign",
+          "summation",
+          "math notation",
+          "notations"
+        ],
+        "fr": [
+          "somme indicée",
+          "notation scientifique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "summation sign",
+          "summation"
+        ],
+        "fr": [
+          "somme indicée"
+        ]
+      },
+      "related": [
+        "formula",
+        "dna-helix"
+      ],
+      "subcategory": "notations",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "formula"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "dna-helix"
+        }
+      ]
+    },
+    {
+      "id": "tangent-line",
+      "labels": {
+        "en": "Tangent line",
+        "fr": "Tangente"
+      },
+      "meaning": {
+        "fr": "Construire une droite tangente au cercle."
+      },
+      "usage": {
+        "fr": "Construire une droite tangente au cercle."
+      },
+      "keywords": {
+        "en": [
+          "tangent constraint",
+          "tangent line",
+          "geometric construction",
+          "geometrie"
+        ],
+        "fr": [
+          "tangente",
+          "construction géométrique"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "tangent constraint",
+          "tangent line"
+        ],
+        "fr": [
+          "tangente"
+        ]
+      },
+      "related": [
+        "set-square",
+        "search"
+      ],
+      "subcategory": "geometrie",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "set-square"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "search"
+        }
+      ]
+    }
+  ]
+}

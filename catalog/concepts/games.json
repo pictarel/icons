@@ -1,0 +1,1225 @@
+{
+  "schema": "pictarel.concepts/1",
+  "family": "games",
+  "concepts": [
+    {
+      "id": "character-sheet",
+      "labels": {
+        "en": "Character sheet",
+        "fr": "Fiche de personnage"
+      },
+      "meaning": {
+        "fr": "Consulter les caractéristiques d’un personnage."
+      },
+      "usage": {
+        "fr": "Consulter les caractéristiques d’un personnage."
+      },
+      "keywords": {
+        "en": [
+          "character stats",
+          "character sheet",
+          "game controls",
+          "commandes de jeu"
+        ],
+        "fr": [
+          "fiche de personnage",
+          "commandes ludiques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "character stats",
+          "character sheet"
+        ],
+        "fr": [
+          "fiche de personnage"
+        ]
+      },
+      "related": [
+        "gamepad",
+        "file-zip"
+      ],
+      "subcategory": "commandes-de-jeu",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "gamepad"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "file-zip"
+        }
+      ]
+    },
+    {
+      "id": "checkerboard",
+      "labels": {
+        "en": "Checkerboard",
+        "fr": "Damier"
+      },
+      "meaning": {
+        "fr": "Identifier un plateau à cases alternées."
+      },
+      "usage": {
+        "fr": "Identifier un plateau à cases alternées."
+      },
+      "keywords": {
+        "en": [
+          "checker board",
+          "checkerboard",
+          "tabletop gaming",
+          "jeu de table"
+        ],
+        "fr": [
+          "damier",
+          "jeu de société"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "checker board",
+          "checkerboard"
+        ],
+        "fr": [
+          "damier"
+        ]
+      },
+      "related": [
+        "gamepad",
+        "heatmap"
+      ],
+      "subcategory": "jeu-de-table",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "gamepad"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "heatmap"
+        }
+      ]
+    },
+    {
+      "id": "checkpoint-flag",
+      "labels": {
+        "en": "Checkpoint flag",
+        "fr": "Point de passage"
+      },
+      "meaning": {
+        "fr": "Marquer un point de reprise dans un niveau."
+      },
+      "usage": {
+        "fr": "Marquer un point de reprise dans un niveau."
+      },
+      "keywords": {
+        "en": [
+          "level checkpoint",
+          "checkpoint flag",
+          "game controls",
+          "commandes de jeu"
+        ],
+        "fr": [
+          "point de passage",
+          "commandes ludiques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "level checkpoint",
+          "checkpoint flag"
+        ],
+        "fr": [
+          "point de passage"
+        ]
+      },
+      "related": [
+        "gamepad",
+        "mahjong-tile"
+      ],
+      "subcategory": "commandes-de-jeu",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "gamepad"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "mahjong-tile"
+        }
+      ]
+    },
+    {
+      "id": "chess-knight",
+      "labels": {
+        "en": "Chess knight",
+        "fr": "Cavalier d’échecs"
+      },
+      "meaning": {
+        "fr": "Sélectionner un cavalier sur un échiquier."
+      },
+      "usage": {
+        "fr": "Sélectionner un cavalier sur un échiquier."
+      },
+      "keywords": {
+        "en": [
+          "knight piece",
+          "chess knight",
+          "tabletop gaming",
+          "jeu de table"
+        ],
+        "fr": [
+          "cavalier d’échecs",
+          "jeu de société"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "knight piece",
+          "chess knight"
+        ],
+        "fr": [
+          "cavalier d’échecs"
+        ]
+      },
+      "related": [
+        "gamepad",
+        "metronome"
+      ],
+      "subcategory": "jeu-de-table",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "gamepad"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "metronome"
+        }
+      ]
+    },
+    {
+      "id": "chess-rook",
+      "labels": {
+        "en": "Chess rook",
+        "fr": "Tour d’échecs"
+      },
+      "meaning": {
+        "fr": "Sélectionner une tour sur un échiquier."
+      },
+      "usage": {
+        "fr": "Sélectionner une tour sur un échiquier."
+      },
+      "keywords": {
+        "en": [
+          "rook piece",
+          "chess rook",
+          "tabletop gaming",
+          "jeu de table"
+        ],
+        "fr": [
+          "tour d’échecs",
+          "jeu de société"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "rook piece",
+          "chess rook"
+        ],
+        "fr": [
+          "tour d’échecs"
+        ]
+      },
+      "related": [
+        "gamepad",
+        "column-pillar"
+      ],
+      "subcategory": "jeu-de-table",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "gamepad"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "column-pillar"
+        }
+      ]
+    },
+    {
+      "id": "d-pad",
+      "labels": {
+        "en": "D pad",
+        "fr": "Croix directionnelle"
+      },
+      "meaning": {
+        "fr": "Configurer des directions discrètes."
+      },
+      "usage": {
+        "fr": "Configurer des directions discrètes."
+      },
+      "keywords": {
+        "en": [
+          "direction pad",
+          "d pad",
+          "game controls",
+          "commandes de jeu"
+        ],
+        "fr": [
+          "croix directionnelle",
+          "commandes ludiques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "direction pad",
+          "d pad"
+        ],
+        "fr": [
+          "croix directionnelle"
+        ]
+      },
+      "related": [
+        "gamepad",
+        "heatmap"
+      ],
+      "subcategory": "commandes-de-jeu",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "gamepad"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "heatmap"
+        }
+      ]
+    },
+    {
+      "id": "die-six",
+      "labels": {
+        "en": "Die six",
+        "fr": "Dé à six faces"
+      },
+      "meaning": {
+        "fr": "Lancer ou sélectionner un dé classique."
+      },
+      "usage": {
+        "fr": "Lancer ou sélectionner un dé classique."
+      },
+      "keywords": {
+        "en": [
+          "six sided die",
+          "die six",
+          "tabletop gaming",
+          "jeu de table"
+        ],
+        "fr": [
+          "dé à six faces",
+          "jeu de société"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "six sided die",
+          "die six"
+        ],
+        "fr": [
+          "dé à six faces"
+        ]
+      },
+      "related": [
+        "gamepad",
+        "maze"
+      ],
+      "subcategory": "jeu-de-table",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "gamepad"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "maze"
+        }
+      ]
+    },
+    {
+      "id": "domino",
+      "labels": {
+        "en": "Domino",
+        "fr": "Domino"
+      },
+      "meaning": {
+        "fr": "Choisir une tuile de domino."
+      },
+      "usage": {
+        "fr": "Choisir une tuile de domino."
+      },
+      "keywords": {
+        "en": [
+          "domino tile",
+          "domino",
+          "tabletop gaming",
+          "jeu de table"
+        ],
+        "fr": [
+          "domino",
+          "jeu de société"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "domino tile",
+          "domino"
+        ],
+        "fr": [
+          "domino"
+        ]
+      },
+      "related": [
+        "gamepad",
+        "specimen-slide"
+      ],
+      "subcategory": "jeu-de-table",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "gamepad"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "specimen-slide"
+        }
+      ]
+    },
+    {
+      "id": "experience-points",
+      "labels": {
+        "en": "Experience points",
+        "fr": "Points d’expérience"
+      },
+      "meaning": {
+        "fr": "Afficher la progression gagnée par le joueur."
+      },
+      "usage": {
+        "fr": "Afficher la progression gagnée par le joueur."
+      },
+      "keywords": {
+        "en": [
+          "XP progression",
+          "experience points",
+          "game controls",
+          "commandes de jeu"
+        ],
+        "fr": [
+          "points d’expérience",
+          "commandes ludiques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "XP progression",
+          "experience points"
+        ],
+        "fr": [
+          "points d’expérience"
+        ]
+      },
+      "related": [
+        "gamepad",
+        "status-warning--filled"
+      ],
+      "subcategory": "commandes-de-jeu",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "gamepad"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-warning--filled"
+        }
+      ]
+    },
+    {
+      "id": "game-cartridge",
+      "labels": {
+        "en": "Game cartridge",
+        "fr": "Cartouche de jeu"
+      },
+      "meaning": {
+        "fr": "Identifier un support de jeu amovible."
+      },
+      "usage": {
+        "fr": "Identifier un support de jeu amovible."
+      },
+      "keywords": {
+        "en": [
+          "game cartridge",
+          "game controls",
+          "commandes de jeu"
+        ],
+        "fr": [
+          "cartouche de jeu",
+          "commandes ludiques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "game cartridge"
+        ],
+        "fr": [
+          "cartouche de jeu"
+        ]
+      },
+      "related": [
+        "gamepad",
+        "seed-packet"
+      ],
+      "subcategory": "commandes-de-jeu",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "gamepad"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "seed-packet"
+        }
+      ]
+    },
+    {
+      "id": "game-pawn",
+      "labels": {
+        "en": "Game pawn",
+        "fr": "Pion"
+      },
+      "meaning": {
+        "fr": "Identifier le pion d’un joueur."
+      },
+      "usage": {
+        "fr": "Identifier le pion d’un joueur."
+      },
+      "keywords": {
+        "en": [
+          "board piece",
+          "game pawn",
+          "tabletop gaming",
+          "jeu de table"
+        ],
+        "fr": [
+          "pion",
+          "jeu de société"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "board piece",
+          "game pawn"
+        ],
+        "fr": [
+          "pion"
+        ]
+      },
+      "related": [
+        "gamepad",
+        "drawing-compass"
+      ],
+      "subcategory": "jeu-de-table",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "gamepad"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "drawing-compass"
+        }
+      ]
+    },
+    {
+      "id": "jigsaw-board",
+      "labels": {
+        "en": "Jigsaw board",
+        "fr": "Puzzle à assembler"
+      },
+      "meaning": {
+        "fr": "Identifier une activité d’assemblage par pièces."
+      },
+      "usage": {
+        "fr": "Identifier une activité d’assemblage par pièces."
+      },
+      "keywords": {
+        "en": [
+          "jigsaw board",
+          "tabletop gaming",
+          "jeu de table"
+        ],
+        "fr": [
+          "puzzle à assembler",
+          "jeu de société"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "jigsaw board"
+        ],
+        "fr": [
+          "puzzle à assembler"
+        ]
+      },
+      "related": [
+        "gamepad",
+        "floor-plan"
+      ],
+      "subcategory": "jeu-de-table",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "gamepad"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "floor-plan"
+        }
+      ]
+    },
+    {
+      "id": "joystick",
+      "labels": {
+        "en": "Joystick",
+        "fr": "Manche de jeu"
+      },
+      "meaning": {
+        "fr": "Configurer un contrôle de direction analogique."
+      },
+      "usage": {
+        "fr": "Configurer un contrôle de direction analogique."
+      },
+      "keywords": {
+        "en": [
+          "arcade stick",
+          "joystick",
+          "game controls",
+          "commandes de jeu"
+        ],
+        "fr": [
+          "manche de jeu",
+          "commandes ludiques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "arcade stick",
+          "joystick"
+        ],
+        "fr": [
+          "manche de jeu"
+        ]
+      },
+      "related": [
+        "gamepad",
+        "user-profile"
+      ],
+      "subcategory": "commandes-de-jeu",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "gamepad"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "user-profile"
+        }
+      ]
+    },
+    {
+      "id": "life-meter",
+      "labels": {
+        "en": "Life meter",
+        "fr": "Jauge de vie"
+      },
+      "meaning": {
+        "fr": "Afficher la réserve de vie du personnage."
+      },
+      "usage": {
+        "fr": "Afficher la réserve de vie du personnage."
+      },
+      "keywords": {
+        "en": [
+          "health bar",
+          "life meter",
+          "game controls",
+          "commandes de jeu"
+        ],
+        "fr": [
+          "jauge de vie",
+          "commandes ludiques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "health bar",
+          "life meter"
+        ],
+        "fr": [
+          "jauge de vie"
+        ]
+      },
+      "related": [
+        "gamepad",
+        "belt"
+      ],
+      "subcategory": "commandes-de-jeu",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "gamepad"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "belt"
+        }
+      ]
+    },
+    {
+      "id": "mahjong-tile",
+      "labels": {
+        "en": "Mahjong tile",
+        "fr": "Tuile de mah-jong"
+      },
+      "meaning": {
+        "fr": "Sélectionner une tuile de mah-jong."
+      },
+      "usage": {
+        "fr": "Sélectionner une tuile de mah-jong."
+      },
+      "keywords": {
+        "en": [
+          "mahjong piece",
+          "mahjong tile",
+          "tabletop gaming",
+          "jeu de table"
+        ],
+        "fr": [
+          "tuile de mah-jong",
+          "jeu de société"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "mahjong piece",
+          "mahjong tile"
+        ],
+        "fr": [
+          "tuile de mah-jong"
+        ]
+      },
+      "related": [
+        "gamepad",
+        "game-cartridge"
+      ],
+      "subcategory": "jeu-de-table",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "gamepad"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "game-cartridge"
+        }
+      ]
+    },
+    {
+      "id": "match-bracket",
+      "labels": {
+        "en": "Match bracket",
+        "fr": "Tableau éliminatoire"
+      },
+      "meaning": {
+        "fr": "Parcourir un tableau de confrontation sportive ou ludique."
+      },
+      "usage": {
+        "fr": "Parcourir un tableau de confrontation sportive ou ludique."
+      },
+      "keywords": {
+        "en": [
+          "tournament bracket",
+          "match bracket",
+          "game controls",
+          "commandes de jeu"
+        ],
+        "fr": [
+          "tableau éliminatoire",
+          "commandes ludiques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "tournament bracket",
+          "match bracket"
+        ],
+        "fr": [
+          "tableau éliminatoire"
+        ]
+      },
+      "related": [
+        "gamepad",
+        "checkerboard"
+      ],
+      "subcategory": "commandes-de-jeu",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "gamepad"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "checkerboard"
+        }
+      ]
+    },
+    {
+      "id": "maze",
+      "labels": {
+        "en": "Maze",
+        "fr": "Labyrinthe"
+      },
+      "meaning": {
+        "fr": "Explorer un jeu de parcours."
+      },
+      "usage": {
+        "fr": "Explorer un jeu de parcours."
+      },
+      "keywords": {
+        "en": [
+          "labyrinth puzzle",
+          "maze",
+          "tabletop gaming",
+          "jeu de table"
+        ],
+        "fr": [
+          "labyrinthe",
+          "jeu de société"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "labyrinth puzzle",
+          "maze"
+        ],
+        "fr": [
+          "labyrinthe"
+        ]
+      },
+      "related": [
+        "gamepad",
+        "modal-dialog"
+      ],
+      "subcategory": "jeu-de-table",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "gamepad"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "modal-dialog"
+        }
+      ]
+    },
+    {
+      "id": "playing-cards",
+      "labels": {
+        "en": "Playing cards",
+        "fr": "Cartes à jouer"
+      },
+      "meaning": {
+        "fr": "Ouvrir la main du joueur."
+      },
+      "usage": {
+        "fr": "Ouvrir la main du joueur."
+      },
+      "keywords": {
+        "en": [
+          "playing deck",
+          "playing cards",
+          "tabletop gaming",
+          "jeu de table"
+        ],
+        "fr": [
+          "cartes à jouer",
+          "jeu de société"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "playing deck",
+          "playing cards"
+        ],
+        "fr": [
+          "cartes à jouer"
+        ]
+      },
+      "related": [
+        "gamepad",
+        "status-info--filled"
+      ],
+      "subcategory": "jeu-de-table",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "gamepad"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-info--filled"
+        }
+      ]
+    },
+    {
+      "id": "polyhedral-die",
+      "labels": {
+        "en": "Polyhedral die",
+        "fr": "Dé polyédrique"
+      },
+      "meaning": {
+        "fr": "Choisir un dé de jeu de rôle."
+      },
+      "usage": {
+        "fr": "Choisir un dé de jeu de rôle."
+      },
+      "keywords": {
+        "en": [
+          "roleplaying die",
+          "polyhedral die",
+          "tabletop gaming",
+          "jeu de table"
+        ],
+        "fr": [
+          "dé polyédrique",
+          "jeu de société"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "roleplaying die",
+          "polyhedral die"
+        ],
+        "fr": [
+          "dé polyédrique"
+        ]
+      },
+      "related": [
+        "gamepad",
+        "status-error--filled"
+      ],
+      "subcategory": "jeu-de-table",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "gamepad"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-error--filled"
+        }
+      ]
+    },
+    {
+      "id": "quest-scroll",
+      "labels": {
+        "en": "Quest scroll",
+        "fr": "Quête"
+      },
+      "meaning": {
+        "fr": "Consulter un objectif de jeu à accomplir."
+      },
+      "usage": {
+        "fr": "Consulter un objectif de jeu à accomplir."
+      },
+      "keywords": {
+        "en": [
+          "quest log",
+          "quest scroll",
+          "game controls",
+          "commandes de jeu"
+        ],
+        "fr": [
+          "quête",
+          "commandes ludiques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "quest log",
+          "quest scroll"
+        ],
+        "fr": [
+          "quête"
+        ]
+      },
+      "related": [
+        "gamepad",
+        "milk-carton"
+      ],
+      "subcategory": "commandes-de-jeu",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "gamepad"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "milk-carton"
+        }
+      ]
+    },
+    {
+      "id": "save-slot",
+      "labels": {
+        "en": "Save slot",
+        "fr": "Emplacement de sauvegarde"
+      },
+      "meaning": {
+        "fr": "Choisir un emplacement de partie sauvegardée."
+      },
+      "usage": {
+        "fr": "Choisir un emplacement de partie sauvegardée."
+      },
+      "keywords": {
+        "en": [
+          "save slot",
+          "game controls",
+          "commandes de jeu"
+        ],
+        "fr": [
+          "emplacement de sauvegarde",
+          "commandes ludiques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "save slot"
+        ],
+        "fr": [
+          "emplacement de sauvegarde"
+        ]
+      },
+      "related": [
+        "gamepad",
+        "inventory"
+      ],
+      "subcategory": "commandes-de-jeu",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "gamepad"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "inventory"
+        }
+      ]
+    },
+    {
+      "id": "spectator-seat",
+      "labels": {
+        "en": "Spectator seat",
+        "fr": "Mode spectateur"
+      },
+      "meaning": {
+        "fr": "Suivre une partie en tant que spectateur."
+      },
+      "usage": {
+        "fr": "Suivre une partie en tant que spectateur."
+      },
+      "keywords": {
+        "en": [
+          "spectate match",
+          "spectator seat",
+          "game controls",
+          "commandes de jeu"
+        ],
+        "fr": [
+          "mode spectateur",
+          "commandes ludiques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "spectate match",
+          "spectator seat"
+        ],
+        "fr": [
+          "mode spectateur"
+        ]
+      },
+      "related": [
+        "gamepad",
+        "keyboard-navigation"
+      ],
+      "subcategory": "commandes-de-jeu",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "gamepad"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "keyboard-navigation"
+        }
+      ]
+    },
+    {
+      "id": "tile-rack",
+      "labels": {
+        "en": "Tile rack",
+        "fr": "Chevalet de lettres"
+      },
+      "meaning": {
+        "fr": "Organiser les tuiles à jouer."
+      },
+      "usage": {
+        "fr": "Organiser les tuiles à jouer."
+      },
+      "keywords": {
+        "en": [
+          "letter tile rack",
+          "tile rack",
+          "tabletop gaming",
+          "jeu de table"
+        ],
+        "fr": [
+          "chevalet de lettres",
+          "jeu de société"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "letter tile rack",
+          "tile rack"
+        ],
+        "fr": [
+          "chevalet de lettres"
+        ]
+      },
+      "related": [
+        "gamepad",
+        "hard-hat"
+      ],
+      "subcategory": "jeu-de-table",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "gamepad"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "hard-hat"
+        }
+      ]
+    },
+    {
+      "id": "treasure-chest",
+      "labels": {
+        "en": "Treasure chest",
+        "fr": "Coffre au trésor"
+      },
+      "meaning": {
+        "fr": "Identifier une récompense à ouvrir."
+      },
+      "usage": {
+        "fr": "Identifier une récompense à ouvrir."
+      },
+      "keywords": {
+        "en": [
+          "reward chest",
+          "treasure chest",
+          "game controls",
+          "commandes de jeu"
+        ],
+        "fr": [
+          "coffre au trésor",
+          "commandes ludiques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "reward chest",
+          "treasure chest"
+        ],
+        "fr": [
+          "coffre au trésor"
+        ]
+      },
+      "related": [
+        "gamepad",
+        "fiscal-year"
+      ],
+      "subcategory": "commandes-de-jeu",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "gamepad"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "fiscal-year"
+        }
+      ]
+    },
+    {
+      "id": "turn-order",
+      "labels": {
+        "en": "Turn order",
+        "fr": "Ordre des tours"
+      },
+      "meaning": {
+        "fr": "Indiquer le prochain participant à jouer."
+      },
+      "usage": {
+        "fr": "Indiquer le prochain participant à jouer."
+      },
+      "keywords": {
+        "en": [
+          "initiative order",
+          "turn order",
+          "game controls",
+          "commandes de jeu"
+        ],
+        "fr": [
+          "ordre des tours",
+          "commandes ludiques"
+        ]
+      },
+      "synonyms": {
+        "en": [
+          "initiative order",
+          "turn order"
+        ],
+        "fr": [
+          "ordre des tours"
+        ]
+      },
+      "related": [
+        "gamepad",
+        "status-error--filled"
+      ],
+      "subcategory": "commandes-de-jeu",
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "gamepad"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "status-error--filled"
+        }
+      ]
+    }
+  ]
+}
