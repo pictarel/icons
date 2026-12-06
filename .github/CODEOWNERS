@@ -1,0 +1,9 @@
+# Maintainer review is required for every change to the canonical sources,
+# the validators and the automation. Replace with a maintainers team before
+# the repository opens to external contributors.
+*                        @willyldx
+/catalog/                @willyldx
+/collections/            @willyldx
+/packages/core/          @willyldx
+/tools/                  @willyldx
+/.github/                @willyldx
