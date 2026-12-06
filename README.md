@@ -1,3 +1,93 @@
 # Pictarel
 
-Open-source icon library. Work in progress: see the `phase-1/foundation` branch.
+Pictarel is an open-source icon library built around a semantic catalog and precise, carefully reviewed drawings. Every icon starts from a named concept with labels, usage notes, keywords and neighbours, then receives a master drawing that passes a strict, machine-checked SVG contract.
+
+> Status: **pre-release (0.1.0, unreleased)**. The repository is private while the foundations stabilize. Packages are not published yet and the license is not yet adopted (see [docs/licensing.md](docs/licensing.md)).
+
+## Registre, the first collection
+
+**Registre** is the first graphic collection of Pictarel and the only active one.
+
+- 24 x 24 grid, live area 2 to 22, optical overshoot tolerated from 1 to 23
+- 1.75 stroke, square caps, round joins
+- small solid anchors that carry the meaning: a value, a destination, the active part
+- an optional accent layer, marked in the SVG, that takes a second color while the icon stays legible in monochrome
+- `currentColor` only, no transforms, no styles, at most 2 048 bytes per master
+
+| | Count |
+|---|---:|
+| Concepts | 1 240 |
+| Master drawings | 1 250 |
+| Families | 37 |
+| Concepts with an optional accent | 1 057 |
+| Drawn filled variants | 4 |
+| Drawn signal variants | 6 |
+| Generated mirrors | 2 |
+| Registered lots | 47 (lots 1 to 3, open-source extensions OS-01 to OS-44) |
+
+Future collections (working names *Facette* and *Courant*) are reserved directions. The architecture supports them, none is in production.
+
+## Repository layout
+
+```text
+catalog/                    semantic concepts, collection-agnostic
+  families.json             37 families, English and French labels
+  concepts/<family>.json    one file per family, concepts sorted by id
+  policy.json               reserved identifiers, reactivations, homonyms, close pairs
+collections/
+  registre/
+    collection.json         SVG contract, variant rules, registered lots
+    drawings.json           concept -> drawn variants (with their lot) and generated variants
+    svg/                    canonical masters (written by the importer, never by hand)
+    provenance/<lot>.json   per-file delivery and master fingerprints, revision history
+    manifest.json           generated index of masters (committed, drift-checked)
+packages/
+  core/                     @pictarel/core: contract, loaders, validators, generators, CLI
+  svg/                      @pictarel/svg: native SVG distribution (built, not committed)
+tools/bootstrap/            reproducible one-time import of the reviewed design archive
+docs/                       architecture, SVG contract, icon guide, decisions
+```
+
+## Quick start
+
+Node.js 22 or later. There is nothing to install: the toolchain has no dependencies.
+
+```sh
+npm run check              # full repository check, as in CI
+npm test                   # unit, property and pipeline tests
+npm run validate -- --strict   # strict verdict for every lot of every collection
+npm run build              # writes packages/svg/dist
+```
+
+The CLI is `node packages/core/bin/pictarel.mjs <command>`; run it with `--help` for every command.
+
+## Using the SVG distribution
+
+`packages/svg/dist` contains, for each active collection:
+
+- `registre/svg/<name>.svg`: one SVG per icon (masters and generated mirrors)
+- `registre/sprite.svg`: a symbol sprite, ids `pictarel-registre-<name>`
+- `registre/icons.json`: metadata for search and documentation (labels, keywords, synonyms, family, accent, variants, fingerprints)
+- `registre/nodes.json`: the node representation that framework packages will render
+
+Icons inherit `currentColor`. To show the accent, color the marked layers:
+
+```css
+.icon [data-kz-tone="accent"] { color: var(--icon-accent, currentColor); }
+```
+
+The `data-kz-tone` attribute keeps its historical name so existing masters, fingerprints and integrations stay valid. See [ADR 0003](docs/decisions/0003-accent-attribute.md).
+
+## Documentation
+
+- [Architecture](docs/architecture.md)
+- [SVG contract](docs/svg-contract.md)
+- [Creating and validating icons](docs/icon-guide.md)
+- [Catalog and metadata](docs/catalog.md)
+- [Consuming Pictarel](docs/consumers.md)
+- [Licensing recommendation](docs/licensing.md)
+- [Contributing](CONTRIBUTING.md), [Security](SECURITY.md), [Code of conduct](CODE_OF_CONDUCT.md), [Changelog](CHANGELOG.md)
+
+## History
+
+Pictarel continues the library first developed internally as *Kadryza Icons*. Concept identifiers, geometry and fingerprints of the earlier masters are preserved unchanged; their provenance records keep the historical name.
