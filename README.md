@@ -44,6 +44,9 @@ collections/
 packages/
   core/                     @pictarel/core: contract, loaders, validators, generators, CLI
   svg/                      @pictarel/svg: native SVG distribution (built, not committed)
+  react/ vue/ svelte/       framework components, generated from the same nodes
+tools/consumers/            packed-package tests in real React, Next.js, Vue, Nuxt, Svelte, SvelteKit projects
+tools/audit/                private-resource scan
 tools/bootstrap/            reproducible one-time import of the reviewed design archive
 docs/                       architecture, SVG contract, icon guide, decisions
 ```
@@ -56,8 +59,19 @@ Node.js 22 or later. There is nothing to install: the toolchain has no dependenc
 npm run check              # full repository check, as in CI
 npm test                   # unit, property and pipeline tests
 npm run validate -- --strict   # strict verdict for every lot of every collection
-npm run build              # writes packages/svg/dist
+npm run build              # writes packages/<pkg>/dist for svg, react, vue, svelte
 ```
+
+## Using the icons
+
+```tsx
+import { ShareIcon } from '@pictarel/react'      // or '@pictarel/vue', '@pictarel/svelte'
+
+<ShareIcon />                       // decorative, aria-hidden
+<ShareIcon title="Share" accent="#e11d48" size={20} />
+```
+
+Packages are not published yet. See [docs/frameworks.md](docs/frameworks.md) for the API, accessibility rules, supported versions and measured bundle sizes.
 
 The CLI is `node packages/core/bin/pictarel.mjs <command>`; run it with `--help` for every command.
 
@@ -84,6 +98,7 @@ The `data-kz-tone` attribute keeps its historical name so existing masters, fing
 - [SVG contract](docs/svg-contract.md)
 - [Creating and validating icons](docs/icon-guide.md)
 - [Catalog and metadata](docs/catalog.md)
+- [Framework distributions](docs/frameworks.md): [React](packages/react/README.md), [Vue](packages/vue/README.md), [Svelte](packages/svelte/README.md), [SVG](packages/svg/README.md)
 - [Consuming Pictarel](docs/consumers.md)
 - [Licensing recommendation](docs/licensing.md)
 - [Contributing](CONTRIBUTING.md), [Security](SECURITY.md), [Code of conduct](CODE_OF_CONDUCT.md), [Changelog](CHANGELOG.md)

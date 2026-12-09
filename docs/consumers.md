@@ -29,6 +29,6 @@ Applications that already embed generated icon files can move in steps, without 
 2. **Verify.** Compare the vendored icons with the Pictarel masters (identifier and SHA-256). The masters carried over from the earlier library are byte-identical, so this step is expected to report no difference.
 3. **Regenerate from Pictarel.** Point the existing per-application generation at a pinned Pictarel release instead of the old in-repository source, and commit the regenerated files. The diff should be limited to headers and provenance fields.
 4. **Retire the old source.** Remove the duplicated drawings from the application repository, keep a CI check that regenerates and compares.
-5. **Adopt packages** when framework packages are published, application by application.
+5. **Adopt packages** (`@pictarel/react`, `@pictarel/vue`, `@pictarel/svelte`) once they are published, application by application.
 
 Deployment stays unchanged throughout: applications still ship generated files versioned with them, with no runtime dependency on this repository.

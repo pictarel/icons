@@ -1,12 +1,16 @@
 // Deterministic generators. Same masters and catalog -> same bytes: sorted order,
 // no timestamps, no environment input. Outputs are built in memory as a Map of
 // relative path -> content, then written or compared.
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { masterSvg, normalize, toNodes } from './contract.mjs'
 import { json, sha256 } from './hash.mjs'
 import { absolutize, mirrorX, parsePath, serialize } from './path.mjs'
 import { distributionVersion } from './registry.mjs'
+import { reactTarget } from './targets/react.mjs'
+import { targetIcons } from './targets/shared.mjs'
+import { svelteTarget } from './targets/svelte.mjs'
+import { vueTarget } from './targets/vue.mjs'
 
 /** Normalized nodes of every master of a collection, plus generated mirrors. */
 export function collectionIcons(collection) {
@@ -121,7 +125,36 @@ export function buildDistribution(registry) {
   return new Map([...out].sort(([a], [b]) => (a < b ? -1 : 1)))
 }
 
-/** packages/svg/dist.sha256: fingerprint of every distribution file (drift guard). */
+/** packages/<pkg>/dist.sha256: fingerprint of every file of a package dist (drift guard). */
 export function distLock(outputs) {
   return [...outputs].map(([path, content]) => `${sha256(content)}  ${path}`).join('\n') + '\n'
 }
+
+/** Collection exported at the root of framework packages; others get a subpath. */
+export const DEFAULT_COLLECTION = 'registre'
+
+/** Distribution packages, in a fixed order. */
+export const PACKAGES = ['react', 'svelte', 'svg', 'vue']
+
+/** Fingerprint file of a package. */
+export const lockPath = (pkg) => `packages/${pkg}/dist.sha256`
+
+const sorted = (m) => new Map([...m].sort(([a], [b]) => (a < b ? -1 : 1)))
+
+/**
+ * Every distribution package, generated from the same normalized icons: no
+ * framework package carries geometry of its own.
+ * @returns {Map<string, Map<string, string>>} package -> (dist path -> content)
+ */
+export function buildPackages(registry, packages = PACKAGES) {
+  const active = [...registry.collections.values()].filter((c) => c.meta.status === 'active')
+  if (!active.length) throw new Error('no active collection')
+  const defaultCollection = active.some((c) => c.id === DEFAULT_COLLECTION) ? DEFAULT_COLLECTION : active[0].id
+  let input
+  const frameworks = () => (input ??= { groups: targetIcons(active, collectionIcons), defaultCollection })
+  const targets = { react: () => sorted(reactTarget(frameworks())), svelte: () => sorted(svelteTarget(frameworks())), svg: () => buildDistribution(registry), vue: () => sorted(vueTarget(frameworks())) }
+  return new Map(PACKAGES.filter((p) => packages.includes(p)).map((p) => [p, targets[p]()]))
+}
+
+/** Distribution packages present in a repository (packages/<pkg>/package.json exists). */
+export const presentPackages = (root) => PACKAGES.filter((p) => existsSync(join(root, 'packages', p, 'package.json')))

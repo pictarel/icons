@@ -1,0 +1,62 @@
+// Publication metadata of the distribution packages, checked against what the
+// generators produce: every export resolves to a generated file, no runtime
+// dependency, frameworks as peers only, one shared version, nothing publishable
+// until the release decision.
+import { existsSync, readFileSync } from 'node:fs'
+import { join } from 'node:path'
+
+const PEERS = { react: ['react'], vue: ['vue'], svelte: ['svelte'], svg: [] }
+
+/** Targets of an exports map, flattened over conditions. */
+function exportTargets(exports) {
+  const targets = []
+  const walk = (key, value) => {
+    if (typeof value === 'string') targets.push({ key, target: value })
+    else if (value && typeof value === 'object') for (const v of Object.values(value)) walk(key, v)
+  }
+  for (const [key, value] of Object.entries(exports ?? {})) walk(key, value)
+  return targets
+}
+
+/** Does a dist-relative path pattern with one "*" match a generated file? */
+function resolves(target, outputs) {
+  if (target === './package.json') return true
+  if (!target.startsWith('./dist/')) return false
+  const rel = target.slice('./dist/'.length)
+  if (!rel.includes('*')) return outputs.has(rel)
+  const [head, tail] = rel.split('*')
+  return [...outputs.keys()].some((p) => p.startsWith(head) && p.endsWith(tail) && p.length > head.length + tail.length)
+}
+
+export function verifyPackages(root, built) {
+  const errors = []
+  const versions = new Map()
+  for (const [pkg, outputs] of built) {
+    const file = join(root, 'packages', pkg, 'package.json')
+    if (!existsSync(file)) {
+      errors.push(`packages/${pkg}/package.json: missing`)
+      continue
+    }
+    const meta = JSON.parse(readFileSync(file, 'utf8'))
+    const where = `packages/${pkg}/package.json`
+    versions.set(pkg, meta.version)
+    if (meta.name !== `@pictarel/${pkg}`) errors.push(`${where}: name must be @pictarel/${pkg}`)
+    if (meta.private !== true) errors.push(`${where}: must stay private until the release decision`)
+    if (meta.license !== 'UNLICENSED') errors.push(`${where}: license must stay UNLICENSED until the license decision`)
+    if (meta.type !== 'module') errors.push(`${where}: type must be module`)
+    if (meta.sideEffects !== false) errors.push(`${where}: sideEffects must be false`)
+    if (JSON.stringify(meta.files) !== '["dist"]') errors.push(`${where}: files must be ["dist"]`)
+    for (const field of ['dependencies', 'optionalDependencies', 'bundleDependencies', 'bundledDependencies']) {
+      if (meta[field] && Object.keys(meta[field]).length) errors.push(`${where}: ${field} is not allowed (zero runtime dependency)`)
+    }
+    if (meta.scripts && Object.keys(meta.scripts).some((s) => /^(pre|post)?install$|^prepare$|^prepublish/.test(s))) errors.push(`${where}: install or publish lifecycle scripts are not allowed`)
+    const peers = Object.keys(meta.peerDependencies ?? {}).sort()
+    if (JSON.stringify(peers) !== JSON.stringify(PEERS[pkg] ?? [])) errors.push(`${where}: peerDependencies must be exactly [${(PEERS[pkg] ?? []).join(', ')}]`)
+    const targets = exportTargets(meta.exports)
+    if (!targets.length) errors.push(`${where}: exports map is missing`)
+    for (const { key, target } of targets) if (!resolves(target, outputs)) errors.push(`${where}: export "${key}" -> ${target} resolves to no generated file`)
+    if (meta.publishConfig && meta.publishConfig.access === 'public') errors.push(`${where}: publishConfig.access public is not allowed before the release decision`)
+  }
+  if (new Set(versions.values()).size > 1) errors.push(`distribution packages must share one version: ${[...versions].map(([p, v]) => `${p}@${v}`).join(', ')}`)
+  return errors
+}

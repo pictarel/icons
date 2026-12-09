@@ -1,15 +1,37 @@
 # @pictarel/svg
 
-Native SVG distribution of Pictarel. Private: not published yet.
+The native distribution of Pictarel: one SVG file per icon, a symbol sprite, the search metadata and the node representation every framework package is generated from. Works with plain HTML and CSS, any bundler that imports SVG files, and any template language.
 
-Build it with `npm run build` at the repository root. Output in `dist/`:
+> Pre-release. Not published to npm yet.
 
-| Path | Content |
+## Content
+
+| Path (export) | |
 |---|---|
-| `registre/svg/<name>.svg` | one SVG per icon: masters and generated mirrors |
-| `registre/sprite.svg` | symbol sprite, ids `pictarel-registre-<name>` |
-| `registre/icons.json` | metadata: labels, keywords, synonyms, family, related, accent, bold, fingerprints |
-| `registre/nodes.json` | node representation for framework packages, with the collection contract |
-| `families.json`, `index.json` | families and collections with counts |
+| `@pictarel/svg/registre/<name>.svg` | one SVG per icon (1 250 masters and 2 generated mirrors) |
+| `@pictarel/svg/registre/sprite.svg` | all icons as `<symbol id="pictarel-registre-<name>">` |
+| `@pictarel/svg/registre/icons.json` | metadata: concept, family, labels (en, fr), keywords, synonyms, related, accent, bold, fingerprint |
+| `@pictarel/svg/registre/nodes.json` | normalized layers per icon and the rendering contract |
+| `@pictarel/svg/families.json`, `index.json` | families and collections |
 
-`dist/` is not committed. `dist.sha256` records the SHA-256 of every file; CI rebuilds twice and compares with it.
+## HTML and CSS
+
+```html
+<!-- inline, or copied by your build -->
+<img src="/icons/share.svg" alt="Share" width="24" height="24">
+
+<!-- sprite: the icon inherits the text color -->
+<svg width="24" height="24" aria-hidden="true"><use href="/icons/sprite.svg#pictarel-registre-share"/></svg>
+```
+
+Icons paint with `currentColor`. Accent layers carry `data-kz-tone="accent"`; when the SVG is inline (or used from the sprite, same document), color them with CSS:
+
+```css
+.toolbar [data-kz-tone="accent"] { color: var(--brand, currentColor); }
+```
+
+An `<img>` cannot inherit colors from the page: use inline SVG or the sprite when the icon must follow the text color.
+
+## JavaScript
+
+`nodes.json` and `icons.json` are plain JSON: build tools, design-tool plugins and documentation sites read them directly. The SVG files are the canonical masters of the collection, byte for byte.

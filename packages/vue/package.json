@@ -1,0 +1,40 @@
+{
+  "name": "@pictarel/vue",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pictarel icons as Vue 3 components: one module per icon, tree-shakeable, typed, SSR safe.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./registre": {
+      "types": "./dist/registre/index.d.ts",
+      "default": "./dist/registre/index.js"
+    },
+    "./registre/*": {
+      "types": "./dist/registre/*.d.ts",
+      "default": "./dist/registre/*.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "peerDependencies": {
+    "vue": "^3.3.0"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "keywords": [
+    "icons",
+    "vue",
+    "nuxt",
+    "svg",
+    "pictarel"
+  ]
+}

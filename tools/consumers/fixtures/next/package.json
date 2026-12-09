@@ -1,0 +1,23 @@
+{
+  "name": "pictarel-consumer-next",
+  "private": true,
+  "type": "module",
+  "pictarel": {
+    "packages": ["react", "svg"],
+    "description": "Next.js 16 App Router: server and client components, type check, static prerender"
+  },
+  "scripts": {
+    "verify": "next build && node test/html.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "typescript": "6.0.3"
+  }
+}

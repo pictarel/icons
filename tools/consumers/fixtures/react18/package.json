@@ -1,0 +1,23 @@
+{
+  "name": "pictarel-consumer-react18",
+  "private": true,
+  "type": "module",
+  "pictarel": {
+    "packages": ["react", "svg"],
+    "copy": { "../react/test": "test", "../react/src": "src", "../react/tsconfig.json": "tsconfig.json" },
+    "description": "React 18.3 (lowest supported major): TypeScript, SSR of every icon, hydration, ref"
+  },
+  "scripts": {
+    "verify": "tsc --noEmit && node test/ssr.mjs && node test/hydrate.mjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.32",
+    "@types/react-dom": "18.3.7",
+    "jsdom": "31.0.1",
+    "typescript": "6.0.3"
+  }
+}

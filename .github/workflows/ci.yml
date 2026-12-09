@@ -32,35 +32,69 @@ jobs:
         with:
           node-version: ${{ matrix.node }}
 
-      - name: Zero-dependency policy
+      - name: Dependency and publishing policy
         run: |
           node -e '
             const fs = require("fs");
-            for (const f of ["package.json", "packages/core/package.json", "packages/svg/package.json"]) {
+            const fail = (m) => { console.error(m); process.exit(1); };
+            const peers = { "packages/react": ["react"], "packages/vue": ["vue"], "packages/svelte": ["svelte"] };
+            for (const dir of [".", "packages/core", "packages/svg", ...Object.keys(peers)]) {
+              const f = dir + "/package.json";
               const p = JSON.parse(fs.readFileSync(f, "utf8"));
-              for (const k of ["dependencies", "devDependencies", "optionalDependencies", "peerDependencies"])
-                if (p[k] && Object.keys(p[k]).length) { console.error(f + ": " + k + " is not allowed in phase 1"); process.exit(1); }
-              if (f !== "package.json" && p.private !== true) { console.error(f + ": must stay private (no publishing)"); process.exit(1); }
+              for (const k of ["dependencies", "devDependencies", "optionalDependencies"])
+                if (p[k] && Object.keys(p[k]).length) fail(f + ": " + k + " is not allowed (zero dependency)");
+              const allowed = peers[dir] ?? [];
+              if (JSON.stringify(Object.keys(p.peerDependencies ?? {})) !== JSON.stringify(allowed)) fail(f + ": peerDependencies must be exactly [" + allowed + "]");
+              if (dir !== "." && p.private !== true) fail(f + ": must stay private (no publishing)");
             }'
 
-      - name: Repository check (catalog, masters, provenance, manifests, distribution lock)
+      - name: Private resources scan
+        run: node tools/audit/private-resources.mjs
+
+      - name: Repository check (catalog, masters, provenance, manifests, package locks and metadata)
         run: node packages/core/bin/pictarel.mjs check --verbose
 
       - name: Strict validation of every lot of every collection
         run: node packages/core/bin/pictarel.mjs validate --strict
 
       - name: Tests
-        run: node --test
+        run: npm test
 
-      - name: Reproducible distribution build
+      - name: Reproducible build of every package, compared with its committed lock
         env:
           LC_ALL: C
         run: |
           node packages/core/bin/pictarel.mjs build --out "$RUNNER_TEMP/a"
           node packages/core/bin/pictarel.mjs build --out "$RUNNER_TEMP/b"
           diff -r "$RUNNER_TEMP/a" "$RUNNER_TEMP/b"
-          (cd "$RUNNER_TEMP/a" && find . -type f | sed 's|^\./||' | sort | while read -r f; do printf '%s  %s\n' "$(sha256sum "$f" | cut -d' ' -f1)" "$f"; done) > "$RUNNER_TEMP/dist.sha256"
-          diff "$RUNNER_TEMP/dist.sha256" packages/svg/dist.sha256
+          for pkg in react svelte svg vue; do
+            (cd "$RUNNER_TEMP/a/$pkg" && find . -type f | sed 's|^\./||' | sort | while read -r f; do printf '%s  %s\n' "$(sha256sum "$f" | cut -d' ' -f1)" "$f"; done) > "$RUNNER_TEMP/$pkg.sha256"
+            diff "$RUNNER_TEMP/$pkg.sha256" "packages/$pkg/dist.sha256"
+          done
+
+      - name: Working tree unchanged
+        run: |
+          git diff --exit-code
+          test -z "$(git status --porcelain)"
+
+  consumers:
+    name: Consumers (packed packages in React, Next.js, Vue, Nuxt, Svelte, SvelteKit)
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+
+      # Installs pinned framework versions from the public registry into temporary
+      # projects outside the checkout; nothing is published and no secret is used.
+      - name: npm pack, publint, attw, then install and verify every fixture
+        run: node tools/consumers/run.mjs --work "$RUNNER_TEMP/consumers"
 
       - name: Working tree unchanged
         run: |

@@ -2,16 +2,18 @@
 //   1. catalog and policy;
 //   2. every collection: drawings, canonical masters, variant rules, provenance;
 //   3. committed manifests equal the generated ones;
-//   4. the distribution is reproducible (two builds, same bytes) and matches
-//      packages/svg/dist.sha256 (generator drift guard).
+//   4. every distribution package is reproducible (two builds, same bytes) and
+//      matches its packages/<pkg>/dist.sha256 (generator drift guard);
+//   5. package metadata agrees with the generated files and the release policy.
 import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { buildDistribution, distLock, manifestFor } from './build.mjs'
+import { buildPackages, distLock, lockPath, manifestFor, presentPackages } from './build.mjs'
 import { lf } from './hash.mjs'
+import { verifyPackages } from './packages.mjs'
 import { loadRegistry, REPO_ROOT } from './registry.mjs'
 import { lotVerdicts, verifyCatalog, verifyCollection } from './verify.mjs'
 
-export const DIST_LOCK = 'packages/svg/dist.sha256'
+export const DIST_LOCK = lockPath('svg')
 
 export function checkRepository(root = REPO_ROOT) {
   const registry = loadRegistry(root)
@@ -37,15 +39,25 @@ export function checkRepository(root = REPO_ROOT) {
   }
   let distribution = null
   if (!errors.length) {
-    const a = buildDistribution(registry)
-    const b = buildDistribution(loadRegistry(root))
-    const lockA = distLock(a)
-    const reproducible = lockA === distLock(b)
-    if (!reproducible) errors.push('distribution is not reproducible: two builds differ')
-    const lockPath = join(root, DIST_LOCK)
-    const committed = existsSync(lockPath) ? lf(readFileSync(lockPath, 'utf8')) : ''
-    if (committed !== lockA) errors.push(`${DIST_LOCK}: generated distribution differs from the committed fingerprints (run: npm run manifest, then review the diff)`)
-    distribution = { files: a.size, reproducible }
+    const present = presentPackages(root)
+    const a = buildPackages(registry, present)
+    const b = buildPackages(loadRegistry(root), present)
+    const packages = []
+    let reproducible = true
+    for (const [pkg, outputs] of a) {
+      const lock = distLock(outputs)
+      const same = lock === distLock(b.get(pkg))
+      if (!same) {
+        reproducible = false
+        errors.push(`@pictarel/${pkg}: distribution is not reproducible, two builds differ`)
+      }
+      const file = join(root, lockPath(pkg))
+      const committed = existsSync(file) ? lf(readFileSync(file, 'utf8')) : ''
+      if (committed !== lock) errors.push(`${lockPath(pkg)}: generated distribution differs from the committed fingerprints (run: npm run manifest, then review the diff)`)
+      packages.push({ name: `@pictarel/${pkg}`, files: outputs.size })
+    }
+    errors.push(...verifyPackages(root, a))
+    distribution = { files: packages.reduce((n, p) => n + p.files, 0), packages, reproducible }
   }
   return { registry, errors, warnings, collections, distribution, concepts: registry.catalog.concepts.size }
 }

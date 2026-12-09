@@ -1,0 +1,44 @@
+{
+  "name": "@pictarel/svelte",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pictarel icons as Svelte 5 components: one component per icon, tree-shakeable, typed, SSR safe.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "sideEffects": false,
+  "svelte": "./dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "svelte": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./registre": {
+      "types": "./dist/registre/index.d.ts",
+      "svelte": "./dist/registre/index.js",
+      "default": "./dist/registre/index.js"
+    },
+    "./registre/*": {
+      "types": "./dist/registre/*.svelte.d.ts",
+      "svelte": "./dist/registre/*.svelte",
+      "default": "./dist/registre/*.svelte"
+    },
+    "./package.json": "./package.json"
+  },
+  "peerDependencies": {
+    "svelte": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "keywords": [
+    "icons",
+    "svelte",
+    "sveltekit",
+    "svg",
+    "pictarel"
+  ]
+}
