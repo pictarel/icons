@@ -28,7 +28,22 @@ const skipLint = args.includes('--skip-lint')
 const LINT_TOOLS = { publint: '0.3.25', '@arethetypeswrong/cli': '0.18.5' }
 const env = { ...process.env, CI: '1', NEXT_TELEMETRY_DISABLED: '1', NUXT_TELEMETRY_DISABLED: '1', npm_config_fund: 'false', npm_config_audit: 'false', npm_config_update_notifier: 'false' }
 
-rmSync(work, { recursive: true, force: true })
+// The work directory is wiped before each run. Only a directory this tool created
+// (it carries the marker file) or a missing one is accepted: never delete anything else.
+const MARKER = '.pictarel-consumers-workdir'
+if (work.startsWith(REPO_ROOT) || REPO_ROOT.startsWith(work)) {
+  console.error(`refusing --work ${work}: it must be outside the repository`)
+  process.exit(2)
+}
+if (existsSync(work)) {
+  if (!existsSync(join(work, MARKER))) {
+    console.error(`refusing --work ${work}: it exists and was not created by this tool (no ${MARKER}); choose a new directory`)
+    process.exit(2)
+  }
+  rmSync(work, { recursive: true, force: true })
+}
+mkdirSync(work, { recursive: true })
+writeFileSync(join(work, MARKER), 'Created by tools/consumers/run.mjs; deleted and recreated on each run.\n')
 for (const d of ['stage', 'tarballs', 'tarballs-again', 'fixtures', 'logs']) mkdirSync(join(work, d), { recursive: true })
 
 const report = { node: process.version, npm: null, packages: [], lint: [], fixtures: [] }
