@@ -9,9 +9,11 @@
         "fr": "Ventilateur de plafond"
       },
       "meaning": {
+        "en": "Adjust a ceiling fan.",
         "fr": "Régler un ventilateur de plafond."
       },
       "usage": {
+        "en": "Adjust a ceiling fan.",
         "fr": "Régler un ventilateur de plafond."
       },
       "keywords": {
@@ -45,9 +47,11 @@
         "fr": "Sonnette"
       },
       "meaning": {
+        "en": "Check who rang at the door.",
         "fr": "Consulter les appels à la porte."
       },
       "usage": {
+        "en": "Check who rang at the door.",
         "fr": "Consulter les appels à la porte."
       },
       "keywords": {
@@ -77,13 +81,15 @@
     {
       "id": "lightbulb",
       "labels": {
-        "en": "Lightbulb",
+        "en": "Light bulb",
         "fr": "Ampoule"
       },
       "meaning": {
+        "en": "Control an individual lamp.",
         "fr": "Commander une lampe individuelle."
       },
       "usage": {
+        "en": "Control an individual lamp.",
         "fr": "Commander une lampe individuelle."
       },
       "keywords": {
@@ -117,9 +123,11 @@
         "fr": "Radiateur"
       },
       "meaning": {
+        "en": "Identify a heat emitter.",
         "fr": "Identifier un émetteur de chauffage."
       },
       "usage": {
+        "en": "Identify a heat emitter.",
         "fr": "Identifier un émetteur de chauffage."
       },
       "keywords": {
@@ -153,9 +161,11 @@
         "fr": "Réfrigérateur"
       },
       "meaning": {
+        "en": "Monitor a refrigeration appliance.",
         "fr": "Surveiller un appareil frigorifique."
       },
       "usage": {
+        "en": "Monitor a refrigeration appliance.",
         "fr": "Surveiller un appareil frigorifique."
       },
       "keywords": {
@@ -189,9 +199,11 @@
         "fr": "Caméra de surveillance"
       },
       "meaning": {
+        "en": "Locate a fixed camera in a building.",
         "fr": "Repérer une caméra fixe dans un bâtiment."
       },
       "usage": {
+        "en": "Locate a fixed camera in a building.",
         "fr": "Repérer une caméra fixe dans un bâtiment."
       },
       "keywords": {
@@ -221,13 +233,15 @@
     {
       "id": "smart-outlet",
       "labels": {
-        "en": "Smart outlet",
+        "en": "Smart plug",
         "fr": "Prise connectée"
       },
       "meaning": {
+        "en": "Control the power of an outlet.",
         "fr": "Commander l’alimentation d’une prise."
       },
       "usage": {
+        "en": "Control the power of an outlet.",
         "fr": "Commander l’alimentation d’une prise."
       },
       "keywords": {
@@ -261,9 +275,11 @@
         "fr": "Détecteur de fumée"
       },
       "meaning": {
+        "en": "Monitor an indoor fire detector.",
         "fr": "Suivre un détecteur incendie intérieur."
       },
       "usage": {
+        "en": "Monitor an indoor fire detector.",
         "fr": "Suivre un détecteur incendie intérieur."
       },
       "keywords": {
@@ -297,9 +313,11 @@
         "fr": "Canapé"
       },
       "meaning": {
+        "en": "Identify a living area on a plan.",
         "fr": "Identifier un espace salon dans un plan."
       },
       "usage": {
+        "en": "Identify a living area on a plan.",
         "fr": "Identifier un espace salon dans un plan."
       },
       "keywords": {
@@ -333,9 +351,11 @@
         "fr": "Thermostat"
       },
       "meaning": {
+        "en": "Set the temperature of a room.",
         "fr": "Régler la température d’une pièce."
       },
       "usage": {
+        "en": "Set the temperature of a room.",
         "fr": "Régler la température d’une pièce."
       },
       "keywords": {
@@ -369,9 +389,11 @@
         "fr": "Lave-linge"
       },
       "meaning": {
+        "en": "Track a washing cycle.",
         "fr": "Suivre un cycle de lavage."
       },
       "usage": {
+        "en": "Track a washing cycle.",
         "fr": "Suivre un cycle de lavage."
       },
       "keywords": {
@@ -401,13 +423,15 @@
     {
       "id": "window-blinds",
       "labels": {
-        "en": "Window blinds",
+        "en": "Blinds",
         "fr": "Stores"
       },
       "meaning": {
+        "en": "Adjust the opening of motorized blinds.",
         "fr": "Régler l’ouverture de stores motorisés."
       },
       "usage": {
+        "en": "Adjust the opening of motorized blinds.",
         "fr": "Régler l’ouverture de stores motorisés."
       },
       "keywords": {

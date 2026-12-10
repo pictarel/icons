@@ -5,13 +5,15 @@
     {
       "id": "calendar-agenda",
       "labels": {
-        "en": "Calendar agenda",
+        "en": "Meeting agenda",
         "fr": "Ordre du jour"
       },
       "meaning": {
+        "en": "Show the sequence of topics of a meeting.",
         "fr": "Afficher la succession des sujets d’une réunion."
       },
       "usage": {
+        "en": "Show the sequence of topics of a meeting.",
         "fr": "Afficher la succession des sujets d’une réunion."
       },
       "keywords": {
@@ -41,13 +43,15 @@
     {
       "id": "calendar-range",
       "labels": {
-        "en": "Calendar range",
+        "en": "Date range",
         "fr": "Plage de dates"
       },
       "meaning": {
+        "en": "Select several consecutive days.",
         "fr": "Sélectionner plusieurs jours consécutifs."
       },
       "usage": {
+        "en": "Select several consecutive days.",
         "fr": "Sélectionner plusieurs jours consécutifs."
       },
       "keywords": {
@@ -81,9 +85,11 @@
         "fr": "Diagramme de Gantt"
       },
       "meaning": {
+        "en": "Plan the durations and overlap of tasks.",
         "fr": "Planifier les durées et le chevauchement des tâches."
       },
       "usage": {
+        "en": "Plan the durations and overlap of tasks.",
         "fr": "Planifier les durées et le chevauchement des tâches."
       },
       "keywords": {
@@ -117,9 +123,11 @@
         "fr": "Tableau Kanban"
       },
       "meaning": {
+        "en": "Distribute tasks across the stages of work.",
         "fr": "Répartir les tâches entre les étapes du travail."
       },
       "usage": {
+        "en": "Distribute tasks across the stages of work.",
         "fr": "Répartir les tâches entre les étapes du travail."
       },
       "keywords": {
@@ -149,13 +157,15 @@
     {
       "id": "milestone",
       "labels": {
-        "en": "Milestone",
+        "en": "Project milestone",
         "fr": "Jalon de projet"
       },
       "meaning": {
+        "en": "Mark an event on the project calendar.",
         "fr": "Marquer un événement sur le calendrier du projet."
       },
       "usage": {
+        "en": "Mark an event on the project calendar.",
         "fr": "Marquer un événement sur le calendrier du projet."
       },
       "keywords": {
@@ -189,9 +199,11 @@
         "fr": "Note adhésive"
       },
       "meaning": {
+        "en": "Place a free note on a board.",
         "fr": "Déposer une note libre sur un tableau."
       },
       "usage": {
+        "en": "Place a free note on a board.",
         "fr": "Déposer une note libre sur un tableau."
       },
       "keywords": {
@@ -221,13 +233,15 @@
     {
       "id": "target-goal",
       "labels": {
-        "en": "Target goal",
+        "en": "Goal",
         "fr": "Objectif"
       },
       "meaning": {
+        "en": "Link tasks to a measurable objective.",
         "fr": "Associer les tâches à un objectif mesurable."
       },
       "usage": {
+        "en": "Link tasks to a measurable objective.",
         "fr": "Associer les tâches à un objectif mesurable."
       },
       "keywords": {

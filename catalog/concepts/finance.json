@@ -9,9 +9,11 @@
         "fr": "Reliquat de commande"
       },
       "meaning": {
+        "en": "Identify the balance of an order awaiting stock.",
         "fr": "Identifier le solde d’une commande en attente de stock."
       },
       "usage": {
+        "en": "Identify the balance of an order awaiting stock.",
         "fr": "Identifier le solde d’une commande en attente de stock."
       },
       "keywords": {
@@ -58,9 +60,11 @@
         "fr": "Rapprochement bancaire"
       },
       "meaning": {
+        "en": "Match a bank transaction with a ledger entry.",
         "fr": "Associer un mouvement bancaire à une écriture."
       },
       "usage": {
+        "en": "Match a bank transaction with a ledger entry.",
         "fr": "Associer un mouvement bancaire à une écriture."
       },
       "keywords": {
@@ -107,9 +111,11 @@
         "fr": "Coffre bancaire"
       },
       "meaning": {
+        "en": "Represent reserves or the secure banking area.",
         "fr": "Représenter les réserves ou l’espace bancaire sécurisé."
       },
       "usage": {
+        "en": "Represent reserves or the secure banking area.",
         "fr": "Représenter les réserves ou l’espace bancaire sécurisé."
       },
       "keywords": {
@@ -139,13 +145,15 @@
     {
       "id": "banknote-cash",
       "labels": {
-        "en": "Banknote cash",
+        "en": "Cash",
         "fr": "Espèces"
       },
       "meaning": {
+        "en": "Refer to cash as a means of payment.",
         "fr": "Désigner le moyen de paiement en espèces."
       },
       "usage": {
+        "en": "Refer to cash as a means of payment.",
         "fr": "Désigner le moyen de paiement en espèces."
       },
       "keywords": {
@@ -179,9 +187,11 @@
         "fr": "Code-barres"
       },
       "meaning": {
+        "en": "Identify an item by its linear barcode.",
         "fr": "Identifier un article par son code à barres linéaire."
       },
       "usage": {
+        "en": "Identify an item by its linear barcode.",
         "fr": "Identifier un article par son code à barres linéaire."
       },
       "keywords": {
@@ -215,9 +225,11 @@
         "fr": "Enveloppe budgétaire"
       },
       "meaning": {
+        "en": "Allocate an amount to a spending category.",
         "fr": "Affecter un montant à une catégorie de dépenses."
       },
       "usage": {
+        "en": "Allocate an amount to a spending category.",
         "fr": "Affecter un montant à une catégorie de dépenses."
       },
       "keywords": {
@@ -264,9 +276,11 @@
         "fr": "Calculatrice"
       },
       "meaning": {
+        "en": "Open a calculation tool.",
         "fr": "Ouvrir un outil de calcul."
       },
       "usage": {
+        "en": "Open a calculation tool.",
         "fr": "Ouvrir un outil de calcul."
       },
       "keywords": {
@@ -296,13 +310,15 @@
     {
       "id": "cart",
       "labels": {
-        "en": "Cart",
+        "en": "Shopping cart",
         "fr": "Panier d’achat"
       },
       "meaning": {
+        "en": "Open the cart before placing an order.",
         "fr": "Ouvrir le panier avant une commande."
       },
       "usage": {
+        "en": "Open the cart before placing an order.",
         "fr": "Ouvrir le panier avant une commande."
       },
       "keywords": {
@@ -336,9 +352,11 @@
         "fr": "Flux de trésorerie"
       },
       "meaning": {
+        "en": "Read cash inflows and outflows.",
         "fr": "Lire les entrées et sorties de liquidités."
       },
       "usage": {
+        "en": "Read cash inflows and outflows.",
         "fr": "Lire les entrées et sorties de liquidités."
       },
       "keywords": {
@@ -385,9 +403,11 @@
         "fr": "Chèque"
       },
       "meaning": {
+        "en": "Identify a payment by cheque.",
         "fr": "Identifier un règlement par chèque."
       },
       "usage": {
+        "en": "Identify a payment by cheque.",
         "fr": "Identifier un règlement par chèque."
       },
       "keywords": {
@@ -430,13 +450,15 @@
     {
       "id": "claim-dispute",
       "labels": {
-        "en": "Claim dispute",
+        "en": "Dispute",
         "fr": "Réclamation"
       },
       "meaning": {
+        "en": "Open or track a transaction dispute.",
         "fr": "Ouvrir ou suivre une contestation de transaction."
       },
       "usage": {
+        "en": "Open or track a transaction dispute.",
         "fr": "Ouvrir ou suivre une contestation de transaction."
       },
       "keywords": {
@@ -470,9 +492,11 @@
         "fr": "Intérêts composés"
       },
       "meaning": {
+        "en": "Visualize the compounding of interest.",
         "fr": "Visualiser la capitalisation des intérêts."
       },
       "usage": {
+        "en": "Visualize the compounding of interest.",
         "fr": "Visualiser la capitalisation des intérêts."
       },
       "keywords": {
@@ -515,13 +539,15 @@
     {
       "id": "coupon",
       "labels": {
-        "en": "Coupon",
+        "en": "Discount voucher",
         "fr": "Bon de réduction"
       },
       "meaning": {
+        "en": "Apply a voucher to an order.",
         "fr": "Appliquer un bon à une commande."
       },
       "usage": {
+        "en": "Apply a voucher to an order.",
         "fr": "Appliquer un bon à une commande."
       },
       "keywords": {
@@ -552,13 +578,15 @@
     {
       "id": "credit-card",
       "labels": {
-        "en": "Credit card",
+        "en": "Bank card",
         "fr": "Carte bancaire"
       },
       "meaning": {
+        "en": "Identify the card as a means of payment.",
         "fr": "Identifier la carte comme moyen de paiement."
       },
       "usage": {
+        "en": "Identify the card as a means of payment.",
         "fr": "Identifier la carte comme moyen de paiement."
       },
       "keywords": {
@@ -592,9 +620,11 @@
         "fr": "Change de devises"
       },
       "meaning": {
+        "en": "Convert a value between two currencies.",
         "fr": "Convertir une valeur entre deux devises."
       },
       "usage": {
+        "en": "Convert a value between two currencies.",
         "fr": "Convertir une valeur entre deux devises."
       },
       "keywords": {
@@ -624,13 +654,15 @@
     {
       "id": "deposit",
       "labels": {
-        "en": "Deposit",
+        "en": "Down payment",
         "fr": "Acompte"
       },
       "meaning": {
+        "en": "Record a first payment on an order.",
         "fr": "Enregistrer un premier versement sur une commande."
       },
       "usage": {
+        "en": "Record a first payment on an order.",
         "fr": "Enregistrer un premier versement sur une commande."
       },
       "keywords": {
@@ -677,9 +709,11 @@
         "fr": "Amortissement"
       },
       "meaning": {
+        "en": "Track the decrease in book value.",
         "fr": "Suivre la diminution de valeur comptable."
       },
       "usage": {
+        "en": "Track the decrease in book value.",
         "fr": "Suivre la diminution de valeur comptable."
       },
       "keywords": {
@@ -726,9 +760,11 @@
         "fr": "Dividende"
       },
       "meaning": {
+        "en": "Identify income distributed to holders.",
         "fr": "Identifier un revenu distribué aux détenteurs."
       },
       "usage": {
+        "en": "Identify income distributed to holders.",
         "fr": "Identifier un revenu distribué aux détenteurs."
       },
       "keywords": {
@@ -775,9 +811,11 @@
         "fr": "Note de frais"
       },
       "meaning": {
+        "en": "Submit expenses with supporting receipts.",
         "fr": "Soumettre des dépenses accompagnées de justificatifs."
       },
       "usage": {
+        "en": "Submit expenses with supporting receipts.",
         "fr": "Soumettre des dépenses accompagnées de justificatifs."
       },
       "keywords": {
@@ -820,13 +858,15 @@
     {
       "id": "fee-percent",
       "labels": {
-        "en": "Fee percent",
+        "en": "Percentage fee",
         "fr": "Frais en pourcentage"
       },
       "meaning": {
+        "en": "Show proportional fees or their rate.",
         "fr": "Afficher des frais proportionnels ou leur taux."
       },
       "usage": {
+        "en": "Show proportional fees or their rate.",
         "fr": "Afficher des frais proportionnels ou leur taux."
       },
       "keywords": {
@@ -861,9 +901,11 @@
         "fr": "Exercice comptable"
       },
       "meaning": {
+        "en": "Define the annual closing period.",
         "fr": "Définir la période de clôture annuelle."
       },
       "usage": {
+        "en": "Define the annual closing period.",
         "fr": "Définir la période de clôture annuelle."
       },
       "keywords": {
@@ -906,13 +948,15 @@
     {
       "id": "funds-hold",
       "labels": {
-        "en": "Funds hold",
+        "en": "Funds on hold",
         "fr": "Fonds réservés"
       },
       "meaning": {
+        "en": "Identify the part of a balance that is temporarily unavailable.",
         "fr": "Identifier la part d’un solde momentanément indisponible."
       },
       "usage": {
+        "en": "Identify the part of a balance that is temporarily unavailable.",
         "fr": "Identifier la part d’un solde momentanément indisponible."
       },
       "keywords": {
@@ -942,13 +986,15 @@
     {
       "id": "installments",
       "labels": {
-        "en": "Installments",
+        "en": "Installment payment",
         "fr": "Paiement échelonné"
       },
       "meaning": {
+        "en": "Spread a payment over several dates.",
         "fr": "Répartir une échéance sur plusieurs dates."
       },
       "usage": {
+        "en": "Spread a payment over several dates.",
         "fr": "Répartir une échéance sur plusieurs dates."
       },
       "keywords": {
@@ -991,13 +1037,15 @@
     {
       "id": "insurance-cover",
       "labels": {
-        "en": "Insurance cover",
+        "en": "Insurance coverage",
         "fr": "Couverture d’assurance"
       },
       "meaning": {
+        "en": "Show the coverage of a policy.",
         "fr": "Afficher les garanties d’une police."
       },
       "usage": {
+        "en": "Show the coverage of a policy.",
         "fr": "Afficher les garanties d’une police."
       },
       "keywords": {
@@ -1040,13 +1088,15 @@
     {
       "id": "inventory",
       "labels": {
-        "en": "Inventory",
+        "en": "Stock",
         "fr": "Stock"
       },
       "meaning": {
+        "en": "Show the quantities of items available.",
         "fr": "Afficher les quantités d’articles disponibles."
       },
       "usage": {
+        "en": "Show the quantities of items available.",
         "fr": "Afficher les quantités d’articles disponibles."
       },
       "keywords": {
@@ -1080,9 +1130,11 @@
         "fr": "Portefeuille de placements"
       },
       "meaning": {
+        "en": "Allocate investments across categories.",
         "fr": "Répartir les placements entre catégories."
       },
       "usage": {
+        "en": "Allocate investments across categories.",
         "fr": "Répartir les placements entre catégories."
       },
       "keywords": {
@@ -1129,9 +1181,11 @@
         "fr": "Facture"
       },
       "meaning": {
+        "en": "Open the invoice stating an amount due.",
         "fr": "Ouvrir la facture indiquant une somme due."
       },
       "usage": {
+        "en": "Open the invoice stating an amount due.",
         "fr": "Ouvrir la facture indiquant une somme due."
       },
       "keywords": {
@@ -1161,13 +1215,15 @@
     {
       "id": "merchant-store",
       "labels": {
-        "en": "Merchant store",
+        "en": "Store",
         "fr": "Boutique"
       },
       "meaning": {
+        "en": "Identify a business or open a store's page.",
         "fr": "Identifier un commerce ou accéder à la fiche d’une boutique."
       },
       "usage": {
+        "en": "Identify a business or open a store's page.",
         "fr": "Identifier un commerce ou accéder à la fiche d’une boutique."
       },
       "keywords": {
@@ -1201,9 +1257,11 @@
         "fr": "Portefeuille mobile"
       },
       "meaning": {
+        "en": "Choose a mobile wallet as the means of payment.",
         "fr": "Choisir un portefeuille mobile comme moyen de paiement."
       },
       "usage": {
+        "en": "Choose a mobile wallet as the means of payment.",
         "fr": "Choisir un portefeuille mobile comme moyen de paiement."
       },
       "keywords": {
@@ -1233,13 +1291,15 @@
     {
       "id": "payment",
       "labels": {
-        "en": "Payment",
+        "en": "Payment received",
         "fr": "Encaissement"
       },
       "meaning": {
+        "en": "Report a received payment with its amount and status.",
         "fr": "Signaler la réception d’un paiement avec son montant et son statut."
       },
       "usage": {
+        "en": "Report a received payment with its amount and status.",
         "fr": "Signaler la réception d’un paiement avec son montant et son statut."
       },
       "keywords": {
@@ -1269,13 +1329,15 @@
     {
       "id": "payment-cancel",
       "labels": {
-        "en": "Payment cancel",
+        "en": "Cancel before payment",
         "fr": "Annulation avant paiement"
       },
       "meaning": {
+        "en": "Let the payer withdraw before the debit.",
         "fr": "Permettre au payeur de se retirer avant le débit."
       },
       "usage": {
+        "en": "Let the payer withdraw before the debit.",
         "fr": "Permettre au payeur de se retirer avant le débit."
       },
       "keywords": {
@@ -1305,13 +1367,15 @@
     {
       "id": "payout-withdraw",
       "labels": {
-        "en": "Payout withdraw",
+        "en": "Payout",
         "fr": "Reversement"
       },
       "meaning": {
+        "en": "Present an outgoing payout to the beneficiary with an explicit label.",
         "fr": "Présenter un versement sortant vers le bénéficiaire avec un libellé explicite."
       },
       "usage": {
+        "en": "Present an outgoing payout to the beneficiary with an explicit label.",
         "fr": "Présenter un versement sortant vers le bénéficiaire avec un libellé explicite."
       },
       "keywords": {
@@ -1345,9 +1409,11 @@
         "fr": "Petite caisse"
       },
       "meaning": {
+        "en": "Track the cash available for day-to-day expenses.",
         "fr": "Suivre les espèces disponibles pour les dépenses courantes."
       },
       "usage": {
+        "en": "Track the cash available for day-to-day expenses.",
         "fr": "Suivre les espèces disponibles pour les dépenses courantes."
       },
       "keywords": {
@@ -1390,13 +1456,15 @@
     {
       "id": "pos-terminal",
       "labels": {
-        "en": "Pos terminal",
+        "en": "Payment terminal",
         "fr": "Terminal de paiement"
       },
       "meaning": {
+        "en": "Indicate an in-store payment by terminal.",
         "fr": "Indiquer un encaissement par terminal en magasin."
       },
       "usage": {
+        "en": "Indicate an in-store payment by terminal.",
         "fr": "Indiquer un encaissement par terminal en magasin."
       },
       "keywords": {
@@ -1430,9 +1498,11 @@
         "fr": "Étiquette de prix"
       },
       "meaning": {
+        "en": "Show the unit price of an item.",
         "fr": "Afficher le prix unitaire d’un article."
       },
       "usage": {
+        "en": "Show the unit price of an item.",
         "fr": "Afficher le prix unitaire d’un article."
       },
       "keywords": {
@@ -1479,9 +1549,11 @@
         "fr": "Bon de commande"
       },
       "meaning": {
+        "en": "Record the quantities ordered from the supplier.",
         "fr": "Consigner les quantités commandées au fournisseur."
       },
       "usage": {
+        "en": "Record the quantities ordered from the supplier.",
         "fr": "Consigner les quantités commandées au fournisseur."
       },
       "keywords": {
@@ -1524,13 +1596,15 @@
     {
       "id": "quotation",
       "labels": {
-        "en": "Quotation",
+        "en": "Quote",
         "fr": "Devis"
       },
       "meaning": {
+        "en": "Propose an amount before invoicing.",
         "fr": "Proposer un montant avant facturation."
       },
       "usage": {
+        "en": "Propose an amount before invoicing.",
         "fr": "Proposer un montant avant facturation."
       },
       "keywords": {
@@ -1577,9 +1651,11 @@
         "fr": "Reçu"
       },
       "meaning": {
+        "en": "Show the proof of a completed transaction.",
         "fr": "Afficher la preuve d’une transaction déjà effectuée."
       },
       "usage": {
+        "en": "Show the proof of a completed transaction.",
         "fr": "Afficher la preuve d’une transaction déjà effectuée."
       },
       "keywords": {
@@ -1613,9 +1689,11 @@
         "fr": "Paiement récurrent"
       },
       "meaning": {
+        "en": "Indicate repeated scheduled debits.",
         "fr": "Indiquer des débits programmés répétés."
       },
       "usage": {
+        "en": "Indicate repeated scheduled debits.",
         "fr": "Indiquer des débits programmés répétés."
       },
       "keywords": {
@@ -1649,9 +1727,11 @@
         "fr": "Remboursement"
       },
       "meaning": {
+        "en": "Return all or part of a confirmed payment according to the product rules.",
         "fr": "Restituer tout ou partie d’un paiement confirmé selon les règles du produit."
       },
       "usage": {
+        "en": "Return all or part of a confirmed payment according to the product rules.",
         "fr": "Restituer tout ou partie d’un paiement confirmé selon les règles du produit."
       },
       "keywords": {
@@ -1685,9 +1765,11 @@
         "fr": "Seuil de réapprovisionnement"
       },
       "meaning": {
+        "en": "Indicate the level that triggers an order.",
         "fr": "Signaler le niveau déclenchant une commande."
       },
       "usage": {
+        "en": "Indicate the level that triggers an order.",
         "fr": "Signaler le niveau déclenchant une commande."
       },
       "keywords": {
@@ -1730,13 +1812,15 @@
     {
       "id": "review-scale",
       "labels": {
-        "en": "Review scale",
+        "en": "Arbitration",
         "fr": "Arbitrage"
       },
       "meaning": {
+        "en": "Present an arbitration or a reconciliation that requires a decision.",
         "fr": "Présenter un arbitrage ou un rapprochement nécessitant une décision."
       },
       "usage": {
+        "en": "Present an arbitration or a reconciliation that requires a decision.",
         "fr": "Présenter un arbitrage ou un rapprochement nécessitant une décision."
       },
       "keywords": {
@@ -1766,13 +1850,15 @@
     {
       "id": "savings-jar",
       "labels": {
-        "en": "Savings jar",
+        "en": "Savings",
         "fr": "Épargne"
       },
       "meaning": {
+        "en": "Identify funds set aside.",
         "fr": "Identifier des fonds mis en réserve."
       },
       "usage": {
+        "en": "Identify funds set aside.",
         "fr": "Identifier des fonds mis en réserve."
       },
       "keywords": {
@@ -1815,13 +1901,15 @@
     {
       "id": "shipment",
       "labels": {
-        "en": "Shipment",
+        "en": "Delivery",
         "fr": "Livraison"
       },
       "meaning": {
+        "en": "Track the delivery of a physical order.",
         "fr": "Consulter l’acheminement d’une commande physique."
       },
       "usage": {
+        "en": "Track the delivery of a physical order.",
         "fr": "Consulter l’acheminement d’une commande physique."
       },
       "keywords": {
@@ -1851,13 +1939,15 @@
     {
       "id": "shopping-bag",
       "labels": {
-        "en": "Shopping bag",
+        "en": "In-store purchase",
         "fr": "Achats en magasin"
       },
       "meaning": {
+        "en": "Represent a take-away purchase at a point of sale.",
         "fr": "Représenter un achat à emporter dans un point de vente."
       },
       "usage": {
+        "en": "Represent a take-away purchase at a point of sale.",
         "fr": "Représenter un achat à emporter dans un point de vente."
       },
       "keywords": {
@@ -1892,9 +1982,11 @@
         "fr": "Répartir un paiement"
       },
       "meaning": {
+        "en": "Split an amount between two destinations.",
         "fr": "Répartir un montant entre deux destinations."
       },
       "usage": {
+        "en": "Split an amount between two destinations.",
         "fr": "Répartir un montant entre deux destinations."
       },
       "keywords": {
@@ -1928,9 +2020,11 @@
         "fr": "Inventaire physique"
       },
       "meaning": {
+        "en": "Count the stock actually on hand.",
         "fr": "Compter le stock réellement présent."
       },
       "usage": {
+        "en": "Count the stock actually on hand.",
         "fr": "Compter le stock réellement présent."
       },
       "keywords": {
@@ -1973,13 +2067,15 @@
     {
       "id": "storefront-awning",
       "labels": {
-        "en": "Storefront awning",
+        "en": "Pickup point",
         "fr": "Point de retrait"
       },
       "meaning": {
+        "en": "Indicate the order pickup counter.",
         "fr": "Indiquer le comptoir de retrait d’une commande."
       },
       "usage": {
+        "en": "Indicate the order pickup counter.",
         "fr": "Indiquer le comptoir de retrait d’une commande."
       },
       "keywords": {
@@ -2022,13 +2118,15 @@
     {
       "id": "t-account",
       "labels": {
-        "en": "T account",
+        "en": "T-account",
         "fr": "Compte en T"
       },
       "meaning": {
+        "en": "Distinguish the two sides of an account.",
         "fr": "Distinguer les deux côtés d’un compte."
       },
       "usage": {
+        "en": "Distinguish the two sides of an account.",
         "fr": "Distinguer les deux côtés d’un compte."
       },
       "keywords": {
@@ -2073,13 +2171,15 @@
     {
       "id": "transaction-ledger",
       "labels": {
-        "en": "Transaction ledger",
+        "en": "Accounting journal",
         "fr": "Journal comptable"
       },
       "meaning": {
+        "en": "Read financial entries recorded in a journal.",
         "fr": "Consulter les écritures financières classées dans un journal."
       },
       "usage": {
+        "en": "Read financial entries recorded in a journal.",
         "fr": "Consulter les écritures financières classées dans un journal."
       },
       "keywords": {
@@ -2113,9 +2213,11 @@
         "fr": "Transfert"
       },
       "meaning": {
+        "en": "Move funds between two identified accounts.",
         "fr": "Déplacer des fonds entre deux comptes identifiés."
       },
       "usage": {
+        "en": "Move funds between two identified accounts.",
         "fr": "Déplacer des fonds entre deux comptes identifiés."
       },
       "keywords": {
@@ -2149,9 +2251,11 @@
         "fr": "Balance générale"
       },
       "meaning": {
+        "en": "Compare debit and credit balances.",
         "fr": "Comparer les soldes débiteurs et créditeurs."
       },
       "usage": {
+        "en": "Compare debit and credit balances.",
         "fr": "Comparer les soldes débiteurs et créditeurs."
       },
       "keywords": {
@@ -2198,9 +2302,11 @@
         "fr": "Portefeuille"
       },
       "meaning": {
+        "en": "Open the wallet and check its balance.",
         "fr": "Ouvrir le portefeuille et consulter son solde."
       },
       "usage": {
+        "en": "Open the wallet and check its balance.",
         "fr": "Ouvrir le portefeuille et consulter son solde."
       },
       "keywords": {
@@ -2234,9 +2340,11 @@
         "fr": "Liste d’envies"
       },
       "meaning": {
+        "en": "Find the items saved for later.",
         "fr": "Retrouver les articles conservés pour plus tard."
       },
       "usage": {
+        "en": "Find the items saved for later.",
         "fr": "Retrouver les articles conservés pour plus tard."
       },
       "keywords": {

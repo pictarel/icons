@@ -5,13 +5,15 @@
     {
       "id": "employee-badge",
       "labels": {
-        "en": "Employee badge",
+        "en": "Staff badge",
         "fr": "Badge du personnel"
       },
       "meaning": {
+        "en": "Show an internal staff identifier.",
         "fr": "Afficher un identifiant professionnel interne."
       },
       "usage": {
+        "en": "Show an internal staff identifier.",
         "fr": "Afficher un identifiant professionnel interne."
       },
       "keywords": {
@@ -54,13 +56,15 @@
     {
       "id": "interview",
       "labels": {
-        "en": "Interview",
+        "en": "Job interview",
         "fr": "Entretien de recrutement"
       },
       "meaning": {
+        "en": "Schedule a meeting between a recruiter and a candidate.",
         "fr": "Programmer un échange entre recruteur et candidat."
       },
       "usage": {
+        "en": "Schedule a meeting between a recruiter and a candidate.",
         "fr": "Programmer un échange entre recruteur et candidat."
       },
       "keywords": {
@@ -107,9 +111,11 @@
         "fr": "Poste à pourvoir"
       },
       "meaning": {
+        "en": "View a position open for recruitment.",
         "fr": "Consulter un poste ouvert au recrutement."
       },
       "usage": {
+        "en": "View a position open for recruitment.",
         "fr": "Consulter un poste ouvert au recrutement."
       },
       "keywords": {
@@ -156,9 +162,11 @@
         "fr": "Demande de congé"
       },
       "meaning": {
+        "en": "Request a period of leave.",
         "fr": "Demander une période d’absence."
       },
       "usage": {
+        "en": "Request a period of leave.",
         "fr": "Demander une période d’absence."
       },
       "keywords": {
@@ -201,13 +209,15 @@
     {
       "id": "onboarding",
       "labels": {
-        "en": "Onboarding",
+        "en": "Employee onboarding",
         "fr": "Accueil d’un collaborateur"
       },
       "meaning": {
+        "en": "Show the arrival steps of a new employee.",
         "fr": "Afficher les étapes d’arrivée d’un collaborateur."
       },
       "usage": {
+        "en": "Show the arrival steps of a new employee.",
         "fr": "Afficher les étapes d’arrivée d’un collaborateur."
       },
       "keywords": {
@@ -254,9 +264,11 @@
         "fr": "Organigramme"
       },
       "meaning": {
+        "en": "View the reporting lines of the organization.",
         "fr": "Consulter les liens hiérarchiques de l’organisation."
       },
       "usage": {
+        "en": "View the reporting lines of the organization.",
         "fr": "Consulter les liens hiérarchiques de l’organisation."
       },
       "keywords": {
@@ -303,9 +315,11 @@
         "fr": "Paie"
       },
       "meaning": {
+        "en": "View a staff payroll cycle.",
         "fr": "Consulter un cycle de paie du personnel."
       },
       "usage": {
+        "en": "View a staff payroll cycle.",
         "fr": "Consulter un cycle de paie du personnel."
       },
       "keywords": {
@@ -348,13 +362,15 @@
     {
       "id": "resume",
       "labels": {
-        "en": "Resume",
+        "en": "Résumé",
         "fr": "Curriculum vitæ"
       },
       "meaning": {
+        "en": "Review a candidate's background.",
         "fr": "Examiner le parcours d’une candidature."
       },
       "usage": {
+        "en": "Review a candidate's background.",
         "fr": "Examiner le parcours d’une candidature."
       },
       "keywords": {
@@ -401,9 +417,11 @@
         "fr": "Planning de service"
       },
       "meaning": {
+        "en": "Assign people to work shifts.",
         "fr": "Affecter des personnes à des créneaux de travail."
       },
       "usage": {
+        "en": "Assign people to work shifts.",
         "fr": "Affecter des personnes à des créneaux de travail."
       },
       "keywords": {
@@ -450,9 +468,11 @@
         "fr": "Matrice de compétences"
       },
       "meaning": {
+        "en": "Compare skills with an expected profile.",
         "fr": "Comparer les compétences à un profil attendu."
       },
       "usage": {
+        "en": "Compare skills with an expected profile.",
         "fr": "Comparer les compétences à un profil attendu."
       },
       "keywords": {
@@ -499,9 +519,11 @@
         "fr": "Rotation du personnel"
       },
       "meaning": {
+        "en": "View staff movements.",
         "fr": "Consulter les mouvements d’effectif."
       },
       "usage": {
+        "en": "View staff movements.",
         "fr": "Consulter les mouvements d’effectif."
       },
       "keywords": {
@@ -548,9 +570,11 @@
         "fr": "Feuille de temps"
       },
       "meaning": {
+        "en": "Report the time spent on activities.",
         "fr": "Déclarer le temps passé sur des activités."
       },
       "usage": {
+        "en": "Report the time spent on activities.",
         "fr": "Déclarer le temps passé sur des activités."
       },
       "keywords": {
@@ -597,9 +621,11 @@
         "fr": "Plan de formation"
       },
       "meaning": {
+        "en": "Plan training per employee.",
         "fr": "Planifier des formations par collaborateur."
       },
       "usage": {
+        "en": "Plan training per employee.",
         "fr": "Planifier des formations par collaborateur."
       },
       "keywords": {

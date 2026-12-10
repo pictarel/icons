@@ -5,13 +5,15 @@
     {
       "id": "ac-source",
       "labels": {
-        "en": "Ac source",
+        "en": "AC source",
         "fr": "Source alternative"
       },
       "meaning": {
+        "en": "Identify an alternating current supply.",
         "fr": "Repérer une alimentation alternative."
       },
       "usage": {
+        "en": "Identify an alternating current supply.",
         "fr": "Repérer une alimentation alternative."
       },
       "keywords": {
@@ -58,9 +60,11 @@
         "fr": "Ampèremètre"
       },
       "meaning": {
+        "en": "Identify a current measurement.",
         "fr": "Identifier une mesure de courant."
       },
       "usage": {
+        "en": "Identify a current measurement.",
         "fr": "Identifier une mesure de courant."
       },
       "keywords": {
@@ -103,13 +107,15 @@
     {
       "id": "and-gate",
       "labels": {
-        "en": "And gate",
+        "en": "AND gate",
         "fr": "Porte ET"
       },
       "meaning": {
+        "en": "Identify a logical conjunction.",
         "fr": "Identifier une conjonction logique."
       },
       "usage": {
+        "en": "Identify a logical conjunction.",
         "fr": "Identifier une conjonction logique."
       },
       "keywords": {
@@ -156,9 +162,11 @@
         "fr": "Condensateur"
       },
       "meaning": {
+        "en": "Identify a capacitance in a circuit.",
         "fr": "Identifier une capacité dans un circuit."
       },
       "usage": {
+        "en": "Identify a capacitance in a circuit.",
         "fr": "Identifier une capacité dans un circuit."
       },
       "keywords": {
@@ -205,9 +213,11 @@
         "fr": "Masse châssis"
       },
       "meaning": {
+        "en": "Distinguish the connection to the chassis.",
         "fr": "Distinguer la liaison à la carcasse."
       },
       "usage": {
+        "en": "Distinguish the connection to the chassis.",
         "fr": "Distinguer la liaison à la carcasse."
       },
       "keywords": {
@@ -254,9 +264,11 @@
         "fr": "Quartz"
       },
       "meaning": {
+        "en": "Identify the resonator of a clock.",
         "fr": "Repérer le résonateur d’une horloge."
       },
       "usage": {
+        "en": "Identify the resonator of a clock.",
         "fr": "Repérer le résonateur d’une horloge."
       },
       "keywords": {
@@ -299,13 +311,15 @@
     {
       "id": "dc-source",
       "labels": {
-        "en": "Dc source",
+        "en": "DC source",
         "fr": "Source continue"
       },
       "meaning": {
+        "en": "Identify a direct current supply.",
         "fr": "Repérer une alimentation continue."
       },
       "usage": {
+        "en": "Identify a direct current supply.",
         "fr": "Repérer une alimentation continue."
       },
       "keywords": {
@@ -352,9 +366,11 @@
         "fr": "Diode"
       },
       "meaning": {
+        "en": "Identify the conventional direction of conduction.",
         "fr": "Repérer le sens de conduction conventionnel."
       },
       "usage": {
+        "en": "Identify the conventional direction of conduction.",
         "fr": "Repérer le sens de conduction conventionnel."
       },
       "keywords": {
@@ -397,13 +413,15 @@
     {
       "id": "flip-flop",
       "labels": {
-        "en": "Flip flop",
+        "en": "Flip-flop",
         "fr": "Bascule synchrone"
       },
       "meaning": {
+        "en": "Identify a clocked memory element.",
         "fr": "Identifier un élément de mémoire cadencé."
       },
       "usage": {
+        "en": "Identify a clocked memory element.",
         "fr": "Identifier un élément de mémoire cadencé."
       },
       "keywords": {
@@ -450,9 +468,11 @@
         "fr": "Fusible"
       },
       "meaning": {
+        "en": "Identify a sacrificial protective element.",
         "fr": "Repérer un élément de coupure sacrificiel."
       },
       "usage": {
+        "en": "Identify a sacrificial protective element.",
         "fr": "Repérer un élément de coupure sacrificiel."
       },
       "keywords": {
@@ -495,13 +515,15 @@
     {
       "id": "ground",
       "labels": {
-        "en": "Ground",
+        "en": "Electrical ground",
         "fr": "Masse électrique"
       },
       "meaning": {
+        "en": "Identify the reference potential.",
         "fr": "Identifier le potentiel de référence."
       },
       "usage": {
+        "en": "Identify the reference potential.",
         "fr": "Identifier le potentiel de référence."
       },
       "keywords": {
@@ -548,9 +570,11 @@
         "fr": "Bobine"
       },
       "meaning": {
+        "en": "Identify an inductive winding.",
         "fr": "Identifier un enroulement inductif."
       },
       "usage": {
+        "en": "Identify an inductive winding.",
         "fr": "Identifier un enroulement inductif."
       },
       "keywords": {
@@ -593,13 +617,15 @@
     {
       "id": "light-emitting-diode",
       "labels": {
-        "en": "Light emitting diode",
+        "en": "Light-emitting diode",
         "fr": "Diode électroluminescente"
       },
       "meaning": {
+        "en": "Identify an indicator light on a schematic.",
         "fr": "Identifier un témoin lumineux sur schéma."
       },
       "usage": {
+        "en": "Identify an indicator light on a schematic.",
         "fr": "Identifier un témoin lumineux sur schéma."
       },
       "keywords": {
@@ -646,9 +672,11 @@
         "fr": "Sonde logique"
       },
       "meaning": {
+        "en": "Identify a digital state probe.",
         "fr": "Identifier une sonde d’état numérique."
       },
       "usage": {
+        "en": "Identify a digital state probe.",
         "fr": "Identifier une sonde d’état numérique."
       },
       "keywords": {
@@ -695,9 +723,11 @@
         "fr": "Multiplexeur"
       },
       "meaning": {
+        "en": "Choose one input among several signals.",
         "fr": "Choisir une entrée parmi plusieurs signaux."
       },
       "usage": {
+        "en": "Choose one input among several signals.",
         "fr": "Choisir une entrée parmi plusieurs signaux."
       },
       "keywords": {
@@ -740,13 +770,15 @@
     {
       "id": "not-gate",
       "labels": {
-        "en": "Not gate",
+        "en": "NOT gate",
         "fr": "Inverseur logique"
       },
       "meaning": {
+        "en": "Identify logical inversion.",
         "fr": "Identifier l’inversion logique."
       },
       "usage": {
+        "en": "Identify logical inversion.",
         "fr": "Identifier l’inversion logique."
       },
       "keywords": {
@@ -789,13 +821,15 @@
     {
       "id": "or-gate",
       "labels": {
-        "en": "Or gate",
+        "en": "OR gate",
         "fr": "Porte OU"
       },
       "meaning": {
+        "en": "Identify a logical disjunction.",
         "fr": "Identifier une disjonction logique."
       },
       "usage": {
+        "en": "Identify a logical disjunction.",
         "fr": "Identifier une disjonction logique."
       },
       "keywords": {
@@ -842,9 +876,11 @@
         "fr": "Potentiomètre"
       },
       "meaning": {
+        "en": "Adjust a resistance with a wiper.",
         "fr": "Régler une résistance par curseur."
       },
       "usage": {
+        "en": "Adjust a resistance with a wiper.",
         "fr": "Régler une résistance par curseur."
       },
       "keywords": {
@@ -891,9 +927,11 @@
         "fr": "Bouton poussoir"
       },
       "meaning": {
+        "en": "Identify a momentary contact.",
         "fr": "Identifier un contact momentané."
       },
       "usage": {
+        "en": "Identify a momentary contact.",
         "fr": "Identifier un contact momentané."
       },
       "keywords": {
@@ -940,9 +978,11 @@
         "fr": "Relais"
       },
       "meaning": {
+        "en": "Identify a coil-operated contact.",
         "fr": "Identifier un contact commandé par bobine."
       },
       "usage": {
+        "en": "Identify a coil-operated contact.",
         "fr": "Identifier un contact commandé par bobine."
       },
       "keywords": {
@@ -989,9 +1029,11 @@
         "fr": "Résistance"
       },
       "meaning": {
+        "en": "Identify a resistive component.",
         "fr": "Identifier un composant résistif."
       },
       "usage": {
+        "en": "Identify a resistive component.",
         "fr": "Identifier un composant résistif."
       },
       "keywords": {
@@ -1038,9 +1080,11 @@
         "fr": "Signal carré"
       },
       "meaning": {
+        "en": "Represent a logic clock.",
         "fr": "Représenter une horloge logique."
       },
       "usage": {
+        "en": "Represent a logic clock.",
         "fr": "Représenter une horloge logique."
       },
       "keywords": {
@@ -1087,9 +1131,11 @@
         "fr": "Transformateur"
       },
       "meaning": {
+        "en": "Identify two coupled windings.",
         "fr": "Repérer deux enroulements couplés."
       },
       "usage": {
+        "en": "Identify two coupled windings.",
         "fr": "Repérer deux enroulements couplés."
       },
       "keywords": {
@@ -1136,9 +1182,11 @@
         "fr": "Voltmètre"
       },
       "meaning": {
+        "en": "Identify a voltage measurement.",
         "fr": "Identifier une mesure de tension."
       },
       "usage": {
+        "en": "Identify a voltage measurement.",
         "fr": "Identifier une mesure de tension."
       },
       "keywords": {
@@ -1181,13 +1229,15 @@
     {
       "id": "xor-gate",
       "labels": {
-        "en": "Xor gate",
+        "en": "XOR gate",
         "fr": "Porte OU exclusif"
       },
       "meaning": {
+        "en": "Identify an exclusive disjunction.",
         "fr": "Identifier une disjonction exclusive."
       },
       "usage": {
+        "en": "Identify an exclusive disjunction.",
         "fr": "Identifier une disjonction exclusive."
       },
       "keywords": {

@@ -41,8 +41,11 @@ export function verifyCatalog({ families, policy, concepts, sources, duplicates 
     if (!CONCEPT_ID.test(id ?? '')) { errors.push(`${at}: invalid id (lowercase words separated by hyphens)`); continue }
     if (!familyIds.has(c.family)) errors.push(`${at}: unknown family ${c.family}`)
     for (const loc of LOCALES) if (!isText(c.labels?.[loc])) errors.push(`${at}: missing ${loc} label`)
-    if (!isText(c.meaning?.fr) && !isText(c.meaning?.en)) errors.push(`${at}: missing meaning`)
-    if (!isText(c.usage?.fr) && !isText(c.usage?.en)) errors.push(`${at}: missing usage`)
+    // The catalog is bilingual: every text field exists in every locale.
+    for (const field of ['meaning', 'usage']) {
+      for (const loc of LOCALES) if (!isText(c[field]?.[loc])) errors.push(`${at}: missing ${loc} ${field}`)
+      for (const loc of Object.keys(c[field] ?? {})) if (!LOCALES.includes(loc)) errors.push(`${at}: ${field} has unknown locale ${loc}`)
+    }
     for (const field of ['keywords', 'synonyms']) {
       for (const loc of LOCALES) if (!isList(c[field]?.[loc]) || !c[field][loc].length) errors.push(`${at}: ${field}.${loc} must be a non-empty list of strings`)
     }

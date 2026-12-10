@@ -9,9 +9,11 @@
         "fr": "Urne"
       },
       "meaning": {
+        "en": "Identify the casting of a ballot.",
         "fr": "Identifier le dépôt d’un bulletin de vote."
       },
       "usage": {
+        "en": "Identify the casting of a ballot.",
         "fr": "Identifier le dépôt d’un bulletin de vote."
       },
       "keywords": {
@@ -52,13 +54,15 @@
     {
       "id": "case-folder",
       "labels": {
-        "en": "Case folder",
+        "en": "Case file",
         "fr": "Dossier d’affaire"
       },
       "meaning": {
+        "en": "Open the documents of a proceeding.",
         "fr": "Ouvrir les pièces d’une procédure."
       },
       "usage": {
+        "en": "Open the documents of a proceeding.",
         "fr": "Ouvrir les pièces d’une procédure."
       },
       "keywords": {
@@ -101,13 +105,15 @@
     {
       "id": "contract-sign",
       "labels": {
-        "en": "Contract sign",
+        "en": "Contract signature",
         "fr": "Signature de contrat"
       },
       "meaning": {
+        "en": "Sign a contractual commitment.",
         "fr": "Signer un engagement contractuel."
       },
       "usage": {
+        "en": "Sign a contractual commitment.",
         "fr": "Signer un engagement contractuel."
       },
       "keywords": {
@@ -154,9 +160,11 @@
         "fr": "Audience"
       },
       "meaning": {
+        "en": "View a hearing on the court docket.",
         "fr": "Consulter une audience inscrite au rôle."
       },
       "usage": {
+        "en": "View a hearing on the court docket.",
         "fr": "Consulter une audience inscrite au rôle."
       },
       "keywords": {
@@ -201,9 +209,11 @@
         "fr": "Palais de justice"
       },
       "meaning": {
+        "en": "Identify a court.",
         "fr": "Identifier une juridiction."
       },
       "usage": {
+        "en": "Identify a court.",
         "fr": "Identifier une juridiction."
       },
       "keywords": {
@@ -250,9 +260,11 @@
         "fr": "Parcelle cadastrale"
       },
       "meaning": {
+        "en": "Identify a land parcel on a plan.",
         "fr": "Identifier une unité foncière sur un plan."
       },
       "usage": {
+        "en": "Identify a land parcel on a plan.",
         "fr": "Identifier une unité foncière sur un plan."
       },
       "keywords": {
@@ -295,13 +307,15 @@
     {
       "id": "legal-clause",
       "labels": {
-        "en": "Legal clause",
+        "en": "Clause",
         "fr": "Clause"
       },
       "meaning": {
+        "en": "Reference a specific provision of a contract.",
         "fr": "Référencer une disposition précise d’un contrat."
       },
       "usage": {
+        "en": "Reference a specific provision of a contract.",
         "fr": "Référencer une disposition précise d’un contrat."
       },
       "keywords": {
@@ -348,9 +362,11 @@
         "fr": "Code juridique"
       },
       "meaning": {
+        "en": "Consult a collection of statutes.",
         "fr": "Consulter un recueil de textes de loi."
       },
       "usage": {
+        "en": "Consult a collection of statutes.",
         "fr": "Consulter un recueil de textes de loi."
       },
       "keywords": {
@@ -393,13 +409,15 @@
     {
       "id": "legal-deadline",
       "labels": {
-        "en": "Legal deadline",
+        "en": "Procedural deadline",
         "fr": "Délai procédural"
       },
       "meaning": {
+        "en": "Identify a procedural deadline.",
         "fr": "Identifier une date limite de procédure."
       },
       "usage": {
+        "en": "Identify a procedural deadline.",
         "fr": "Identifier une date limite de procédure."
       },
       "keywords": {
@@ -442,13 +460,15 @@
     {
       "id": "notary-stamp",
       "labels": {
-        "en": "Notary stamp",
+        "en": "Official seal",
         "fr": "Cachet officiel"
       },
       "meaning": {
+        "en": "Identify a document authenticated at the counter.",
         "fr": "Identifier une pièce authentifiée au guichet."
       },
       "usage": {
+        "en": "Identify a document authenticated at the counter.",
         "fr": "Identifier une pièce authentifiée au guichet."
       },
       "keywords": {
@@ -491,13 +511,15 @@
     {
       "id": "public-counter",
       "labels": {
-        "en": "Public counter",
+        "en": "Service counter",
         "fr": "Guichet"
       },
       "meaning": {
+        "en": "Locate the counter of an administrative service.",
         "fr": "Localiser le comptoir d’un service administratif."
       },
       "usage": {
+        "en": "Locate the counter of an administrative service.",
         "fr": "Localiser le comptoir d’un service administratif."
       },
       "keywords": {
@@ -544,9 +566,11 @@
         "fr": "Avis public"
       },
       "meaning": {
+        "en": "Read a posted administrative notice.",
         "fr": "Consulter un avis administratif affiché."
       },
       "usage": {
+        "en": "Read a posted administrative notice.",
         "fr": "Consulter un avis administratif affiché."
       },
       "keywords": {

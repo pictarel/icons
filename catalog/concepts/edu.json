@@ -9,9 +9,11 @@
         "fr": "Boulier"
       },
       "meaning": {
+        "en": "Handle quantities in an exercise.",
         "fr": "Manipuler des quantités dans un exercice."
       },
       "usage": {
+        "en": "Handle quantities in an exercise.",
         "fr": "Manipuler des quantités dans un exercice."
       },
       "keywords": {
@@ -45,9 +47,11 @@
         "fr": "Sac à dos"
       },
       "meaning": {
+        "en": "Open a learner's materials.",
         "fr": "Accéder au matériel d’un apprenant."
       },
       "usage": {
+        "en": "Open a learner's materials.",
         "fr": "Accéder au matériel d’un apprenant."
       },
       "keywords": {
@@ -81,9 +85,11 @@
         "fr": "Tableau de cours"
       },
       "meaning": {
+        "en": "Open shared course material.",
         "fr": "Ouvrir un support de cours collectif."
       },
       "usage": {
+        "en": "Open shared course material.",
         "fr": "Ouvrir un support de cours collectif."
       },
       "keywords": {
@@ -113,13 +119,15 @@
     {
       "id": "book-open",
       "labels": {
-        "en": "Book open",
+        "en": "Open book",
         "fr": "Livre ouvert"
       },
       "meaning": {
+        "en": "Read a chapter in the reader.",
         "fr": "Lire un chapitre dans la liseuse."
       },
       "usage": {
+        "en": "Read a chapter in the reader.",
         "fr": "Lire un chapitre dans la liseuse."
       },
       "keywords": {
@@ -149,13 +157,15 @@
     {
       "id": "book-stack",
       "labels": {
-        "en": "Book stack",
+        "en": "Library",
         "fr": "Bibliothèque"
       },
       "meaning": {
+        "en": "Explore the books of a collection.",
         "fr": "Explorer les ouvrages d’un fonds."
       },
       "usage": {
+        "en": "Explore the books of a collection.",
         "fr": "Explorer les ouvrages d’un fonds."
       },
       "keywords": {
@@ -189,9 +199,11 @@
         "fr": "Feuille d’examen"
       },
       "meaning": {
+        "en": "Show an assessment and its answers.",
         "fr": "Afficher une évaluation et ses réponses."
       },
       "usage": {
+        "en": "Show an assessment and its answers.",
         "fr": "Afficher une évaluation et ses réponses."
       },
       "keywords": {
@@ -225,9 +237,11 @@
         "fr": "Cartes de révision"
       },
       "meaning": {
+        "en": "Review a concept by active recall.",
         "fr": "Réviser une notion par rappel actif."
       },
       "usage": {
+        "en": "Review a concept by active recall.",
         "fr": "Réviser une notion par rappel actif."
       },
       "keywords": {
@@ -257,13 +271,15 @@
     {
       "id": "graduation-cap",
       "labels": {
-        "en": "Graduation cap",
+        "en": "Degree",
         "fr": "Diplôme"
       },
       "meaning": {
+        "en": "Present a university qualification.",
         "fr": "Présenter une qualification universitaire."
       },
       "usage": {
+        "en": "Present a university qualification.",
         "fr": "Présenter une qualification universitaire."
       },
       "keywords": {
@@ -297,9 +313,11 @@
         "fr": "Chevalet de présentation"
       },
       "meaning": {
+        "en": "Give a presentation to a group.",
         "fr": "Présenter un exposé à un groupe."
       },
       "usage": {
+        "en": "Give a presentation to a group.",
         "fr": "Présenter un exposé à un groupe."
       },
       "keywords": {
@@ -333,9 +351,11 @@
         "fr": "Établissement scolaire"
       },
       "meaning": {
+        "en": "Locate an educational institution.",
         "fr": "Localiser un établissement d’enseignement."
       },
       "usage": {
+        "en": "Locate an educational institution.",
         "fr": "Localiser un établissement d’enseignement."
       },
       "keywords": {
@@ -369,9 +389,11 @@
         "fr": "Équerre"
       },
       "meaning": {
+        "en": "Construct or check a right angle.",
         "fr": "Construire ou vérifier un angle droit."
       },
       "usage": {
+        "en": "Construct or check a right angle.",
         "fr": "Construire ou vérifier un angle droit."
       },
       "keywords": {

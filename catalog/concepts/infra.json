@@ -5,13 +5,15 @@
     {
       "id": "active-standby",
       "labels": {
-        "en": "Active standby",
+        "en": "Active-standby failover",
         "fr": "Secours actif-passif"
       },
       "meaning": {
+        "en": "Identify the standby path of a service.",
         "fr": "Identifier la voie de secours d’un service."
       },
       "usage": {
+        "en": "Identify the standby path of a service.",
         "fr": "Identifier la voie de secours d’un service."
       },
       "keywords": {
@@ -54,13 +56,15 @@
     {
       "id": "autoscale",
       "labels": {
-        "en": "Autoscale",
+        "en": "Autoscaling",
         "fr": "Mise à l’échelle automatique"
       },
       "meaning": {
+        "en": "Adjust capacity according to load.",
         "fr": "Ajuster la capacité en fonction de la charge."
       },
       "usage": {
+        "en": "Adjust capacity according to load.",
         "fr": "Ajuster la capacité en fonction de la charge."
       },
       "keywords": {
@@ -103,13 +107,15 @@
     {
       "id": "backup",
       "labels": {
-        "en": "Backup",
+        "en": "Data backup",
         "fr": "Sauvegarde de données"
       },
       "meaning": {
+        "en": "Keep a recoverable copy of a dataset.",
         "fr": "Conserver une copie récupérable d’un ensemble de données."
       },
       "usage": {
+        "en": "Keep a recoverable copy of a dataset.",
         "fr": "Conserver une copie récupérable d’un ensemble de données."
       },
       "keywords": {
@@ -144,9 +150,11 @@
         "fr": "Bande passante"
       },
       "meaning": {
+        "en": "Measure a transmission capacity.",
         "fr": "Mesurer une capacité de transmission."
       },
       "usage": {
+        "en": "Measure a transmission capacity.",
         "fr": "Mesurer une capacité de transmission."
       },
       "keywords": {
@@ -193,9 +201,11 @@
         "fr": "Stockage en blocs"
       },
       "meaning": {
+        "en": "Provision block-addressed volumes.",
         "fr": "Provisionner des volumes adressés par blocs."
       },
       "usage": {
+        "en": "Provision block-addressed volumes.",
         "fr": "Provisionner des volumes adressés par blocs."
       },
       "keywords": {
@@ -238,13 +248,15 @@
     {
       "id": "blue-green",
       "labels": {
-        "en": "Blue green",
+        "en": "Blue-green deployment",
         "fr": "Bascule entre environnements"
       },
       "meaning": {
+        "en": "Switch between two complete environments.",
         "fr": "Basculer entre deux environnements complets."
       },
       "usage": {
+        "en": "Switch between two complete environments.",
         "fr": "Basculer entre deux environnements complets."
       },
       "keywords": {
@@ -287,13 +299,15 @@
     {
       "id": "cache",
       "labels": {
-        "en": "Cache",
+        "en": "Application cache",
         "fr": "Cache applicatif"
       },
       "meaning": {
+        "en": "Identify a fast-access data layer.",
         "fr": "Identifier une couche de données à accès rapide."
       },
       "usage": {
+        "en": "Identify a fast-access data layer.",
         "fr": "Identifier une couche de données à accès rapide."
       },
       "keywords": {
@@ -327,9 +341,11 @@
         "fr": "Déploiement canari"
       },
       "meaning": {
+        "en": "Send a small fraction of traffic to a revision.",
         "fr": "Envoyer une petite fraction du trafic vers une révision."
       },
       "usage": {
+        "en": "Send a small fraction of traffic to a revision.",
         "fr": "Envoyer une petite fraction du trafic vers une révision."
       },
       "keywords": {
@@ -376,9 +392,11 @@
         "fr": "Disjoncteur logiciel"
       },
       "meaning": {
+        "en": "Indicate that calls are temporarily suspended.",
         "fr": "Indiquer la suspension temporaire des appels."
       },
       "usage": {
+        "en": "Indicate that calls are temporarily suspended.",
         "fr": "Indiquer la suspension temporaire des appels."
       },
       "keywords": {
@@ -421,13 +439,15 @@
     {
       "id": "cloud-connected",
       "labels": {
-        "en": "Cloud connected",
+        "en": "Cloud online",
         "fr": "Cloud en ligne"
       },
       "meaning": {
+        "en": "Show an available connection to the cloud service.",
         "fr": "Afficher une connexion au service cloud disponible."
       },
       "usage": {
+        "en": "Show an available connection to the cloud service.",
         "fr": "Afficher une connexion au service cloud disponible."
       },
       "keywords": {
@@ -461,9 +481,11 @@
         "fr": "Cloud hors ligne"
       },
       "meaning": {
+        "en": "Indicate that a remote service is unreachable.",
         "fr": "Indiquer qu’un service distant est injoignable."
       },
       "usage": {
+        "en": "Indicate that a remote service is unreachable.",
         "fr": "Indiquer qu’un service distant est injoignable."
       },
       "keywords": {
@@ -493,13 +515,15 @@
     {
       "id": "container",
       "labels": {
-        "en": "Container",
+        "en": "Software container",
         "fr": "Conteneur logiciel"
       },
       "meaning": {
+        "en": "Represent an isolated deployment unit.",
         "fr": "Représenter une unité isolée de déploiement."
       },
       "usage": {
+        "en": "Represent an isolated deployment unit.",
         "fr": "Représenter une unité isolée de déploiement."
       },
       "keywords": {
@@ -533,9 +557,11 @@
         "fr": "Groupe de conteneurs"
       },
       "meaning": {
+        "en": "Identify containers sharing one execution unit.",
         "fr": "Identifier des conteneurs partageant une unité d’exécution."
       },
       "usage": {
+        "en": "Identify containers sharing one execution unit.",
         "fr": "Identifier des conteneurs partageant une unité d’exécution."
       },
       "keywords": {
@@ -582,9 +608,11 @@
         "fr": "Chaînage en série"
       },
       "meaning": {
+        "en": "Identify devices connected one after another.",
         "fr": "Identifier des équipements reliés successivement."
       },
       "usage": {
+        "en": "Identify devices connected one after another.",
         "fr": "Identifier des équipements reliés successivement."
       },
       "keywords": {
@@ -631,9 +659,11 @@
         "fr": "Base de données"
       },
       "meaning": {
+        "en": "Represent a persistent database.",
         "fr": "Représenter une base de données persistante."
       },
       "usage": {
+        "en": "Represent a persistent database.",
         "fr": "Représenter une base de données persistante."
       },
       "keywords": {
@@ -663,13 +693,15 @@
     {
       "id": "dead-letter-queue",
       "labels": {
-        "en": "Dead letter queue",
+        "en": "Dead-letter queue",
         "fr": "File de rejets"
       },
       "meaning": {
+        "en": "View the messages whose processing failed.",
         "fr": "Consulter les messages dont le traitement a échoué."
       },
       "usage": {
+        "en": "View the messages whose processing failed.",
         "fr": "Consulter les messages dont le traitement a échoué."
       },
       "keywords": {
@@ -712,13 +744,15 @@
     {
       "id": "diagnostic-health",
       "labels": {
-        "en": "Diagnostic health",
+        "en": "System health",
         "fr": "Santé système"
       },
       "meaning": {
+        "en": "View the health metrics of a system.",
         "fr": "Consulter les mesures de santé d’un système."
       },
       "usage": {
+        "en": "View the health metrics of a system.",
         "fr": "Consulter les mesures de santé d’un système."
       },
       "keywords": {
@@ -752,9 +786,11 @@
         "fr": "Baie de disques"
       },
       "meaning": {
+        "en": "Manage a group of physical disks.",
         "fr": "Gérer un groupe de disques physiques."
       },
       "usage": {
+        "en": "Manage a group of physical disks.",
         "fr": "Gérer un groupe de disques physiques."
       },
       "keywords": {
@@ -799,9 +835,11 @@
         "fr": "Trace distribuée"
       },
       "meaning": {
+        "en": "Follow the duration of a request across services.",
         "fr": "Suivre la durée d’une requête entre services."
       },
       "usage": {
+        "en": "Follow the duration of a request across services.",
         "fr": "Suivre la durée d’une requête entre services."
       },
       "keywords": {
@@ -844,13 +882,15 @@
     {
       "id": "dns-zone",
       "labels": {
-        "en": "Dns zone",
+        "en": "DNS zone",
         "fr": "Zone DNS"
       },
       "meaning": {
+        "en": "Manage the records of a DNS zone.",
         "fr": "Gérer les enregistrements d’une zone de noms."
       },
       "usage": {
+        "en": "Manage the records of a DNS zone.",
         "fr": "Gérer les enregistrements d’une zone de noms."
       },
       "keywords": {
@@ -897,9 +937,11 @@
         "fr": "Nœud de périphérie"
       },
       "meaning": {
+        "en": "Place processing close to the devices.",
         "fr": "Situer le traitement près des terminaux."
       },
       "usage": {
+        "en": "Place processing close to the devices.",
         "fr": "Situer le traitement près des terminaux."
       },
       "keywords": {
@@ -942,13 +984,15 @@
     {
       "id": "ethernet",
       "labels": {
-        "en": "Ethernet",
+        "en": "Ethernet port",
         "fr": "Port Ethernet"
       },
       "meaning": {
+        "en": "Identify a wired network interface.",
         "fr": "Identifier une interface réseau filaire."
       },
       "usage": {
+        "en": "Identify a wired network interface.",
         "fr": "Identifier une interface réseau filaire."
       },
       "keywords": {
@@ -982,9 +1026,11 @@
         "fr": "Basculement de secours"
       },
       "meaning": {
+        "en": "Route traffic to a standby instance.",
         "fr": "Acheminer le trafic vers une instance de secours."
       },
       "usage": {
+        "en": "Route traffic to a standby instance.",
         "fr": "Acheminer le trafic vers une instance de secours."
       },
       "keywords": {
@@ -1027,13 +1073,15 @@
     {
       "id": "fan-in",
       "labels": {
-        "en": "Fan in",
+        "en": "Fan-in",
         "fr": "Convergence des flux"
       },
       "meaning": {
+        "en": "Gather several streams into a single output.",
         "fr": "Rassembler plusieurs flux dans une même sortie."
       },
       "usage": {
+        "en": "Gather several streams into a single output.",
         "fr": "Rassembler plusieurs flux dans une même sortie."
       },
       "keywords": {
@@ -1078,9 +1126,11 @@
         "fr": "Pare-feu"
       },
       "meaning": {
+        "en": "Identify a network filtering point.",
         "fr": "Identifier un point de filtrage réseau."
       },
       "usage": {
+        "en": "Identify a network filtering point.",
         "fr": "Identifier un point de filtrage réseau."
       },
       "keywords": {
@@ -1114,9 +1164,11 @@
         "fr": "Hyperviseur"
       },
       "meaning": {
+        "en": "Identify the host of several virtual machines.",
         "fr": "Identifier l’hôte de plusieurs machines virtuelles."
       },
       "usage": {
+        "en": "Identify the host of several virtual machines.",
         "fr": "Identifier l’hôte de plusieurs machines virtuelles."
       },
       "keywords": {
@@ -1159,13 +1211,15 @@
     {
       "id": "incident-siren",
       "labels": {
-        "en": "Incident siren",
+        "en": "Declared incident",
         "fr": "Incident déclaré"
       },
       "meaning": {
+        "en": "Indicate that a declared incident is open.",
         "fr": "Signaler la présence d’un incident déclaré."
       },
       "usage": {
+        "en": "Indicate that a declared incident is open.",
         "fr": "Signaler la présence d’un incident déclaré."
       },
       "keywords": {
@@ -1199,9 +1253,11 @@
         "fr": "Élection du chef"
       },
       "meaning": {
+        "en": "Identify the peer elected by the other nodes.",
         "fr": "Identifier le pair élu par les autres nœuds."
       },
       "usage": {
+        "en": "Identify the peer elected by the other nodes.",
         "fr": "Identifier le pair élu par les autres nœuds."
       },
       "keywords": {
@@ -1248,9 +1304,11 @@
         "fr": "Répartiteur de charge"
       },
       "meaning": {
+        "en": "Distribute incoming traffic across several hosts.",
         "fr": "Distribuer le trafic entrant entre plusieurs hôtes."
       },
       "usage": {
+        "en": "Distribute incoming traffic across several hosts.",
         "fr": "Distribuer le trafic entrant entre plusieurs hôtes."
       },
       "keywords": {
@@ -1284,9 +1342,11 @@
         "fr": "Suivi des journaux"
       },
       "meaning": {
+        "en": "Show the latest lines as they are appended.",
         "fr": "Afficher les dernières lignes ajoutées en continu."
       },
       "usage": {
+        "en": "Show the latest lines as they are appended.",
         "fr": "Afficher les dernières lignes ajoutées en continu."
       },
       "keywords": {
@@ -1333,9 +1393,11 @@
         "fr": "Plage de maintenance"
       },
       "meaning": {
+        "en": "Schedule a maintenance period.",
         "fr": "Programmer une période d’intervention."
       },
       "usage": {
+        "en": "Schedule a maintenance period.",
         "fr": "Programmer une période d’intervention."
       },
       "keywords": {
@@ -1378,13 +1440,15 @@
     {
       "id": "mesh-topology",
       "labels": {
-        "en": "Mesh topology",
+        "en": "Mesh network",
         "fr": "Réseau maillé"
       },
       "meaning": {
+        "en": "Show redundant paths between peers.",
         "fr": "Afficher des chemins redondants entre pairs."
       },
       "usage": {
+        "en": "Show redundant paths between peers.",
         "fr": "Afficher des chemins redondants entre pairs."
       },
       "keywords": {
@@ -1431,9 +1495,11 @@
         "fr": "File de messages"
       },
       "meaning": {
+        "en": "Identify messages waiting to be consumed.",
         "fr": "Identifier les messages en attente de consommation."
       },
       "usage": {
+        "en": "Identify messages waiting to be consumed.",
         "fr": "Identifier les messages en attente de consommation."
       },
       "keywords": {
@@ -1467,9 +1533,11 @@
         "fr": "Multidiffusion"
       },
       "meaning": {
+        "en": "Deliver a stream to the subscribers of a group.",
         "fr": "Distribuer un flux aux abonnés d’un groupe."
       },
       "usage": {
+        "en": "Deliver a stream to the subscribers of a group.",
         "fr": "Distribuer un flux aux abonnés d’un groupe."
       },
       "keywords": {
@@ -1516,9 +1584,11 @@
         "fr": "Dorsale réseau"
       },
       "meaning": {
+        "en": "Identify the trunk between access networks.",
         "fr": "Repérer le tronc entre des réseaux d’accès."
       },
       "usage": {
+        "en": "Identify the trunk between access networks.",
         "fr": "Repérer le tronc entre des réseaux d’accès."
       },
       "keywords": {
@@ -1561,13 +1631,15 @@
     {
       "id": "network-egress",
       "labels": {
-        "en": "Network egress",
+        "en": "Egress traffic",
         "fr": "Trafic sortant"
       },
       "meaning": {
+        "en": "Identify the flows leaving a network zone.",
         "fr": "Identifier les flux quittant une zone réseau."
       },
       "usage": {
+        "en": "Identify the flows leaving a network zone.",
         "fr": "Identifier les flux quittant une zone réseau."
       },
       "keywords": {
@@ -1610,13 +1682,15 @@
     {
       "id": "network-ingress",
       "labels": {
-        "en": "Network ingress",
+        "en": "Ingress traffic",
         "fr": "Trafic entrant"
       },
       "meaning": {
+        "en": "Identify the entry point of a service.",
         "fr": "Identifier le point d’entrée d’un service."
       },
       "usage": {
+        "en": "Identify the entry point of a service.",
         "fr": "Identifier le point d’entrée d’un service."
       },
       "keywords": {
@@ -1663,9 +1737,11 @@
         "fr": "Latence réseau"
       },
       "meaning": {
+        "en": "Monitor the response time of a service.",
         "fr": "Suivre le temps de réponse d’un service."
       },
       "usage": {
+        "en": "Monitor the response time of a service.",
         "fr": "Suivre le temps de réponse d’un service."
       },
       "keywords": {
@@ -1699,9 +1775,11 @@
         "fr": "Partition réseau"
       },
       "meaning": {
+        "en": "Indicate temporarily isolated groups.",
         "fr": "Indiquer des groupes temporairement isolés."
       },
       "usage": {
+        "en": "Indicate temporarily isolated groups.",
         "fr": "Indiquer des groupes temporairement isolés."
       },
       "keywords": {
@@ -1748,9 +1826,11 @@
         "fr": "Topologie réseau"
       },
       "meaning": {
+        "en": "Show the relationships between the nodes of a network.",
         "fr": "Afficher les relations entre les nœuds d’un réseau."
       },
       "usage": {
+        "en": "Show the relationships between the nodes of a network.",
         "fr": "Afficher les relations entre les nœuds d’un réseau."
       },
       "keywords": {
@@ -1784,9 +1864,11 @@
         "fr": "Stockage d’objets"
       },
       "meaning": {
+        "en": "Browse the objects of a bucket.",
         "fr": "Parcourir les objets d’un compartiment."
       },
       "usage": {
+        "en": "Browse the objects of a bucket.",
         "fr": "Parcourir les objets d’un compartiment."
       },
       "keywords": {
@@ -1833,9 +1915,11 @@
         "fr": "Perte de paquets"
       },
       "meaning": {
+        "en": "Show the packets not received.",
         "fr": "Afficher les paquets non reçus."
       },
       "usage": {
+        "en": "Show the packets not received.",
         "fr": "Afficher les paquets non reçus."
       },
       "keywords": {
@@ -1878,13 +1962,15 @@
     {
       "id": "peer-to-peer",
       "labels": {
-        "en": "Peer to peer",
+        "en": "Peer-to-peer network",
         "fr": "Réseau pair à pair"
       },
       "meaning": {
+        "en": "Represent direct communication between peers.",
         "fr": "Représenter une communication directe entre pairs."
       },
       "usage": {
+        "en": "Represent direct communication between peers.",
         "fr": "Représenter une communication directe entre pairs."
       },
       "keywords": {
@@ -1927,13 +2013,15 @@
     {
       "id": "power-control",
       "labels": {
-        "en": "Power control",
+        "en": "Power",
         "fr": "Alimentation"
       },
       "meaning": {
+        "en": "Control or represent the power-on of a device.",
         "fr": "Commander ou représenter la mise sous tension d’un équipement."
       },
       "usage": {
+        "en": "Control or represent the power-on of a device.",
         "fr": "Commander ou représenter la mise sous tension d’un équipement."
       },
       "keywords": {
@@ -1963,13 +2051,15 @@
     {
       "id": "proxy",
       "labels": {
-        "en": "Proxy",
+        "en": "Proxy server",
         "fr": "Serveur mandataire"
       },
       "meaning": {
+        "en": "Identify a communication intermediary.",
         "fr": "Identifier un intermédiaire de communication."
       },
       "usage": {
+        "en": "Identify a communication intermediary.",
         "fr": "Identifier un intermédiaire de communication."
       },
       "keywords": {
@@ -2012,13 +2102,15 @@
     {
       "id": "quorum",
       "labels": {
-        "en": "Quorum",
+        "en": "Distributed quorum",
         "fr": "Quorum distribué"
       },
       "meaning": {
+        "en": "Indicate the required majority of participants.",
         "fr": "Signaler la majorité de participants requise."
       },
       "usage": {
+        "en": "Indicate the required majority of participants.",
         "fr": "Signaler la majorité de participants requise."
       },
       "keywords": {
@@ -2061,13 +2153,15 @@
     {
       "id": "rack-server",
       "labels": {
-        "en": "Rack server",
+        "en": "Server rack",
         "fr": "Baie informatique"
       },
       "meaning": {
+        "en": "Locate an equipment rack.",
         "fr": "Localiser un meuble d’équipements."
       },
       "usage": {
+        "en": "Locate an equipment rack.",
         "fr": "Localiser un meuble d’équipements."
       },
       "keywords": {
@@ -2101,9 +2195,11 @@
         "fr": "Réplication"
       },
       "meaning": {
+        "en": "Show the replication between two volumes.",
         "fr": "Afficher la réplication entre deux volumes."
       },
       "usage": {
+        "en": "Show the replication between two volumes.",
         "fr": "Afficher la réplication entre deux volumes."
       },
       "keywords": {
@@ -2137,9 +2233,11 @@
         "fr": "Temporisation des reprises"
       },
       "meaning": {
+        "en": "Visualize the increasing spacing of retries.",
         "fr": "Visualiser l’espacement croissant des tentatives."
       },
       "usage": {
+        "en": "Visualize the increasing spacing of retries.",
         "fr": "Visualiser l’espacement croissant des tentatives."
       },
       "keywords": {
@@ -2180,13 +2278,15 @@
     {
       "id": "ring-topology",
       "labels": {
-        "en": "Ring topology",
+        "en": "Ring network",
         "fr": "Réseau en anneau"
       },
       "meaning": {
+        "en": "Identify a loop of point-to-point links.",
         "fr": "Repérer une boucle de liaisons de proche en proche."
       },
       "usage": {
+        "en": "Identify a loop of point-to-point links.",
         "fr": "Repérer une boucle de liaisons de proche en proche."
       },
       "keywords": {
@@ -2233,9 +2333,11 @@
         "fr": "Déploiement progressif"
       },
       "meaning": {
+        "en": "Replace instances one after another.",
         "fr": "Remplacer les instances successivement."
       },
       "usage": {
+        "en": "Replace instances one after another.",
         "fr": "Remplacer les instances successivement."
       },
       "keywords": {
@@ -2282,9 +2384,11 @@
         "fr": "Routeur"
       },
       "meaning": {
+        "en": "Identify a local routing device.",
         "fr": "Identifier un équipement de routage local."
       },
       "usage": {
+        "en": "Identify a local routing device.",
         "fr": "Identifier un équipement de routage local."
       },
       "keywords": {
@@ -2318,9 +2422,11 @@
         "fr": "Serveur"
       },
       "meaning": {
+        "en": "Identify a host in an infrastructure inventory.",
         "fr": "Identifier un hôte dans un inventaire d’infrastructure."
       },
       "usage": {
+        "en": "Identify a host in an infrastructure inventory.",
         "fr": "Identifier un hôte dans un inventaire d’infrastructure."
       },
       "keywords": {
@@ -2350,13 +2456,15 @@
     {
       "id": "server-region",
       "labels": {
-        "en": "Server region",
+        "en": "Cloud region",
         "fr": "Région cloud"
       },
       "meaning": {
+        "en": "Choose a hosting region.",
         "fr": "Choisir une région d’hébergement."
       },
       "usage": {
+        "en": "Choose a hosting region.",
         "fr": "Choisir une région d’hébergement."
       },
       "keywords": {
@@ -2390,9 +2498,11 @@
         "fr": "Découverte de services"
       },
       "meaning": {
+        "en": "Look up a destination in a service registry.",
         "fr": "Rechercher une destination dans un registre de services."
       },
       "usage": {
+        "en": "Look up a destination in a service registry.",
         "fr": "Rechercher une destination dans un registre de services."
       },
       "keywords": {
@@ -2435,13 +2545,15 @@
     {
       "id": "service-level",
       "labels": {
-        "en": "Service level",
+        "en": "Service level objective",
         "fr": "Objectif de service"
       },
       "meaning": {
+        "en": "Show the availability objective of a service.",
         "fr": "Afficher l’objectif de disponibilité de service."
       },
       "usage": {
+        "en": "Show the availability objective of a service.",
         "fr": "Afficher l’objectif de disponibilité de service."
       },
       "keywords": {
@@ -2484,13 +2596,15 @@
     {
       "id": "service-restart",
       "labels": {
-        "en": "Service restart",
+        "en": "Restart service",
         "fr": "Redémarrer un service"
       },
       "meaning": {
+        "en": "Restart a service instance.",
         "fr": "Relancer une instance de service."
       },
       "usage": {
+        "en": "Restart a service instance.",
         "fr": "Relancer une instance de service."
       },
       "keywords": {
@@ -2537,9 +2651,11 @@
         "fr": "Topologie en étoile"
       },
       "meaning": {
+        "en": "Identify a common hub.",
         "fr": "Identifier un concentrateur commun."
       },
       "usage": {
+        "en": "Identify a common hub.",
         "fr": "Identifier un concentrateur commun."
       },
       "keywords": {
@@ -2582,13 +2698,15 @@
     {
       "id": "storage-snapshot",
       "labels": {
-        "en": "Storage snapshot",
+        "en": "Volume snapshot",
         "fr": "Instantané de volume"
       },
       "meaning": {
+        "en": "Recover the point-in-time state of a volume.",
         "fr": "Retrouver l’état ponctuel d’un volume."
       },
       "usage": {
+        "en": "Recover the point-in-time state of a volume.",
         "fr": "Retrouver l’état ponctuel d’un volume."
       },
       "keywords": {
@@ -2635,9 +2753,11 @@
         "fr": "Machine virtuelle"
       },
       "meaning": {
+        "en": "Select a guest machine.",
         "fr": "Sélectionner une machine invitée."
       },
       "usage": {
+        "en": "Select a guest machine.",
         "fr": "Sélectionner une machine invitée."
       },
       "keywords": {

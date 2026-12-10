@@ -9,9 +9,11 @@
         "fr": "Angle aigu"
       },
       "meaning": {
+        "en": "Measure the opening between two rays.",
         "fr": "Mesurer l’ouverture de deux demi-droites."
       },
       "usage": {
+        "en": "Measure the opening between two rays.",
         "fr": "Mesurer l’ouverture de deux demi-droites."
       },
       "keywords": {
@@ -56,9 +58,11 @@
         "fr": "Égalité approchée"
       },
       "meaning": {
+        "en": "Express an approximate numerical equivalence.",
         "fr": "Exprimer une équivalence numérique approchée."
       },
       "usage": {
+        "en": "Express an approximate numerical equivalence.",
         "fr": "Exprimer une équivalence numérique approchée."
       },
       "keywords": {
@@ -103,9 +107,11 @@
         "fr": "Origine du repère"
       },
       "meaning": {
+        "en": "Define the zero point of a plane coordinate system.",
         "fr": "Définir le point zéro d’un repère plan."
       },
       "usage": {
+        "en": "Define the zero point of a plane coordinate system.",
         "fr": "Définir le point zéro d’un repère plan."
       },
       "keywords": {
@@ -150,9 +156,11 @@
         "fr": "Diamètre"
       },
       "meaning": {
+        "en": "Dimension the full diameter of a circle.",
         "fr": "Coter le diamètre complet d’un cercle."
       },
       "usage": {
+        "en": "Dimension the full diameter of a circle.",
         "fr": "Coter le diamètre complet d’un cercle."
       },
       "keywords": {
@@ -199,9 +207,11 @@
         "fr": "Compas de tracé"
       },
       "meaning": {
+        "en": "Draw a circle with a set radius.",
         "fr": "Tracer un cercle de rayon réglé."
       },
       "usage": {
+        "en": "Draw a circle with a set radius.",
         "fr": "Tracer un cercle de rayon réglé."
       },
       "keywords": {
@@ -248,9 +258,11 @@
         "fr": "Appartenance"
       },
       "meaning": {
+        "en": "Insert the membership relation.",
         "fr": "Insérer la relation d’appartenance."
       },
       "usage": {
+        "en": "Insert the membership relation.",
         "fr": "Insérer la relation d’appartenance."
       },
       "keywords": {
@@ -297,9 +309,11 @@
         "fr": "Ensemble vide"
       },
       "meaning": {
+        "en": "Indicate that a set contains no element.",
         "fr": "Indiquer qu’un ensemble ne contient aucun élément."
       },
       "usage": {
+        "en": "Indicate that a set contains no element.",
         "fr": "Indiquer qu’un ensemble ne contient aucun élément."
       },
       "keywords": {
@@ -346,9 +360,11 @@
         "fr": "Factorielle"
       },
       "meaning": {
+        "en": "Express the product of successive integers.",
         "fr": "Exprimer le produit des entiers successifs."
       },
       "usage": {
+        "en": "Express the product of successive integers.",
         "fr": "Exprimer le produit des entiers successifs."
       },
       "keywords": {
@@ -395,9 +411,11 @@
         "fr": "Fraction"
       },
       "meaning": {
+        "en": "Compose a numerator and a denominator.",
         "fr": "Composer numérateur et dénominateur."
       },
       "usage": {
+        "en": "Compose a numerator and a denominator.",
         "fr": "Composer numérateur et dénominateur."
       },
       "keywords": {
@@ -444,9 +462,11 @@
         "fr": "Infini"
       },
       "meaning": {
+        "en": "Insert the infinity symbol.",
         "fr": "Insérer le symbole d’infini."
       },
       "usage": {
+        "en": "Insert the infinity symbol.",
         "fr": "Insérer le symbole d’infini."
       },
       "keywords": {
@@ -493,9 +513,11 @@
         "fr": "Intégrale"
       },
       "meaning": {
+        "en": "Insert an integral in a scientific editor.",
         "fr": "Insérer une intégrale dans un éditeur scientifique."
       },
       "usage": {
+        "en": "Insert an integral in a scientific editor.",
         "fr": "Insérer une intégrale dans un éditeur scientifique."
       },
       "keywords": {
@@ -542,9 +564,11 @@
         "fr": "Matrice"
       },
       "meaning": {
+        "en": "Insert a matrix with several coefficients.",
         "fr": "Insérer une matrice à plusieurs coefficients."
       },
       "usage": {
+        "en": "Insert a matrix with several coefficients.",
         "fr": "Insérer une matrice à plusieurs coefficients."
       },
       "keywords": {
@@ -591,9 +615,11 @@
         "fr": "Inégalité"
       },
       "meaning": {
+        "en": "Compare two different values.",
         "fr": "Comparer deux valeurs différentes."
       },
       "usage": {
+        "en": "Compare two different values.",
         "fr": "Comparer deux valeurs différentes."
       },
       "keywords": {
@@ -638,9 +664,11 @@
         "fr": "Parallèles"
       },
       "meaning": {
+        "en": "Constrain two lines to stay parallel.",
         "fr": "Contraindre deux droites à rester parallèles."
       },
       "usage": {
+        "en": "Constrain two lines to stay parallel.",
         "fr": "Contraindre deux droites à rester parallèles."
       },
       "keywords": {
@@ -687,9 +715,11 @@
         "fr": "Perpendiculaires"
       },
       "meaning": {
+        "en": "Constrain two directions to a right angle.",
         "fr": "Contraindre deux directions à angle droit."
       },
       "usage": {
+        "en": "Constrain two directions to a right angle.",
         "fr": "Contraindre deux directions à angle droit."
       },
       "keywords": {
@@ -732,13 +762,15 @@
     {
       "id": "polygon",
       "labels": {
-        "en": "Polygon",
+        "en": "Irregular polygon",
         "fr": "Polygone irrégulier"
       },
       "meaning": {
+        "en": "Draw a closed polygonal outline.",
         "fr": "Dessiner un contour polygonal fermé."
       },
       "usage": {
+        "en": "Draw a closed polygonal outline.",
         "fr": "Dessiner un contour polygonal fermé."
       },
       "keywords": {
@@ -781,13 +813,15 @@
     {
       "id": "product-operator",
       "labels": {
-        "en": "Product operator",
+        "en": "Indexed product",
         "fr": "Produit indicé"
       },
       "meaning": {
+        "en": "Insert a product of indexed terms.",
         "fr": "Insérer un produit de termes indexés."
       },
       "usage": {
+        "en": "Insert a product of indexed terms.",
         "fr": "Insérer un produit de termes indexés."
       },
       "keywords": {
@@ -830,13 +864,15 @@
     {
       "id": "proportional",
       "labels": {
-        "en": "Proportional",
+        "en": "Proportional to",
         "fr": "Proportionnalité"
       },
       "meaning": {
+        "en": "Indicate a proportional relationship.",
         "fr": "Indiquer une relation proportionnelle."
       },
       "usage": {
+        "en": "Indicate a proportional relationship.",
         "fr": "Indiquer une relation proportionnelle."
       },
       "keywords": {
@@ -883,9 +919,11 @@
         "fr": "Rapporteur"
       },
       "meaning": {
+        "en": "Measure an angle on a drawing.",
         "fr": "Mesurer un angle sur un dessin."
       },
       "usage": {
+        "en": "Measure an angle on a drawing.",
         "fr": "Mesurer un angle sur un dessin."
       },
       "keywords": {
@@ -932,9 +970,11 @@
         "fr": "Rayon"
       },
       "meaning": {
+        "en": "Dimension the distance from the center to the circumference.",
         "fr": "Coter la distance du centre à la circonférence."
       },
       "usage": {
+        "en": "Dimension the distance from the center to the circumference.",
         "fr": "Coter la distance du centre à la circonférence."
       },
       "keywords": {
@@ -981,9 +1021,11 @@
         "fr": "Intersection d’ensembles"
       },
       "meaning": {
+        "en": "Keep the elements shared by two sets.",
         "fr": "Retenir les éléments communs à deux ensembles."
       },
       "usage": {
+        "en": "Keep the elements shared by two sets.",
         "fr": "Retenir les éléments communs à deux ensembles."
       },
       "keywords": {
@@ -1028,9 +1070,11 @@
         "fr": "Union d’ensembles"
       },
       "meaning": {
+        "en": "Combine the elements of two sets.",
         "fr": "Réunir les éléments de deux ensembles."
       },
       "usage": {
+        "en": "Combine the elements of two sets.",
         "fr": "Réunir les éléments de deux ensembles."
       },
       "keywords": {
@@ -1075,9 +1119,11 @@
         "fr": "Racine carrée"
       },
       "meaning": {
+        "en": "Write a square root.",
         "fr": "Écrire une racine carrée."
       },
       "usage": {
+        "en": "Write a square root.",
         "fr": "Écrire une racine carrée."
       },
       "keywords": {
@@ -1124,9 +1170,11 @@
         "fr": "Somme indicée"
       },
       "meaning": {
+        "en": "Insert a sum over an index.",
         "fr": "Insérer une somme sur un indice."
       },
       "usage": {
+        "en": "Insert a sum over an index.",
         "fr": "Insérer une somme sur un indice."
       },
       "keywords": {
@@ -1173,9 +1221,11 @@
         "fr": "Tangente"
       },
       "meaning": {
+        "en": "Construct a line tangent to the circle.",
         "fr": "Construire une droite tangente au cercle."
       },
       "usage": {
+        "en": "Construct a line tangent to the circle.",
         "fr": "Construire une droite tangente au cercle."
       },
       "keywords": {

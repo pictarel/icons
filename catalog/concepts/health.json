@@ -9,9 +9,11 @@
         "fr": "Pansement"
       },
       "meaning": {
+        "en": "Identify a first aid consumable.",
         "fr": "Identifier un consommable de premiers soins."
       },
       "usage": {
+        "en": "Identify a first aid consumable.",
         "fr": "Identifier un consommable de premiers soins."
       },
       "keywords": {
@@ -45,9 +47,11 @@
         "fr": "Ambulance"
       },
       "meaning": {
+        "en": "Identify a medical transport vehicle.",
         "fr": "Identifier un véhicule de transport sanitaire."
       },
       "usage": {
+        "en": "Identify a medical transport vehicle.",
         "fr": "Identifier un véhicule de transport sanitaire."
       },
       "keywords": {
@@ -81,9 +85,11 @@
         "fr": "Goutte de sang"
       },
       "meaning": {
+        "en": "Identify a blood sample.",
         "fr": "Identifier un prélèvement sanguin."
       },
       "usage": {
+        "en": "Identify a blood sample.",
         "fr": "Identifier un prélèvement sanguin."
       },
       "keywords": {
@@ -117,9 +123,11 @@
         "fr": "Os"
       },
       "meaning": {
+        "en": "Identify the musculoskeletal system.",
         "fr": "Identifier l’appareil locomoteur."
       },
       "usage": {
+        "en": "Identify the musculoskeletal system.",
         "fr": "Identifier l’appareil locomoteur."
       },
       "keywords": {
@@ -153,9 +161,11 @@
         "fr": "Béquilles"
       },
       "meaning": {
+        "en": "Identify walking aid equipment.",
         "fr": "Identifier le matériel d’aide à la marche."
       },
       "usage": {
+        "en": "Identify walking aid equipment.",
         "fr": "Identifier le matériel d’aide à la marche."
       },
       "keywords": {
@@ -185,13 +195,15 @@
     {
       "id": "dental-brush",
       "labels": {
-        "en": "Dental brush",
+        "en": "Toothbrush",
         "fr": "Brosse à dents"
       },
       "meaning": {
+        "en": "Identify oral hygiene equipment.",
         "fr": "Identifier le matériel d’hygiène buccale."
       },
       "usage": {
+        "en": "Identify oral hygiene equipment.",
         "fr": "Identifier le matériel d’hygiène buccale."
       },
       "keywords": {
@@ -221,13 +233,15 @@
     {
       "id": "ear-hearing",
       "labels": {
-        "en": "Ear hearing",
+        "en": "Ear",
         "fr": "Oreille"
       },
       "meaning": {
+        "en": "Identify a hearing measurement or consultation.",
         "fr": "Identifier une mesure ou une consultation auditive."
       },
       "usage": {
+        "en": "Identify a hearing measurement or consultation.",
         "fr": "Identifier une mesure ou une consultation auditive."
       },
       "keywords": {
@@ -261,9 +275,11 @@
         "fr": "Appareil auditif"
       },
       "meaning": {
+        "en": "Identify a hearing assistance device.",
         "fr": "Identifier un appareil d’assistance auditive."
       },
       "usage": {
+        "en": "Identify a hearing assistance device.",
         "fr": "Identifier un appareil d’assistance auditive."
       },
       "keywords": {
@@ -293,13 +309,15 @@
     {
       "id": "heart-organ",
       "labels": {
-        "en": "Heart organ",
+        "en": "Heart",
         "fr": "Cœur"
       },
       "meaning": {
+        "en": "Catalog cardiovascular monitoring.",
         "fr": "Classer un suivi cardiovasculaire."
       },
       "usage": {
+        "en": "Catalog cardiovascular monitoring.",
         "fr": "Classer un suivi cardiovasculaire."
       },
       "keywords": {
@@ -333,9 +351,11 @@
         "fr": "Lit médicalisé"
       },
       "meaning": {
+        "en": "View the available beds of a ward.",
         "fr": "Consulter les lits disponibles d’un service."
       },
       "usage": {
+        "en": "View the available beds of a ward.",
         "fr": "Consulter les lits disponibles d’un service."
       },
       "keywords": {
@@ -365,13 +385,15 @@
     {
       "id": "hospital-building",
       "labels": {
-        "en": "Hospital building",
+        "en": "Hospital",
         "fr": "Hôpital"
       },
       "meaning": {
+        "en": "Locate a healthcare facility.",
         "fr": "Localiser un établissement de soins."
       },
       "usage": {
+        "en": "Locate a healthcare facility.",
         "fr": "Localiser un établissement de soins."
       },
       "keywords": {
@@ -401,13 +423,15 @@
     {
       "id": "iv-drip",
       "labels": {
-        "en": "Iv drip",
+        "en": "IV bag",
         "fr": "Poche de perfusion"
       },
       "meaning": {
+        "en": "Identify infusion equipment.",
         "fr": "Identifier un équipement de perfusion."
       },
       "usage": {
+        "en": "Identify infusion equipment.",
         "fr": "Identifier un équipement de perfusion."
       },
       "keywords": {
@@ -441,9 +465,11 @@
         "fr": "Poumons"
       },
       "meaning": {
+        "en": "Identify respiratory data.",
         "fr": "Identifier les données respiratoires."
       },
       "usage": {
+        "en": "Identify respiratory data.",
         "fr": "Identifier les données respiratoires."
       },
       "keywords": {
@@ -473,13 +499,15 @@
     {
       "id": "medical-kit",
       "labels": {
-        "en": "Medical kit",
+        "en": "First aid kit",
         "fr": "Trousse de soins"
       },
       "meaning": {
+        "en": "Locate first aid equipment.",
         "fr": "Repérer le matériel de premiers soins."
       },
       "usage": {
+        "en": "Locate first aid equipment.",
         "fr": "Repérer le matériel de premiers soins."
       },
       "keywords": {
@@ -513,9 +541,11 @@
         "fr": "Masque médical"
       },
       "meaning": {
+        "en": "Identify face protection equipment.",
         "fr": "Identifier les équipements de protection du visage."
       },
       "usage": {
+        "en": "Identify face protection equipment.",
         "fr": "Identifier les équipements de protection du visage."
       },
       "keywords": {
@@ -549,9 +579,11 @@
         "fr": "Flacon de médicament"
       },
       "meaning": {
+        "en": "Open a packaging record.",
         "fr": "Ouvrir une fiche de conditionnement."
       },
       "usage": {
+        "en": "Open a packaging record.",
         "fr": "Ouvrir une fiche de conditionnement."
       },
       "keywords": {
@@ -581,13 +613,15 @@
     {
       "id": "patient-chart",
       "labels": {
-        "en": "Patient chart",
+        "en": "Patient record",
         "fr": "Dossier patient"
       },
       "meaning": {
+        "en": "Open a patient's clinical record.",
         "fr": "Ouvrir la fiche clinique d’un patient."
       },
       "usage": {
+        "en": "Open a patient's clinical record.",
         "fr": "Ouvrir la fiche clinique d’un patient."
       },
       "keywords": {
@@ -617,13 +651,15 @@
     {
       "id": "pill-capsule",
       "labels": {
-        "en": "Pill capsule",
+        "en": "Capsule",
         "fr": "Gélule"
       },
       "meaning": {
+        "en": "Identify a dosage form of a medicine.",
         "fr": "Identifier une forme de médicament."
       },
       "usage": {
+        "en": "Identify a dosage form of a medicine.",
         "fr": "Identifier une forme de médicament."
       },
       "keywords": {
@@ -657,9 +693,11 @@
         "fr": "Oxymètre"
       },
       "meaning": {
+        "en": "Identify a pulse oximetry reading.",
         "fr": "Identifier un relevé d’oxymétrie."
       },
       "usage": {
+        "en": "Identify a pulse oximetry reading.",
         "fr": "Identifier un relevé d’oxymétrie."
       },
       "keywords": {
@@ -693,9 +731,11 @@
         "fr": "Stéthoscope"
       },
       "meaning": {
+        "en": "Open clinical consultations.",
         "fr": "Accéder aux consultations cliniques."
       },
       "usage": {
+        "en": "Open clinical consultations.",
         "fr": "Accéder aux consultations cliniques."
       },
       "keywords": {
@@ -729,9 +769,11 @@
         "fr": "Seringue"
       },
       "meaning": {
+        "en": "List an injection instrument.",
         "fr": "Répertorier un instrument d’injection."
       },
       "usage": {
+        "en": "List an injection instrument.",
         "fr": "Répertorier un instrument d’injection."
       },
       "keywords": {
@@ -765,9 +807,11 @@
         "fr": "Dent"
       },
       "meaning": {
+        "en": "Catalog a dental visit.",
         "fr": "Classer une visite dentaire."
       },
       "usage": {
+        "en": "Catalog a dental visit.",
         "fr": "Classer une visite dentaire."
       },
       "keywords": {
@@ -797,13 +841,15 @@
     {
       "id": "vision-chart",
       "labels": {
-        "en": "Vision chart",
+        "en": "Eye chart",
         "fr": "Échelle d’acuité"
       },
       "meaning": {
+        "en": "Identify a visual acuity test.",
         "fr": "Identifier un examen d’acuité visuelle."
       },
       "usage": {
+        "en": "Identify a visual acuity test.",
         "fr": "Identifier un examen d’acuité visuelle."
       },
       "keywords": {
@@ -833,13 +879,15 @@
     {
       "id": "weight-scale",
       "labels": {
-        "en": "Weight scale",
+        "en": "Bathroom scale",
         "fr": "Pèse-personne"
       },
       "meaning": {
+        "en": "Record a weight measurement.",
         "fr": "Enregistrer une mesure du poids."
       },
       "usage": {
+        "en": "Record a weight measurement.",
         "fr": "Enregistrer une mesure du poids."
       },
       "keywords": {
@@ -873,9 +921,11 @@
         "fr": "Fauteuil roulant"
       },
       "meaning": {
+        "en": "Indicate wheelchair-accessible access.",
         "fr": "Signaler un accès adapté aux fauteuils roulants."
       },
       "usage": {
+        "en": "Indicate wheelchair-accessible access.",
         "fr": "Signaler un accès adapté aux fauteuils roulants."
       },
       "keywords": {

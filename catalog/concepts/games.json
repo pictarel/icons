@@ -9,9 +9,11 @@
         "fr": "Fiche de personnage"
       },
       "meaning": {
+        "en": "View the attributes of a character.",
         "fr": "Consulter les caractéristiques d’un personnage."
       },
       "usage": {
+        "en": "View the attributes of a character.",
         "fr": "Consulter les caractéristiques d’un personnage."
       },
       "keywords": {
@@ -58,9 +60,11 @@
         "fr": "Damier"
       },
       "meaning": {
+        "en": "Identify a board with alternating squares.",
         "fr": "Identifier un plateau à cases alternées."
       },
       "usage": {
+        "en": "Identify a board with alternating squares.",
         "fr": "Identifier un plateau à cases alternées."
       },
       "keywords": {
@@ -103,13 +107,15 @@
     {
       "id": "checkpoint-flag",
       "labels": {
-        "en": "Checkpoint flag",
+        "en": "Checkpoint",
         "fr": "Point de passage"
       },
       "meaning": {
+        "en": "Mark a restart point in a level.",
         "fr": "Marquer un point de reprise dans un niveau."
       },
       "usage": {
+        "en": "Mark a restart point in a level.",
         "fr": "Marquer un point de reprise dans un niveau."
       },
       "keywords": {
@@ -156,9 +162,11 @@
         "fr": "Cavalier d’échecs"
       },
       "meaning": {
+        "en": "Select a knight on a chessboard.",
         "fr": "Sélectionner un cavalier sur un échiquier."
       },
       "usage": {
+        "en": "Select a knight on a chessboard.",
         "fr": "Sélectionner un cavalier sur un échiquier."
       },
       "keywords": {
@@ -205,9 +213,11 @@
         "fr": "Tour d’échecs"
       },
       "meaning": {
+        "en": "Select a rook on a chessboard.",
         "fr": "Sélectionner une tour sur un échiquier."
       },
       "usage": {
+        "en": "Select a rook on a chessboard.",
         "fr": "Sélectionner une tour sur un échiquier."
       },
       "keywords": {
@@ -250,13 +260,15 @@
     {
       "id": "d-pad",
       "labels": {
-        "en": "D pad",
+        "en": "D-pad",
         "fr": "Croix directionnelle"
       },
       "meaning": {
+        "en": "Configure discrete directions.",
         "fr": "Configurer des directions discrètes."
       },
       "usage": {
+        "en": "Configure discrete directions.",
         "fr": "Configurer des directions discrètes."
       },
       "keywords": {
@@ -299,13 +311,15 @@
     {
       "id": "die-six",
       "labels": {
-        "en": "Die six",
+        "en": "Six-sided die",
         "fr": "Dé à six faces"
       },
       "meaning": {
+        "en": "Roll or select a standard die.",
         "fr": "Lancer ou sélectionner un dé classique."
       },
       "usage": {
+        "en": "Roll or select a standard die.",
         "fr": "Lancer ou sélectionner un dé classique."
       },
       "keywords": {
@@ -352,9 +366,11 @@
         "fr": "Domino"
       },
       "meaning": {
+        "en": "Choose a domino tile.",
         "fr": "Choisir une tuile de domino."
       },
       "usage": {
+        "en": "Choose a domino tile.",
         "fr": "Choisir une tuile de domino."
       },
       "keywords": {
@@ -401,9 +417,11 @@
         "fr": "Points d’expérience"
       },
       "meaning": {
+        "en": "Show the progress earned by the player.",
         "fr": "Afficher la progression gagnée par le joueur."
       },
       "usage": {
+        "en": "Show the progress earned by the player.",
         "fr": "Afficher la progression gagnée par le joueur."
       },
       "keywords": {
@@ -450,9 +468,11 @@
         "fr": "Cartouche de jeu"
       },
       "meaning": {
+        "en": "Identify a removable game medium.",
         "fr": "Identifier un support de jeu amovible."
       },
       "usage": {
+        "en": "Identify a removable game medium.",
         "fr": "Identifier un support de jeu amovible."
       },
       "keywords": {
@@ -493,13 +513,15 @@
     {
       "id": "game-pawn",
       "labels": {
-        "en": "Game pawn",
+        "en": "Pawn",
         "fr": "Pion"
       },
       "meaning": {
+        "en": "Identify a player's pawn.",
         "fr": "Identifier le pion d’un joueur."
       },
       "usage": {
+        "en": "Identify a player's pawn.",
         "fr": "Identifier le pion d’un joueur."
       },
       "keywords": {
@@ -542,13 +564,15 @@
     {
       "id": "jigsaw-board",
       "labels": {
-        "en": "Jigsaw board",
+        "en": "Jigsaw puzzle",
         "fr": "Puzzle à assembler"
       },
       "meaning": {
+        "en": "Identify a piece-assembly activity.",
         "fr": "Identifier une activité d’assemblage par pièces."
       },
       "usage": {
+        "en": "Identify a piece-assembly activity.",
         "fr": "Identifier une activité d’assemblage par pièces."
       },
       "keywords": {
@@ -593,9 +617,11 @@
         "fr": "Manche de jeu"
       },
       "meaning": {
+        "en": "Configure an analog direction control.",
         "fr": "Configurer un contrôle de direction analogique."
       },
       "usage": {
+        "en": "Configure an analog direction control.",
         "fr": "Configurer un contrôle de direction analogique."
       },
       "keywords": {
@@ -638,13 +664,15 @@
     {
       "id": "life-meter",
       "labels": {
-        "en": "Life meter",
+        "en": "Health bar",
         "fr": "Jauge de vie"
       },
       "meaning": {
+        "en": "Show the character's remaining health.",
         "fr": "Afficher la réserve de vie du personnage."
       },
       "usage": {
+        "en": "Show the character's remaining health.",
         "fr": "Afficher la réserve de vie du personnage."
       },
       "keywords": {
@@ -691,9 +719,11 @@
         "fr": "Tuile de mah-jong"
       },
       "meaning": {
+        "en": "Select a mahjong tile.",
         "fr": "Sélectionner une tuile de mah-jong."
       },
       "usage": {
+        "en": "Select a mahjong tile.",
         "fr": "Sélectionner une tuile de mah-jong."
       },
       "keywords": {
@@ -736,13 +766,15 @@
     {
       "id": "match-bracket",
       "labels": {
-        "en": "Match bracket",
+        "en": "Tournament bracket",
         "fr": "Tableau éliminatoire"
       },
       "meaning": {
+        "en": "Browse a sports or game bracket.",
         "fr": "Parcourir un tableau de confrontation sportive ou ludique."
       },
       "usage": {
+        "en": "Browse a sports or game bracket.",
         "fr": "Parcourir un tableau de confrontation sportive ou ludique."
       },
       "keywords": {
@@ -789,9 +821,11 @@
         "fr": "Labyrinthe"
       },
       "meaning": {
+        "en": "Explore a path-finding game.",
         "fr": "Explorer un jeu de parcours."
       },
       "usage": {
+        "en": "Explore a path-finding game.",
         "fr": "Explorer un jeu de parcours."
       },
       "keywords": {
@@ -838,9 +872,11 @@
         "fr": "Cartes à jouer"
       },
       "meaning": {
+        "en": "Open the player's hand.",
         "fr": "Ouvrir la main du joueur."
       },
       "usage": {
+        "en": "Open the player's hand.",
         "fr": "Ouvrir la main du joueur."
       },
       "keywords": {
@@ -887,9 +923,11 @@
         "fr": "Dé polyédrique"
       },
       "meaning": {
+        "en": "Choose a role-playing die.",
         "fr": "Choisir un dé de jeu de rôle."
       },
       "usage": {
+        "en": "Choose a role-playing die.",
         "fr": "Choisir un dé de jeu de rôle."
       },
       "keywords": {
@@ -932,13 +970,15 @@
     {
       "id": "quest-scroll",
       "labels": {
-        "en": "Quest scroll",
+        "en": "Quest",
         "fr": "Quête"
       },
       "meaning": {
+        "en": "View a game objective to complete.",
         "fr": "Consulter un objectif de jeu à accomplir."
       },
       "usage": {
+        "en": "View a game objective to complete.",
         "fr": "Consulter un objectif de jeu à accomplir."
       },
       "keywords": {
@@ -985,9 +1025,11 @@
         "fr": "Emplacement de sauvegarde"
       },
       "meaning": {
+        "en": "Choose a saved game slot.",
         "fr": "Choisir un emplacement de partie sauvegardée."
       },
       "usage": {
+        "en": "Choose a saved game slot.",
         "fr": "Choisir un emplacement de partie sauvegardée."
       },
       "keywords": {
@@ -1028,13 +1070,15 @@
     {
       "id": "spectator-seat",
       "labels": {
-        "en": "Spectator seat",
+        "en": "Spectator mode",
         "fr": "Mode spectateur"
       },
       "meaning": {
+        "en": "Follow a game as a spectator.",
         "fr": "Suivre une partie en tant que spectateur."
       },
       "usage": {
+        "en": "Follow a game as a spectator.",
         "fr": "Suivre une partie en tant que spectateur."
       },
       "keywords": {
@@ -1081,9 +1125,11 @@
         "fr": "Chevalet de lettres"
       },
       "meaning": {
+        "en": "Organize the tiles to play.",
         "fr": "Organiser les tuiles à jouer."
       },
       "usage": {
+        "en": "Organize the tiles to play.",
         "fr": "Organiser les tuiles à jouer."
       },
       "keywords": {
@@ -1130,9 +1176,11 @@
         "fr": "Coffre au trésor"
       },
       "meaning": {
+        "en": "Identify a reward to open.",
         "fr": "Identifier une récompense à ouvrir."
       },
       "usage": {
+        "en": "Identify a reward to open.",
         "fr": "Identifier une récompense à ouvrir."
       },
       "keywords": {
@@ -1179,9 +1227,11 @@
         "fr": "Ordre des tours"
       },
       "meaning": {
+        "en": "Indicate the next participant to play.",
         "fr": "Indiquer le prochain participant à jouer."
       },
       "usage": {
+        "en": "Indicate the next participant to play.",
         "fr": "Indiquer le prochain participant à jouer."
       },
       "keywords": {

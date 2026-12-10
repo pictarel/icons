@@ -9,9 +9,11 @@
         "fr": "Aligner à gauche"
       },
       "meaning": {
+        "en": "Align several objects on their left edge.",
         "fr": "Aligner plusieurs objets sur leur bord gauche."
       },
       "usage": {
+        "en": "Align several objects on their left edge.",
         "fr": "Aligner plusieurs objets sur leur bord gauche."
       },
       "keywords": {
@@ -45,9 +47,11 @@
         "fr": "Plan de travail"
       },
       "meaning": {
+        "en": "Define an exportable design surface.",
         "fr": "Définir une surface de conception exportable."
       },
       "usage": {
+        "en": "Define an exportable design surface.",
         "fr": "Définir une surface de conception exportable."
       },
       "keywords": {
@@ -96,9 +100,11 @@
         "fr": "Grille de ligne de base"
       },
       "meaning": {
+        "en": "Set lines of text on a vertical rhythm.",
         "fr": "Caler les lignes de texte sur un rythme vertical."
       },
       "usage": {
+        "en": "Set lines of text on a vertical rhythm.",
         "fr": "Caler les lignes de texte sur un rythme vertical."
       },
       "keywords": {
@@ -145,9 +151,11 @@
         "fr": "Jonction biseautée"
       },
       "meaning": {
+        "en": "Flatten the outer corner of a join.",
         "fr": "Aplatir l’angle extérieur d’une jonction."
       },
       "usage": {
+        "en": "Flatten the outer corner of a join.",
         "fr": "Aplatir l’angle extérieur d’une jonction."
       },
       "keywords": {
@@ -192,13 +200,15 @@
     {
       "id": "bezier-curve",
       "labels": {
-        "en": "Bezier curve",
+        "en": "Bézier curve",
         "fr": "Courbe de Bézier"
       },
       "meaning": {
+        "en": "Adjust the curvature between two points.",
         "fr": "Régler la courbure entre deux points."
       },
       "usage": {
+        "en": "Adjust the curvature between two points.",
         "fr": "Régler la courbure entre deux points."
       },
       "keywords": {
@@ -228,13 +238,15 @@
     {
       "id": "break-node",
       "labels": {
-        "en": "Break node",
+        "en": "Break path at node",
         "fr": "Ouvrir un nœud"
       },
       "meaning": {
+        "en": "Open a curve at a given point.",
         "fr": "Ouvrir une courbe à un point donné."
       },
       "usage": {
+        "en": "Open a curve at a given point.",
         "fr": "Ouvrir une courbe à un point donné."
       },
       "keywords": {
@@ -279,13 +291,15 @@
     {
       "id": "clip-mask",
       "labels": {
-        "en": "Clip mask",
+        "en": "Clipping mask",
         "fr": "Masque d’écrêtage"
       },
       "meaning": {
+        "en": "Clip an illustration to a silhouette.",
         "fr": "Découper une illustration selon une silhouette."
       },
       "usage": {
+        "en": "Clip an illustration to a silhouette.",
         "fr": "Découper une illustration selon une silhouette."
       },
       "keywords": {
@@ -334,9 +348,11 @@
         "fr": "Fusion de colonnes de texte"
       },
       "meaning": {
+        "en": "Run a heading across several columns.",
         "fr": "Faire courir un titre sur plusieurs colonnes."
       },
       "usage": {
+        "en": "Run a heading across several columns.",
         "fr": "Faire courir un titre sur plusieurs colonnes."
       },
       "keywords": {
@@ -385,9 +401,11 @@
         "fr": "Tracé composé"
       },
       "meaning": {
+        "en": "Create a hole in a compound path.",
         "fr": "Créer un trou dans un tracé composé."
       },
       "usage": {
+        "en": "Create a hole in a compound path.",
         "fr": "Créer un trou dans un tracé composé."
       },
       "keywords": {
@@ -432,13 +450,15 @@
     {
       "id": "corner-node",
       "labels": {
-        "en": "Corner node",
+        "en": "Corner point",
         "fr": "Point anguleux"
       },
       "meaning": {
+        "en": "Form a break in tangent.",
         "fr": "Former une rupture de tangente."
       },
       "usage": {
+        "en": "Form a break in tangent.",
         "fr": "Former une rupture de tangente."
       },
       "keywords": {
@@ -487,9 +507,11 @@
         "fr": "Traits de coupe"
       },
       "meaning": {
+        "en": "Indicate the final trim size.",
         "fr": "Indiquer le format final à la coupe."
       },
       "usage": {
+        "en": "Indicate the final trim size.",
         "fr": "Indiquer le format final à la coupe."
       },
       "keywords": {
@@ -534,13 +556,15 @@
     {
       "id": "distribute-horizontal",
       "labels": {
-        "en": "Distribute horizontal",
+        "en": "Distribute horizontally",
         "fr": "Distribuer horizontalement"
       },
       "meaning": {
+        "en": "Distribute three objects along an axis.",
         "fr": "Répartir trois objets sur un axe."
       },
       "usage": {
+        "en": "Distribute three objects along an axis.",
         "fr": "Répartir trois objets sur un axe."
       },
       "keywords": {
@@ -574,9 +598,11 @@
         "fr": "Lettrine"
       },
       "meaning": {
+        "en": "Set the first letter across several lines.",
         "fr": "Composer la première lettre sur plusieurs lignes."
       },
       "usage": {
+        "en": "Set the first letter across several lines.",
         "fr": "Composer la première lettre sur plusieurs lignes."
       },
       "keywords": {
@@ -625,9 +651,11 @@
         "fr": "Pipette"
       },
       "meaning": {
+        "en": "Pick a color from the canvas.",
         "fr": "Prélever une couleur du canevas."
       },
       "usage": {
+        "en": "Pick a color from the canvas.",
         "fr": "Prélever une couleur du canevas."
       },
       "keywords": {
@@ -661,9 +689,11 @@
         "fr": "Retourner horizontalement"
       },
       "meaning": {
+        "en": "Mirror the geometry around a vertical axis.",
         "fr": "Inverser la géométrie autour d’un axe vertical."
       },
       "usage": {
+        "en": "Mirror the geometry around a vertical axis.",
         "fr": "Inverser la géométrie autour d’un axe vertical."
       },
       "keywords": {
@@ -693,13 +723,15 @@
     {
       "id": "join-nodes",
       "labels": {
-        "en": "Join nodes",
+        "en": "Join endpoints",
         "fr": "Joindre des extrémités"
       },
       "meaning": {
+        "en": "Connect the endpoints of two open paths.",
         "fr": "Relier les extrémités de deux tracés ouverts."
       },
       "usage": {
+        "en": "Connect the endpoints of two open paths.",
         "fr": "Relier les extrémités de deux tracés ouverts."
       },
       "keywords": {
@@ -748,9 +780,11 @@
         "fr": "Ligature"
       },
       "meaning": {
+        "en": "Turn on typographic ligatures.",
         "fr": "Activer les ligatures typographiques."
       },
       "usage": {
+        "en": "Turn on typographic ligatures.",
         "fr": "Activer les ligatures typographiques."
       },
       "keywords": {
@@ -795,13 +829,15 @@
     {
       "id": "magnet-snap",
       "labels": {
-        "en": "Magnet snap",
+        "en": "Snapping",
         "fr": "Aimantation"
       },
       "meaning": {
+        "en": "Snap a selection to guides.",
         "fr": "Accrocher une sélection aux repères."
       },
       "usage": {
+        "en": "Snap a selection to guides.",
         "fr": "Accrocher une sélection aux repères."
       },
       "keywords": {
@@ -831,13 +867,15 @@
     {
       "id": "margin",
       "labels": {
-        "en": "Margin",
+        "en": "Page margins",
         "fr": "Marges de page"
       },
       "meaning": {
+        "en": "Set the inset of the content from the paper edge.",
         "fr": "Régler le retrait du contenu par rapport au papier."
       },
       "usage": {
+        "en": "Set the inset of the content from the paper edge.",
         "fr": "Régler le retrait du contenu par rapport au papier."
       },
       "keywords": {
@@ -886,9 +924,11 @@
         "fr": "Jonction en pointe"
       },
       "meaning": {
+        "en": "Choose a pointed join for segments.",
         "fr": "Choisir une jonction à pointe pour des segments."
       },
       "usage": {
+        "en": "Choose a pointed join for segments.",
         "fr": "Choisir une jonction à pointe pour des segments."
       },
       "keywords": {
@@ -937,9 +977,11 @@
         "fr": "Décalage du contour"
       },
       "meaning": {
+        "en": "Build an outline at a constant distance.",
         "fr": "Construire un contour à distance constante."
       },
       "usage": {
+        "en": "Build an outline at a constant distance.",
         "fr": "Construire un contour à distance constante."
       },
       "keywords": {
@@ -988,9 +1030,11 @@
         "fr": "Pelure d’oignon"
       },
       "meaning": {
+        "en": "Overlay the neighboring frames of an animation.",
         "fr": "Superposer les images voisines d’une animation."
       },
       "usage": {
+        "en": "Overlay the neighboring frames of an animation.",
         "fr": "Superposer les images voisines d’une animation."
       },
       "keywords": {
@@ -1039,9 +1083,11 @@
         "fr": "Pot de peinture"
       },
       "meaning": {
+        "en": "Fill a closed area.",
         "fr": "Remplir une zone fermée."
       },
       "usage": {
+        "en": "Fill a closed area.",
         "fr": "Remplir une zone fermée."
       },
       "keywords": {
@@ -1075,9 +1121,11 @@
         "fr": "Rouleau"
       },
       "meaning": {
+        "en": "Apply a surface finish.",
         "fr": "Appliquer une finition de surface."
       },
       "usage": {
+        "en": "Apply a surface finish.",
         "fr": "Appliquer une finition de surface."
       },
       "keywords": {
@@ -1105,13 +1153,15 @@
     {
       "id": "path-dash",
       "labels": {
-        "en": "Path dash",
+        "en": "Dashed stroke",
         "fr": "Trait discontinu"
       },
       "meaning": {
+        "en": "Set the pattern of a dashed outline.",
         "fr": "Régler le motif d’un contour discontinu."
       },
       "usage": {
+        "en": "Set the pattern of a dashed outline.",
         "fr": "Régler le motif d’un contour discontinu."
       },
       "keywords": {
@@ -1156,13 +1206,15 @@
     {
       "id": "pen-nib",
       "labels": {
-        "en": "Pen nib",
+        "en": "Pen tool",
         "fr": "Plume vectorielle"
       },
       "meaning": {
+        "en": "Edit a curve with the pen.",
         "fr": "Éditer une courbe à la plume."
       },
       "usage": {
+        "en": "Edit a curve with the pen.",
         "fr": "Éditer une courbe à la plume."
       },
       "keywords": {
@@ -1196,9 +1248,11 @@
         "fr": "Grille perspective"
       },
       "meaning": {
+        "en": "Project guides onto a receding plane.",
         "fr": "Projeter les repères sur un plan en profondeur."
       },
       "usage": {
+        "en": "Project guides onto a receding plane.",
         "fr": "Projeter les repères sur un plan en profondeur."
       },
       "keywords": {
@@ -1247,9 +1301,11 @@
         "fr": "Aperçu pixel"
       },
       "meaning": {
+        "en": "Examine the vector outline on a pixel grid.",
         "fr": "Examiner le contour vectoriel sur une grille de pixels."
       },
       "usage": {
+        "en": "Examine the vector outline on a pixel grid.",
         "fr": "Examiner le contour vectoriel sur une grille de pixels."
       },
       "keywords": {
@@ -1296,9 +1352,11 @@
         "fr": "Repère de calage"
       },
       "meaning": {
+        "en": "Align the color separations of a print run.",
         "fr": "Aligner les séparations couleur d’un tirage."
       },
       "usage": {
+        "en": "Align the color separations of a print run.",
         "fr": "Aligner les séparations couleur d’un tirage."
       },
       "keywords": {
@@ -1343,13 +1401,15 @@
     {
       "id": "reverse-path",
       "labels": {
-        "en": "Reverse path",
+        "en": "Reverse path direction",
         "fr": "Inverser le sens du tracé"
       },
       "meaning": {
+        "en": "Reverse the direction of a path.",
         "fr": "Changer le sens de parcours d’un tracé."
       },
       "usage": {
+        "en": "Reverse the direction of a path.",
         "fr": "Changer le sens de parcours d’un tracé."
       },
       "keywords": {
@@ -1398,9 +1458,11 @@
         "fr": "Rotation d’objet"
       },
       "meaning": {
+        "en": "Rotate the selection.",
         "fr": "Faire tourner la sélection."
       },
       "usage": {
+        "en": "Rotate the selection.",
         "fr": "Faire tourner la sélection."
       },
       "keywords": {
@@ -1434,9 +1496,11 @@
         "fr": "Jonction arrondie"
       },
       "meaning": {
+        "en": "Round the join between two segments.",
         "fr": "Arrondir le raccord entre deux segments."
       },
       "usage": {
+        "en": "Round the join between two segments.",
         "fr": "Arrondir le raccord entre deux segments."
       },
       "keywords": {
@@ -1485,9 +1549,11 @@
         "fr": "Règle graduée"
       },
       "meaning": {
+        "en": "Measure a distance in the document.",
         "fr": "Mesurer une distance dans le document."
       },
       "usage": {
+        "en": "Measure a distance in the document.",
         "fr": "Mesurer une distance dans le document."
       },
       "keywords": {
@@ -1521,9 +1587,11 @@
         "fr": "Zone de sécurité"
       },
       "meaning": {
+        "en": "Show the clear space around the content.",
         "fr": "Visualiser les réserves autour du contenu."
       },
       "usage": {
+        "en": "Show the clear space around the content.",
         "fr": "Visualiser les réserves autour du contenu."
       },
       "keywords": {
@@ -1568,13 +1636,15 @@
     {
       "id": "shape-exclude",
       "labels": {
-        "en": "Shape exclude",
+        "en": "Exclude shapes",
         "fr": "Exclusion de formes"
       },
       "meaning": {
+        "en": "Cut out the area shared by two outlines.",
         "fr": "Évider la zone commune entre deux contours."
       },
       "usage": {
+        "en": "Cut out the area shared by two outlines.",
         "fr": "Évider la zone commune entre deux contours."
       },
       "keywords": {
@@ -1619,13 +1689,15 @@
     {
       "id": "shape-intersect",
       "labels": {
-        "en": "Shape intersect",
+        "en": "Intersect shapes",
         "fr": "Intersection de formes"
       },
       "meaning": {
+        "en": "Keep only the area shared by two shapes.",
         "fr": "Conserver uniquement la surface commune de deux formes."
       },
       "usage": {
+        "en": "Keep only the area shared by two shapes.",
         "fr": "Conserver uniquement la surface commune de deux formes."
       },
       "keywords": {
@@ -1670,13 +1742,15 @@
     {
       "id": "shape-subtract",
       "labels": {
-        "en": "Shape subtract",
+        "en": "Subtract shapes",
         "fr": "Soustraction de formes"
       },
       "meaning": {
+        "en": "Subtract the front shape.",
         "fr": "Soustraire la forme de premier plan."
       },
       "usage": {
+        "en": "Subtract the front shape.",
         "fr": "Soustraire la forme de premier plan."
       },
       "keywords": {
@@ -1721,13 +1795,15 @@
     {
       "id": "shape-union",
       "labels": {
-        "en": "Shape union",
+        "en": "Unite shapes",
         "fr": "Union de formes"
       },
       "meaning": {
+        "en": "Merge two areas into one continuous outline.",
         "fr": "Réunir deux surfaces en un contour continu."
       },
       "usage": {
+        "en": "Merge two areas into one continuous outline.",
         "fr": "Réunir deux surfaces en un contour continu."
       },
       "keywords": {
@@ -1772,13 +1848,15 @@
     {
       "id": "slice-path",
       "labels": {
-        "en": "Slice path",
+        "en": "Cut path",
         "fr": "Couper un tracé"
       },
       "meaning": {
+        "en": "Split an outline at an intersection.",
         "fr": "Séparer un contour à une intersection."
       },
       "usage": {
+        "en": "Split an outline at an intersection.",
         "fr": "Séparer un contour à une intersection."
       },
       "keywords": {
@@ -1823,13 +1901,15 @@
     {
       "id": "smooth-node",
       "labels": {
-        "en": "Smooth node",
+        "en": "Smooth point",
         "fr": "Point lisse"
       },
       "meaning": {
+        "en": "Smooth the tangent on both sides of a node.",
         "fr": "Lisser la tangente de part et d’autre d’un nœud."
       },
       "usage": {
+        "en": "Smooth the tangent on both sides of a node.",
         "fr": "Lisser la tangente de part et d’autre d’un nœud."
       },
       "keywords": {
@@ -1873,13 +1953,15 @@
     {
       "id": "stroke-outline",
       "labels": {
-        "en": "Stroke outline",
+        "en": "Outline stroke",
         "fr": "Vectoriser le trait"
       },
       "meaning": {
+        "en": "Turn the thickness of a stroke into an editable shape.",
         "fr": "Transformer l’épaisseur d’un trait en surface éditable."
       },
       "usage": {
+        "en": "Turn the thickness of a stroke into an editable shape.",
         "fr": "Transformer l’épaisseur d’un trait en surface éditable."
       },
       "keywords": {
@@ -1928,9 +2010,11 @@
         "fr": "Nuancier"
       },
       "meaning": {
+        "en": "Browse a set of colors.",
         "fr": "Parcourir un jeu de teintes."
       },
       "usage": {
+        "en": "Browse a set of colors.",
         "fr": "Parcourir un jeu de teintes."
       },
       "keywords": {
@@ -1964,9 +2048,11 @@
         "fr": "Curseur d’insertion"
       },
       "meaning": {
+        "en": "Place the insertion point in an editor.",
         "fr": "Positionner l’insertion dans un éditeur."
       },
       "usage": {
+        "en": "Place the insertion point in an editor.",
         "fr": "Positionner l’insertion dans un éditeur."
       },
       "keywords": {
@@ -2015,9 +2101,11 @@
         "fr": "Texte sur courbe"
       },
       "meaning": {
+        "en": "Set letters along a curve.",
         "fr": "Composer des lettres le long d’une courbe."
       },
       "usage": {
+        "en": "Set letters along a curve.",
         "fr": "Composer des lettres le long d’une courbe."
       },
       "keywords": {

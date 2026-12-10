@@ -14,7 +14,7 @@ import { loadRegistry } from '../src/registry.mjs'
 
 const S = 'stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="round"'
 const svg = (body) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">${body}</svg>`
-const concept = (id, related) => ({ id, labels: { en: id, fr: id }, meaning: { en: `Meaning of ${id}.` }, usage: { en: `Usage of ${id}.` }, keywords: { en: [id], fr: [id] }, synonyms: { en: [id], fr: [id] }, related: [related] })
+const concept = (id, related) => ({ id, labels: { en: id, fr: id }, meaning: { en: `Meaning of ${id}.`, fr: `Sens de ${id}.` }, usage: { en: `Usage of ${id}.`, fr: `Usage de ${id}.` }, keywords: { en: [id], fr: [id] }, synonyms: { en: [id], fr: [id] }, related: [related] })
 
 const root = mkdtempSync(join(tmpdir(), 'pictarel-fixture-'))
 after(() => rmSync(root, { recursive: true, force: true }))
@@ -178,6 +178,22 @@ test('catalog policy: reserved ids, unknown relations and label collisions are r
   const errors = checkRepository(root).errors.join('\n')
   assert.match(errors, /related concept missing-one does not exist/)
   assert.match(errors, /label collision \(en\) "alpha"/)
+  writeFileSync(file, original)
+  assert.deepEqual(checkRepository(root).errors, [])
+})
+
+test('catalog is bilingual: a meaning or usage missing in one locale is refused', () => {
+  const file = join(root, 'catalog/concepts/core.json')
+  const original = readFileSync(file, 'utf8')
+  const data = JSON.parse(original)
+  delete data.concepts[0].meaning.fr
+  data.concepts[1].usage.en = ' '
+  data.concepts[2].meaning.de = 'Bedeutung'
+  writeFileSync(file, json(data))
+  const errors = checkRepository(root).errors.join('\n')
+  assert.match(errors, /concept alpha: missing fr meaning/)
+  assert.match(errors, /concept beta: missing en usage/)
+  assert.match(errors, /concept gamma: meaning has unknown locale de/)
   writeFileSync(file, original)
   assert.deepEqual(checkRepository(root).errors, [])
 })

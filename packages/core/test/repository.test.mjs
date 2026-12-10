@@ -32,6 +32,30 @@ test('Registre holds 1 250 masters for 1 240 concepts in 37 families', () => {
   assert.deepEqual([...registre.derived.keys()].sort(), ['redo', 'refresh-sync-ccw'])
 })
 
+test('every concept is complete in English and French; French texts are kept', () => {
+  for (const [id, c] of concepts) {
+    for (const loc of ['en', 'fr']) {
+      for (const field of ['labels', 'meaning', 'usage']) assert.ok(c[field][loc]?.trim(), `${id} ${field}.${loc}`)
+      for (const field of ['keywords', 'synonyms']) assert.ok(c[field][loc]?.length, `${id} ${field}.${loc}`)
+    }
+    assert.notEqual(c.meaning.en, c.meaning.fr, `${id}: English meaning is a copy of the French one`)
+    assert.doesNotMatch(c.meaning.en + c.usage.en + c.labels.en, /—/, `${id}: em dash`)
+  }
+})
+
+test('icons.json carries bilingual meanings and the same capabilities as the framework packages', () => {
+  const out = buildDistribution(registry)
+  const { icons } = JSON.parse(out.get('registre/icons.json'))
+  assert.equal(icons.length, 1252)
+  assert.deepEqual(icons.filter((i) => i.bold).map((i) => i.name), [
+    'arrow-right', 'check', 'close-x', 'plus-add',
+    'status-blocked-cancelled--signal', 'status-error--signal', 'status-info--signal',
+    'status-live-pulse--signal', 'status-pending-review--signal', 'status-success--signal',
+  ].sort())
+  for (const i of icons) for (const loc of ['en', 'fr']) assert.ok(i.meaning[loc] && i.usage[loc], i.name)
+  assert.deepEqual(icons.filter((i) => i.derived).map((i) => [i.name, i.derived.from]), [['redo', 'undo'], ['refresh-sync-ccw', 'refresh-sync']])
+})
+
 test('every lot is registered and strictly complete: lots 1-3 and OS-01 to OS-44', () => {
   const lots = result.collections.find((c) => c.id === 'registre').lots
   assert.equal(lots.length, 47)

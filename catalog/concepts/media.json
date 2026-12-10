@@ -5,13 +5,15 @@
     {
       "id": "boom-mic",
       "labels": {
-        "en": "Boom mic",
+        "en": "Boom microphone",
         "fr": "Micro sur perche"
       },
       "meaning": {
+        "en": "Identify a boom-mounted sound recording microphone.",
         "fr": "Identifier un micro de prise de son sur perche."
       },
       "usage": {
+        "en": "Identify a boom-mounted sound recording microphone.",
         "fr": "Identifier un micro de prise de son sur perche."
       },
       "keywords": {
@@ -60,9 +62,11 @@
         "fr": "Réflecteur de plateau"
       },
       "meaning": {
+        "en": "Place a light bounce surface.",
         "fr": "Placer une surface de renvoi de lumière."
       },
       "usage": {
+        "en": "Place a light bounce surface.",
         "fr": "Placer une surface de renvoi de lumière."
       },
       "keywords": {
@@ -107,13 +111,15 @@
     {
       "id": "burst-shooting",
       "labels": {
-        "en": "Burst shooting",
+        "en": "Burst mode",
         "fr": "Rafale photo"
       },
       "meaning": {
+        "en": "Capture a series of photos in quick succession.",
         "fr": "Capturer une série de photos rapprochées."
       },
       "usage": {
+        "en": "Capture a series of photos in quick succession.",
         "fr": "Capturer une série de photos rapprochées."
       },
       "keywords": {
@@ -162,9 +168,11 @@
         "fr": "Chariot de caméra"
       },
       "meaning": {
+        "en": "Prepare a camera move on tracks.",
         "fr": "Préparer un déplacement de caméra sur rails."
       },
       "usage": {
+        "en": "Prepare a camera move on tracks.",
         "fr": "Préparer un déplacement de caméra sur rails."
       },
       "keywords": {
@@ -213,9 +221,11 @@
         "fr": "Flash photo"
       },
       "meaning": {
+        "en": "Adjust the external flash of a camera.",
         "fr": "Régler le flash externe d’un appareil."
       },
       "usage": {
+        "en": "Adjust the external flash of a camera.",
         "fr": "Régler le flash externe d’un appareil."
       },
       "keywords": {
@@ -260,13 +270,15 @@
     {
       "id": "camera-sensor",
       "labels": {
-        "en": "Camera sensor",
+        "en": "Image sensor",
         "fr": "Capteur photographique"
       },
       "meaning": {
+        "en": "View the format or status of the sensor.",
         "fr": "Consulter le format ou l’état du capteur."
       },
       "usage": {
+        "en": "View the format or status of the sensor.",
         "fr": "Consulter le format ou l’état du capteur."
       },
       "keywords": {
@@ -315,9 +327,11 @@
         "fr": "Trépied photo"
       },
       "meaning": {
+        "en": "Indicate a shot taken on a tripod.",
         "fr": "Signaler une prise de vue sur trépied."
       },
       "usage": {
+        "en": "Indicate a shot taken on a tripod.",
         "fr": "Signaler une prise de vue sur trépied."
       },
       "keywords": {
@@ -366,9 +380,11 @@
         "fr": "Clap de tournage"
       },
       "meaning": {
+        "en": "Identify a take in the bin.",
         "fr": "Identifier une prise dans le chutier."
       },
       "usage": {
+        "en": "Identify a take in the bin.",
         "fr": "Identifier une prise dans le chutier."
       },
       "keywords": {
@@ -402,9 +418,11 @@
         "fr": "Mire de barres"
       },
       "meaning": {
+        "en": "Show a reference test pattern on a monitor.",
         "fr": "Afficher une mire de référence sur un moniteur."
       },
       "usage": {
+        "en": "Show a reference test pattern on a monitor.",
         "fr": "Afficher une mire de référence sur un moniteur."
       },
       "keywords": {
@@ -453,9 +471,11 @@
         "fr": "Planche-contact"
       },
       "meaning": {
+        "en": "Browse the shots of a photo session.",
         "fr": "Parcourir les prises d’une séance photo."
       },
       "usage": {
+        "en": "Browse the shots of a photo session.",
         "fr": "Parcourir les prises d’une séance photo."
       },
       "keywords": {
@@ -504,9 +524,11 @@
         "fr": "Fondu enchaîné"
       },
       "meaning": {
+        "en": "Transition between two shots with a dissolve.",
         "fr": "Faire se succéder deux plans par un fondu."
       },
       "usage": {
+        "en": "Transition between two shots with a dissolve.",
         "fr": "Faire se succéder deux plans par un fondu."
       },
       "keywords": {
@@ -555,9 +577,11 @@
         "fr": "Égaliseur"
       },
       "meaning": {
+        "en": "Balance the level across audio bands.",
         "fr": "Répartir le niveau entre bandes audio."
       },
       "usage": {
+        "en": "Balance the level across audio bands.",
         "fr": "Répartir le niveau entre bandes audio."
       },
       "keywords": {
@@ -591,9 +615,11 @@
         "fr": "Correction d’exposition"
       },
       "meaning": {
+        "en": "Compensate for a scene that is too bright or too dark.",
         "fr": "Compenser une scène trop claire ou trop sombre."
       },
       "usage": {
+        "en": "Compensate for a scene that is too bright or too dark.",
         "fr": "Compenser une scène trop claire ou trop sombre."
       },
       "keywords": {
@@ -642,9 +668,11 @@
         "fr": "Cartouche argentique"
       },
       "meaning": {
+        "en": "Catalog a film roll before development.",
         "fr": "Classer une pellicule avant développement."
       },
       "usage": {
+        "en": "Catalog a film roll before development.",
         "fr": "Classer une pellicule avant développement."
       },
       "keywords": {
@@ -693,9 +721,11 @@
         "fr": "Raccord de pellicule"
       },
       "meaning": {
+        "en": "Mark a physical film splice.",
         "fr": "Marquer une jonction physique de pellicule."
       },
       "usage": {
+        "en": "Mark a physical film splice.",
         "fr": "Marquer une jonction physique de pellicule."
       },
       "keywords": {
@@ -744,9 +774,11 @@
         "fr": "Pellicule"
       },
       "meaning": {
+        "en": "Identify a video editing item.",
         "fr": "Identifier un élément de montage vidéo."
       },
       "usage": {
+        "en": "Identify a video editing item.",
         "fr": "Identifier un élément de montage vidéo."
       },
       "keywords": {
@@ -780,9 +812,11 @@
         "fr": "Repérage de netteté"
       },
       "meaning": {
+        "en": "Show the sharp edges in the viewfinder.",
         "fr": "Afficher les contours nets dans le viseur."
       },
       "usage": {
+        "en": "Show the sharp edges in the viewfinder.",
         "fr": "Afficher les contours nets dans le viseur."
       },
       "keywords": {
@@ -827,13 +861,15 @@
     {
       "id": "iris-aperture",
       "labels": {
-        "en": "Iris aperture",
+        "en": "Aperture",
         "fr": "Diaphragme"
       },
       "meaning": {
+        "en": "Adjust the lens aperture.",
         "fr": "Ajuster l’ouverture de l’objectif."
       },
       "usage": {
+        "en": "Adjust the lens aperture.",
         "fr": "Ajuster l’ouverture de l’objectif."
       },
       "keywords": {
@@ -882,9 +918,11 @@
         "fr": "Pare-soleil d’objectif"
       },
       "meaning": {
+        "en": "Identify the hood of a lens.",
         "fr": "Identifier le pare-soleil d’une optique."
       },
       "usage": {
+        "en": "Identify the hood of a lens.",
         "fr": "Identifier le pare-soleil d’une optique."
       },
       "keywords": {
@@ -933,9 +971,11 @@
         "fr": "Bandes cinéma"
       },
       "meaning": {
+        "en": "Preview the framing with horizontal bars.",
         "fr": "Prévisualiser le cadrage avec bandes horizontales."
       },
       "usage": {
+        "en": "Preview the framing with horizontal bars.",
         "fr": "Prévisualiser le cadrage avec bandes horizontales."
       },
       "keywords": {
@@ -984,9 +1024,11 @@
         "fr": "Note de musique"
       },
       "meaning": {
+        "en": "Identify a music track.",
         "fr": "Identifier une piste musicale."
       },
       "usage": {
+        "en": "Identify a music track.",
         "fr": "Identifier une piste musicale."
       },
       "keywords": {
@@ -1020,9 +1062,11 @@
         "fr": "Image dans l’image"
       },
       "meaning": {
+        "en": "Keep a player above the page.",
         "fr": "Conserver un lecteur au-dessus de la page."
       },
       "usage": {
+        "en": "Keep a player above the page.",
         "fr": "Conserver un lecteur au-dessus de la page."
       },
       "keywords": {
@@ -1056,9 +1100,11 @@
         "fr": "Balado"
       },
       "meaning": {
+        "en": "Show subscription-based spoken shows.",
         "fr": "Afficher les émissions parlées par abonnement."
       },
       "usage": {
+        "en": "Show subscription-based spoken shows.",
         "fr": "Afficher les émissions parlées par abonnement."
       },
       "keywords": {
@@ -1092,9 +1138,11 @@
         "fr": "Enregistrer le son"
       },
       "meaning": {
+        "en": "Start an audio recording.",
         "fr": "Lancer une capture audio."
       },
       "usage": {
+        "en": "Start an audio recording.",
         "fr": "Lancer une capture audio."
       },
       "keywords": {
@@ -1124,13 +1172,15 @@
     {
       "id": "record-disc",
       "labels": {
-        "en": "Record disc",
+        "en": "Vinyl record",
         "fr": "Disque vinyle"
       },
       "meaning": {
+        "en": "Browse albums on analog media.",
         "fr": "Parcourir les albums sur support analogique."
       },
       "usage": {
+        "en": "Browse albums on analog media.",
         "fr": "Parcourir les albums sur support analogique."
       },
       "keywords": {
@@ -1160,13 +1210,15 @@
     {
       "id": "safe-title",
       "labels": {
-        "en": "Safe title",
+        "en": "Title safe area",
         "fr": "Zone sûre de titrage"
       },
       "meaning": {
+        "en": "Check the title safe margins for broadcast.",
         "fr": "Vérifier les marges de titrage à la diffusion."
       },
       "usage": {
+        "en": "Check the title safe margins for broadcast.",
         "fr": "Vérifier les marges de titrage à la diffusion."
       },
       "keywords": {
@@ -1215,9 +1267,11 @@
         "fr": "Lecture aléatoire"
       },
       "meaning": {
+        "en": "Shuffle the play queue.",
         "fr": "Mélanger la file de lecture."
       },
       "usage": {
+        "en": "Shuffle the play queue.",
         "fr": "Mélanger la file de lecture."
       },
       "keywords": {
@@ -1247,13 +1301,15 @@
     {
       "id": "skip-next",
       "labels": {
-        "en": "Skip next",
+        "en": "Next track",
         "fr": "Piste suivante"
       },
       "meaning": {
+        "en": "Skip to the next track.",
         "fr": "Passer à la piste suivante."
       },
       "usage": {
+        "en": "Skip to the next track.",
         "fr": "Passer à la piste suivante."
       },
       "keywords": {
@@ -1283,13 +1339,15 @@
     {
       "id": "skip-previous",
       "labels": {
-        "en": "Skip previous",
+        "en": "Previous track",
         "fr": "Piste précédente"
       },
       "meaning": {
+        "en": "Go back to the previous track.",
         "fr": "Revenir à la piste précédente."
       },
       "usage": {
+        "en": "Go back to the previous track.",
         "fr": "Revenir à la piste précédente."
       },
       "keywords": {
@@ -1323,9 +1381,11 @@
         "fr": "Boîte à lumière"
       },
       "meaning": {
+        "en": "Position a diffused light on a set.",
         "fr": "Positionner une lumière diffuse sur un plateau."
       },
       "usage": {
+        "en": "Position a diffused light on a set.",
         "fr": "Positionner une lumière diffuse sur un plateau."
       },
       "keywords": {
@@ -1374,9 +1434,11 @@
         "fr": "Rampe de vitesse"
       },
       "meaning": {
+        "en": "Gradually change the playback speed between two points.",
         "fr": "Modifier progressivement la vitesse de lecture entre deux points."
       },
       "usage": {
+        "en": "Gradually change the playback speed between two points.",
         "fr": "Modifier progressivement la vitesse de lecture entre deux points."
       },
       "keywords": {
@@ -1425,9 +1487,11 @@
         "fr": "Écran partagé"
       },
       "meaning": {
+        "en": "Present two video sources at the same time.",
         "fr": "Présenter simultanément deux sources vidéo."
       },
       "usage": {
+        "en": "Present two video sources at the same time.",
         "fr": "Présenter simultanément deux sources vidéo."
       },
       "keywords": {
@@ -1476,9 +1540,11 @@
         "fr": "Téléprompteur"
       },
       "meaning": {
+        "en": "Prepare the reading of text facing the camera.",
         "fr": "Préparer la lecture du texte face caméra."
       },
       "usage": {
+        "en": "Prepare the reading of text facing the camera.",
         "fr": "Préparer la lecture du texte face caméra."
       },
       "keywords": {
@@ -1523,13 +1589,15 @@
     {
       "id": "trim-in",
       "labels": {
-        "en": "Trim in",
+        "en": "In point",
         "fr": "Point d’entrée"
       },
       "meaning": {
+        "en": "Set the first frame kept.",
         "fr": "Définir la première image retenue."
       },
       "usage": {
+        "en": "Set the first frame kept.",
         "fr": "Définir la première image retenue."
       },
       "keywords": {
@@ -1574,13 +1642,15 @@
     {
       "id": "trim-out",
       "labels": {
-        "en": "Trim out",
+        "en": "Out point",
         "fr": "Point de sortie"
       },
       "meaning": {
+        "en": "Set the last frame kept.",
         "fr": "Définir la dernière image retenue."
       },
       "usage": {
+        "en": "Set the last frame kept.",
         "fr": "Définir la dernière image retenue."
       },
       "keywords": {
@@ -1625,13 +1695,15 @@
     {
       "id": "volume-muted",
       "labels": {
-        "en": "Volume muted",
+        "en": "Muted",
         "fr": "Son coupé"
       },
       "meaning": {
+        "en": "Mute the audio output.",
         "fr": "Couper la sortie audio."
       },
       "usage": {
+        "en": "Mute the audio output.",
         "fr": "Couper la sortie audio."
       },
       "keywords": {
@@ -1665,9 +1737,11 @@
         "fr": "Forme d’onde"
       },
       "meaning": {
+        "en": "Examine the envelope of a recording.",
         "fr": "Examiner l’enveloppe d’un enregistrement."
       },
       "usage": {
+        "en": "Examine the envelope of a recording.",
         "fr": "Examiner l’enveloppe d’un enregistrement."
       },
       "keywords": {
@@ -1701,9 +1775,11 @@
         "fr": "Balance des blancs"
       },
       "meaning": {
+        "en": "Choose the neutral reference of a shot.",
         "fr": "Choisir la référence neutre d’une prise de vue."
       },
       "usage": {
+        "en": "Choose the neutral reference of a shot.",
         "fr": "Choisir la référence neutre d’une prise de vue."
       },
       "keywords": {

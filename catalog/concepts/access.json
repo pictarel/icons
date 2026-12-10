@@ -5,13 +5,15 @@
     {
       "id": "accessibility",
       "labels": {
-        "en": "Accessibility",
+        "en": "Accessibility options",
         "fr": "Options d’accessibilité"
       },
       "meaning": {
+        "en": "Open the accessibility options of an interface.",
         "fr": "Ouvrir les options d’accessibilité d’une interface."
       },
       "usage": {
+        "en": "Open the accessibility options of an interface.",
         "fr": "Ouvrir les options d’accessibilité d’une interface."
       },
       "keywords": {
@@ -45,9 +47,11 @@
         "fr": "Audiodescription"
       },
       "meaning": {
+        "en": "Turn on the track that describes visual elements.",
         "fr": "Activer la piste de description des éléments visuels."
       },
       "usage": {
+        "en": "Turn on the track that describes visual elements.",
         "fr": "Activer la piste de description des éléments visuels."
       },
       "keywords": {
@@ -82,9 +86,11 @@
         "fr": "Braille"
       },
       "meaning": {
+        "en": "Identify content transcribed into braille.",
         "fr": "Identifier un contenu transcrit en braille."
       },
       "usage": {
+        "en": "Identify content transcribed into braille.",
         "fr": "Identifier un contenu transcrit en braille."
       },
       "keywords": {
@@ -118,9 +124,11 @@
         "fr": "Sous-titres"
       },
       "meaning": {
+        "en": "Turn on the captions of a media item.",
         "fr": "Activer les sous-titres d’un média."
       },
       "usage": {
+        "en": "Turn on the captions of a media item.",
         "fr": "Activer les sous-titres d’un média."
       },
       "keywords": {
@@ -154,9 +162,11 @@
         "fr": "Contraste"
       },
       "meaning": {
+        "en": "Adjust the contrast of the interface.",
         "fr": "Ajuster le contraste de l’interface."
       },
       "usage": {
+        "en": "Adjust the contrast of the interface.",
         "fr": "Ajuster le contraste de l’interface."
       },
       "keywords": {
@@ -186,13 +196,15 @@
     {
       "id": "focus-ring",
       "labels": {
-        "en": "Focus ring",
+        "en": "Keyboard focus",
         "fr": "Focus clavier"
       },
       "meaning": {
+        "en": "Show which element will receive the next keyboard interaction.",
         "fr": "Indiquer l’élément qui recevra la prochaine interaction clavier."
       },
       "usage": {
+        "en": "Show which element will receive the next keyboard interaction.",
         "fr": "Indiquer l’élément qui recevra la prochaine interaction clavier."
       },
       "keywords": {
@@ -226,9 +238,11 @@
         "fr": "Navigation au clavier"
       },
       "meaning": {
+        "en": "Show the keyboard navigation commands.",
         "fr": "Afficher les commandes de navigation au clavier."
       },
       "usage": {
+        "en": "Show the keyboard navigation commands.",
         "fr": "Afficher les commandes de navigation au clavier."
       },
       "keywords": {
@@ -258,13 +272,15 @@
     {
       "id": "monochrome-mode",
       "labels": {
-        "en": "Monochrome mode",
+        "en": "Grayscale display",
         "fr": "Affichage en niveaux de gris"
       },
       "meaning": {
+        "en": "Preview an interface in grayscale.",
         "fr": "Prévisualiser une interface en niveaux de gris."
       },
       "usage": {
+        "en": "Preview an interface in grayscale.",
         "fr": "Prévisualiser une interface en niveaux de gris."
       },
       "keywords": {
@@ -298,9 +314,11 @@
         "fr": "Guide de lecture"
       },
       "meaning": {
+        "en": "Isolate one line to make text easier to follow.",
         "fr": "Isoler une ligne pour faciliter le suivi du texte."
       },
       "usage": {
+        "en": "Isolate one line to make text easier to follow.",
         "fr": "Isoler une ligne pour faciliter le suivi du texte."
       },
       "keywords": {
@@ -334,9 +352,11 @@
         "fr": "Mouvement réduit"
       },
       "meaning": {
+        "en": "Open the reduced motion preference.",
         "fr": "Accéder à la préférence de réduction des animations."
       },
       "usage": {
+        "en": "Open the reduced motion preference.",
         "fr": "Accéder à la préférence de réduction des animations."
       },
       "keywords": {
@@ -370,9 +390,11 @@
         "fr": "Lecteur d’écran"
       },
       "meaning": {
+        "en": "Open the screen reader speech settings.",
         "fr": "Ouvrir les réglages de restitution vocale de l’écran."
       },
       "usage": {
+        "en": "Open the screen reader speech settings.",
         "fr": "Ouvrir les réglages de restitution vocale de l’écran."
       },
       "keywords": {
@@ -406,9 +428,11 @@
         "fr": "Taille du texte"
       },
       "meaning": {
+        "en": "Adjust the text size independently of the overall zoom.",
         "fr": "Ajuster la taille du texte indépendamment du zoom global."
       },
       "usage": {
+        "en": "Adjust the text size independently of the overall zoom.",
         "fr": "Ajuster la taille du texte indépendamment du zoom global."
       },
       "keywords": {

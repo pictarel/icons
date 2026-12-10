@@ -9,9 +9,11 @@
         "fr": "Ceinture"
       },
       "meaning": {
+        "en": "Identify a belt and its buckle.",
         "fr": "Identifier une ceinture et sa boucle."
       },
       "usage": {
+        "en": "Identify a belt and its buckle.",
         "fr": "Identifier une ceinture et sa boucle."
       },
       "keywords": {
@@ -58,9 +60,11 @@
         "fr": "Botte"
       },
       "meaning": {
+        "en": "Catalog high-shaft footwear.",
         "fr": "Classer les chaussures à tige haute."
       },
       "usage": {
+        "en": "Catalog high-shaft footwear.",
         "fr": "Classer les chaussures à tige haute."
       },
       "keywords": {
@@ -107,9 +111,11 @@
         "fr": "Nœud papillon"
       },
       "meaning": {
+        "en": "Catalog a bow tie.",
         "fr": "Classer un nœud papillon."
       },
       "usage": {
+        "en": "Catalog a bow tie.",
         "fr": "Classer un nœud papillon."
       },
       "keywords": {
@@ -150,13 +156,15 @@
     {
       "id": "button-fastener",
       "labels": {
-        "en": "Button fastener",
+        "en": "Sew-on button",
         "fr": "Bouton à coudre"
       },
       "meaning": {
+        "en": "Choose a fastening button.",
         "fr": "Choisir un bouton de fermeture."
       },
       "usage": {
+        "en": "Choose a fastening button.",
         "fr": "Choisir un bouton de fermeture."
       },
       "keywords": {
@@ -203,9 +211,11 @@
         "fr": "Casquette"
       },
       "meaning": {
+        "en": "Identify a peaked cap.",
         "fr": "Identifier une casquette à visière."
       },
       "usage": {
+        "en": "Identify a peaked cap.",
         "fr": "Identifier une casquette à visière."
       },
       "keywords": {
@@ -252,9 +262,11 @@
         "fr": "Robe"
       },
       "meaning": {
+        "en": "Catalog a dress in a clothing catalog.",
         "fr": "Classer une robe dans un catalogue de vêtements."
       },
       "usage": {
+        "en": "Catalog a dress in a clothing catalog.",
         "fr": "Classer une robe dans un catalogue de vêtements."
       },
       "keywords": {
@@ -301,9 +313,11 @@
         "fr": "Rouleau de tissu"
       },
       "meaning": {
+        "en": "Identify a piece of fabric sold by the meter.",
         "fr": "Identifier une pièce de tissu vendue au mètre."
       },
       "usage": {
+        "en": "Identify a piece of fabric sold by the meter.",
         "fr": "Identifier une pièce de tissu vendue au mètre."
       },
       "keywords": {
@@ -350,9 +364,11 @@
         "fr": "Gant à doigts"
       },
       "meaning": {
+        "en": "Identify a pair of gloves.",
         "fr": "Identifier une paire de gants."
       },
       "usage": {
+        "en": "Identify a pair of gloves.",
         "fr": "Identifier une paire de gants."
       },
       "keywords": {
@@ -399,9 +415,11 @@
         "fr": "Sac à main"
       },
       "meaning": {
+        "en": "Distinguish a bag carried by hand.",
         "fr": "Distinguer un sac porté à la main."
       },
       "usage": {
+        "en": "Distinguish a bag carried by hand.",
         "fr": "Distinguer un sac porté à la main."
       },
       "keywords": {
@@ -447,9 +465,11 @@
         "fr": "Cintre"
       },
       "meaning": {
+        "en": "Locate a hanging space.",
         "fr": "Repérer un espace penderie."
       },
       "usage": {
+        "en": "Locate a hanging space.",
         "fr": "Repérer un espace penderie."
       },
       "keywords": {
@@ -496,9 +516,11 @@
         "fr": "Sweat à capuche"
       },
       "meaning": {
+        "en": "Identify a hooded sweatshirt.",
         "fr": "Identifier un sweat à capuche."
       },
       "usage": {
+        "en": "Identify a hooded sweatshirt.",
         "fr": "Identifier un sweat à capuche."
       },
       "keywords": {
@@ -545,9 +567,11 @@
         "fr": "Veste"
       },
       "meaning": {
+        "en": "Identify an open or zipped jacket.",
         "fr": "Identifier une veste ouverte ou zippée."
       },
       "usage": {
+        "en": "Identify an open or zipped jacket.",
         "fr": "Identifier une veste ouverte ou zippée."
       },
       "keywords": {
@@ -594,9 +618,11 @@
         "fr": "Cravate"
       },
       "meaning": {
+        "en": "Identify a necktie among accessories.",
         "fr": "Identifier une cravate dans les accessoires."
       },
       "usage": {
+        "en": "Identify a necktie among accessories.",
         "fr": "Identifier une cravate dans les accessoires."
       },
       "keywords": {
@@ -643,9 +669,11 @@
         "fr": "Épingle de sûreté"
       },
       "meaning": {
+        "en": "Identify a temporary textile fastener.",
         "fr": "Identifier une attache textile provisoire."
       },
       "usage": {
+        "en": "Identify a temporary textile fastener.",
         "fr": "Identifier une attache textile provisoire."
       },
       "keywords": {
@@ -690,9 +718,11 @@
         "fr": "Écharpe"
       },
       "meaning": {
+        "en": "Identify a textile neck accessory.",
         "fr": "Identifier un accessoire de cou en textile."
       },
       "usage": {
+        "en": "Identify a textile neck accessory.",
         "fr": "Identifier un accessoire de cou en textile."
       },
       "keywords": {
@@ -739,9 +769,11 @@
         "fr": "Aiguille à coudre"
       },
       "meaning": {
+        "en": "Identify a hand sewing needle.",
         "fr": "Identifier une aiguille de couture manuelle."
       },
       "usage": {
+        "en": "Identify a hand sewing needle.",
         "fr": "Identifier une aiguille de couture manuelle."
       },
       "keywords": {
@@ -786,9 +818,11 @@
         "fr": "Patron de couture"
       },
       "meaning": {
+        "en": "View the pieces of a sewing pattern.",
         "fr": "Consulter les pièces d’un patron textile."
       },
       "usage": {
+        "en": "View the pieces of a sewing pattern.",
         "fr": "Consulter les pièces d’un patron textile."
       },
       "keywords": {
@@ -835,9 +869,11 @@
         "fr": "Chemise"
       },
       "meaning": {
+        "en": "Catalog a collared shirt.",
         "fr": "Classer une chemise à col dans un catalogue."
       },
       "usage": {
+        "en": "Catalog a collared shirt.",
         "fr": "Classer une chemise à col dans un catalogue."
       },
       "keywords": {
@@ -880,13 +916,15 @@
     {
       "id": "shoe",
       "labels": {
-        "en": "Shoe",
+        "en": "Low shoe",
         "fr": "Chaussure basse"
       },
       "meaning": {
+        "en": "Identify city or sports shoes.",
         "fr": "Identifier des chaussures de ville ou de sport."
       },
       "usage": {
+        "en": "Identify city or sports shoes.",
         "fr": "Identifier des chaussures de ville ou de sport."
       },
       "keywords": {
@@ -933,9 +971,11 @@
         "fr": "Jupe"
       },
       "meaning": {
+        "en": "Catalog a skirt.",
         "fr": "Classer une jupe."
       },
       "usage": {
+        "en": "Catalog a skirt.",
         "fr": "Classer une jupe."
       },
       "keywords": {
@@ -982,9 +1022,11 @@
         "fr": "Chaussette"
       },
       "meaning": {
+        "en": "Catalog socks.",
         "fr": "Classer les chaussettes."
       },
       "usage": {
+        "en": "Catalog socks.",
         "fr": "Classer les chaussettes."
       },
       "keywords": {
@@ -1031,9 +1073,11 @@
         "fr": "Chapeau de soleil"
       },
       "meaning": {
+        "en": "Choose a wide-brimmed hat.",
         "fr": "Choisir un chapeau à large bord."
       },
       "usage": {
+        "en": "Choose a wide-brimmed hat.",
         "fr": "Choisir un chapeau à large bord."
       },
       "keywords": {
@@ -1080,9 +1124,11 @@
         "fr": "Bobine de fil"
       },
       "meaning": {
+        "en": "Identify the thread used on a piece of work.",
         "fr": "Identifier le fil utilisé sur un ouvrage."
       },
       "usage": {
+        "en": "Identify the thread used on a piece of work.",
         "fr": "Identifier le fil utilisé sur un ouvrage."
       },
       "keywords": {
@@ -1129,9 +1175,11 @@
         "fr": "Pantalon"
       },
       "meaning": {
+        "en": "Catalog long trousers.",
         "fr": "Classer un pantalon long."
       },
       "usage": {
+        "en": "Catalog long trousers.",
         "fr": "Classer un pantalon long."
       },
       "keywords": {
@@ -1178,9 +1226,11 @@
         "fr": "Fermeture à glissière"
       },
       "meaning": {
+        "en": "Identify a zip fastener.",
         "fr": "Identifier une fermeture zippée."
       },
       "usage": {
+        "en": "Identify a zip fastener.",
         "fr": "Identifier une fermeture zippée."
       },
       "keywords": {

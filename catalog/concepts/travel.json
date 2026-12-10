@@ -9,9 +9,11 @@
         "fr": "Climatisation"
       },
       "meaning": {
+        "en": "Filter air-conditioned accommodation.",
         "fr": "Filtrer les hébergements climatisés."
       },
       "usage": {
+        "en": "Filter air-conditioned accommodation.",
         "fr": "Filtrer les hébergements climatisés."
       },
       "keywords": {
@@ -58,9 +60,11 @@
         "fr": "Tapis à bagages"
       },
       "meaning": {
+        "en": "Find the baggage delivery point.",
         "fr": "Retrouver le point de livraison des bagages."
       },
       "usage": {
+        "en": "Find the baggage delivery point.",
         "fr": "Retrouver le point de livraison des bagages."
       },
       "keywords": {
@@ -107,9 +111,11 @@
         "fr": "Baignoire"
       },
       "meaning": {
+        "en": "Select a room with a bathtub.",
         "fr": "Sélectionner une chambre équipée d’une baignoire."
       },
       "usage": {
+        "en": "Select a room with a bathtub.",
         "fr": "Sélectionner une chambre équipée d’une baignoire."
       },
       "keywords": {
@@ -156,9 +162,11 @@
         "fr": "Carte d’embarquement"
       },
       "meaning": {
+        "en": "Present an air boarding pass.",
         "fr": "Présenter un titre d’embarquement aérien."
       },
       "usage": {
+        "en": "Present an air boarding pass.",
         "fr": "Présenter un titre d’embarquement aérien."
       },
       "keywords": {
@@ -205,9 +213,11 @@
         "fr": "Petit-déjeuner"
       },
       "meaning": {
+        "en": "Indicate that breakfast is included.",
         "fr": "Indiquer un petit-déjeuner compris."
       },
       "usage": {
+        "en": "Indicate that breakfast is included.",
         "fr": "Indiquer un petit-déjeuner compris."
       },
       "keywords": {
@@ -250,13 +260,15 @@
     {
       "id": "bunk-bed",
       "labels": {
-        "en": "Bunk bed",
+        "en": "Bunk beds",
         "fr": "Lits superposés"
       },
       "meaning": {
+        "en": "Choose a dormitory bed.",
         "fr": "Choisir un couchage en dortoir."
       },
       "usage": {
+        "en": "Choose a dormitory bed.",
         "fr": "Choisir un couchage en dortoir."
       },
       "keywords": {
@@ -303,9 +315,11 @@
         "fr": "Feu de camp"
       },
       "meaning": {
+        "en": "Locate an authorized fire area.",
         "fr": "Repérer une aire de feu autorisée."
       },
       "usage": {
+        "en": "Locate an authorized fire area.",
         "fr": "Repérer une aire de feu autorisée."
       },
       "keywords": {
@@ -352,9 +366,11 @@
         "fr": "Camping"
       },
       "meaning": {
+        "en": "Locate a camping pitch.",
         "fr": "Localiser un emplacement de camping."
       },
       "usage": {
+        "en": "Locate a camping pitch.",
         "fr": "Localiser un emplacement de camping."
       },
       "keywords": {
@@ -397,13 +413,15 @@
     {
       "id": "concierge-cart",
       "labels": {
-        "en": "Concierge cart",
+        "en": "Luggage cart",
         "fr": "Chariot à bagages"
       },
       "meaning": {
+        "en": "Request luggage transport at the hotel.",
         "fr": "Demander le transport de bagages à l’hôtel."
       },
       "usage": {
+        "en": "Request luggage transport at the hotel.",
         "fr": "Demander le transport de bagages à l’hôtel."
       },
       "keywords": {
@@ -450,9 +468,11 @@
         "fr": "Douane"
       },
       "meaning": {
+        "en": "Identify a customs declaration point.",
         "fr": "Identifier un point de déclaration douanière."
       },
       "usage": {
+        "en": "Identify a customs declaration point.",
         "fr": "Identifier un point de déclaration douanière."
       },
       "keywords": {
@@ -499,9 +519,11 @@
         "fr": "Ne pas déranger"
       },
       "meaning": {
+        "en": "Request privacy in a room.",
         "fr": "Demander la tranquillité dans une chambre."
       },
       "usage": {
+        "en": "Request privacy in a room.",
         "fr": "Demander la tranquillité dans une chambre."
       },
       "keywords": {
@@ -548,9 +570,11 @@
         "fr": "Lit double"
       },
       "meaning": {
+        "en": "Choose a room for two people.",
         "fr": "Choisir une chambre pour deux personnes."
       },
       "usage": {
+        "en": "Choose a room for two people.",
         "fr": "Choisir une chambre pour deux personnes."
       },
       "keywords": {
@@ -597,9 +621,11 @@
         "fr": "Sèche-cheveux"
       },
       "meaning": {
+        "en": "Indicate a hair dryer in the room.",
         "fr": "Indiquer un appareil de séchage dans la chambre."
       },
       "usage": {
+        "en": "Indicate a hair dryer in the room.",
         "fr": "Indiquer un appareil de séchage dans la chambre."
       },
       "keywords": {
@@ -646,9 +672,11 @@
         "fr": "Hôtel"
       },
       "meaning": {
+        "en": "Identify an accommodation establishment.",
         "fr": "Identifier un établissement d’hébergement."
       },
       "usage": {
+        "en": "Identify an accommodation establishment.",
         "fr": "Identifier un établissement d’hébergement."
       },
       "keywords": {
@@ -695,9 +723,11 @@
         "fr": "Service de blanchisserie"
       },
       "meaning": {
+        "en": "Request laundry washing.",
         "fr": "Demander le lavage du linge."
       },
       "usage": {
+        "en": "Request laundry washing.",
         "fr": "Demander le lavage du linge."
       },
       "keywords": {
@@ -744,9 +774,11 @@
         "fr": "Consigne à bagages"
       },
       "meaning": {
+        "en": "Locate a luggage locker at a station or hotel.",
         "fr": "Localiser une consigne en gare ou à l’hôtel."
       },
       "usage": {
+        "en": "Locate a luggage locker at a station or hotel.",
         "fr": "Localiser une consigne en gare ou à l’hôtel."
       },
       "keywords": {
@@ -793,9 +825,11 @@
         "fr": "Passeport"
       },
       "meaning": {
+        "en": "Identify the required travel document.",
         "fr": "Identifier le document de voyage requis."
       },
       "usage": {
+        "en": "Identify the required travel document.",
         "fr": "Identifier le document de voyage requis."
       },
       "keywords": {
@@ -842,9 +876,11 @@
         "fr": "Table de pique-nique"
       },
       "meaning": {
+        "en": "Locate a picnic area.",
         "fr": "Localiser une aire de pique-nique."
       },
       "usage": {
+        "en": "Locate a picnic area.",
         "fr": "Localiser une aire de pique-nique."
       },
       "keywords": {
@@ -887,13 +923,15 @@
     {
       "id": "pool-ladder",
       "labels": {
-        "en": "Pool ladder",
+        "en": "Swimming pool",
         "fr": "Piscine"
       },
       "meaning": {
+        "en": "Locate a pool open to guests.",
         "fr": "Repérer une piscine ouverte aux voyageurs."
       },
       "usage": {
+        "en": "Locate a pool open to guests.",
         "fr": "Repérer une piscine ouverte aux voyageurs."
       },
       "keywords": {
@@ -936,13 +974,15 @@
     {
       "id": "reception-desk",
       "labels": {
-        "en": "Reception desk",
+        "en": "Hotel reception",
         "fr": "Accueil hôtelier"
       },
       "meaning": {
+        "en": "Locate the reception desk.",
         "fr": "Repérer le comptoir d’accueil."
       },
       "usage": {
+        "en": "Locate the reception desk.",
         "fr": "Repérer le comptoir d’accueil."
       },
       "keywords": {
@@ -985,13 +1025,15 @@
     {
       "id": "room-cleaning",
       "labels": {
-        "en": "Room cleaning",
+        "en": "Housekeeping",
         "fr": "Ménage de chambre"
       },
       "meaning": {
+        "en": "Schedule the housekeeping service.",
         "fr": "Programmer le passage du service de ménage."
       },
       "usage": {
+        "en": "Schedule the housekeeping service.",
         "fr": "Programmer le passage du service de ménage."
       },
       "keywords": {
@@ -1034,13 +1076,15 @@
     {
       "id": "room-keycard",
       "labels": {
-        "en": "Room keycard",
+        "en": "Room key card",
         "fr": "Carte de chambre"
       },
       "meaning": {
+        "en": "Identify a room access card.",
         "fr": "Identifier une carte d’accès à la chambre."
       },
       "usage": {
+        "en": "Identify a room access card.",
         "fr": "Identifier une carte d’accès à la chambre."
       },
       "keywords": {
@@ -1087,9 +1131,11 @@
         "fr": "Clochette d’accueil"
       },
       "meaning": {
+        "en": "Call the front desk staff.",
         "fr": "Appeler le personnel d’accueil."
       },
       "usage": {
+        "en": "Call the front desk staff.",
         "fr": "Appeler le personnel d’accueil."
       },
       "keywords": {
@@ -1136,9 +1182,11 @@
         "fr": "Douche"
       },
       "meaning": {
+        "en": "Indicate an available shower.",
         "fr": "Indiquer une douche disponible."
       },
       "usage": {
+        "en": "Indicate an available shower.",
         "fr": "Indiquer une douche disponible."
       },
       "keywords": {
@@ -1185,9 +1233,11 @@
         "fr": "Carnet de voyage"
       },
       "meaning": {
+        "en": "Group the stages and bookings of a trip.",
         "fr": "Regrouper les étapes et réservations d’un voyage."
       },
       "usage": {
+        "en": "Group the stages and bookings of a trip.",
         "fr": "Regrouper les étapes et réservations d’un voyage."
       },
       "keywords": {

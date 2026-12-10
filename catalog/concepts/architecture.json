@@ -9,9 +9,11 @@
         "fr": "Gaine de ventilation"
       },
       "meaning": {
+        "en": "Identify an air passage in the building.",
         "fr": "Identifier un passage d’air dans le bâtiment."
       },
       "usage": {
+        "en": "Identify an air passage in the building.",
         "fr": "Identifier un passage d’air dans le bâtiment."
       },
       "keywords": {
@@ -54,13 +56,15 @@
     {
       "id": "brickwork",
       "labels": {
-        "en": "Brickwork",
+        "en": "Brick wall",
         "fr": "Mur de briques"
       },
       "meaning": {
+        "en": "Indicate brick masonry.",
         "fr": "Indiquer une maçonnerie en briques."
       },
       "usage": {
+        "en": "Indicate brick masonry.",
         "fr": "Indiquer une maçonnerie en briques."
       },
       "keywords": {
@@ -107,9 +111,11 @@
         "fr": "Coupe du bâtiment"
       },
       "meaning": {
+        "en": "Read a vertical section of a building.",
         "fr": "Lire une coupe verticale de bâtiment."
       },
       "usage": {
+        "en": "Read a vertical section of a building.",
         "fr": "Lire une coupe verticale de bâtiment."
       },
       "keywords": {
@@ -152,13 +158,15 @@
     {
       "id": "column-pillar",
       "labels": {
-        "en": "Column pillar",
+        "en": "Load-bearing column",
         "fr": "Poteau porteur"
       },
       "meaning": {
+        "en": "Locate a vertical structural support.",
         "fr": "Repérer un appui vertical structurel."
       },
       "usage": {
+        "en": "Locate a vertical structural support.",
         "fr": "Repérer un appui vertical structurel."
       },
       "keywords": {
@@ -205,9 +213,11 @@
         "fr": "Bétonnière"
       },
       "meaning": {
+        "en": "Identify a machine that prepares concrete.",
         "fr": "Identifier une machine de préparation du béton."
       },
       "usage": {
+        "en": "Identify a machine that prepares concrete.",
         "fr": "Identifier une machine de préparation du béton."
       },
       "keywords": {
@@ -254,9 +264,11 @@
         "fr": "Sens d’ouverture"
       },
       "meaning": {
+        "en": "Read the swing of a door on a plan.",
         "fr": "Lire le débattement d’une porte sur plan."
       },
       "usage": {
+        "en": "Read the swing of a door on a plan.",
         "fr": "Lire le débattement d’une porte sur plan."
       },
       "keywords": {
@@ -299,13 +311,15 @@
     {
       "id": "drain",
       "labels": {
-        "en": "Drain",
+        "en": "Floor drain",
         "fr": "Évacuation au sol"
       },
       "meaning": {
+        "en": "Locate a floor drain.",
         "fr": "Localiser une évacuation au sol."
       },
       "usage": {
+        "en": "Locate a floor drain.",
         "fr": "Localiser une évacuation au sol."
       },
       "keywords": {
@@ -352,9 +366,11 @@
         "fr": "Ascenseur"
       },
       "meaning": {
+        "en": "Indicate vertical circulation by car.",
         "fr": "Indiquer la circulation verticale par cabine."
       },
       "usage": {
+        "en": "Indicate vertical circulation by car.",
         "fr": "Indiquer la circulation verticale par cabine."
       },
       "keywords": {
@@ -401,9 +417,11 @@
         "fr": "Pelle mécanique"
       },
       "meaning": {
+        "en": "Identify an earthmoving machine.",
         "fr": "Identifier un engin de terrassement."
       },
       "usage": {
+        "en": "Identify an earthmoving machine.",
         "fr": "Identifier un engin de terrassement."
       },
       "keywords": {
@@ -450,9 +468,11 @@
         "fr": "Plan d’étage"
       },
       "meaning": {
+        "en": "Explore the layout of rooms.",
         "fr": "Explorer la distribution des pièces."
       },
       "usage": {
+        "en": "Explore the layout of rooms.",
         "fr": "Explorer la distribution des pièces."
       },
       "keywords": {
@@ -499,9 +519,11 @@
         "fr": "Carrelage"
       },
       "meaning": {
+        "en": "Locate a tiled floor finish.",
         "fr": "Repérer une finition de sol par carreaux."
       },
       "usage": {
+        "en": "Locate a tiled floor finish.",
         "fr": "Repérer une finition de sol par carreaux."
       },
       "keywords": {
@@ -548,9 +570,11 @@
         "fr": "Cloison"
       },
       "meaning": {
+        "en": "Mark an interior partition.",
         "fr": "Délimiter une séparation intérieure."
       },
       "usage": {
+        "en": "Mark an interior partition.",
         "fr": "Délimiter une séparation intérieure."
       },
       "keywords": {
@@ -595,9 +619,11 @@
         "fr": "Fil à plomb"
       },
       "meaning": {
+        "en": "Check that a wall is plumb.",
         "fr": "Vérifier la verticalité d’une paroi."
       },
       "usage": {
+        "en": "Check that a wall is plumb.",
         "fr": "Vérifier la verticalité d’une paroi."
       },
       "keywords": {
@@ -640,13 +666,15 @@
     {
       "id": "ramp",
       "labels": {
-        "en": "Ramp",
+        "en": "Access ramp",
         "fr": "Rampe d’accès"
       },
       "meaning": {
+        "en": "Locate a gently sloping access.",
         "fr": "Repérer un accès en pente douce."
       },
       "usage": {
+        "en": "Locate a gently sloping access.",
         "fr": "Repérer un accès en pente douce."
       },
       "keywords": {
@@ -693,9 +721,11 @@
         "fr": "Ferme de charpente"
       },
       "meaning": {
+        "en": "Identify the triangulated structure of a roof.",
         "fr": "Identifier la structure triangulée d’une toiture."
       },
       "usage": {
+        "en": "Identify the triangulated structure of a roof.",
         "fr": "Identifier la structure triangulée d’une toiture."
       },
       "keywords": {
@@ -736,13 +766,15 @@
     {
       "id": "scaffold",
       "labels": {
-        "en": "Scaffold",
+        "en": "Scaffolding",
         "fr": "Échafaudage"
       },
       "meaning": {
+        "en": "Identify a temporary working structure.",
         "fr": "Identifier une structure de travail temporaire."
       },
       "usage": {
+        "en": "Identify a temporary working structure.",
         "fr": "Identifier une structure de travail temporaire."
       },
       "keywords": {
@@ -789,9 +821,11 @@
         "fr": "Porte coulissante"
       },
       "meaning": {
+        "en": "Identify an opening that slides.",
         "fr": "Identifier une ouverture par translation."
       },
       "usage": {
+        "en": "Identify an opening that slides.",
         "fr": "Identifier une ouverture par translation."
       },
       "keywords": {
@@ -838,9 +872,11 @@
         "fr": "Niveau à bulle"
       },
       "meaning": {
+        "en": "Check that a structure is level.",
         "fr": "Vérifier l’horizontalité d’un ouvrage."
       },
       "usage": {
+        "en": "Check that a structure is level.",
         "fr": "Vérifier l’horizontalité d’un ouvrage."
       },
       "keywords": {
@@ -887,9 +923,11 @@
         "fr": "Escalier"
       },
       "meaning": {
+        "en": "Indicate a change of level by steps.",
         "fr": "Indiquer un changement de niveau par marches."
       },
       "usage": {
+        "en": "Indicate a change of level by steps.",
         "fr": "Indiquer un changement de niveau par marches."
       },
       "keywords": {
@@ -932,13 +970,15 @@
     {
       "id": "steel-beam",
       "labels": {
-        "en": "Steel beam",
+        "en": "Steel I-beam",
         "fr": "Poutrelle en I"
       },
       "meaning": {
+        "en": "Identify a structural steel section.",
         "fr": "Identifier un profilé structurel métallique."
       },
       "usage": {
+        "en": "Identify a structural steel section.",
         "fr": "Identifier un profilé structurel métallique."
       },
       "keywords": {
@@ -981,13 +1021,15 @@
     {
       "id": "survey-tripod",
       "labels": {
-        "en": "Survey tripod",
+        "en": "Surveying instrument",
         "fr": "Station topographique"
       },
       "meaning": {
+        "en": "Survey points on a site.",
         "fr": "Relever les points d’un terrain."
       },
       "usage": {
+        "en": "Survey points on a site.",
         "fr": "Relever les points d’un terrain."
       },
       "keywords": {
@@ -1034,9 +1076,11 @@
         "fr": "Mètre ruban"
       },
       "meaning": {
+        "en": "Measure a length on site.",
         "fr": "Mesurer une longueur sur chantier."
       },
       "usage": {
+        "en": "Measure a length on site.",
         "fr": "Mesurer une longueur sur chantier."
       },
       "keywords": {
@@ -1083,9 +1127,11 @@
         "fr": "Truelle"
       },
       "meaning": {
+        "en": "Identify a tool for laying mortar.",
         "fr": "Identifier un outil de pose de mortier."
       },
       "usage": {
+        "en": "Identify a tool for laying mortar.",
         "fr": "Identifier un outil de pose de mortier."
       },
       "keywords": {
@@ -1128,13 +1174,15 @@
     {
       "id": "water-pipe",
       "labels": {
-        "en": "Water pipe",
+        "en": "Pipe elbow",
         "fr": "Conduite coudée"
       },
       "meaning": {
+        "en": "Locate a right-angle fitting.",
         "fr": "Repérer un raccord à angle droit."
       },
       "usage": {
+        "en": "Locate a right-angle fitting.",
         "fr": "Repérer un raccord à angle droit."
       },
       "keywords": {
@@ -1177,13 +1225,15 @@
     {
       "id": "window-opening",
       "labels": {
-        "en": "Window opening",
+        "en": "Casement window",
         "fr": "Fenêtre battante"
       },
       "meaning": {
+        "en": "Choose a casement window.",
         "fr": "Choisir une menuiserie à ouverture battante."
       },
       "usage": {
+        "en": "Choose a casement window.",
         "fr": "Choisir une menuiserie à ouverture battante."
       },
       "keywords": {
