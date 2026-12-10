@@ -44,7 +44,7 @@ No new service is introduced: the existing reverse proxy, certificate client, lo
 ## HTTPS, compression, cache, headers
 
 - **HTTPS**: certificate from the server's existing ACME client (nginx) or Caddy's automatic HTTPS. HTTP redirects to HTTPS; HSTS one year.
-- **Compression**: precompressed in CI (Brotli 11, gzip 9), served with `brotli_static`/`gzip_static` (nginx) or `precompressed br gzip` (Caddy). Nothing is compressed per request.
+- **Compression**: precompressed in CI (Brotli 11, gzip 9), served with `brotli_static`/`gzip_static` (nginx) or `precompressed br gzip` (Caddy). Nothing is compressed per request. On the production server as inspected, nginx has no Brotli module: gzip is served there (see the inspection result below).
 - **Cache**:
 
   | Path | Cache-Control | Why |
@@ -58,7 +58,7 @@ No new service is introduced: the existing reverse proxy, certificate client, lo
 
 ## Logs and monitoring
 
-- **Access log**: JSON, one file per virtual host; the client address is truncated (last IPv4 octet, last 80 bits of IPv6). Proposed retention 14 days (Caddy `roll_keep_for`, or the existing logrotate rule for nginx). No cookie is set; there is no analytics script.
+- **Access log**: JSON, one file per virtual host; the client address is truncated (last IPv4 octet, last 80 bits of IPv6). Retention: the existing nginx logrotate rule, which already covers `/var/log/nginx/*.log` (daily, 52 rotations, compressed); a second rule for the same files would conflict. Shorter retention for Pictarel alone would need its logs outside that pattern: an owner decision. No cookie is set; there is no analytics script.
 - **Error log**: separate file, level `warn`.
 - **Deploy log**: `/srv/pictarel/deploy.log`, one line per receive, activate, rollback and prune.
 - **Monitoring**, with the existing monitoring service: an HTTPS probe of `/release.json` (expects 200 and the live commit), of `/` and of `/fr/` (200, `strict-transport-security` present); certificate expiry; the 5xx rate from the access log (a static site should have none). No agent is added.
@@ -76,6 +76,23 @@ When SSH access to the production server works again, these checks confirm the s
 
 The result is recorded in this document before any change is proposed.
 
+### Result of the inspection (2026-12-10, read only)
+
+Nothing was changed on the server. Host names and addresses of the other services are deliberately not recorded here.
+
+| Check | Observed | Consequence for Pictarel |
+|---|---|---|
+| Reverse proxy | nginx 1.30.8 active on 80 and 443, one file per site in `sites-enabled` (31 sites); Caddy 2.6.2 installed but inactive | Use `tools/deploy/nginx/pictarel.conf` as one more file in `sites-enabled`; the Caddyfile stays an alternative, not used here |
+| nginx modules | `gzip_static`, HTTP/2 and HTTP/3 built in; no `ngx_brotli` loaded | `brotli_static` commented out in the configuration; the `.gz` files are served, the `.br` files are unused until the module is added (owner decision) |
+| Certificates | certbot, renewed by `certbot.timer`; sites include a shared ACME snippet (webroot `/var/www/certbot`) and certbot's shared TLS options | The configuration includes the same snippet and options; the certificate is requested with certbot's webroot mode, like the other sites |
+| Logs | logrotate rule for `/var/log/nginx/*.log`: daily, 52 rotations, compressed | Pictarel's two log files fall under it; no new rule |
+| Monitoring | monitoring and error-tracking dashboards are served as sites of the same nginx; no host agent runs as a systemd service | An external availability check on `/release.json` is enough; nothing to install for Pictarel |
+| Worker user | nginx workers run as `www-data` | Releases are made world-readable by the release script (`a+rX`); nothing to add |
+| SSH daemon | password login off, root by key only, `AcceptEnv LANG LC_*`, `PermitUserEnvironment` not enabled, no `AllowUsers`/`AllowGroups` | The deploy key's `restrict` and forced command take effect; the script ignores the environment anyway |
+| Other applications | several static roots and service directories are world-readable (`755`), one is root-only (`750`); `/srv/pictarel` does not exist yet | A `pictarel` user could read world-readable files of other sites with a shell. Isolation therefore rests on the deploy key having no shell (`restrict,command=...`), and on that user being in no group of another service (`useradd --system`, no supplementary group). Tightening the other applications' modes is outside Pictarel's scope |
+| Resources | 8 CPU, 24 GB RAM, 120 GB free on `/`; high load average at inspection time (24 on 8 CPU) | A release is about 30 MiB and serving static files costs little; the load comes from other services and is noted for the owners |
+
+
 ## Server setup (owner action, once)
 
 Nothing below has been done; each step changes the production server and needs the owners' go-ahead.
@@ -84,7 +101,7 @@ Nothing below has been done; each step changes the production server and needs t
 2. `useradd --system --create-home --shell /bin/bash pictarel`; `install -d -o pictarel -g pictarel -m 755 /srv/pictarel`.
 3. `install -o root -g root -m 755 tools/deploy/pictarel-release.sh /usr/local/bin/pictarel-release`.
 4. Generate the deploy key pair off the server; put the public key in `~pictarel/.ssh/authorized_keys` with `restrict,command="/usr/local/bin/pictarel-release"`.
-5. Web server: copy `tools/deploy/nginx/pictarel.conf` to the sites directory and `pictarel-headers.conf` to `/etc/nginx/snippets/` (or the Caddy block), replace `portal.example.org`, obtain the certificate with the existing ACME client, `nginx -t` then reload.
+5. Web server (nginx, as on the production server): copy `pictarel-headers.conf` to `/etc/nginx/snippets/`; put `tools/deploy/nginx/pictarel.conf` in `sites-available` with `portal.example.org` replaced. The certificate does not exist yet, so the HTTPS block cannot load at first: enable the port 80 block alone (`map`, `log_format` and the first `server`), `nginx -t`, reload; run `certbot certonly --webroot -w /var/www/certbot -d <host>` like the other sites; then enable the full file, `nginx -t`, reload. `nginx -t` failing leaves the running configuration untouched: never reload without it.
 6. GitHub: environment `portal-production` (required reviewers, branch `main` only) with secrets `PORTAL_DEPLOY_KEY` (private key) and `PORTAL_KNOWN_HOSTS` (the server's `ssh-keyscan` line, checked against the server's fingerprint); repository variables `PORTAL_SITE` (`https://<host>`), `PORTAL_DEPLOY_HOST`, `PORTAL_DEPLOY_USER` (`pictarel`).
 7. Dry run: dispatch `portal-server.yml` with `build` and inspect the artifact. Then a first `deploy` once publication is authorized.
 

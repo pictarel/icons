@@ -69,11 +69,12 @@ State read on 2026-12-10: public repository; no branch protection on `main`; one
 
 From [hosting.md](hosting.md). Each line changes the production server: owner action, after the go-ahead. Nothing is installed today.
 
+- [x] Read-only inspection of the server (2026-12-10): nginx, certbot, logrotate, SSH daemon and isolation checked; configuration adjusted to it ([hosting.md](hosting.md#result-of-the-inspection-2026-12-10-read-only)). Nothing changed on the server.
 - [ ] Host name chosen: a subdomain of the company domain at first; DNS record created.
 - [ ] System user `pictarel` and `/srv/pictarel`; `pictarel-release` installed in `/usr/local/bin`.
 - [ ] Deploy key installed with `restrict,command="/usr/local/bin/pictarel-release"`; its host key fingerprint checked before it goes into `PORTAL_KNOWN_HOSTS`.
-- [ ] Virtual host from `tools/deploy/nginx/` or `tools/deploy/caddy/`, certificate from the existing ACME client, configuration test passed, reload.
-- [ ] Log retention set (14 days proposed) and the existing monitoring probing `/release.json`, `/`, `/fr/` and the certificate expiry.
+- [ ] Virtual host from `tools/deploy/nginx/` (the server runs nginx), certificate with certbot in webroot mode like the other sites, configuration test passed, reload.
+- [ ] Log retention: the existing nginx logrotate rule applies (52 days, compressed) unless the owners want shorter; the existing monitoring probing `/release.json`, `/`, `/fr/` and the certificate expiry.
 - [ ] `portal-server.yml` dispatched with `build` (no server change): artifact inspected.
 
 ## 6. npm settings
