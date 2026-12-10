@@ -88,7 +88,7 @@
       "unrendered": 0
     }
   ],
-  "registre_sha256": "de345729bf75409322d8af76215f7603e75069a90525797a7e8197f5a65e3d3c",
+  "registre_sha256": "e68c6c8e18d5143d511ce890177dff815266d7aef0981ca0449f4ca4d881dbf5",
   "measured": 1250,
   "unrendered": [],
   "distribution": {
@@ -96,15 +96,15 @@
     "p25": 0.845,
     "p50": 0.883,
     "p75": 0.917,
-    "p90": 0.947,
+    "p90": 0.946,
     "p99": 0.998
   },
   "counts": {
     "convention": 86,
-    "near": 4,
-    "marked": 18,
-    "close": 121,
-    "distinct": 1021
+    "near": 2,
+    "marked": 17,
+    "close": 120,
+    "distinct": 1025
   },
   "review": [
     {
@@ -126,32 +126,6 @@
       ]
     },
     {
-      "name": "mail-envelope",
-      "category": "near",
-      "top": 0.979,
-      "second": 0.923,
-      "matches": [
-        {
-          "library": "phosphor",
-          "icon": "assets/regular/envelope-simple.svg",
-          "score": 0.979
-        }
-      ]
-    },
-    {
-      "name": "trophy",
-      "category": "near",
-      "top": 0.971,
-      "second": 0.873,
-      "matches": [
-        {
-          "library": "material",
-          "icon": "outlined/trophy.svg",
-          "score": 0.971
-        }
-      ]
-    },
-    {
       "name": "manhole-cover",
       "category": "near",
       "top": 0.97,
@@ -166,19 +140,6 @@
           "library": "material",
           "icon": "outlined/home_mini-fill.svg",
           "score": 0.952
-        }
-      ]
-    },
-    {
-      "name": "mail-opened",
-      "category": "marked",
-      "top": 0.963,
-      "second": 0.9,
-      "matches": [
-        {
-          "library": "phosphor",
-          "icon": "assets/regular/envelope-open.svg",
-          "score": 0.963
         }
       ]
     },

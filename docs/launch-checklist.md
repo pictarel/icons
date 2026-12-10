@@ -18,7 +18,9 @@ Each line is enforced in CI on every pull request; "passing" means green on the 
 | Unit, property and pipeline tests, including hostile SVG mutations and path traversal | `npm test`, CI | passing |
 | SVG, React, Vue and Svelte distributions rebuilt identically and equal to the committed locks | CI | passing |
 | Consumer suite: packed tarballs in React, React 18, Next.js, Vue, Nuxt, Svelte, SvelteKit; four bundlers and tree-shaking; publint, Are the Types Wrong | CI `consumers` | passing |
-| Release rehearsal: exact tarball contents, identical bytes twice, no private resource, checksums; four tarballs identical across machines | CI `release-rehearsal`, independent rehearsal | passing; publication gate closed (expected) |
+| Release rehearsal: exact tarball contents, identical bytes twice, no private resource, checksums | CI `release-rehearsal` | passing; publication gate closed (expected) |
+| Four tarballs identical across machines, architectures and systems (Linux x86_64, Linux arm64, macOS arm64) | `verification.yml` | passing ([release.md](release.md#exercised-so-far)) |
+| Resemblance measured before and after the refinements in one environment; no icon entered review | `verification.yml`, `tools/review/resemblance-compare.mjs` | done ([review/resemblance.md](review/resemblance.md)) |
 | Portal built and audited at `/icons/` and `/`: CSP on every page, no third-party request, masters identical to the distribution, links and sitemap resolve | CI `portal-build` | passing |
 | Portal in Chromium, Firefox, WebKit, desktop and mobile, axe WCAG 2.2 AA | CI `portal-browsers` | passing |
 | No private resource in tracked files | CI private-resource scan | passing |
@@ -31,7 +33,7 @@ Recorded on 2026-12-10, after the pre-release art review (Astra), approved by th
 
 - Eight drawings replaced: binary-heap, trie, ring-topology (optical area), mail-opened, mail-envelope, trophy (distance from common open-source drawings), book-docs, shipment (meaning). Imported through `pictarel import`; see the provenance `revisions`.
 - 41 optical-area exceptions accepted, with an individual justification each ([../collections/registre/reviews/optical-area.json](../collections/registre/reviews/optical-area.json)). A future change of one of these drawings requires a new art review.
-- 22 resemblance cases reviewed: 19 kept with a justification (including git-commit), 3 redrawn ([review/resemblance.md](review/resemblance.md)). The measurement was run again on the final catalog. This is a design review, not a legal opinion on originality.
+- 22 resemblance cases reviewed: 19 kept with a justification (including git-commit), 3 redrawn ([review/resemblance.md](review/resemblance.md)). Measured again on the release candidate: 2 near-identical and 17 marked cases remain, all kept by the review; the three redrawn ones are now distinct. This is a design review, not a legal opinion on originality.
 - Editorial wording for close pairs, homonyms, mirrors and sensitive families, applied in English; French proposals await the owners ([i18n-review.md](i18n-review.md)).
 - Portal adjustments, art direction unchanged ([portal.md](portal.md)).
 

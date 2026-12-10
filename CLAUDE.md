@@ -13,7 +13,8 @@ Open-source icon library (historical name: Kadryza Icons). The GitHub repository
 - `tools/deploy/`: portal hosting on the production server: `precompress.mjs` (CI), `pictarel-release.sh` (server forced command: receive, activate, rollback), nginx and Caddy configurations. See `docs/hosting.md`.
 - `tools/release/`: `pack.mjs` (exact contents, reproducible tarballs, private-resource scan, shared with the consumer suite) and `rehearse.mjs` (release candidate and publication gate). `.github/workflows/release.yml` is manual; see `docs/release.md`.
 - `tools/governance/dco.mjs`: DCO sign-off check (reports until `vars.DCO_REQUIRED` is `true`).
-- `tools/review/`: resemblance measurement against open icon libraries and the design review dossier generator. Both need Chromium and the reference packages outside the repository; their outputs never go into the repository except `docs/review/resemblance.md`.
+- `tools/review/`: resemblance measurement against open icon libraries, its classification, the before/after comparison (`resemblance-compare.mjs`, refuses measurements with different method or reference versions) and the design review dossier generator. They need Chromium and the reference packages outside the repository; only names and scores enter it (`docs/review/resemblance.md`, `collections/registre/reviews/resemblance.json`).
+- `.github/workflows/verification.yml`: on pull requests touching masters, packages or release/review tooling: resemblance of the base and the revision measured in one job, and the four tarballs rebuilt on Linux x64, Linux arm64 and macOS arm64 and compared byte for byte.
 - `tools/audit/private-resources.mjs`: CI scan of tracked files for private fields, links, credentials, addresses, binaries.
 - `site/`: the portal (Astro 7, static, own `package.json` and lockfile, not a workspace). It reads data only through `@pictarel/core` at build time (no second catalog), renders icons with `layerAttributes` (no hand-written path), serves masters byte for byte under `svg/`. English at the root, French under `fr/`. Base path and origin come from `PICTAREL_BASE` / `PICTAREL_SITE` (default `/icons/` on `https://pictarel.github.io`). Telemetry off (`scripts/astro.mjs`). See `docs/portal.md` and `site/DESIGN.md`.
 - Registre is the only active collection. Facette and Courant are reserved names: do not start them.
@@ -44,7 +45,7 @@ Root `npm test` runs `packages/*/test/*.test.mjs` only; never plain `node --test
 - An unregistered lot is a usage error (exit 2), never a pass.
 - Every master has exactly one provenance entry with a matching SHA-256; files are LF.
 - Generators are deterministic: no clock, no environment, sorted output.
-- The 44 optical-area warnings are tracked in `collections/registre/reviews/optical-area.json` for an art review; leave those drawings unchanged.
+- Optical review (`collections/registre/reviews/optical-area.json`): the 41 remaining optical-area warnings are accepted exceptions, each bound to the SHA-256 of the reviewed drawing; `pictarel check` fails on a new warning, a changed accepted drawing or a stale entry. Changing one of those drawings needs a new art review. Never weaken the validator's rules to pass.
 - French metadata is never replaced or dropped; English is added alongside. `meaning` and `usage` are required in both languages (`pictarel check`).
 - The portal build must pass `site/scripts/audit-build.mjs`: no third-party request, no private name or resource, masters identical to the distribution, every internal link resolving.
 - Generated mirrors never show their source's label as theirs. A mirror shows its own text only when `drawings.json` gives it complete bilingual `labels`, `meaning`, `usage` (and keywords); `redo` and `refresh-sync-ccw` carry such text, approved in principle by the owners. Their identifiers and generated status do not change.
@@ -64,7 +65,7 @@ Never copy into this repository: Kadryza Pay catalog fields (`apps`, `code_refs`
 - Public API (component names, props, subpaths) is pre-1.0: changes are allowed but must update docs and fixtures together.
 - `main` has no active branch protection yet (the repository is public, so rulesets are available; enabling them is an owner action in `docs/launch-checklist.md`): until then CI and review discipline are the safeguards.
 - Heavy work (framework installs, bundler builds, browsers, consumer tests, review tooling) runs in CI or on the shared dev machine through `tools/dev/heavy.sh`, not on the local workstation. Pictarel CI stays on GitHub-hosted runners (`docs/infrastructure.md`).
-- Release candidate 0.1.0-rc.1; first public version 0.1.0 (target validated by the owners). Launch conditions: `docs/launch-checklist.md`. Publication gates stay closed (private, `UNLICENSED`) until the owners decide.
+- Release candidate 0.1.0-rc.2 (eight refinements of the 2026-12-10 art review; tarballs reproducible across machines and architectures); first public version 0.1.0 (target validated by the owners). Launch conditions: `docs/launch-checklist.md`. Publication gates stay closed (packages `private`, `UNLICENSED`) until the owners decide. French wording proposals in `docs/i18n-review.md` are not applied until the owners decide.
 - Known CI limitation: Firefox is slow on the catalog page on GitHub-hosted runners (issue #5); `test.slow()` there is a mitigation, never remove it or extend it without addressing the cause.
 
 ## Conventions
