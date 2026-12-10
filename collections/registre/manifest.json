@@ -1087,8 +1087,8 @@
       "variant": "default",
       "family": "dev",
       "lot": "os-17",
-      "bytes": 1017,
-      "sha256": "aea5761d164ebe8bed726a101389f95d101042c965c2a9b54bd1cf42a0b9e4a0",
+      "bytes": 1033,
+      "sha256": "b8446ae5e375d173fc6e8603708476074c1f4d721ee2b76b867498ee5ff07a2c",
       "layers": 6,
       "accent_layers": 1
     },
@@ -1274,9 +1274,9 @@
       "variant": "default",
       "family": "files",
       "lot": "lot-2",
-      "bytes": 286,
-      "sha256": "f661426773408073d698bcd27516b51ee61be30fe47545d14448322a0a774a99",
-      "layers": 1,
+      "bytes": 430,
+      "sha256": "dc2d4bd5c6583e1d3402fdfe52297cc22ca9edb61400d3d40e4fcc72a3b94fad",
+      "layers": 2,
       "accent_layers": 0
     },
     {
@@ -7027,8 +7027,8 @@
       "variant": "default",
       "family": "communication",
       "lot": "lot-1",
-      "bytes": 543,
-      "sha256": "e6ec3653754f55e9a074505607e8b227902c328e23a027edfad6712658583b40",
+      "bytes": 440,
+      "sha256": "a743a9e2f097e2161f0f027914247e82d9c0a4a3565233dbf1083fb43ddb77af",
       "layers": 3,
       "accent_layers": 1
     },
@@ -7038,8 +7038,8 @@
       "variant": "default",
       "family": "communication",
       "lot": "lot-2",
-      "bytes": 460,
-      "sha256": "405cbf9f3b631af36b0681abc9a70ddeee76938fc16ae9ebb8498dffb9581f26",
+      "bytes": 370,
+      "sha256": "4fab7c2ba86cacb09f848caf220b11b50b5ce761ed4052be6ce708f3f6480680",
       "layers": 2,
       "accent_layers": 0
     },
@@ -9678,8 +9678,8 @@
       "variant": "default",
       "family": "infra",
       "lot": "os-17",
-      "bytes": 1044,
-      "sha256": "6d1c4b70074d266b1d7e5403a32ba997ea0c76a568fa0be65ab603d4e3724589",
+      "bytes": 1050,
+      "sha256": "dc65b8daf94435fcdc82da47cbe561cdc16b5589c55e1607e46a3b1f8de5cd69",
       "layers": 6,
       "accent_layers": 1
     },
@@ -10679,9 +10679,9 @@
       "variant": "default",
       "family": "finance",
       "lot": "os-04",
-      "bytes": 618,
-      "sha256": "e05417d6c8186b25a10a893101d0de5d1e2f95c4d78a9b74e645881f7d687643",
-      "layers": 3,
+      "bytes": 431,
+      "sha256": "28fd5be66ec8f4fcfc7e4b7d2a409d5624848d2b26457e5d04c26d22aad8439e",
+      "layers": 2,
       "accent_layers": 1
     },
     {
@@ -12857,8 +12857,8 @@
       "variant": "default",
       "family": "dev",
       "lot": "os-17",
-      "bytes": 1188,
-      "sha256": "6e612653912f80f83c8e426bd637bd5331bac359ac522f1e1857d2c441b7fc70",
+      "bytes": 1214,
+      "sha256": "3c8b8f493dce6fceae3692bb632b1d59c6624ec4b956ce0599f0c9839fe61f03",
       "layers": 7,
       "accent_layers": 1
     },
@@ -12890,9 +12890,9 @@
       "variant": "default",
       "family": "sport",
       "lot": "os-29",
-      "bytes": 450,
-      "sha256": "0eb249106809383e616c751a06f99bb12c6d0715e4e78b4ee1e2448b0e1c9ecb",
-      "layers": 2,
+      "bytes": 603,
+      "sha256": "977cd71d8691d646a1b29e41bbfe5d9063054cc38f02b385e9ef3437c378b7c3",
+      "layers": 3,
       "accent_layers": 1
     },
     {

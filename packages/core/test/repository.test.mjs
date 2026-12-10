@@ -1,13 +1,16 @@
 // Invariants of the committed repository: the catalog, the Registre collection,
 // the policy decisions and the reproducible distribution.
 import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
+import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { test } from 'node:test'
 import { buildDistribution, collectionIcons } from '../src/build.mjs'
 import { checkRepository } from '../src/check.mjs'
 import { normalize } from '../src/contract.mjs'
-import { REPO_ROOT, loadRegistry } from '../src/registry.mjs'
+import { sha256 } from '../src/hash.mjs'
+import { REPO_ROOT, loadCollection, loadRegistry } from '../src/registry.mjs'
+import { verifyCollection } from '../src/verify.mjs'
 
 const result = checkRepository(REPO_ROOT)
 const { registry } = result
@@ -114,7 +117,7 @@ test('the distribution is deterministic and every output SVG passes the contract
   assert.equal(icons.count, 1252)
 })
 
-test('optical-area warnings are exactly the masters tracked for art review', () => {
+test('optical-area warnings are exactly the 41 exceptions accepted for the drawings reviewed', () => {
   const review = JSON.parse(readFileSync(join(registre.dir, 'reviews', 'optical-area.json'), 'utf8'))
   const warned = result.warnings
     .filter((w) => w.includes('exceeds the optical area'))
@@ -122,7 +125,42 @@ test('optical-area warnings are exactly the masters tracked for art review', () 
     .sort()
   assert.equal(review.count, review.items.length)
   assert.deepEqual(warned, review.items.map((i) => i.file))
-  assert.equal(warned.length, 44)
+  assert.equal(warned.length, 41)
+  for (const item of review.items) {
+    assert.equal(item.status, 'accepted-optical-exception')
+    assert.equal(item.sha256, sha256(readFileSync(join(registre.svgDir, item.file))))
+  }
+  // Resolved by redrawing: no longer warned, and the master is the approved drawing.
+  assert.deepEqual(review.resolved.map((r) => r.file), ['binary-heap.svg', 'ring-topology.svg', 'trie.svg'])
+  for (const r of review.resolved) {
+    assert.ok(!warned.includes(r.file))
+    assert.equal(r.master_sha256, sha256(readFileSync(join(registre.svgDir, r.file))))
+  }
+})
+
+test('optical review: a new warning, a changed accepted drawing or a stale entry fails the check', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'pictarel-optical-'))
+  try {
+    cpSync(registre.dir, dir, { recursive: true })
+    const reviewFile = join(dir, 'reviews', 'optical-area.json')
+    const original = JSON.parse(readFileSync(reviewFile, 'utf8'))
+    const run = (review) => {
+      writeFileSync(reviewFile, `${JSON.stringify(review, null, 2)}\n`)
+      return verifyCollection(loadCollection(dir), registry.catalog).errors.filter((e) => e.includes('optical'))
+    }
+    assert.deepEqual(run(original), [])
+    // A warned master that nobody reviewed is a regression.
+    const untracked = { ...original, count: 40, items: original.items.slice(1) }
+    assert.match(run(untracked).join('\n'), /adhesive-bandage\.svg: exceeds the optical area and is not a known case/)
+    // An accepted exception is bound to the drawing reviewed.
+    const changed = { ...original, items: original.items.map((i, n) => (n ? i : { ...i, sha256: '0'.repeat(64) })) }
+    assert.match(run(changed).join('\n'), /changed since its exception was accepted/)
+    // A case resolved by redrawing cannot stay listed.
+    const stale = { ...original, count: 42, items: [...original.items, { file: 'trie.svg', status: 'pending-art-review' }] }
+    assert.match(run(stale).join('\n'), /trie\.svg no longer exceeds the optical area/)
+  } finally {
+    rmSync(dir, { recursive: true, force: true })
+  }
 })
 
 test('generated mirrors are exact mirrors of their source', () => {

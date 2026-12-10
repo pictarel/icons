@@ -2,12 +2,7 @@
   "schema": "pictarel.provenance/1",
   "collection": "registre",
   "lot": "lot-2",
-  "last_import": {
-    "source": "Kadryza-Icons-Registre-Lot-02.zip",
-    "delivery_version": "0.1.0-rc.1"
-  },
   "validated": "contrôle strict : LOT COMPLET",
-  "count": 68,
   "recorded_by": "Kadryza Icons 1.2.0 (historical name)",
   "verified_against": [
     {
@@ -16,6 +11,11 @@
       "result": "masters byte-identical after LF normalization"
     }
   ],
+  "last_import": {
+    "source": "Pictarel-Registre-PreRelease-Refinement.zip",
+    "delivery_version": "prerelease-refinement-2026-12-10"
+  },
+  "count": 68,
   "files": [
     {
       "file": "announcement-megaphone.svg",
@@ -49,12 +49,12 @@
     },
     {
       "file": "book-docs.svg",
-      "source": "Kadryza-Icons-Registre-Lot-02.zip",
-      "delivery_version": "0.1.0-rc.1",
-      "delivered_sha256": "f661426773408073d698bcd27516b51ee61be30fe47545d14448322a0a774a99",
-      "master_sha256": "f661426773408073d698bcd27516b51ee61be30fe47545d14448322a0a774a99",
-      "master_bytes": 286,
-      "layers": 1,
+      "source": "Pictarel-Registre-PreRelease-Refinement.zip",
+      "delivery_version": "prerelease-refinement-2026-12-10",
+      "delivered_sha256": "dc2d4bd5c6583e1d3402fdfe52297cc22ca9edb61400d3d40e4fcc72a3b94fad",
+      "master_sha256": "dc2d4bd5c6583e1d3402fdfe52297cc22ca9edb61400d3d40e4fcc72a3b94fad",
+      "master_bytes": 430,
+      "layers": 2,
       "accent_layers": 0
     },
     {
@@ -429,11 +429,11 @@
     },
     {
       "file": "mail-opened.svg",
-      "source": "Kadryza-Icons-Registre-Lot-02.zip",
-      "delivery_version": "0.1.0-rc.1",
-      "delivered_sha256": "405cbf9f3b631af36b0681abc9a70ddeee76938fc16ae9ebb8498dffb9581f26",
-      "master_sha256": "405cbf9f3b631af36b0681abc9a70ddeee76938fc16ae9ebb8498dffb9581f26",
-      "master_bytes": 460,
+      "source": "Pictarel-Registre-PreRelease-Refinement.zip",
+      "delivery_version": "prerelease-refinement-2026-12-10",
+      "delivered_sha256": "4fab7c2ba86cacb09f848caf220b11b50b5ce761ed4052be6ce708f3f6480680",
+      "master_sha256": "4fab7c2ba86cacb09f848caf220b11b50b5ce761ed4052be6ce708f3f6480680",
+      "master_bytes": 370,
       "layers": 2,
       "accent_layers": 0
     },
@@ -696,6 +696,36 @@
       "master_bytes": 600,
       "layers": 3,
       "accent_layers": 0
+    }
+  ],
+  "revisions": [
+    {
+      "replaced_by": {
+        "source": "Pictarel-Registre-PreRelease-Refinement.zip",
+        "delivery_version": "prerelease-refinement-2026-12-10"
+      },
+      "files": [
+        {
+          "file": "book-docs.svg",
+          "source": "Kadryza-Icons-Registre-Lot-02.zip",
+          "delivery_version": "0.1.0-rc.1",
+          "delivered_sha256": "f661426773408073d698bcd27516b51ee61be30fe47545d14448322a0a774a99",
+          "master_sha256": "f661426773408073d698bcd27516b51ee61be30fe47545d14448322a0a774a99",
+          "master_bytes": 286,
+          "layers": 1,
+          "accent_layers": 0
+        },
+        {
+          "file": "mail-opened.svg",
+          "source": "Kadryza-Icons-Registre-Lot-02.zip",
+          "delivery_version": "0.1.0-rc.1",
+          "delivered_sha256": "405cbf9f3b631af36b0681abc9a70ddeee76938fc16ae9ebb8498dffb9581f26",
+          "master_sha256": "405cbf9f3b631af36b0681abc9a70ddeee76938fc16ae9ebb8498dffb9581f26",
+          "master_bytes": 460,
+          "layers": 2,
+          "accent_layers": 0
+        }
+      ]
     }
   ]
 }

@@ -2,230 +2,972 @@
   "schema": "pictarel.review/1",
   "collection": "registre",
   "topic": "optical-area",
-  "rule": "Masters exceeding the optical area 1..23. Tolerated by the contract (warning), kept unchanged until an art review decides.",
+  "rule": "Masters exceeding the optical area 1..23. Tolerated by the contract (warning). Each one is either pending an art review or an exception accepted for the exact drawing reviewed (sha256); pictarel check refuses a new warning, a changed accepted drawing and a stale entry.",
   "opened": "2026-12-06",
   "reviewer": "Astra (design)",
-  "count": 44,
+  "review": {
+    "source": "Pictarel-Registre-PreRelease-Refinement.zip",
+    "archive_sha256": "fef965fac79313b6d930a5986479909017c7524a574b482bd2cacd138db84e85",
+    "revision": "b2be1c0c799e3734719605188523891b5d767858",
+    "date": "2026-12-10",
+    "approved_by": "project owners, 2026-12-10"
+  },
+  "count": 41,
   "items": [
     {
       "file": "adhesive-bandage.svg",
-      "bounds": "0.825,0.825 -> 23.175,23.175",
-      "status": "pending-art-review"
+      "sha256": "b90ee360c28d326b6772b8e88dace5aa57a1cc2e130f47d0325372150ed9f52f",
+      "bounds": {
+        "minX": 0.825,
+        "minY": 0.825,
+        "maxX": 23.175,
+        "maxY": 23.175
+      },
+      "overshoot": {
+        "left": 0.175,
+        "top": 0.175,
+        "right": 0.175,
+        "bottom": 0.175
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "Les coins arrondis appartiennent à la diagonale du pansement. Le coussinet central reste un losange distinct et les quatre coins du canevas sont libres."
+      }
     },
     {
       "file": "audio-guide.svg",
-      "bounds": "3.625,2.325 -> 23.575,21.675",
-      "status": "pending-art-review"
+      "sha256": "a6e6367eb216c981c81a9cc06b0763fafa566eb0d67066ceb92d86df530f3d74",
+      "bounds": {
+        "minX": 3.625,
+        "minY": 2.325,
+        "maxX": 23.575,
+        "maxY": 21.675
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0,
+        "right": 0.575,
+        "bottom": 0
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "La grande onde du combiné s’infléchit avant sa poignée de Bézier droite. Les deux ondes lisibles équilibrent le poids de l’appareil posé à gauche."
+      }
     },
     {
       "file": "auditorium.svg",
-      "bounds": "2.425,3.325 -> 21.575,23.875",
-      "status": "pending-art-review"
+      "sha256": "a655acfde0afeb605abbb86f0c208853f34e8e5c5d24489f8ac4192ca9939910",
+      "bounds": {
+        "minX": 2.425,
+        "minY": 3.325,
+        "maxX": 21.575,
+        "maxY": 23.875
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0.875
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "Les gradins forment trois arcs suspendus. Le creux du dernier arc laisse plus de quatre unités sous l’encre. Le remonter rapprocherait inutilement deux rangées."
+      }
     },
     {
       "file": "backpack.svg",
-      "bounds": "4.125,0.725 -> 19.875,21.675",
-      "status": "pending-art-review"
-    },
-    {
-      "file": "binary-heap.svg",
-      "bounds": "0.925,2.1 -> 20.075,21.875",
-      "status": "pending-art-review"
+      "sha256": "a0f8d53c4be94bffa90572480d3d458d7871e3db6f63207b04d9798a2978058c",
+      "bounds": {
+        "minX": 4.125,
+        "minY": 0.725,
+        "maxX": 19.875,
+        "maxY": 21.675
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0.275,
+        "right": 0,
+        "bottom": 0
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "L’anse arrondie dépasse le corps du sac, comme sur un sac porté. Sa crête réelle laisse plus de deux unités en haut. La poche reste distincte à 16 px."
+      }
     },
     {
       "file": "binary-star.svg",
-      "bounds": "0.825,1.825 -> 23.175,22.175",
-      "status": "pending-art-review"
+      "sha256": "a5b1b1ad7f86d47c8f33ef22fff9aa4617aaff4394a6994989ea21cc9dc38041",
+      "bounds": {
+        "minX": 0.825,
+        "minY": 1.825,
+        "maxX": 23.175,
+        "maxY": 22.175
+      },
+      "overshoot": {
+        "left": 0.175,
+        "top": 0,
+        "right": 0.175,
+        "bottom": 0
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "Les deux étoiles occupent des positions opposées sur une orbite discontinue. Les vides latéraux sont symétriques et l’accent se lit aussi comme une différence de masse en monochrome."
+      }
     },
     {
       "file": "biometric-iris.svg",
-      "bounds": "2.025,0.525 -> 21.975,23.475",
-      "status": "pending-art-review"
+      "sha256": "822ab2da1013e44b3c6dcbca3c18f031c4e5f602c4c79102cca0b725edec056b",
+      "bounds": {
+        "minX": 2.025,
+        "minY": 0.525,
+        "maxX": 21.975,
+        "maxY": 23.475
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0.475,
+        "right": 0,
+        "bottom": 0.475
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "La hauteur signalée vient des contrôles des paupières. L’œil réellement peint est large et bas. Réduire sa hauteur fermerait l’espace entre iris et paupière."
+      }
     },
     {
       "file": "blood-drop.svg",
-      "bounds": "3.925,1.925 -> 20.075,23.775",
-      "status": "pending-art-review"
+      "sha256": "873d8e33bb37a0240429ebcc380727c473c36e9d614c3692b3068cfb8978d6c8",
+      "bounds": {
+        "minX": 3.925,
+        "minY": 1.925,
+        "maxX": 20.075,
+        "maxY": 23.775
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0.775
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "La pointe haute et le fond arrondi équilibrent la goutte. Le contrôle inférieur décrit la courbe tandis que l’encre s’arrête avant 22. Garder l’espace du petit reflet."
+      }
     },
     {
       "file": "bone.svg",
-      "bounds": "0.825,0.825 -> 23.275,23.275",
-      "status": "pending-art-review"
+      "sha256": "ad109551b9ef24069bcafd583a369d2cc514ac652cb367687e358099b2bbb995",
+      "bounds": {
+        "minX": 0.825,
+        "minY": 0.825,
+        "maxX": 23.275,
+        "maxY": 23.275
+      },
+      "overshoot": {
+        "left": 0.175,
+        "top": 0.175,
+        "right": 0.275,
+        "bottom": 0.275
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "Les deux épiphyses se répondent autour du manche diagonal. Les extrémités renflées assurent la lecture de l’os et leur encre reste dégagée du cadre."
+      }
     },
     {
       "file": "contour-lines.svg",
-      "bounds": "1.925,0.825 -> 21.875,21.275",
-      "status": "pending-art-review"
+      "sha256": "85933ab39223eb22455d80273e5b764ca1163233d831106cfdbd3c031d7030c5",
+      "bounds": {
+        "minX": 1.925,
+        "minY": 0.825,
+        "maxX": 21.875,
+        "maxY": 21.275
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0.175,
+        "right": 0,
+        "bottom": 0
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "Les isolignes entrent suivant la même tangente et gardent trois niveaux distincts. La courbure supérieure explique l’alerte. Réduire le faisceau resserrerait les intervalles."
+      }
     },
     {
       "file": "ear-hearing.svg",
-      "bounds": "4.325,0.525 -> 19.475,23.775",
-      "status": "pending-art-review"
+      "sha256": "7fe7467e183890eb35a5fbe7da4fc7e5ec2fd267404dc8dffa5b0824a7aa4cdd",
+      "bounds": {
+        "minX": 4.325,
+        "minY": 0.525,
+        "maxX": 19.475,
+        "maxY": 23.775
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0.475,
+        "right": 0,
+        "bottom": 0.775
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "Le pavillon et le lobe donnent les deux extrêmes réels. L’oreille reste entourée d’air et la courbe interne survit à 16 px. Le crochet de hearing-aid reste plus fermé."
+      }
     },
     {
       "file": "egg.svg",
-      "bounds": "3.525,2.325 -> 20.475,23.475",
-      "status": "pending-art-review"
+      "sha256": "936f291f92443e344b34f9831cf9ca3390baa73b5480bc32b10d25b9ef1bc403",
+      "bounds": {
+        "minX": 3.525,
+        "minY": 2.325,
+        "maxX": 20.475,
+        "maxY": 23.475
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0.475
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "Le volume est plus large vers le bas, conformément à un œuf en position verticale. L’assise arrondie laisse une marge comparable à celle de la pointe."
+      }
     },
     {
       "file": "filter-reset.svg",
-      "bounds": "2.225,3.425 -> 23.575,20.275",
-      "status": "pending-art-review"
+      "sha256": "e0b30e587a41b6b665863f002dab5642eaa5084982c3fa2b63442f91241e9d5a",
+      "bounds": {
+        "minX": 2.225,
+        "minY": 3.425,
+        "maxX": 23.575,
+        "maxY": 20.275
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0,
+        "right": 0.575,
+        "bottom": 0
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "La flèche de remise à zéro déborde visuellement du fût de l’entonnoir. C’est le détail qui différencie l’action du filtre seul. Le bourrelet droit mesuré ne se matérialise pas au bord."
+      }
     },
     {
       "file": "fire.svg",
-      "bounds": "1.725,1.925 -> 23.875,22.075",
-      "status": "pending-art-review"
+      "sha256": "030176eb22f9618a9331f1c5443ec4c133a10d61544de48fc7e84343e2a80c57",
+      "bounds": {
+        "minX": 1.725,
+        "minY": 1.925,
+        "maxX": 23.875,
+        "maxY": 22.075
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0,
+        "right": 0.875,
+        "bottom": 0
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "La pointe secondaire remonte à droite, tandis que la base large reste centrée. La poignée de courbe externe surestime la largeur. Les deux pointes restent distinctes en noir."
+      }
     },
     {
       "file": "galaxy.svg",
-      "bounds": "2.425,1.425 -> 22.075,23.075",
-      "status": "pending-art-review"
+      "sha256": "54ead4800ad5538b61df69f30a166aa14c06a783d9387c2911a9121ef839044f",
+      "bounds": {
+        "minX": 2.425,
+        "minY": 1.425,
+        "maxX": 22.075,
+        "maxY": 23.075
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0.075
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "Les bras de la spirale entourent un noyau isolé. Leur fin légèrement décalée suggère le mouvement. La réserve extérieure est suffisante en bas."
+      }
     },
     {
       "file": "hearing-aid.svg",
-      "bounds": "5.325,0.625 -> 19.375,21.575",
-      "status": "pending-art-review"
+      "sha256": "8b2a84d098df83287d30a4091226471f9b7345e75ab8072bc10626952cae788a",
+      "bounds": {
+        "minX": 5.325,
+        "minY": 0.625,
+        "maxX": 19.375,
+        "maxY": 21.575
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0.375,
+        "right": 0,
+        "bottom": 0
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "Le crochet du contour d’oreille et le boîtier forment une silhouette verticale. Le creux sous le crochet reste ouvert. La hauteur réelle est voisine de celle d’ear-hearing."
+      }
     },
     {
       "file": "heart-organ.svg",
-      "bounds": "0.225,2.125 -> 23.175,21.575",
-      "status": "pending-art-review"
+      "sha256": "779168d63dbd330776b96060d4700a91e786910af71a705a0c3a3432dfdf79ff",
+      "bounds": {
+        "minX": 0.225,
+        "minY": 2.125,
+        "maxX": 23.175,
+        "maxY": 21.575
+      },
+      "overshoot": {
+        "left": 0.775,
+        "top": 0,
+        "right": 0.175,
+        "bottom": 0
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "Les deux lobes et la pointe se lisent comme le signe du cœur, avec une marge réelle de part et d’autre. Le catalogue l’emploie pour le suivi cardiovasculaire. La précision doit venir du libellé."
+      }
     },
     {
       "file": "infinity.svg",
-      "bounds": "0.725,5.125 -> 23.375,18.675",
-      "status": "pending-art-review"
+      "sha256": "00923f1392c4f8978b90bbbae3305e8160cd98ce7d49bbd324a2fb166fef5a1f",
+      "bounds": {
+        "minX": 0.725,
+        "minY": 5.125,
+        "maxX": 23.375,
+        "maxY": 18.675
+      },
+      "overshoot": {
+        "left": 0.275,
+        "top": 0,
+        "right": 0.375,
+        "bottom": 0
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "Les boucles demandent de la largeur pour conserver leurs deux contreformes. L’encre et le croisement sont centrés à l’échelle du caractère. La notation mathématique reste immédiatement identifiable."
+      }
     },
     {
       "file": "jump-rope.svg",
-      "bounds": "0.925,3.025 -> 23.075,21.475",
-      "status": "pending-art-review"
+      "sha256": "efc6283cbf99fcc11c832d1e087a5f501fbc49c753ebc68e1159d62daaea6382",
+      "bounds": {
+        "minX": 0.925,
+        "minY": 3.025,
+        "maxX": 23.075,
+        "maxY": 21.475
+      },
+      "overshoot": {
+        "left": 0.075,
+        "top": 0,
+        "right": 0.075,
+        "bottom": 0
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "Les poignées se détachent en haut et la corde s’incurve vers le bas. Les rayons externes sont plus courts que l’enveloppe mesurée. Garder la largeur du geste."
+      }
     },
     {
       "file": "kettle.svg",
-      "bounds": "2.125,3.625 -> 23.275,21.075",
-      "status": "pending-art-review"
+      "sha256": "b7ff538d952e2c3b11440f8d5fea5d154854c492dc1a58afad7cd624185941f9",
+      "bounds": {
+        "minX": 2.125,
+        "minY": 3.625,
+        "maxX": 23.275,
+        "maxY": 21.075
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0,
+        "right": 0.275,
+        "bottom": 0
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "Le bec à gauche et l’anse à droite nécessitent une largeur différente du corps. L’anse reste ajourée et le centre de masse est équilibré à côté du faitout."
+      }
     },
     {
       "file": "lead-magnet.svg",
-      "bounds": "2.725,2.925 -> 21.875,23.875",
-      "status": "pending-art-review"
+      "sha256": "22313494eedbdd08e2d746fd101a330c4b9ea336ba786fd80daac51f8e213afd",
+      "bounds": {
+        "minX": 2.725,
+        "minY": 2.925,
+        "maxX": 21.875,
+        "maxY": 23.875
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0.875
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "La courbure basse du fer à cheval maintient l’ouverture de l’aimant. Elle s’arrête sensiblement avant la limite basse. Réduire l’aimant favoriserait la lecture du document seul."
+      }
     },
     {
       "file": "life-meter.svg",
-      "bounds": "0.825,6.725 -> 21.775,16.175",
-      "status": "pending-art-review"
+      "sha256": "cd91b6bd5c04cfae31068aa9e76733c09d88bf46111ac65b1518e8226be6e609",
+      "bounds": {
+        "minX": 0.825,
+        "minY": 6.725,
+        "maxX": 21.775,
+        "maxY": 16.175
+      },
+      "overshoot": {
+        "left": 0.175,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "Le cœur donne le sens à la jauge horizontale. La réserve latérale réelle suffit et le segment indicateur reste séparé du contour en petit."
+      }
     },
     {
       "file": "lightbulb.svg",
-      "bounds": "1.025,0.125 -> 20.975,21.875",
-      "status": "pending-art-review"
+      "sha256": "8c709fd87d502659a1aa82478082bbd5449eba7db3385e7b240ac553511217b9",
+      "bounds": {
+        "minX": 1.025,
+        "minY": 0.125,
+        "maxX": 20.975,
+        "maxY": 21.875
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0.875,
+        "right": 0,
+        "bottom": 0
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "L’ampoule garde de l’air au-dessus du ballon et le culot reste séparé. Le sommet très haut annoncé correspond à la construction de la voûte."
+      }
     },
     {
       "file": "magnetic-field.svg",
-      "bounds": "2.325,0.125 -> 21.675,23.875",
-      "status": "pending-art-review"
+      "sha256": "3c9aa6416e38f695614ea70723ceb9c1cb3bb3e4e5ad14bf35c998ded053a5c2",
+      "bounds": {
+        "minX": 2.325,
+        "minY": 0.125,
+        "maxX": 21.675,
+        "maxY": 23.875
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0.875,
+        "right": 0,
+        "bottom": 0.875
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "Les deux lignes de champ répondent au-dessus et au-dessous des pôles. Le grand écart des points de contrôle produit des arcs peu profonds et symétriques."
+      }
     },
     {
       "file": "medical-mask.svg",
-      "bounds": "0.825,4.925 -> 23.175,21.875",
-      "status": "pending-art-review"
+      "sha256": "1f7211bbb68eb2e55b8aac8ac5e7776232cf9efab32c8d688bbfd549d12dc784",
+      "bounds": {
+        "minX": 0.825,
+        "minY": 4.925,
+        "maxX": 23.175,
+        "maxY": 21.875
+      },
+      "overshoot": {
+        "left": 0.175,
+        "top": 0,
+        "right": 0.175,
+        "bottom": 0
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "Les boucles d’oreille élargissent le masque des deux côtés. Leur petite réserve extérieure est symétrique et leur creux reste visible. Elles permettent de reconnaître un masque porté."
+      }
     },
     {
       "file": "nfc-tap.svg",
-      "bounds": "2.925,3.925 -> 23.875,20.675",
-      "status": "pending-art-review"
+      "sha256": "79d29d4c801428288629720785f880cf1e54f7805bcca7519bf34fa4eb0e25b5",
+      "bounds": {
+        "minX": 2.925,
+        "minY": 3.925,
+        "maxX": 23.875,
+        "maxY": 20.675
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0,
+        "right": 0.875,
+        "bottom": 0
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "La carte est inclinée et les arcs s’ouvrent à droite. Le mouvement vers le terminal exige cette dissymétrie. La dernière onde ne mord pas le cadre."
+      }
     },
     {
       "file": "paint-bucket.svg",
-      "bounds": "2.125,2.425 -> 23.875,21.475",
-      "status": "pending-art-review"
+      "sha256": "f180d5f6e4fa0133f616071c7d92f0fbf4c3f793896a2d64e7c29544d7bc02f2",
+      "bounds": {
+        "minX": 2.125,
+        "minY": 2.425,
+        "maxX": 23.875,
+        "maxY": 21.475
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0,
+        "right": 0.875,
+        "bottom": 0
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "La goutte isolée équilibre le seau basculé à gauche. Le filet de papier entre les deux silhouettes porte le sens de remplissage. Le garder à 16 px."
+      }
     },
     {
       "file": "payroll.svg",
-      "bounds": "2.725,2.725 -> 21.775,23.075",
-      "status": "pending-art-review"
+      "sha256": "c3c97b73e3476ceda16befa8e52613230a4cefd28b78903897a3a5cde4dc0bc6",
+      "bounds": {
+        "minX": 2.725,
+        "minY": 2.725,
+        "maxX": 21.775,
+        "maxY": 23.075
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0.075
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "La pièce en bas à droite prolonge la fiche du salarié et spécifie la paie. Son bord inférieur conserve de l’air. La recentrer sur la fiche brouillerait les deux objets."
+      }
     },
     {
       "file": "pill-capsule.svg",
-      "bounds": "0.225,0.225 -> 23.775,23.775",
-      "status": "pending-art-review"
+      "sha256": "5619c4937655508015892ce6aa1c51d457fa909b5619241087427ee6a11fe708",
+      "bounds": {
+        "minX": 0.225,
+        "minY": 0.225,
+        "maxX": 23.775,
+        "maxY": 23.775
+      },
+      "overshoot": {
+        "left": 0.775,
+        "top": 0.775,
+        "right": 0.775,
+        "bottom": 0.775
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "Les contrôles des deux bouts arrondis poussent la boîte calculée vers chaque coin. Le contour réel a près de trois unités de réserve et la séparation oblique reste nette."
+      }
     },
     {
       "file": "pipe-leak.svg",
-      "bounds": "2.125,5.425 -> 21.875,23.275",
-      "status": "pending-art-review"
+      "sha256": "a82a3f06cb07ab71d65c9765bdb89e541b914a7eb8c3fb9b1c4f1d77fb0b6c01",
+      "bounds": {
+        "minX": 2.125,
+        "minY": 5.425,
+        "maxX": 21.875,
+        "maxY": 23.275
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0.275
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "La goutte sous le joint est le signal de fuite. Le point de contrôle bas dépasse le point le plus bas peint. Remonter la goutte la collerait à la conduite."
+      }
     },
     {
       "file": "planet-rings.svg",
-      "bounds": "0.625,4.425 -> 22.675,19.575",
-      "status": "pending-art-review"
+      "sha256": "902bfdcff08231519f49921233337a7842808ac5c9e93dd24db85eefffe128ca",
+      "bounds": {
+        "minX": 0.625,
+        "minY": 4.425,
+        "maxX": 22.675,
+        "maxY": 19.575
+      },
+      "overshoot": {
+        "left": 0.375,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "L’extrémité de l’anneau passe devant la planète. Le faible débord de l’enveloppe à gauche accompagne l’inclinaison. Le vide à l’extérieur du disque reste lisible."
+      }
     },
     {
       "file": "podcast.svg",
-      "bounds": "0.125,1.925 -> 23.875,21.875",
-      "status": "pending-art-review"
+      "sha256": "0497be497eb81de5d3046ffc09196b44695ee85013c0779750e87835a9394579",
+      "bounds": {
+        "minX": 0.125,
+        "minY": 1.925,
+        "maxX": 23.875,
+        "maxY": 21.875
+      },
+      "overshoot": {
+        "left": 0.875,
+        "top": 0,
+        "right": 0.875,
+        "bottom": 0
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "Les ondes latérales encadrent le noyau et le petit corps vertical. Leur extension réelle reste symétrique. Resserrer les ondes les rapprocherait du noyau à 16 px."
+      }
     },
     {
       "file": "portable-restroom.svg",
-      "bounds": "5.025,0.325 -> 18.975,21.575",
-      "status": "pending-art-review"
+      "sha256": "77db766f6af3f1b2269b2be4a6506055f7e80691b7b5df129c3b6ef6073956f4",
+      "bounds": {
+        "minX": 5.025,
+        "minY": 0.325,
+        "maxX": 18.975,
+        "maxY": 21.575
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0.675,
+        "right": 0,
+        "bottom": 0
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "Le toit bombé dépasse la porte mais se termine à distance du haut du canevas. L’ouverture et la poignée différencient la cabine d’un simple rectangle."
+      }
     },
     {
       "file": "proportional.svg",
-      "bounds": "0.925,3.525 -> 20.975,20.775",
-      "status": "pending-art-review"
+      "sha256": "7efef1c1f78666ed090929c992a028cac68dd1a87a38efdca6e3522bb920611d",
+      "bounds": {
+        "minX": 0.925,
+        "minY": 3.525,
+        "maxX": 20.975,
+        "maxY": 20.775
+      },
+      "overshoot": {
+        "left": 0.075,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "Le caractère ∝ se reconnaît par sa boucle gauche et sa branche droite ouverte. L’encre de cette boucle reste à distance du bord. Garder la parenté de taille avec infinity."
+      }
     },
     {
       "file": "rain.svg",
-      "bounds": "0.425,1.025 -> 22.575,20.075",
-      "status": "pending-art-review"
+      "sha256": "7fa16c2cf8f715e03b2036204e80e20ad6d40334ad61c418d01a28ae5fb9cd6e",
+      "bounds": {
+        "minX": 0.425,
+        "minY": 1.025,
+        "maxX": 22.575,
+        "maxY": 20.075
+      },
+      "overshoot": {
+        "left": 0.575,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "Le ventre du nuage à gauche s’arrête dans l’aire optique et les gouttes restent distinctes en dessous. Le décalage des précipitations n’appelle pas de translation."
+      }
     },
     {
       "file": "replication.svg",
-      "bounds": "2.125,3.525 -> 21.875,23.575",
-      "status": "pending-art-review"
-    },
-    {
-      "file": "ring-topology.svg",
-      "bounds": "0.825,1.9 -> 23.175,22.375",
-      "status": "pending-art-review"
+      "sha256": "604ae09ba29883cb2b30b8cec34242d3ea6cd208da9f8df4b7618beba52deeca",
+      "bounds": {
+        "minX": 2.125,
+        "minY": 3.525,
+        "maxX": 21.875,
+        "maxY": 23.575
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0.575
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "Le cylindre destinataire est plus bas que la source. Ce décalage et le connecteur distinguent la réplication de la seule sauvegarde. Sa base arrondie dispose de marge."
+      }
     },
     {
       "file": "running-track.svg",
-      "bounds": "0.125,4.525 -> 23.875,19.475",
-      "status": "pending-art-review"
+      "sha256": "d885da8969fd595367a800696c8a3de144d75f607946b89086e8a041667ef9d8",
+      "bounds": {
+        "minX": 0.125,
+        "minY": 4.525,
+        "maxX": 23.875,
+        "maxY": 19.475
+      },
+      "overshoot": {
+        "left": 0.875,
+        "top": 0,
+        "right": 0.875,
+        "bottom": 0
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "Les poignées extérieures du stade surestiment ses deux courbes. Le rendu est symétrique et l’intervalle entre les couloirs reste visible en petit."
+      }
     },
     {
       "file": "server-region.svg",
-      "bounds": "4.525,0.525 -> 19.475,21.675",
-      "status": "pending-art-review"
+      "sha256": "726dc3e35ae9916bbb92455c0d72ff16fa3eb5e8c56d2ba3d15b5c675c5d0e04",
+      "bounds": {
+        "minX": 4.525,
+        "minY": 0.525,
+        "maxX": 19.475,
+        "maxY": 21.675
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0.475,
+        "right": 0,
+        "bottom": 0
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "L’arrondi du repère géographique entoure deux traits de serveur. Il dispose de plus de deux unités en haut, et la pointe reste dégagée en bas."
+      }
     },
     {
       "file": "set-intersection.svg",
-      "bounds": "4.725,0.925 -> 19.275,20.275",
-      "status": "pending-art-review"
+      "sha256": "13e48559fae8fa72a8f630aee67601fa43e47cc5892a6b783c773d07b4e57871",
+      "bounds": {
+        "minX": 4.725,
+        "minY": 0.925,
+        "maxX": 19.275,
+        "maxY": 20.275
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0.075,
+        "right": 0,
+        "bottom": 0
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "La voûte de ∩ se lit avec des jambes de même longueur. La hauteur d’encre répond à celle de ∪. Une correction isolée romprait cette correspondance."
+      }
     },
     {
       "file": "set-union.svg",
-      "bounds": "4.725,3.725 -> 19.275,23.075",
-      "status": "pending-art-review"
+      "sha256": "36b9ffa1ca8bc644aa2d91ff2aa4bfbf890d7ce51295dcfb65691b3a7b7e6086",
+      "bounds": {
+        "minX": 4.725,
+        "minY": 3.725,
+        "maxX": 19.275,
+        "maxY": 23.075
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0.075
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "Le fond de ∪ forme la contrepartie de ∩. Les jambes restent droites et la courbe basse garde une marge visible. Conserver les proportions du couple."
+      }
     },
     {
       "file": "stethoscope.svg",
-      "bounds": "2.525,3.125 -> 21.875,23.375",
-      "status": "pending-art-review"
+      "sha256": "21fbfd066b9d49b7b1b3c107165576f74a63ffdaf503ff86e462ca1944daece8",
+      "bounds": {
+        "minX": 2.525,
+        "minY": 3.125,
+        "maxX": 21.875,
+        "maxY": 23.375
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0.375
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "La poche du tube se trouve sous le pavillon sans toucher le bord. L’espace entre le tuyau et la capsule reste ouvert en monochrome."
+      }
     },
     {
       "file": "table-tennis.svg",
-      "bounds": "3.225,1.325 -> 23.475,21.475",
-      "status": "pending-art-review"
+      "sha256": "9164a8192582d3cd7d7838b294fbaab9caf0a91b6af584631f0cf1c565fa17c7",
+      "bounds": {
+        "minX": 3.225,
+        "minY": 1.325,
+        "maxX": 23.475,
+        "maxY": 21.475
+      },
+      "overshoot": {
+        "left": 0,
+        "top": 0,
+        "right": 0.475,
+        "bottom": 0
+      },
+      "status": "accepted-optical-exception",
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "L’arrondi de la palette se prolonge par un manche oblique. Le signalement à droite correspond à la courbe, alors que le manche équilibre la masse vers le bas gauche."
+      }
+    }
+  ],
+  "resolved": [
+    {
+      "file": "binary-heap.svg",
+      "status": "redrawn",
+      "reviewed_sha256": "aea5761d164ebe8bed726a101389f95d101042c965c2a9b54bd1cf42a0b9e4a0",
+      "master_sha256": "b8446ae5e375d173fc6e8603708476074c1f4d721ee2b76b867498ee5ff07a2c",
+      "bounds_before": {
+        "minX": 0.925,
+        "minY": 2.1,
+        "maxX": 20.075,
+        "maxY": 21.875
+      },
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "La feuille inférieure gauche attire le dessin vers le bord et marque la première colonne à 16 px. Translation de 1,35 unité à droite de l’arbre entier. La topologie, les entraxes et le diamètre des nœuds sont identiques."
+      }
+    },
+    {
+      "file": "ring-topology.svg",
+      "status": "redrawn",
+      "reviewed_sha256": "6d1c4b70074d266b1d7e5403a32ba997ea0c76a568fa0be65ab603d4e3724589",
+      "master_sha256": "dc65b8daf94435fcdc82da47cbe561cdc16b5589c55e1607e46a3b1f8de5cd69",
+      "bounds_before": {
+        "minX": 0.825,
+        "minY": 1.9,
+        "maxX": 23.175,
+        "maxY": 22.375
+      },
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "Les cercles latéraux occupent les deux colonnes de bord à 16 px et font paraître le cycle plus large que les autres graphes. Rapprocher chacun de 1,05 unité du centre avec ses raccords. Les cinq nœuds gardent leur diamètre."
+      }
     },
     {
       "file": "trie.svg",
-      "bounds": "2.3,0.925 -> 22.575,20.575",
-      "status": "pending-art-review"
+      "status": "redrawn",
+      "reviewed_sha256": "6e612653912f80f83c8e426bd637bd5331bac359ac522f1e1857d2c441b7fc70",
+      "master_sha256": "3c8b8f493dce6fceae3692bb632b1d59c6624ec4b956ce0599f0c9839fe61f03",
+      "bounds_before": {
+        "minX": 2.3,
+        "minY": 0.925,
+        "maxX": 22.575,
+        "maxY": 20.575
+      },
+      "decision": {
+        "by": "Astra (design)",
+        "date": "2026-12-10",
+        "justification": "La feuille en haut à droite frôle la première ligne à 16 px. Descendre l’arbre entier de 1,20 unité rééquilibre les marges verticales sans changer le codage des branches ni leurs angles."
+      }
     }
   ]
 }
