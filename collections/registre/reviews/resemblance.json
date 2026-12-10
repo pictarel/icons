@@ -1,0 +1,495 @@
+{
+  "schema": "pictarel.resemblance-summary/1",
+  "method": {
+    "size": 32,
+    "threshold_alpha": 128,
+    "dilation_px": 1,
+    "shifts_px": 1,
+    "prefilter_per_library": 6,
+    "score": "Dice coefficient of dilated ink"
+  },
+  "thresholds": {
+    "near": 0.97,
+    "close": 0.93,
+    "convention_libraries": 3,
+    "margin": 0.05
+  },
+  "references": [
+    {
+      "id": "lucide",
+      "pkg": "lucide-static",
+      "version": "1.89.0",
+      "license": "ISC",
+      "icons": 2506,
+      "unrendered": 0
+    },
+    {
+      "id": "tabler",
+      "pkg": "@tabler/icons",
+      "version": "3.56.0",
+      "license": "MIT",
+      "icons": 6916,
+      "unrendered": 0
+    },
+    {
+      "id": "phosphor",
+      "pkg": "@phosphor-icons/core",
+      "version": "2.1.1",
+      "license": "MIT",
+      "icons": 3024,
+      "unrendered": 0
+    },
+    {
+      "id": "heroicons",
+      "pkg": "heroicons",
+      "version": "2.2.0",
+      "license": "MIT",
+      "icons": 648,
+      "unrendered": 0
+    },
+    {
+      "id": "feather",
+      "pkg": "feather-icons",
+      "version": "4.29.2",
+      "license": "MIT",
+      "icons": 287,
+      "unrendered": 0
+    },
+    {
+      "id": "remix",
+      "pkg": "remixicon",
+      "version": "4.9.1",
+      "license": "Apache-2.0",
+      "icons": 3229,
+      "unrendered": 0
+    },
+    {
+      "id": "bootstrap",
+      "pkg": "bootstrap-icons",
+      "version": "1.13.2",
+      "license": "MIT",
+      "icons": 2078,
+      "unrendered": 0
+    },
+    {
+      "id": "iconoir",
+      "pkg": "iconoir",
+      "version": "7.12.2",
+      "license": "MIT",
+      "icons": 1671,
+      "unrendered": 0
+    },
+    {
+      "id": "material",
+      "pkg": "@material-symbols/svg-400",
+      "version": "0.50.0",
+      "license": "Apache-2.0",
+      "icons": 7892,
+      "unrendered": 0
+    }
+  ],
+  "registre_sha256": "de345729bf75409322d8af76215f7603e75069a90525797a7e8197f5a65e3d3c",
+  "measured": 1250,
+  "unrendered": [],
+  "distribution": {
+    "p10": 0.811,
+    "p25": 0.845,
+    "p50": 0.883,
+    "p75": 0.917,
+    "p90": 0.947,
+    "p99": 0.998
+  },
+  "counts": {
+    "convention": 86,
+    "near": 4,
+    "marked": 18,
+    "close": 121,
+    "distinct": 1021
+  },
+  "review": [
+    {
+      "name": "git-commit",
+      "category": "near",
+      "top": 0.982,
+      "second": 0.941,
+      "matches": [
+        {
+          "library": "material",
+          "icon": "outlined/commit.svg",
+          "score": 0.982
+        },
+        {
+          "library": "phosphor",
+          "icon": "assets/regular/git-commit.svg",
+          "score": 0.941
+        }
+      ]
+    },
+    {
+      "name": "mail-envelope",
+      "category": "near",
+      "top": 0.979,
+      "second": 0.923,
+      "matches": [
+        {
+          "library": "phosphor",
+          "icon": "assets/regular/envelope-simple.svg",
+          "score": 0.979
+        }
+      ]
+    },
+    {
+      "name": "trophy",
+      "category": "near",
+      "top": 0.971,
+      "second": 0.873,
+      "matches": [
+        {
+          "library": "material",
+          "icon": "outlined/trophy.svg",
+          "score": 0.971
+        }
+      ]
+    },
+    {
+      "name": "manhole-cover",
+      "category": "near",
+      "top": 0.97,
+      "second": 0.952,
+      "matches": [
+        {
+          "library": "tabler",
+          "icon": "icons/filled/oval-vertical.svg",
+          "score": 0.97
+        },
+        {
+          "library": "material",
+          "icon": "outlined/home_mini-fill.svg",
+          "score": 0.952
+        }
+      ]
+    },
+    {
+      "name": "mail-opened",
+      "category": "marked",
+      "top": 0.963,
+      "second": 0.9,
+      "matches": [
+        {
+          "library": "phosphor",
+          "icon": "assets/regular/envelope-open.svg",
+          "score": 0.963
+        }
+      ]
+    },
+    {
+      "name": "dock-bottom",
+      "category": "marked",
+      "top": 0.959,
+      "second": 0.889,
+      "matches": [
+        {
+          "library": "remix",
+          "icon": "icons/Business/inbox-line.svg",
+          "score": 0.959
+        }
+      ]
+    },
+    {
+      "name": "infinity",
+      "category": "marked",
+      "top": 0.958,
+      "second": 0.885,
+      "matches": [
+        {
+          "library": "tabler",
+          "icon": "icons/outline/infinity.svg",
+          "score": 0.958
+        }
+      ]
+    },
+    {
+      "name": "bridge",
+      "category": "marked",
+      "top": 0.954,
+      "second": 0.852,
+      "matches": [
+        {
+          "library": "phosphor",
+          "icon": "assets/fill/bridge-fill.svg",
+          "score": 0.954
+        }
+      ]
+    },
+    {
+      "name": "document-file",
+      "category": "marked",
+      "top": 0.954,
+      "second": 0.899,
+      "matches": [
+        {
+          "library": "tabler",
+          "icon": "icons/outline/invoice.svg",
+          "score": 0.954
+        }
+      ]
+    },
+    {
+      "name": "shield-off",
+      "category": "marked",
+      "top": 0.954,
+      "second": 0.883,
+      "matches": [
+        {
+          "library": "tabler",
+          "icon": "icons/outline/hexagon-off.svg",
+          "score": 0.954
+        }
+      ]
+    },
+    {
+      "name": "artboard",
+      "category": "marked",
+      "top": 0.952,
+      "second": 0.879,
+      "matches": [
+        {
+          "library": "remix",
+          "icon": "icons/Design/crop-fill.svg",
+          "score": 0.952
+        }
+      ]
+    },
+    {
+      "name": "picture-in-picture",
+      "category": "marked",
+      "top": 0.951,
+      "second": 0.879,
+      "matches": [
+        {
+          "library": "material",
+          "icon": "outlined/picture_in_picture_alt.svg",
+          "score": 0.951
+        }
+      ]
+    },
+    {
+      "name": "summation",
+      "category": "marked",
+      "top": 0.95,
+      "second": 0.88,
+      "matches": [
+        {
+          "library": "lucide",
+          "icon": "icons/sigma.svg",
+          "score": 0.95
+        }
+      ]
+    },
+    {
+      "name": "dental-brush",
+      "category": "marked",
+      "top": 0.949,
+      "second": 0.895,
+      "matches": [
+        {
+          "library": "material",
+          "icon": "outlined/ink_pen.svg",
+          "score": 0.949
+        }
+      ]
+    },
+    {
+      "name": "finish-line",
+      "category": "marked",
+      "top": 0.947,
+      "second": 0.886,
+      "matches": [
+        {
+          "library": "tabler",
+          "icon": "icons/filled/flag-2.svg",
+          "score": 0.947
+        }
+      ]
+    },
+    {
+      "name": "dining-cutlery",
+      "category": "marked",
+      "top": 0.942,
+      "second": 0.891,
+      "matches": [
+        {
+          "library": "material",
+          "icon": "outlined/restaurant-fill.svg",
+          "score": 0.942
+        }
+      ]
+    },
+    {
+      "name": "copy",
+      "category": "marked",
+      "top": 0.94,
+      "second": 0.885,
+      "matches": [
+        {
+          "library": "tabler",
+          "icon": "icons/outline/copy.svg",
+          "score": 0.94
+        }
+      ]
+    },
+    {
+      "name": "bounding-box",
+      "category": "marked",
+      "top": 0.939,
+      "second": 0.869,
+      "matches": [
+        {
+          "library": "tabler",
+          "icon": "icons/outline/player-stop.svg",
+          "score": 0.939
+        }
+      ]
+    },
+    {
+      "name": "insert-row",
+      "category": "marked",
+      "top": 0.936,
+      "second": 0.88,
+      "matches": [
+        {
+          "library": "remix",
+          "icon": "icons/Media/closed-captioning-line.svg",
+          "score": 0.936
+        }
+      ]
+    },
+    {
+      "name": "eye-hide",
+      "category": "marked",
+      "top": 0.935,
+      "second": 0.848,
+      "matches": [
+        {
+          "library": "tabler",
+          "icon": "icons/outline/eye-off.svg",
+          "score": 0.935
+        }
+      ]
+    },
+    {
+      "name": "org-chart",
+      "category": "marked",
+      "top": 0.931,
+      "second": 0.881,
+      "matches": [
+        {
+          "library": "tabler",
+          "icon": "icons/filled/sitemap.svg",
+          "score": 0.931
+        }
+      ]
+    },
+    {
+      "name": "user-profile",
+      "category": "marked",
+      "top": 0.93,
+      "second": 0.87,
+      "matches": [
+        {
+          "library": "bootstrap",
+          "icon": "icons/person.svg",
+          "score": 0.93
+        }
+      ]
+    }
+  ],
+  "conventions": [
+    "ad-slot",
+    "ball-bearing",
+    "basketball",
+    "battery-rack",
+    "binary-file",
+    "campsite",
+    "celestial-equator",
+    "cell-range",
+    "check",
+    "checkerboard",
+    "cheque",
+    "chevron-down",
+    "chevron-left",
+    "chevron-right",
+    "chevron-up",
+    "clock-time",
+    "close-x",
+    "color-bars",
+    "compass",
+    "confusion-matrix",
+    "contact-sheet",
+    "crop",
+    "cross-dissolve",
+    "doorbell",
+    "double-bed",
+    "drain",
+    "e-reader",
+    "field-rows",
+    "film-splice",
+    "fiscal-year",
+    "folded-map",
+    "football",
+    "freeze-column",
+    "game-cartridge",
+    "globe-language",
+    "grid-view",
+    "harvest-crate",
+    "heart-organ",
+    "heatmap",
+    "iris-aperture",
+    "keyboard-navigation",
+    "layers-stack",
+    "layout-columns",
+    "longitude",
+    "loyalty-stamps",
+    "mahjong-tile",
+    "margin",
+    "merge-cells",
+    "message-queue",
+    "minus-remove",
+    "model-card",
+    "monitor",
+    "mosaic",
+    "move-tool",
+    "picture-frame",
+    "plus-add",
+    "polyhedral-die",
+    "portable-restroom",
+    "public-counter",
+    "quotation",
+    "radiator",
+    "record-audio",
+    "redaction",
+    "resume",
+    "security-event",
+    "shipping-container",
+    "smart-outlet",
+    "stack-frame",
+    "status-blocked-cancelled",
+    "status-blocked-cancelled--signal",
+    "status-error",
+    "status-error--filled",
+    "status-error--signal",
+    "status-help-unknown",
+    "status-info",
+    "status-info--filled",
+    "status-success",
+    "status-success--filled",
+    "status-success--signal",
+    "status-verified-seal",
+    "status-warning--filled",
+    "support-lifebuoy",
+    "theme-sun",
+    "trial-balance",
+    "washing-machine",
+    "weaving-loom"
+  ]
+}

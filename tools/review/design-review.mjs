@@ -90,6 +90,7 @@ let resemblance = null
 if (opt('--resemblance')) {
   resemblance = classify(JSON.parse(readFileSync(resolve(opt('--resemblance')), 'utf8')))
   writeFileSync(join(out, 'resemblance.json'), `${JSON.stringify(resemblance, null, 2)}\n`)
+  cpSync(join(ROOT, 'docs/review/resemblance.md'), join(out, 'resemblance.md'))
 }
 
 // 6. Proofs through Chromium.
@@ -133,7 +134,7 @@ for (const m of measures) {
 // Contact sheet of the 44 at 24 px.
 for (const theme of ['light', 'dark']) {
   const cells = measures.map((m) => `<div class="cell" style="width:96px">${inline(master(m.name), 24)}<span>${esc(m.name)}</span></div>`).join('')
-  await shoot(`<h1>Optical-area review: ${measures.length} masters at 24 px</h1><div class="row" style="flex-wrap:wrap">${cells}</div>`, theme, join(out, `overview--${theme}.png`))
+  await shoot(`<h1>Optical-area review: ${measures.length} masters at 24 px</h1><div class="row" style="flex-wrap:wrap;width:1104px">${cells}</div>`, theme, join(out, `overview--${theme}.png`))
 }
 
 // 7. Ambiguities that need eyes on the drawings.

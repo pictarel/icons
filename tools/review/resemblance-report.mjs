@@ -11,11 +11,15 @@
 import { readFileSync, writeFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 
+// Calibrated on the 2026-12-10 run (1,250 icons, nine libraries): the best score per
+// library has a median of 0.83, a 90th percentile of 0.91 and a 99th of 0.97. Thin
+// strokes at 32 px with a 1 px tolerance overlap a lot by construction, so only the
+// upper tail means anything.
 export const THRESHOLDS = {
-  near: 0.9, // almost the same pixels at 32 px
-  close: 0.8, // same shape, details differ
+  near: 0.97, // about the 99th percentile: almost the same pixels
+  close: 0.93, // above the 90th percentile: same shape, details differ
   convention_libraries: 3, // this many libraries at or above `close`: a shared convention
-  margin: 0.08, // `marked`: the closest library leads the second by at least this much
+  margin: 0.05, // `marked`: the closest library leads the second by at least this much
 }
 
 const quantile = (sorted, q) => sorted[Math.min(sorted.length - 1, Math.floor(q * sorted.length))]

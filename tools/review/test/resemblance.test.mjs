@@ -34,11 +34,11 @@ test('classification: convention, near, marked, close and distinct', async () =>
   const refs = ['a', 'b', 'c', 'd'].map((id) => ({ id, pkg: id, version: '1', license: 'MIT', icons: 1, unrendered: 0 }))
   const m = (...s) => Object.fromEntries(s.map((score, i) => [refs[i].id, { name: `x${i}.svg`, score }]))
   const raw = { method: {}, references: refs, registre_sha256: '0', icons: [
-    { name: 'plus', best: m(0.95, 0.9, 0.85, 0.5) },
-    { name: 'twin', best: m(0.93, 0.6, 0.5, 0.4) },
-    { name: 'lead', best: m(0.84, 0.7, 0.5, 0.4) },
-    { name: 'pair', best: m(0.83, 0.81, 0.5, 0.4) },
-    { name: 'own', best: m(0.6, 0.5, 0.4, 0.3) },
+    { name: 'plus', best: m(0.99, 0.96, 0.94, 0.5) },
+    { name: 'twin', best: m(0.98, 0.9, 0.5, 0.4) },
+    { name: 'lead', best: m(0.95, 0.89, 0.5, 0.4) },
+    { name: 'pair', best: m(0.95, 0.93, 0.5, 0.4) },
+    { name: 'own', best: m(0.85, 0.8, 0.4, 0.3) },
     { name: 'broken', error: 'not rendered' },
   ] }
   const s = classify(raw)
