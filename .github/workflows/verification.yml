@@ -1,0 +1,177 @@
+name: Independent verification
+
+# Release-candidate checks that need clean, independent machines:
+#   - resemblance: the masters of the base branch and of this revision measured in ONE
+#     job (same Chromium, same reference packages, same parameters), then compared;
+#   - reproducibility: the four tarballs rebuilt from the same commit on three fresh
+#     GitHub-hosted runners (Linux x64, Linux arm64, macOS arm64) and compared byte for byte.
+# Runs on pull requests that touch masters, generators or the release tooling, and by
+# hand. Nothing is published; only names, scores and checksums are kept.
+on:
+  pull_request:
+    paths:
+      - collections/registre/svg/**
+      - packages/**
+      - tools/release/**
+      - tools/review/**
+      - .github/workflows/verification.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verification-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  resemblance:
+    name: Resemblance, before and after (same environment)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.repository.default_branch }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: after
+          persist-credentials: false
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: before
+          ref: ${{ env.BASE_SHA }}
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+
+      - name: Chromium from the portal's pinned Playwright
+        working-directory: after/site
+        run: |
+          npm ci --no-audit --no-fund
+          npx playwright install --with-deps chromium
+          ln -s "$GITHUB_WORKSPACE/after/site/node_modules" "$GITHUB_WORKSPACE/before/site/node_modules"
+
+      # The versions documented in docs/review/resemblance.md: the same sources as the
+      # first measurement. They stay outside both checkouts and are never uploaded.
+      - name: Reference libraries (exact versions, outside the repository)
+        run: |
+          mkdir -p "$RUNNER_TEMP/packs" "$RUNNER_TEMP/refs"
+          cd "$RUNNER_TEMP/packs"
+          npm pack --silent lucide-static@1.89.0 @tabler/icons@3.56.0 @phosphor-icons/core@2.1.1 \
+            heroicons@2.2.0 feather-icons@4.29.2 remixicon@4.9.1 bootstrap-icons@1.13.2 iconoir@7.12.2 \
+            @material-symbols/svg-400@0.50.0
+          for t in *.tgz; do
+            d="$(mktemp -d)"; tar -xzf "$t" -C "$d"
+            name="$(node -p "require('$d/package/package.json').name")"
+            mkdir -p "$RUNNER_TEMP/refs/$(dirname "$name")"; mv "$d/package" "$RUNNER_TEMP/refs/$name"
+            echo "$name $(node -p "require('$RUNNER_TEMP/refs/$name/package.json').version")"
+          done
+
+      - name: Measure the base masters and this revision's masters
+        run: |
+          node before/tools/review/resemblance.mjs --refs "$RUNNER_TEMP/refs" --out "$RUNNER_TEMP/before.json"
+          node after/tools/review/resemblance.mjs --refs "$RUNNER_TEMP/refs" --out "$RUNNER_TEMP/after.json"
+
+      - name: Classify and compare
+        run: |
+          node after/tools/review/resemblance-report.mjs "$RUNNER_TEMP/before.json" --out "$RUNNER_TEMP/before-summary.json"
+          node after/tools/review/resemblance-report.mjs "$RUNNER_TEMP/after.json" --out "$RUNNER_TEMP/after-summary.json"
+          node after/tools/review/resemblance-compare.mjs "$RUNNER_TEMP/before.json" "$RUNNER_TEMP/after.json" \
+            --out "$RUNNER_TEMP/compare.md" --json "$RUNNER_TEMP/compare.json"
+          # Environment drift: the base measured here against the summary committed from
+          # the first run (another machine and architecture).
+          node -e '
+            const [c, b] = process.argv.slice(1).map((f) => require(f))
+            const sameSet = c.registre_sha256 === b.registre_sha256
+            const names = (s) => s.review.map((r) => r.name).join(",")
+            console.log(`committed registre ${c.registre_sha256}, base measured here ${b.registre_sha256}: ${sameSet ? "same masters" : "different masters"}`)
+            console.log(`counts committed ${JSON.stringify(c.counts)}`)
+            console.log(`counts here      ${JSON.stringify(b.counts)}`)
+            console.log(`review list ${names(c) === names(b) ? "identical" : "differs"}`)
+          ' "$GITHUB_WORKSPACE/after/collections/registre/reviews/resemblance.json" "$RUNNER_TEMP/before-summary.json" | tee "$RUNNER_TEMP/drift.txt"
+          { cat "$RUNNER_TEMP/compare.md"; echo; echo '## Environment drift'; echo; sed 's/^/    /' "$RUNNER_TEMP/drift.txt"; } >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: resemblance-before-after
+          path: |
+            ${{ runner.temp }}/before.json
+            ${{ runner.temp }}/after.json
+            ${{ runner.temp }}/before-summary.json
+            ${{ runner.temp }}/after-summary.json
+            ${{ runner.temp }}/compare.md
+            ${{ runner.temp }}/compare.json
+            ${{ runner.temp }}/drift.txt
+          retention-days: 30
+          if-no-files-found: error
+
+  rehearsal:
+    name: Release rehearsal on ${{ matrix.runner }}
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [ubuntu-24.04, ubuntu-24.04-arm, macos-15]
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+
+      - name: Rehearsal from a clean checkout
+        run: |
+          node tools/release/rehearse.mjs --out "$RUNNER_TEMP/release"
+          {
+            echo "runner ${{ matrix.runner }}"
+            echo "arch $(uname -m) os $(uname -s)"
+            echo "node $(node --version) npm $(npm --version)"
+            echo "commit $(git rev-parse HEAD)"
+          } > "$RUNNER_TEMP/release/ENVIRONMENT"
+          cat "$RUNNER_TEMP/release/ENVIRONMENT" "$RUNNER_TEMP/release/SHA256SUMS"
+
+      - name: Working tree unchanged
+        run: git diff --exit-code && test -z "$(git status --porcelain)"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: rehearsal-${{ matrix.runner }}
+          path: |
+            ${{ runner.temp }}/release/SHA256SUMS
+            ${{ runner.temp }}/release/ENVIRONMENT
+          retention-days: 30
+          if-no-files-found: error
+
+  reproducibility:
+    name: Four tarballs identical across machines and architectures
+    needs: rehearsal
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: rehearsal-*
+          path: rehearsals
+
+      - name: Compare
+        run: |
+          set -e
+          ls rehearsals
+          for d in rehearsals/*/; do echo "== $d"; cat "$d/ENVIRONMENT"; done
+          test "$(ls -d rehearsals/*/ | wc -l)" -eq 3
+          test "$(cat rehearsals/*/ENVIRONMENT | grep '^commit' | sort -u | wc -l)" -eq 1
+          test "$(wc -l < rehearsals/rehearsal-ubuntu-24.04/SHA256SUMS)" -eq 4
+          for d in rehearsals/*/; do
+            diff -u rehearsals/rehearsal-ubuntu-24.04/SHA256SUMS "$d/SHA256SUMS"
+          done
+          {
+            echo '## Reproducibility'; echo
+            echo 'Same commit, three fresh runners: Linux x64, Linux arm64, macOS arm64. Identical SHA256SUMS:'; echo
+            sed 's/^/    /' rehearsals/rehearsal-ubuntu-24.04/SHA256SUMS
+          } >> "$GITHUB_STEP_SUMMARY"
