@@ -6,7 +6,14 @@ import { countOf, expect, test } from './fixtures.mjs'
 
 const master = (name) => readFileSync(new URL(`../../collections/registre/svg/${name}.svg`, import.meta.url), 'utf8')
 
+// Firefox on GitHub-hosted runners spends 15 to 20 s on the catalog page (1,252 tiles)
+// before it answers, measured on every run since phase 3; the same build loads in under
+// 1.2 s in Firefox elsewhere, and Chromium and WebKit are fast on the same runners. Only
+// those tests get a longer budget; everything else keeps the default timeouts.
+const slowCatalog = ({ browserName }) => browserName === 'firefox' && Boolean(process.env.CI)
+
 test.describe('catalog', () => {
+  test.slow(slowCatalog, 'Firefox on CI runners: catalog page')
   test('home shows the art direction and the whole catalog', async ({ page }) => {
     await page.goto('./')
     await expect(page).toHaveTitle(/Pictarel/)
@@ -169,7 +176,8 @@ test.describe('icon page', () => {
 })
 
 test.describe('site', () => {
-  test('theme toggle persists', async ({ page }) => {
+  test('theme toggle persists', async ({ page, browserName }) => {
+    test.slow(slowCatalog({ browserName }), 'Firefox on CI runners: catalog page')
     await page.emulateMedia({ colorScheme: 'light' })
     await page.goto('./')
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'light')
@@ -180,7 +188,8 @@ test.describe('site', () => {
     await expect(page.getByRole('button', { name: 'Light mode' })).toBeVisible()
   })
 
-  test('French is complete and switchable', async ({ page }) => {
+  test('French is complete and switchable', async ({ page, browserName }) => {
+    test.slow(slowCatalog({ browserName }), 'Firefox on CI runners: catalog page')
     await page.goto('fr/')
     await expect(page.locator('html')).toHaveAttribute('lang', 'fr')
     await expect(page.getByRole('textbox', { name: 'Rechercher une icône' })).toHaveAttribute('placeholder', 'Rechercher en français ou en anglais…')
@@ -208,7 +217,8 @@ test.describe('site', () => {
 
   for (const [name, path] of [['home', './'], ['icon', 'icon/git-branch/'], ['docs', 'docs/svelte/'], ['guide', 'fr/guide/'], ['contribute', 'contribute/']]) {
     for (const scheme of ['light', 'dark']) {
-      test(`axe: ${name} in ${scheme}`, async ({ page }) => {
+      test(`axe: ${name} in ${scheme}`, async ({ page, browserName }) => {
+        test.slow(name === 'home' && slowCatalog({ browserName }), 'Firefox on CI runners: catalog page')
         await page.emulateMedia({ colorScheme: scheme })
         await page.goto(path)
         await expect(page.locator('html')).toHaveAttribute('data-theme', scheme)

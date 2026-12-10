@@ -11,7 +11,8 @@ export default defineConfig({
   fullyParallel: true,
   forbidOnly: Boolean(process.env.CI),
   retries: 0,
-  // CI runs one engine per runner (see ci.yml), so the default timeouts hold.
+  // CI runs one engine per runner (see ci.yml). Default timeouts, except the catalog
+  // tests in Firefox on CI, marked slow in portal.spec.mjs with the measurements.
   workers: process.env.CI ? 2 : 3,
   reporter: [['list'], ['html', { open: 'never', outputFolder: 'playwright-report' }]],
   use: {
