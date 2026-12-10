@@ -15,6 +15,38 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  # Test selection: heavy jobs run only when what they test changed. Pushes to main,
+  # and any change to the workflows, run everything. A job skipped here counts as
+  # passed for required checks, so keep the patterns generous.
+  changes:
+    name: Changed areas
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      packages: ${{ steps.areas.outputs.packages }}
+      portal: ${{ steps.areas.outputs.portal }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+
+      - id: areas
+        env:
+          EVENT: ${{ github.event_name }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          if [ "$EVENT" != "pull_request" ]; then
+            echo "packages=true" >> "$GITHUB_OUTPUT"; echo "portal=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          files=$(git diff --name-only "$BASE...$HEAD")
+          printf '%s\n' "$files"
+          all='^(\.github/|package\.json$)'
+          has() { printf '%s\n' "$files" | grep -Eq "$1|$all" && echo true || echo false; }
+          echo "packages=$(has '^(packages/|catalog/|collections/|tools/(consumers|release|audit)/)')" >> "$GITHUB_OUTPUT"
+          echo "portal=$(has '^(site/|packages/core/|catalog/|collections/|docs/|CHANGELOG\.md$|CONTRIBUTING\.md$|README\.md$)')" >> "$GITHUB_OUTPUT"
+
   verify:
     name: Verify (Node ${{ matrix.node }})
     runs-on: ubuntu-latest
@@ -85,7 +117,8 @@ jobs:
 
   consumers:
     name: Consumers (packed packages in React, Next.js, Vue, Nuxt, Svelte, SvelteKit)
-    needs: verify
+    needs: [verify, changes]
+    if: needs.changes.outputs.packages == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -166,7 +199,8 @@ jobs:
 
   portal-build:
     name: Portal build and audit (/icons/ and /)
-    needs: verify
+    needs: [verify, changes]
+    if: needs.changes.outputs.portal == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     defaults:

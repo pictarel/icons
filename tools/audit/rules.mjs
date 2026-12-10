@@ -10,7 +10,7 @@ export const RULES = [
   ['private key', j('-----BEGIN [A-Z ]*', 'PRIVATE KEY-----')],
   ['access token', j('\\b(gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,}|npm_[A-Za-z0-9]{36}|xox[abp]-[A-Za-z0-9-]{10,}|AKIA[0-9A-Z]{16})\\b')],
   ['IPv4 address', /\b(?!0\.0\.0\.0)(?:25[0-5]|2[0-4]\d|1?\d?\d)(?:\.(?:25[0-5]|2[0-4]\d|1?\d?\d)){3}\b/],
-  ['e-mail address', /\b[A-Za-z0-9._%+-]+@(?!example\.(?:com|org)\b)[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b/],
+  ['e-mail address', /\b[A-Za-z0-9._%+-]+@(?![Ee][Xx][Aa][Mm][Pp][Ll][Ee]\.(?:[Cc][Oo][Mm]|[Oo][Rr][Gg])\b)[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b/],
   ['local user path', j('([A-Z]:\\\\Users\\\\|/home/[a-z]|/Users/[A-Za-z])')],
 ]
 

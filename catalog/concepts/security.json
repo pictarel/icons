@@ -2279,7 +2279,7 @@
     {
       "id": "signature-hmac",
       "labels": {
-        "en": "Cryptographic signature",
+        "en": "Integrity signature",
         "fr": "Signature cryptographique"
       },
       "meaning": {
