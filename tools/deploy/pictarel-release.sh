@@ -43,12 +43,17 @@ switch_to() {
   echo "live $id (was ${before:-none})"
 }
 
+# Keeps the live and the previous releases, plus the KEEP most recent of those received
+# before the live one. A release received after it (not activated yet) is never removed.
 prune() {
-  local keep_live keep_prev n=0
+  local keep_live keep_prev n=0 older=0
   keep_live="$(live)"; keep_prev="$(cat "$ROOT/previous" 2>/dev/null || true)"
+  [ -n "$keep_live" ] || return 0
   while IFS= read -r dir; do
     local id; id="$(basename "$dir")"
-    [ "$id" = "$keep_live" ] || [ "$id" = "$keep_prev" ] && continue
+    if [ "$id" = "$keep_live" ]; then older=1; continue; fi
+    [ "$older" -eq 1 ] || continue
+    [ "$id" = "$keep_prev" ] && continue
     n=$((n + 1))
     if [ "$n" -gt "$KEEP" ]; then chmod -R u+w "$dir"; rm -rf "$dir"; log "prune $id"; fi
   done < <(ls -1dt "$REL"/*/ 2>/dev/null | sed 's:/$::')
@@ -75,6 +80,9 @@ receive() {
   [ -f "$tmp/site/404.html" ] || die "release has no 404.html"
   grep -q "\"commit\": *\"$id\"" "$tmp/site/release.json" 2>/dev/null || die "release.json does not name commit $id"
   chmod -R a+rX,go-w "$tmp/site"
+  # Archives are reproducible (every mtime is the epoch): date the release by its reception,
+  # which orders list and prune.
+  touch "$tmp/site"
   mkdir -p "$REL"
   mv -T "$tmp/site" "$REL/$id"
   chmod -R a-w "$REL/$id"

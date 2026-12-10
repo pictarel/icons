@@ -24,7 +24,8 @@ function tarball(dir, files, extra = []) {
   }
   for (const fn of extra) fn(src)
   const out = `${src}.tar.gz`
-  execFileSync('tar', ['-czf', out, '-C', src, '.'])
+  // Same reproducible form as the workflow: every mtime is the epoch.
+  execFileSync('tar', ['--sort=name', '--mtime=@0', '--owner=0', '--group=0', '--numeric-owner', '-czf', out, '-C', src, '.'])
   return readFileSync(out)
 }
 const site = (id) => ({ 'index.html': `<h1>${id}</h1>`, '404.html': 'nf', 'release.json': `{ "commit": "${id}" }` })
@@ -33,33 +34,36 @@ const site = (id) => ({ 'index.html': `<h1>${id}</h1>`, '404.html': 'nf', 'relea
 const cleanup = (dir) => { spawnSync('chmod', ['-R', 'u+w', dir]); rmSync(dir, { recursive: true, force: true }) }
 
 function run(root, args, input) {
-  const r = spawnSync('bash', [script, ...args], { input, env: { ...process.env, PICTAREL_ROOT: root, PICTAREL_KEEP: '1' } })
+  const r = spawnSync('bash', [script, ...args], { input, env: { ...process.env, PICTAREL_ROOT: root, PICTAREL_KEEP: '0' } })
   return { code: r.status, out: r.stdout.toString(), err: r.stderr.toString() }
 }
 
 test('releases are received, switched atomically, rolled back and pruned', { skip: !linux }, () => {
   const dir = mkdtempSync(join(tmpdir(), 'pictarel-release-'))
   const root = join(dir, 'srv')
+  const ok = (args, input) => { const r = run(root, args, input); assert.equal(r.code, 0, `${args.join(' ')}: ${r.err}`); return r.out.trim() }
+  const receive = (id) => { const tar = tarball(dir, site(id)); ok(['receive', id, sha(tar)], tar) }
   try {
-    for (const id of [ID1, ID2, ID3]) {
-      const tar = tarball(dir, site(id))
-      assert.equal(run(root, ['receive', id, sha(tar)], tar).code, 0)
-    }
-    assert.equal(run(root, ['activate', ID1]).code, 0)
+    receive(ID1); ok(['activate', ID1])
     assert.equal(readlinkSync(join(root, 'current')), `releases/${ID1}`)
     assert.ok(lstatSync(join(root, 'current')).isSymbolicLink())
-    assert.equal(run(root, ['activate', ID2]).code, 0)
+    receive(ID2)
+    assert.equal(ok(['current']), ID1, 'a received release is not live until activated')
+    ok(['activate', ID2])
     assert.equal(readFileSync(join(root, 'current', 'index.html'), 'utf8'), `<h1>${ID2}</h1>`)
-    assert.equal(run(root, ['current']).out.trim(), ID2)
-    // Rollback with no argument returns to the release live before.
-    assert.equal(run(root, ['rollback']).code, 0)
-    assert.equal(run(root, ['current']).out.trim(), ID1)
-    assert.equal(run(root, ['rollback', ID2]).code, 0)
-    assert.equal(run(root, ['current']).out.trim(), ID2)
-    // Activating prunes beyond KEEP, never the live or the previous release.
-    assert.equal(run(root, ['activate', ID3]).code, 0)
-    assert.ok(existsSync(join(root, 'releases', ID3)) && existsSync(join(root, 'releases', ID2)))
-    assert.match(readFileSync(join(root, 'deploy.log'), 'utf8'), /activate c{40}/)
+    // Rollback with no argument returns to the release live before; with an id, to that one.
+    ok(['rollback']); assert.equal(ok(['current']), ID1)
+    ok(['rollback', ID2]); assert.equal(ok(['current']), ID2)
+    // A release received but not activated yet survives pruning (KEEP is 0 in this test).
+    receive(ID3)
+    ok(['activate', ID2])
+    assert.ok(existsSync(join(root, 'releases', ID3)))
+    ok(['activate', ID3])
+    // Now ID3 is live, ID2 previous, ID1 older than both: pruned.
+    assert.ok(existsSync(join(root, 'releases', ID2)))
+    assert.ok(!existsSync(join(root, 'releases', ID1)))
+    assert.match(readFileSync(join(root, 'deploy.log'), 'utf8'), /prune a{40}/)
+    assert.match(ok(['list']), new RegExp(`${ID3} live`))
     // The forced-command form reads the operation from SSH_ORIGINAL_COMMAND.
     const r = spawnSync('bash', [script], { env: { ...process.env, PICTAREL_ROOT: root, SSH_ORIGINAL_COMMAND: 'current' } })
     assert.equal(r.stdout.toString().trim(), ID3)
