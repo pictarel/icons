@@ -1,6 +1,8 @@
 # Resemblance review
 
-A screening of the 1,250 Registre masters against nine open icon libraries, run on 2026-12-10. It points the art review and counsel at the drawings worth a second look. **It does not prove originality, and a high score does not prove copying.** No drawing was changed.
+A screening of the 1,250 Registre masters against nine open icon libraries. It points the art review and counsel at the drawings worth a second look. **It does not prove originality, a high score does not prove copying, and it is not a legal opinion.**
+
+Two measurements, same method and references: the first on 2026-12-10 (shared development machine, arm64), on the masters the art review was made on; the second on the release candidate 0.1.0-rc.2, after the eight refinements, by `.github/workflows/verification.yml` on a GitHub-hosted runner (x64), which measured the previous masters again in the same job. That re-measurement gave exactly the first run's counts and review list: the environment does not move the results. The numbers below are those of the release candidate unless a column says otherwise.
 
 Machine-readable summary (names and scores only, no third-party drawing): [`collections/registre/reviews/resemblance.json`](../../collections/registre/reviews/resemblance.json).
 
@@ -21,7 +23,7 @@ tools/dev/heavy.sh node tools/review/resemblance.mjs --refs refs --out resemblan
 node tools/review/resemblance-report.mjs resemblance-raw.json --out summary.json
 ```
 
-The measured set is fingerprinted (`registre_sha256` in the summary: SHA-256 of the masters' text joined in name order); it matches the masters of this release candidate.
+The measured set is fingerprinted (`registre_sha256` in the summary: SHA-256 of the masters' text joined in name order): `de345729...` before the refinements, `e68c6c8e...` for the release candidate, which is the summary committed in the repository. The before/after comparison is `tools/review/resemblance-compare.mjs`; it refuses two measurements whose method or reference versions differ.
 
 | Library | Version | License | Icons compared |
 |---|---|---|---|
@@ -41,46 +43,53 @@ The measured set is fingerprinted (`registre_sha256` in the summary: SHA-256 of 
 
 Thin strokes on a 32 px grid overlap a lot by construction: the best score per library has a median of 0.83 and a 90th percentile of 0.91. Only the upper tail carries information, so the thresholds were set from this distribution:
 
-| Class | Rule | Icons |
-|---|---|---|
-| Shared convention | 3 or more libraries at 0.93 or more | 86 |
-| Near-identical | best 0.97 or more, fewer than 3 libraries at 0.93 | 4 |
-| Marked | best 0.93 or more, ahead of the second library by 0.05 or more | 18 |
-| Close | best 0.93 or more, otherwise | 121 |
-| Distinct | best under 0.93 | 1,021 |
+| Class | Rule | Before refinements | Release candidate |
+|---|---|---|---|
+| Shared convention | 3 or more libraries at 0.93 or more | 86 | 86 |
+| Near-identical | best 0.97 or more, fewer than 3 libraries at 0.93 | 4 | 2 |
+| Marked | best 0.93 or more, ahead of the second library by 0.05 or more | 18 | 17 |
+| Close | best 0.93 or more, otherwise | 121 | 120 |
+| Distinct | best under 0.93 | 1,021 | 1,025 |
 
 **Shared conventions** are the symbols themselves: chevrons, check, plus and minus, close, status marks (info, warning, error, success), sun, globe, monitor, grid layouts. Several independent libraries converge on the same pixels because the symbol leaves little room. Nothing to do.
 
 ## Cases for review
 
-The 22 near-identical and marked cases. First reading made from the side-by-side renders in the design review dossier; it is a pointer for the art director and counsel, not a decision.
+The near-identical and marked cases of the release candidate, with the decision of the art review of 2026-12-10 (Astra, approved by the owners). The review examined 22 cases: 19 kept with a justification, 3 redrawn.
 
-| Icon | Best match | Score | First reading |
+| Icon | Class | Best match | Score | Art review |
+|---|---|---|---|---|
+| `git-commit` | near | Material `commit` | 0.982 | kept: shared convention (circle on a line) |
+| `manhole-cover` | near | Tabler `oval-vertical` | 0.970 | kept: surface-level match: a filled oval against a striped cover |
+| `dock-bottom` | marked | Remix `inbox-line` | 0.959 | kept: common frame, different subject |
+| `infinity` | marked | Tabler `infinity` | 0.958 | kept: mathematical notation |
+| `bridge` | marked | Phosphor `bridge-fill` | 0.954 | kept: same subject, distinct construction |
+| `document-file` | marked | Tabler `invoice` | 0.954 | kept: document convention (folded corner) |
+| `shield-off` | marked | Tabler `hexagon-off` | 0.954 | kept: disabled-state convention (slash) |
+| `artboard` | marked | Remix `crop-fill` | 0.952 | kept: artboard convention (crop marks) |
+| `picture-in-picture` | marked | Material `picture_in_picture_alt` | 0.951 | kept: interface convention |
+| `summation` | marked | Lucide `icons/sigma` | 0.950 | kept: mathematical notation (sigma) |
+| `dental-brush` | marked | Material `ink_pen` | 0.949 | kept: shared diagonal, different subject |
+| `finish-line` | marked | Tabler `flag-2` | 0.947 | kept: flag convention |
+| `dining-cutlery` | marked | Material `restaurant-fill` | 0.942 | kept: restaurant convention (fork and knife) |
+| `copy` | marked | Tabler `copy` | 0.940 | kept: duplication convention (offset sheets) |
+| `bounding-box` | marked | Tabler `player-stop` | 0.939 | kept: common square, different meaning |
+| `insert-row` | marked | Remix `closed-captioning-line` | 0.936 | kept: frame detected by mistake |
+| `eye-hide` | marked | Tabler `eye-off` | 0.935 | kept: visibility convention (eye and slash) |
+| `org-chart` | marked | Tabler `sitemap` | 0.931 | kept: hierarchy convention |
+| `user-profile` | marked | Bootstrap `icons/person` | 0.930 | kept: person convention (head and shoulders) |
+
+The three redrawn cases, measured again in the same job:
+
+| Icon | Before | Release candidate | Art review |
 |---|---|---|---|
-| `git-commit` | Material `commit`, Phosphor `git-commit` | 0.982 | universal symbol (circle on a line); two libraries agree |
-| `mail-envelope` | Phosphor `envelope-simple` | 0.979 | universal envelope; same construction, look at proportions |
-| `trophy` | Material `trophy` | 0.971 | common cup silhouette; compare handles and base |
-| `manhole-cover` | Tabler `oval-vertical` (filled) | 0.970 | false positive: filled oval against a striped outline |
-| `mail-opened` | Phosphor `envelope-open` | 0.963 | **closest construction in the set** (open flap, inner lines): review first |
-| `dock-bottom` | Remix `inbox-line` | 0.959 | different subject, shared rectangle |
-| `infinity` | Tabler `infinity` | 0.958 | mathematical sign |
-| `bridge` | Phosphor `bridge-fill` | 0.954 | same subject, different construction |
-| `document-file` | Tabler `invoice` | 0.954 | generic document outline |
-| `shield-off` | Tabler `hexagon-off` | 0.954 | different shape, shared slash |
-| `artboard` | Remix `crop-fill` | 0.952 | shared crop marks convention |
-| `picture-in-picture` | Material `picture_in_picture_alt` | 0.951 | interface convention |
-| `summation` | Lucide `sigma` | 0.950 | letter form |
-| `dental-brush` | Material `ink_pen` | 0.949 | different subject, shared diagonal |
-| `finish-line` | Tabler `flag-2` (filled) | 0.947 | flag convention |
-| `dining-cutlery` | Material `restaurant` (fill) | 0.942 | common fork and knife |
-| `copy` | Tabler `copy` | 0.940 | interface convention (two offset sheets) |
-| `bounding-box` | Tabler `player-stop` | 0.939 | square; different meaning |
-| `insert-row` | Remix `closed-captioning-line` | 0.936 | different subject, shared frame |
-| `eye-hide` | Tabler `eye-off` | 0.935 | interface convention (eye and slash) |
-| `org-chart` | Tabler `sitemap` (filled) | 0.931 | tree convention, different boxes |
-| `user-profile` | Bootstrap `person` | 0.930 | head and shoulders convention |
+| `mail-envelope` | near 0.979 (Phosphor `envelope-simple`) | distinct 0.922 | redrawn: trapezoid flap with a flat bottom |
+| `mail-opened` | marked 0.963 (Phosphor `envelope-open`) | distinct 0.897 | redrawn: letter rising from a V pocket, no cross bracing |
+| `trophy` | near 0.971 (Material `trophy`) | distinct 0.856 | redrawn: low flared cup, angular handles, small pedestal |
 
-Suggested priority: `mail-opened`, then `mail-envelope`, `trophy` and `git-commit`. If the original delivery notes say a reference was used for any drawing, that drawing should be reviewed whatever its score.
+The other refinements: `book-docs` went from close 0.946 (Tabler `book`) to distinct 0.872; `binary-heap`, `trie`, `ring-topology` and `shipment` stay distinct (0.793, 0.809, 0.876, 0.856). No icon entered review; no other icon's measurement changed.
+
+If the original delivery notes say a reference was used for any drawing, that drawing should be reviewed whatever its score. A kept case is an art decision; whether it raises a legal question is for counsel.
 
 ## Limits
 

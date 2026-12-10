@@ -94,7 +94,7 @@ const toc = headings.filter((h) => h.depth === 2 || h.depth === 3)
     .doc-toc { display: none; }
   }
   @media (max-width: 880px) {
-    .doc { grid-template-columns: 1fr; gap: 20px; padding-top: 24px; }
+    .doc { grid-template-columns: minmax(0, 1fr); gap: 20px; padding-top: 24px; }
     .doc-nav { position: static; }
     .doc-nav ul { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; }
     .doc-nav a { white-space: nowrap; border: 1px solid var(--rule); }

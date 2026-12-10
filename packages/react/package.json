@@ -1,6 +1,6 @@
 {
   "name": "@pictarel/react",
-  "version": "0.1.0-rc.1",
+  "version": "0.1.0-rc.2",
   "private": true,
   "description": "Pictarel icons as React components: one module per icon, tree-shakeable, typed, server-component safe.",
   "homepage": "https://pictarel.github.io/icons/",

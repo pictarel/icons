@@ -144,6 +144,21 @@ code, kbd, pre, .mono { font-family: var(--font-mono); font-feature-settings: no
 .prose code { font-size: 0.88em; padding: 0.1em 0.35em; border-radius: 3px; background: var(--chip); }
 .prose pre { padding: 16px; overflow-x: auto; border: 1px solid var(--rule); border-radius: var(--radius-panel); background: var(--card); font-size: 13px; line-height: 1.6; }
 .prose pre code { padding: 0; background: none; font-size: inherit; }
+/* Code wider than the column scrolls inside its block, never the page; a shade on the
+   clipped edge and a visible scrollbar say so on touch screens, where scrollbars hide. */
+.prose { min-width: 0; overflow-wrap: break-word; }
+.prose pre {
+  max-width: 100%;
+  background:
+    linear-gradient(to right, var(--card) 30%, transparent) left / 24px 100% no-repeat local,
+    linear-gradient(to left, var(--card) 30%, transparent) right / 24px 100% no-repeat local,
+    linear-gradient(to right, color-mix(in srgb, var(--ink) 14%, transparent), transparent) left / 12px 100% no-repeat scroll,
+    linear-gradient(to left, color-mix(in srgb, var(--ink) 14%, transparent), transparent) right / 12px 100% no-repeat scroll,
+    var(--card);
+  scrollbar-width: thin; scrollbar-color: var(--rule) transparent;
+}
+.prose pre::-webkit-scrollbar { height: 6px; }
+.prose pre::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 3px; }
 .prose table { width: 100%; border-collapse: collapse; font-size: 14px; display: block; overflow-x: auto; }
 .prose th, .prose td { padding: 8px 10px; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
 .prose th { font-weight: 600; }

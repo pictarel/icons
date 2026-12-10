@@ -20,13 +20,21 @@ Pull requests, including from forks, never run `release.yml` and never get `id-t
 
 ## Versioning
 
-One version for `@pictarel/svg`, `react`, `vue`, `svelte` (and the private `core`), checked by `pictarel check` and the rehearsal. The current candidate is **0.1.0-rc.1**; the recommended first public version is **0.1.0**: the catalog and contract are stable, but the public API is young (one collection, framework adapters a few weeks old, no external user yet), so 1.0.0 would promise more than the project has tested. See [policies.md](policies.md).
+One version for `@pictarel/svg`, `react`, `vue`, `svelte` (and the private `core`), checked by `pictarel check` and the rehearsal. The current candidate is **0.1.0-rc.2**; the recommended first public version is **0.1.0**: the catalog and contract are stable, but the public API is young (one collection, framework adapters a few weeks old, no external user yet), so 1.0.0 would promise more than the project has tested. See [policies.md](policies.md).
 
 ## Exercised so far
 
 On the dev machine and in CI, without publishing:
 
 - two rehearsals give byte-identical tarballs (same `SHA256SUMS`);
+- **0.1.0-rc.2**: `.github/workflows/verification.yml` rebuilt the four tarballs from one commit on three fresh GitHub-hosted runners, Linux x86_64 (Node 24.22.3), Linux aarch64 (Node 24.22.3) and macOS arm64 (Node 24.23.0): identical `SHA256SUMS`, also identical to the CI `release-candidate` artifact. That is reproducibility across machines, across architectures (x86_64 and arm64) and across operating systems (Linux and macOS):
+
+  ```
+  8034aac099f4de3399fc0dbd4f448cef32686e6e1d5d76f54b765b7663502f08  pictarel-react-0.1.0-rc.2.tgz
+  937106f53bb4738913b559364ad1ac1b09e3fb1d368bc828869876f286d7a399  pictarel-svelte-0.1.0-rc.2.tgz
+  14084f6d8c2938047cb4eff5825ad326602d11229b49696e9cdd44ed2d2de127  pictarel-svg-0.1.0-rc.2.tgz
+  df580a594d2e9f21f8feb943ccc11610439388196d16a98c4dbdced50bca04e0  pictarel-vue-0.1.0-rc.2.tgz
+  ```
 - `--require-publishable` fails, listing the closed gate (private, `UNLICENSED`, no `LICENSE`) for each package;
 - the consumer suite installs the same tarballs in React, React 18, Next.js, Vue, Nuxt, Svelte, SvelteKit and four bundlers; publint and Are the Types Wrong pass.
 

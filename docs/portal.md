@@ -1,6 +1,6 @@
 # Portal
 
-The developer and designer portal of Pictarel lives in `site/`. It is a static site: no server, no database, no account, no tracking. It is **not deployed**: the repository is private and publishing is a release decision.
+The developer and designer portal of Pictarel lives in `site/`. It is a static site: no server, no database, no account, no tracking. It is **not deployed**: publishing is a release decision.
 
 ## Review it locally
 
@@ -61,7 +61,7 @@ Skip link, landmarks, one `h1` per page, visible focus, keyboard support for eve
 - No third-party request: fonts are bundled (Inter, Instrument Serif, IBM Plex Mono, Latin subsets), no CDN, no analytics, no cookie. The only storage is the theme choice in `localStorage`.
 - `scripts/audit-build.mjs` fails the build output on: unexpected file types or source maps, private project names, analytics or telemetry endpoints, any external script, stylesheet, image, frame or fetch, any private resource found by `tools/audit/private-resources.mjs`, a served master differing from the distribution, or an internal link that does not resolve under the base path.
 - JSON embedded in pages escapes `<`; SVG previews use `createElementNS` and attribute setters only.
-- Every page carries a Content Security Policy in a `<meta>` element: `default-src 'none'`, scripts only from the site or by SHA-256 hash, styles from the site or by hash, no inline style attribute, `base-uri 'none'`, `form-action 'none'`. Colors chosen in the playground go through the CSSOM. A `<meta>` policy cannot set `frame-ancestors`; that needs a response header, which GitHub Pages does not offer.
+- Every page carries a Content Security Policy in a `<meta>` element: `default-src 'none'`, scripts only from the site or by SHA-256 hash, styles from the site or by hash, no inline style attribute, `base-uri 'none'`, `form-action 'none'`. Colors chosen in the playground go through the CSSOM. A `<meta>` policy cannot set `frame-ancestors`; the production server sends it as a response header ([hosting.md](hosting.md)); GitHub Pages cannot.
 - Repository Markdown rendered in the documentation passes through a sanitizer: no raw HTML, no script, style, frame, form or embedded media, no event handler or inline style, links limited to http(s), `mailto:`, anchors and relative paths.
 - The audit also checks the policy on every page, that every inline script is hashed in it, the absence of inline handlers, script URLs and embedding elements, and that `sitemap.xml` lists exactly the indexable pages.
 - Public metadata: canonical URL, language alternates, Open Graph and a summary card on every page, `sitemap.xml`, `robots.txt`, all derived from `PICTAREL_SITE` and `PICTAREL_BASE`, so a future custom domain needs only those two values. No social image yet: none was drawn, and none is invented.
@@ -96,6 +96,10 @@ The home page HTML carries every tile so the catalog works without JavaScript an
 - The measurements above are laboratory figures on one machine, not guarantees for real devices or networks.
 - **Firefox on CI runners** takes 15 to 20 s to become responsive on the catalog page, against 0.5 to 1.2 s for the same build elsewhere; cause not identified, tracked in issue #5 (see `docs/infrastructure.md`). The longer test budget is a mitigation, not a fix.
 
-## GitHub Pages
+## Hosting
 
-`.github/workflows/pages.yml` runs only by hand (`workflow_dispatch`). By default it builds, audits and stores the site as a Pages artifact; it publishes only with `deploy: true`, which requires Pages to be enabled and a public release decision. Base path and site origin are inputs, so the same workflow serves `https://pictarel.github.io/icons/` and a root custom domain.
+The portal is hosted on the project's own production server: built, audited and precompressed in CI, then switched atomically by `.github/workflows/portal-server.yml` (manual only; `deploy` and `rollback` need an explicit release decision). HTTPS, cache rules, security headers (including `frame-ancestors`, which a `<meta>` policy cannot set), logs, monitoring and rollback: see [hosting.md](hosting.md).
+
+## GitHub Pages (alternative)
+
+`.github/workflows/pages.yml` runs only by hand (`workflow_dispatch`). By default it builds, audits and stores the site as a Pages artifact; it publishes only with `deploy: true`, which requires Pages to be enabled and a public release decision. Base path and site origin are inputs, so the same workflow serves `https://pictarel.github.io/icons/` and a root custom domain. It is kept working as an alternative; nothing depends on it.

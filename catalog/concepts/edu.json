@@ -127,7 +127,7 @@
         "fr": "Lire un chapitre dans la liseuse."
       },
       "usage": {
-        "en": "Read a chapter in the reader.",
+        "en": "Read a chapter in a reader. Next to Documentation, label the command \"Read the chapter\".",
         "fr": "Lire un chapitre dans la liseuse."
       },
       "keywords": {

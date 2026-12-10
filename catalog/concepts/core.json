@@ -1493,7 +1493,7 @@
         "fr": "Mettre en évidence un jalon dans une chronologie."
       },
       "usage": {
-        "en": "Highlight a milestone in a timeline.",
+        "en": "For a launch, label it \"Go-live\"; for an event on a project calendar, prefer Project milestone.",
         "fr": "Mettre en évidence un jalon dans une chronologie."
       },
       "keywords": {
@@ -1517,7 +1517,18 @@
         ]
       },
       "related": [
-        "settings"
+        "settings",
+        "milestone"
+      ],
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "milestone"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "settings"
+        }
       ]
     },
     {

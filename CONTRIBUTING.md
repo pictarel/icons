@@ -2,7 +2,7 @@
 
 Thank you for helping. Pictarel values meaning and consistency over volume: a new icon must answer a real need, fit the collection and stay distinct from its neighbours.
 
-> The repository is private and the license is not yet adopted. External contributions open with the public release.
+> The repository is public, but the license is not yet adopted. External contributions open with the release.
 
 ## Ways to contribute
 

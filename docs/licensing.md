@@ -1,6 +1,6 @@
 # Licensing recommendation
 
-Status: **proposed, not adopted**. Until a decision is recorded, the repository and its packages are `UNLICENSED` and the repository stays private. This page is an engineering analysis, not legal advice; it must be reviewed by counsel before the repository is made public.
+Status: **proposed, not adopted**. Until a decision is recorded, the repository and its packages are `UNLICENSED` (the repository is publicly visible, which grants no license) and nothing is published. This page is an engineering analysis, not legal advice; it must be reviewed by counsel before the license is adopted.
 
 ## Recommendation
 

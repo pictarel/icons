@@ -86,6 +86,13 @@ test.describe('catalog', () => {
     expect(focused).not.toBe(await tiles.nth(1).evaluate((t) => t.closest('li').dataset.name))
   })
 
+  test('the inspector opens on the first tile of the grid', async ({ page }) => {
+    await page.goto('./')
+    const first = await page.locator('[data-tiles] li').first().getAttribute('data-name')
+    await expect(page.locator('[data-inspector] [data-i="name"]')).toHaveText(first)
+    await expect(page.locator('[data-tiles] li').first().locator('[data-tile]')).toHaveAttribute('aria-current', 'true')
+  })
+
   test('selecting a tile updates the inspector and the URL', async ({ page }) => {
     await page.goto('./')
     await page.getByRole('textbox', { name: 'Search icons' }).fill('wallet')
@@ -169,10 +176,32 @@ test.describe('icon page', () => {
     expect(await response.text()).toBe(master('status-success--signal'))
   })
 
+  test('related concepts are semantic; drawings that only look alike are listed apart', async ({ page }) => {
+    await page.goto('icon/blood-drop/')
+    const related = page.locator('section.neighbors', { has: page.getByRole('heading', { name: 'Related concepts' }) })
+    const close = page.locator('section.neighbors', { has: page.getByRole('heading', { name: 'Graphically close' }) })
+    await expect(related.getByRole('link')).toHaveCount(1)
+    await expect(related.getByRole('link')).toHaveAttribute('href', /icon\/specimen-slide\/$/)
+    await expect(close.getByRole('link', { name: /test-tube/ })).toBeVisible()
+  })
+
   test('generated mirrors have their own labels and stay marked as generated', async ({ page }) => {
     await page.goto('icon/redo/')
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Redo')
-    await expect(page.getByText('Generated mirror of undo')).toBeVisible()
+    await expect(page.getByRole('link', { name: 'Download generated SVG' })).toHaveAttribute('download', 'redo.svg')
+    await expect(page.getByRole('link', { name: 'Generated mirror of undo' })).toHaveAttribute('href', /icon\/undo\/$/)
+    await expect(page.getByRole('link', { name: 'Download source master (undo)' })).toHaveAttribute('href', /\/svg\/undo\.svg$/)
+    await page.goto('icon/undo/')
+    await expect(page.getByRole('link', { name: 'Download master' })).toHaveAttribute('download', 'undo.svg')
+  })
+
+  test('the inspector names a mirror download as generated, and the home explains 1,250 and 1,252', async ({ page, browserName }) => {
+    test.slow(slowCatalog({ browserName }), 'Firefox on CI runners: catalog page')
+    await page.goto('./?icon=redo')
+    await expect(page.locator('[data-i="download"]')).toHaveText('Download generated SVG')
+    await expect(page.getByText(/1,250 drawn masters and 2 generated mirrors \(redo, refresh-sync-ccw\): 1,252 icons/)).toBeVisible()
+    await page.goto('./?icon=undo')
+    await expect(page.locator('[data-i="download"]')).toHaveText('Download master')
   })
 })
 

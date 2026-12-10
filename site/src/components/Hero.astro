@@ -56,6 +56,16 @@ const glyphs = ['git-branch', 'wallet', 'fingerprint']
     .board { height: 120px; justify-content: space-evenly; }
     .board :global(svg) { width: 56px; height: 56px; }
   }
+  /* Short screens (laptops at 1280 x 633): a compact cover leaves room for the first row of icons. */
+  @media (min-width: 881px) and (max-height: 720px) {
+    .hero { padding-top: 14px; }
+    .band { min-height: 0; }
+    .copy { padding: 16px 28px 18px; }
+    h1 { font-size: 72px; line-height: 1; }
+    .stats { font-size: 16px; }
+    .lead { margin-top: 8px; }
+    .board :global(svg) { width: 64px; height: 64px; }
+  }
   @media (max-width: 760px) {
     .copy { padding: 22px 20px 24px; }
     .hero-eyebrow { gap: 14px; font-size: 11px; }

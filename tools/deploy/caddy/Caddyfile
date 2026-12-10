@@ -1,0 +1,60 @@
+# Pictarel portal: one site block in the existing Caddy, serving static files only.
+# Same behaviour as tools/deploy/nginx/pictarel.conf. Replace portal.example.org with
+# the real host name (PORTAL_SITE); Caddy obtains and renews the certificate itself.
+# Import from the main Caddyfile: import /etc/caddy/sites/pictarel.caddy
+
+portal.example.org {
+	# The live release: a symlink switched atomically by pictarel-release.
+	root * /srv/pictarel/current
+
+	@unsafe not method GET HEAD
+	respond @unsafe 405
+
+	header {
+		Content-Security-Policy "frame-ancestors 'none'; base-uri 'none'; object-src 'none'; form-action 'none'"
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "DENY"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+		Cross-Origin-Opener-Policy "same-origin"
+		-Server
+	}
+
+	@assets path /_assets/*
+	header @assets Cache-Control "public, max-age=31536000, immutable"
+	@stable path *.svg *.json *.xml *.txt *.woff2
+	header @stable Cache-Control "public, max-age=3600, must-revalidate"
+	@pages not path /_assets/* *.svg *.json *.xml *.txt *.woff2
+	header @pages Cache-Control "no-cache"
+	header /release.json Cache-Control "no-store"
+
+	try_files {path} {path}/index.html
+	# Precompressed files written in CI; nothing is compressed per request.
+	file_server {
+		precompressed br gzip
+	}
+
+	handle_errors 404 {
+		rewrite * /404.html
+		file_server
+	}
+
+	# JSON access log, client address truncated (last IPv4 octet, last 80 bits of IPv6).
+	log {
+		output file /var/log/caddy/pictarel.access.log {
+			roll_size 50MiB
+			roll_keep 14
+			roll_keep_for 336h
+		}
+		format filter {
+			wrap json
+			fields {
+				request>remote_ip ip_mask 24 48
+				request>client_ip ip_mask 24 48
+				request>headers>Cookie delete
+				request>headers>Authorization delete
+			}
+		}
+	}
+}

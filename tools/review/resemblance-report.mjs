@@ -24,9 +24,9 @@ export const THRESHOLDS = {
 
 const quantile = (sorted, q) => sorted[Math.min(sorted.length - 1, Math.floor(q * sorted.length))]
 
-export function classify(raw, t = THRESHOLDS) {
-  const lib = (id) => raw.references.find((r) => r.id === id)
-  const rows = raw.icons.filter((i) => i.best).map((i) => {
+/** One classified row per measured icon (shared by the summary and the before/after comparison). */
+export function rowsOf(raw, t = THRESHOLDS) {
+  return raw.icons.filter((i) => i.best).map((i) => {
     const matches = Object.entries(i.best).map(([library, m]) => ({ library, icon: m.name, score: m.score }))
       .sort((a, b) => b.score - a.score || (a.library < b.library ? -1 : 1))
     const top = matches[0]?.score ?? 0
@@ -39,6 +39,11 @@ export function classify(raw, t = THRESHOLDS) {
             : 'distinct'
     return { name: i.name, category, top, second, close_libraries: closeLibs, matches: matches.filter((m) => m.score >= t.close).slice(0, 4) }
   })
+}
+
+export function classify(raw, t = THRESHOLDS) {
+  const lib = (id) => raw.references.find((r) => r.id === id)
+  const rows = rowsOf(raw, t)
   const tops = rows.map((r) => r.top).sort((a, b) => a - b)
   const count = (c) => rows.filter((r) => r.category === c).length
   return {

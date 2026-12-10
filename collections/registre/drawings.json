@@ -6489,7 +6489,7 @@
             "fr": "Demander une actualisation des données affichées, dessinée en sens antihoraire."
           },
           "usage": {
-            "en": "Use where the opposite rotation carries meaning, such as a reverse sync; otherwise prefer Refresh.",
+            "en": "Use where the opposite rotation carries meaning; otherwise prefer Refresh. Its interface text stays \"Refresh\"; say \"reverse sync\" only where the product really reverses the data flow.",
             "fr": "À utiliser quand la rotation inverse a un sens, par exemple une synchronisation inverse ; sinon préférer Actualiser."
           },
           "keywords": {
@@ -8916,13 +8916,12 @@
             "fr": "Avancer d’une étape dans l’historique d’édition, en rétablissant ce qui a été annulé."
           },
           "usage": {
-            "en": "Pair with Undo in editors and history toolbars.",
+            "en": "Pair with Undo in editors and history toolbars. In a narrow menu, label it \"Redo\"; in help text, \"Restore the edit that was undone\".",
             "fr": "À associer à Annuler dans les éditeurs et les barres d’historique."
           },
           "keywords": {
             "en": [
               "redo",
-              "repeat",
               "restore edit"
             ],
             "fr": [

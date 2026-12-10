@@ -291,7 +291,7 @@
         "fr": "Créer, consulter ou révoquer un identifiant d’accès à une API."
       },
       "usage": {
-        "en": "Create, view or revoke an API access credential.",
+        "en": "Reserve \"API key\" for software access; for user sign-in, use Passkey.",
         "fr": "Créer, consulter ou révoquer un identifiant d’accès à une API."
       },
       "keywords": {
@@ -469,7 +469,7 @@
         "fr": "Ouvrir la configuration de l’application qui fournit le second facteur."
       },
       "usage": {
-        "en": "Open the setup of the app that provides the second factor.",
+        "en": "Use where an authenticator app provides the second factor.",
         "fr": "Ouvrir la configuration de l’application qui fournit le second facteur."
       },
       "keywords": {
@@ -493,7 +493,14 @@
         ]
       },
       "related": [
-        "mobile-money"
+        "mobile-money",
+        "passkey"
+      ],
+      "relationships": [
+        {
+          "type": "visual-neighbour",
+          "target": "mobile-money"
+        }
       ]
     },
     {
@@ -507,7 +514,7 @@
         "fr": "Identifier un facteur biométrique oculaire."
       },
       "usage": {
-        "en": "Identify an eye-based biometric factor.",
+        "en": "Label it \"Iris biometrics\" where the same screen also has a show or hide control drawn as an eye.",
         "fr": "Identifier un facteur biométrique oculaire."
       },
       "keywords": {
@@ -1208,7 +1215,7 @@
         "fr": "Inviter la personne à cadrer son visage devant la caméra."
       },
       "usage": {
-        "en": "Ask the person to frame their face in front of the camera.",
+        "en": "Use to guide the framing of a face in front of the camera; for the iris modality, use Iris biometrics.",
         "fr": "Inviter la personne à cadrer son visage devant la caméra."
       },
       "keywords": {
@@ -1665,7 +1672,7 @@
         "fr": "Proposer une connexion ou une confirmation par clé d’accès."
       },
       "usage": {
-        "en": "Offer sign-in or confirmation with a passkey.",
+        "en": "Reserve \"Passkey\" for user authentication; for software access credentials, use API key.",
         "fr": "Proposer une connexion ou une confirmation par clé d’accès."
       },
       "keywords": {

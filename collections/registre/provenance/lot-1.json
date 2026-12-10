@@ -2,12 +2,7 @@
   "schema": "pictarel.provenance/1",
   "collection": "registre",
   "lot": "lot-1",
-  "last_import": {
-    "source": "Kadryza-Icons-Registre-Lot-01-Refinement.zip",
-    "delivery_version": "0.1.0-rc.1, raffinement de six dessins"
-  },
   "validated": "contrôle strict : LOT COMPLET",
-  "count": 64,
   "recorded_by": "Kadryza Icons 1.2.0 (historical name)",
   "verified_against": [
     {
@@ -16,6 +11,11 @@
       "result": "masters byte-identical after LF normalization"
     }
   ],
+  "last_import": {
+    "source": "Pictarel-Registre-PreRelease-Refinement.zip",
+    "delivery_version": "prerelease-refinement-2026-12-10"
+  },
+  "count": 64,
   "files": [
     {
       "file": "analytics-chart.svg",
@@ -259,11 +259,11 @@
     },
     {
       "file": "mail-envelope.svg",
-      "source": "Kadryza-Icons-Registre-Lot-01.zip",
-      "delivery_version": "0.1.0-rc.1",
-      "delivered_sha256": "1cb55dcf7c038c6426b1b2a4e5162d668c4cbd16aa6ba070ea58c5a90b4e92fe",
-      "master_sha256": "e6ec3653754f55e9a074505607e8b227902c328e23a027edfad6712658583b40",
-      "master_bytes": 543,
+      "source": "Pictarel-Registre-PreRelease-Refinement.zip",
+      "delivery_version": "prerelease-refinement-2026-12-10",
+      "delivered_sha256": "a743a9e2f097e2161f0f027914247e82d9c0a4a3565233dbf1083fb43ddb77af",
+      "master_sha256": "a743a9e2f097e2161f0f027914247e82d9c0a4a3565233dbf1083fb43ddb77af",
+      "master_bytes": 440,
       "layers": 3,
       "accent_layers": 1
     },
@@ -706,6 +706,24 @@
           "delivery_version": "0.1.0-rc.1",
           "delivered_sha256": "d75b981ffdf5bfc6b0d8b75385e4b523862e7acf15ab89e8718d0b1e112b3bb5",
           "master_sha256": "0dd503bdecb8a9f2ed273c7cf0d7b9af75eadbfa015df058c4b17f00d1373ec4"
+        }
+      ]
+    },
+    {
+      "replaced_by": {
+        "source": "Pictarel-Registre-PreRelease-Refinement.zip",
+        "delivery_version": "prerelease-refinement-2026-12-10"
+      },
+      "files": [
+        {
+          "file": "mail-envelope.svg",
+          "source": "Kadryza-Icons-Registre-Lot-01.zip",
+          "delivery_version": "0.1.0-rc.1",
+          "delivered_sha256": "1cb55dcf7c038c6426b1b2a4e5162d668c4cbd16aa6ba070ea58c5a90b4e92fe",
+          "master_sha256": "e6ec3653754f55e9a074505607e8b227902c328e23a027edfad6712658583b40",
+          "master_bytes": 543,
+          "layers": 3,
+          "accent_layers": 1
         }
       ]
     }

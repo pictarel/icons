@@ -48,3 +48,20 @@ test('classification: convention, near, marked, close and distinct', async () =>
   assert.deepEqual(s.counts, { convention: 1, near: 1, marked: 1, close: 1, distinct: 1 })
   assert.deepEqual(s.unrendered, ['broken'])
 })
+
+test('before/after comparison: same environment only; class changes and review entries are reported', async () => {
+  const { compare, markdown } = await import('../resemblance-compare.mjs')
+  const refs = [{ id: 'lib', pkg: 'lib', version: '1.0.0', license: 'MIT', icons: 10, unrendered: 0 }, { id: 'lib2', pkg: 'lib2', version: '1.0.0', license: 'MIT', icons: 10, unrendered: 0 }]
+  const method = { size: 32 }
+  const raw = (sha, icons) => ({ method, references: refs, registre_sha256: sha, icons })
+  const before = raw('a', [{ name: 'trophy', best: { lib: { name: 'cup.svg', score: 0.971 }, lib2: { name: 'x.svg', score: 0.87 } } }, { name: 'keep', best: { lib: { name: 'k.svg', score: 0.8 } } }])
+  const after = raw('b', [{ name: 'trophy', best: { lib: { name: 'cup.svg', score: 0.88 }, lib2: { name: 'x.svg', score: 0.86 } } }, { name: 'keep', best: { lib: { name: 'k.svg', score: 0.8 } } }])
+  const c = compare(before, after)
+  assert.deepEqual(c.changed.map((x) => x.name), ['trophy'])
+  assert.deepEqual(c.left_review, ['trophy'])
+  assert.deepEqual(c.entered_review, [])
+  assert.deepEqual(c.class_changes.map((x) => [x.name, x.before, x.after]), [['trophy', 'near', 'distinct']])
+  assert.match(markdown(c), /\| `trophy` \| near 0\.971/)
+  assert.throws(() => compare(before, { ...after, method: { size: 24 } }), /not comparable/)
+  assert.throws(() => compare(before, { ...after, references: [{ ...refs[0], version: '2.0.0' }, refs[1]] }), /not comparable/)
+})

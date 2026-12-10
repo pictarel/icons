@@ -2,15 +2,15 @@
   "schema": "pictarel.provenance/1",
   "collection": "registre",
   "lot": "os-04",
-  "last_import": {
-    "source": "Pictarel-Registre-1250-Review.zip",
-    "delivery_version": "1250-review"
-  },
   "archive": {
     "name": "Pictarel-Registre-1250-Review.zip",
     "sha256": "c6a510090766a4b735191da5ef7285d6ffaf103c5340e1121309d5e246cce232"
   },
   "validated": "strict lot validation: LOT COMPLETE (pictarel validate --strict)",
+  "last_import": {
+    "source": "Pictarel-Registre-PreRelease-Refinement.zip",
+    "delivery_version": "prerelease-refinement-2026-12-10"
+  },
   "count": 22,
   "files": [
     {
@@ -165,12 +165,12 @@
     },
     {
       "file": "shipment.svg",
-      "source": "Pictarel-Registre-1250-Review.zip",
-      "delivery_version": "1250-review",
-      "delivered_sha256": "e05417d6c8186b25a10a893101d0de5d1e2f95c4d78a9b74e645881f7d687643",
-      "master_sha256": "e05417d6c8186b25a10a893101d0de5d1e2f95c4d78a9b74e645881f7d687643",
-      "master_bytes": 618,
-      "layers": 3,
+      "source": "Pictarel-Registre-PreRelease-Refinement.zip",
+      "delivery_version": "prerelease-refinement-2026-12-10",
+      "delivered_sha256": "28fd5be66ec8f4fcfc7e4b7d2a409d5624848d2b26457e5d04c26d22aad8439e",
+      "master_sha256": "28fd5be66ec8f4fcfc7e4b7d2a409d5624848d2b26457e5d04c26d22aad8439e",
+      "master_bytes": 431,
+      "layers": 2,
       "accent_layers": 1
     },
     {
@@ -232,6 +232,26 @@
       "master_bytes": 457,
       "layers": 2,
       "accent_layers": 0
+    }
+  ],
+  "revisions": [
+    {
+      "replaced_by": {
+        "source": "Pictarel-Registre-PreRelease-Refinement.zip",
+        "delivery_version": "prerelease-refinement-2026-12-10"
+      },
+      "files": [
+        {
+          "file": "shipment.svg",
+          "source": "Pictarel-Registre-1250-Review.zip",
+          "delivery_version": "1250-review",
+          "delivered_sha256": "e05417d6c8186b25a10a893101d0de5d1e2f95c4d78a9b74e645881f7d687643",
+          "master_sha256": "e05417d6c8186b25a10a893101d0de5d1e2f95c4d78a9b74e645881f7d687643",
+          "master_bytes": 618,
+          "layers": 3,
+          "accent_layers": 1
+        }
+      ]
     }
   ]
 }

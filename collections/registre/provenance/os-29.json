@@ -2,10 +2,6 @@
   "schema": "pictarel.provenance/1",
   "collection": "registre",
   "lot": "os-29",
-  "last_import": {
-    "source": "Pictarel-Registre-1250-Review.zip",
-    "delivery_version": "1250-review"
-  },
   "archive": {
     "name": "Pictarel-Registre-1250-Review.zip",
     "sha256": "c6a510090766a4b735191da5ef7285d6ffaf103c5340e1121309d5e246cce232"
@@ -15,6 +11,10 @@
     "sha256": "c272746b8b25dcf3f978a47d661d9fc22decae416d4d502efd815b365323f559"
   },
   "validated": "strict lot validation: LOT COMPLETE (pictarel validate --strict)",
+  "last_import": {
+    "source": "Pictarel-Registre-PreRelease-Refinement.zip",
+    "delivery_version": "prerelease-refinement-2026-12-10"
+  },
   "count": 25,
   "files": [
     {
@@ -249,12 +249,12 @@
     },
     {
       "file": "trophy.svg",
-      "source": "Pictarel-Registre-1250-Review.zip",
-      "delivery_version": "1250-review",
-      "delivered_sha256": "0eb249106809383e616c751a06f99bb12c6d0715e4e78b4ee1e2448b0e1c9ecb",
-      "master_sha256": "0eb249106809383e616c751a06f99bb12c6d0715e4e78b4ee1e2448b0e1c9ecb",
-      "master_bytes": 450,
-      "layers": 2,
+      "source": "Pictarel-Registre-PreRelease-Refinement.zip",
+      "delivery_version": "prerelease-refinement-2026-12-10",
+      "delivered_sha256": "977cd71d8691d646a1b29e41bbfe5d9063054cc38f02b385e9ef3437c378b7c3",
+      "master_sha256": "977cd71d8691d646a1b29e41bbfe5d9063054cc38f02b385e9ef3437c378b7c3",
+      "master_bytes": 603,
+      "layers": 3,
       "accent_layers": 1
     },
     {
@@ -266,6 +266,26 @@
       "master_bytes": 564,
       "layers": 3,
       "accent_layers": 1
+    }
+  ],
+  "revisions": [
+    {
+      "replaced_by": {
+        "source": "Pictarel-Registre-PreRelease-Refinement.zip",
+        "delivery_version": "prerelease-refinement-2026-12-10"
+      },
+      "files": [
+        {
+          "file": "trophy.svg",
+          "source": "Pictarel-Registre-1250-Review.zip",
+          "delivery_version": "1250-review",
+          "delivered_sha256": "0eb249106809383e616c751a06f99bb12c6d0715e4e78b4ee1e2448b0e1c9ecb",
+          "master_sha256": "0eb249106809383e616c751a06f99bb12c6d0715e4e78b4ee1e2448b0e1c9ecb",
+          "master_bytes": 450,
+          "layers": 2,
+          "accent_layers": 1
+        }
+      ]
     }
   ]
 }

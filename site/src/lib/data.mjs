@@ -54,6 +54,7 @@ export function closeTo(concept) {
 export const stats = {
   masters,
   icons: icons.length,
+  mirrorNames: icons.filter((i) => i.derived).map((i) => i.name).sort(),
   concepts: concepts.size,
   families: families.length,
   accent: icons.filter((i) => i.accent).length,

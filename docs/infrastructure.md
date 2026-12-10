@@ -7,7 +7,8 @@ Pictarel costs nothing to run today and should stay that way: no paid service, n
 | Work | Runs on | Why |
 |---|---|---|
 | CI on pull requests and `main` (`ci.yml`) | GitHub-hosted runners (`ubuntu-latest`) | isolated per job, no shared state with other projects, nothing to maintain |
-| Release (`release.yml`) and Pages (`pages.yml`) | GitHub-hosted runners | OIDC identity and attestations come from GitHub's runners; a self-hosted runner would widen the trust boundary of a publication |
+| Release (`release.yml`), portal deployment (`portal-server.yml`) and Pages (`pages.yml`) | GitHub-hosted runners | OIDC identity and attestations come from GitHub's runners; a self-hosted runner would widen the trust boundary of a publication |
+| The public portal | the project's own production server, separate from the CI/CD machine ([hosting.md](hosting.md)) | static files behind the existing reverse proxy; no Node.js process, no database |
 | Interactive reproduction of a CI failure, heavy local checks (portal build, browsers, consumer suite, resemblance review) | the shared development machine, through `tools/dev/heavy.sh` | the maintainers' workstation is too small for browser and framework installs |
 | Editing, `npm test`, `pictarel check` | any workstation | light, no dependency |
 
@@ -17,7 +18,7 @@ Pictarel does **not** use the self-hosted runners of the shared development mach
 
 Measured on the run that merged phase 3 (2026-12-10): Verify 2 × 45 s, Consumers 4 min, Portal 6 min 40 s, about 12 runner-minutes per full run. The current layout (portal built once, one browser engine per runner) trades about 2 extra minutes of setup for runs that do not depend on three browsers sharing four vCPUs.
 
-- **Private repository, free plan**: 2 000 minutes a month included. A full run per pull request and per merge fits about 150 runs a month.
+- **Public repository**: standard GitHub-hosted runners (Linux x64 and arm64, macOS, Windows) cost nothing. `verification.yml` uses that to rebuild the release on three independent machines.
 - **Test selection** (`changes` job): a pull request that touches only documentation outside the portal skips the consumer suite; one that does not touch the portal, catalog or packages skips the browsers. Pushes to `main` and workflow changes run everything.
 - **Caches**: npm downloads for the portal are cached by `actions/setup-node` from `site/package-lock.json`. Browsers are installed per engine (one per job), not all three.
 - **Concurrency**: a new push cancels the running CI of the same branch; releases never cancel each other.

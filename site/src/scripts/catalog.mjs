@@ -180,6 +180,12 @@ function init(root) {
   const setFamily = (id) => {
     state.family = id
     for (const b of familyButtons) b.setAttribute('aria-pressed', String(b.dataset.family === id))
+    // On narrow screens the families scroll sideways: keep the active one in view.
+    const active = familyButtons.find((b) => b.dataset.family === id)
+    const row = active?.closest('ul')
+    if (row && row.scrollWidth > row.clientWidth) {
+      row.scrollLeft = active.offsetLeft - (row.clientWidth - active.offsetWidth) / 2
+    }
   }
   for (const b of familyButtons) b.addEventListener('click', () => { setFamily(b.dataset.family); apply() })
 
@@ -296,10 +302,11 @@ function init(root) {
     const download = I('download')
     download.href = `${root.dataset.svg}${name}.svg`
     download.setAttribute('download', `${name}.svg`)
+    download.querySelector('[data-download-text]').textContent = byName.get(name)?.dataset.kind === 'mirror' ? inspector.dataset.lGenerated : inspector.dataset.lMaster
     I('detail').href = `${root.dataset.detail}${name}/`
   }
 
-  // Copy the exact master file.
+  // Copy the exact file served for download (the master, or the generated mirror).
   const copyButton = I('copy')
   copyButton?.addEventListener('click', async () => {
     const label = copyButton.querySelector('[data-copy-text]')

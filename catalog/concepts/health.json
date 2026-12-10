@@ -113,7 +113,14 @@
         ]
       },
       "related": [
-        "test-tube"
+        "test-tube",
+        "specimen-slide"
+      ],
+      "relationships": [
+        {
+          "type": "visual-neighbour",
+          "target": "test-tube"
+        }
       ]
     },
     {
@@ -317,7 +324,7 @@
         "fr": "Classer un suivi cardiovasculaire."
       },
       "usage": {
-        "en": "Catalog cardiovascular monitoring.",
+        "en": "Use for cardiovascular monitoring; the stylized heart is not an anatomical diagram.",
         "fr": "Classer un suivi cardiovasculaire."
       },
       "keywords": {

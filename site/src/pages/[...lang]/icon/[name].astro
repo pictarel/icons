@@ -28,6 +28,8 @@ const variants = variantsOf(icon.derived?.from ?? icon.concept).filter((v) => v.
 const concept = icon.derived?.from ?? icon.concept
 const related = (icon.related ?? []).filter((id: string) => byName.has(id))
 const close = closeTo(concept).filter((c) => byName.has(c.id))
+// Drawings that only look alike: shown with the graphically close pairs, never as related concepts.
+const lookalikes = (icon.lookalikes ?? []).filter((id: string) => byName.has(id) && !close.some((c) => c.id === id))
 const other = lang === 'en' ? 'fr' : 'en'
 const payload = {
   name,
@@ -70,13 +72,17 @@ const tile = (n: string) => byName.get(n)!
         <li>{d.variantNames[kind]}</li>
         <li>{icon.accent ? s.accentLayer : s.noAccent}</li>
         {icon.bold && <li>{s.boldAvailable}</li>}
-        {icon.derived && <li>{d.mirrorOf(icon.derived.from)}</li>}
+        {icon.derived && <li><a href={href(`icon/${icon.derived.from}/`)}>{d.mirrorOf(icon.derived.from)}</a></li>}
       </ul>
     </header>
 
     <div class="workbench" data-playground>
       <section class="previews" aria-label={d.preview}>
-        <div class="stage-pair">
+        <div class="segmented stage-switch" role="group" aria-label={d.preview}>
+          <button type="button" data-stage="light" aria-pressed="true">{d.onLight}</button>
+          <button type="button" data-stage="dark" aria-pressed="false">{d.onDark}</button>
+        </div>
+        <div class="stage-pair" data-stage-shown="light">
           <figure class="stage light">
             <div class="stage-art" data-preview="light"><Icon name={name} size={144} raw /></div>
             <figcaption>{d.onLight}</figcaption>
@@ -155,7 +161,8 @@ const tile = (n: string) => byName.get(n)!
           </div>
           <div class="code-actions">
             <button type="button" class="btn btn-primary" data-copy><Icon name="copy" size={16} /><span data-copy-text>{d.copyCode}</span></button>
-            <a class="btn btn-quiet" href={`${base}svg/${name}.svg`} download={`${name}.svg`}><Icon name="download-export" size={16} />{s.downloadMaster}</a>
+            <a class="btn btn-quiet" href={`${base}svg/${name}.svg`} download={`${name}.svg`}><Icon name="download-export" size={16} />{icon.derived ? s.downloadGenerated : s.downloadMaster}</a>
+            {icon.derived && <a class="btn btn-quiet" href={`${base}svg/${icon.derived.from}.svg`} download={`${icon.derived.from}.svg`}><Icon name="download-export" size={16} />{d.downloadSource(icon.derived.from)}</a>}
             <button type="button" class="btn btn-quiet" data-download-custom><Icon name="download-export" size={16} />{d.downloadCustom}</button>
             <span class="visually-hidden" aria-live="polite" data-copy-status></span>
           </div>
@@ -190,7 +197,7 @@ const tile = (n: string) => byName.get(n)!
       </div>
     </section>
 
-    {[[d.variantsOf, variants.map((v) => v.name)], [d.related, related], [d.close, close.map((c) => c.id)]].filter(([, list]) => list.length).map(([title, list]) => (
+    {[[d.variantsOf, variants.map((v) => v.name)], [d.related, related], [d.close, [...close.map((c) => c.id), ...lookalikes]]].filter(([, list]) => list.length).map(([title, list]) => (
       <section class="neighbors">
         <h2>{title}</h2>
         <ul>
@@ -224,6 +231,7 @@ const tile = (n: string) => byName.get(n)!
   h1 { margin-top: 10px; font-size: 40px; letter-spacing: -0.025em; }
   .ident { margin-top: 8px; color: var(--muted); font-size: 14px; }
   .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; padding: 0; list-style: none; }
+  .tags a { color: inherit; text-underline-offset: 2px; }
   .tags li { padding: 3px 9px; border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent); border-radius: 999px; background: color-mix(in srgb, var(--accent) 9%, transparent); color: var(--accent); font: 400 12px/1.5 var(--font-mono); }
 
   .workbench { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 20px; align-items: start; }
@@ -252,6 +260,7 @@ const tile = (n: string) => byName.get(n)!
   .segmented { display: inline-flex; padding: 3px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--surface); }
   .segmented button { min-width: 44px; height: 30px; border: 0; border-radius: 3px; background: transparent; font: 400 13px/1 var(--font-mono); color: var(--muted); }
   .segmented button[aria-pressed='true'] { background: var(--primary); color: var(--on-primary); }
+  .stage-switch { display: none; }
   .swatches { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
   .swatch { width: 30px; height: 30px; border: 1px solid var(--rule); border-radius: 50%; background: var(--sw, conic-gradient(var(--ink) 0 50%, var(--card) 0)); }
   .swatch[aria-pressed='true'] { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -300,6 +309,11 @@ const tile = (n: string) => byName.get(n)!
   @media (max-width: 760px) {
     h1 { font-size: 30px; }
     .stage-pair { grid-template-columns: 1fr; }
+    /* Phones: one large preview, switched between light and dark, so the sizes band stays close. */
+    .stage-switch { display: inline-flex; margin-bottom: 10px; }
+    .stage-switch button { font-family: var(--font-sans); padding: 0 12px; }
+    .stage-pair[data-stage-shown='light'] .stage.dark,
+    .stage-pair[data-stage-shown='dark'] .stage.light { display: none; }
     .stage-art { aspect-ratio: 16 / 9; }
     .sizes ul { gap: 20px; flex-wrap: wrap; }
     .sem-grid { grid-template-columns: 1fr; }

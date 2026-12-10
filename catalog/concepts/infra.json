@@ -115,7 +115,7 @@
         "fr": "Conserver une copie récupérable d’un ensemble de données."
       },
       "usage": {
-        "en": "Keep a recoverable copy of a dataset.",
+        "en": "Label it \"Recoverable backup\"; for copying between volumes, use Replication.",
         "fr": "Conserver une copie récupérable d’un ensemble de données."
       },
       "keywords": {
@@ -2199,7 +2199,7 @@
         "fr": "Afficher la réplication entre deux volumes."
       },
       "usage": {
-        "en": "Show the replication between two volumes.",
+        "en": "Label it \"Volume replication\"; for a recoverable copy, use Data backup.",
         "fr": "Afficher la réplication entre deux volumes."
       },
       "keywords": {
@@ -2464,7 +2464,7 @@
         "fr": "Choisir une région d’hébergement."
       },
       "usage": {
-        "en": "Choose a hosting region.",
+        "en": "Use for choosing where a service is hosted; it keeps a geographic reading of the server.",
         "fr": "Choisir une région d’hébergement."
       },
       "keywords": {

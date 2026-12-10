@@ -100,6 +100,8 @@ export function verifyCatalog({ families, policy, concepts, sources, duplicates 
 }
 
 /** Checks one collection: drawings, masters, rules and provenance. */
+const OPTICAL_STATUS = new Set(['pending-art-review', 'accepted-optical-exception'])
+
 export function verifyCollection(collection, catalog, { reserved = new Set() } = {}) {
   const errors = []
   const warnings = []
@@ -145,6 +147,7 @@ export function verifyCollection(collection, catalog, { reserved = new Set() } =
   const onDisk = existsSync(svgDir) ? readdirSync(svgDir).filter((f) => f.endsWith('.svg')).sort() : []
   const stats = { masters: onDisk.length, warnings: 0, byLot: {} }
   const fileInfo = new Map()
+  const opticalWarned = new Set()
   for (const file of onDisk) {
     const entry = files.get(file)
     if (!FILE_NAME.test(file)) { fault(`${at}/svg/${file}: invalid file name`, { file }); continue }
@@ -158,6 +161,7 @@ export function verifyCollection(collection, catalog, { reserved = new Set() } =
       for (const e of drawingRuleErrors(layers, { variant: entry.variant, drawing: drawings.get(entry.concept), collection })) fault(`${at}/svg/${file}: ${e}`, { file })
       for (const x of w) warnings.push(`${at}/svg/${file}: ${x}`)
       if (w.length) stats.warnings++
+      if (w.some((x) => x.includes('exceeds the optical area'))) opticalWarned.add(file)
       fileInfo.set(file, { sha256: sha256(raw), bytes: raw.length, layers: layers.length, accent: layers.filter((l) => l.tone === 'accent').length })
     } catch (err) {
       if (!(err instanceof IconError)) throw err
@@ -165,6 +169,29 @@ export function verifyCollection(collection, catalog, { reserved = new Set() } =
     }
   }
   for (const file of files.keys()) if (!onDisk.includes(file)) fault(`${at}/svg/${file}: missing master`, { file })
+  // Optical-area warnings are tolerated by the contract, but each one must be a known
+  // case: either pending an art review, or an exception accepted for the exact drawing
+  // that was reviewed (its SHA-256). A new warning is a regression; a changed drawing
+  // loses its acceptance and needs a new review; a resolved case leaves the list.
+  const opticalFile = join(collection.dir, 'reviews', 'optical-area.json')
+  if (existsSync(opticalFile)) {
+    const where = `${at}/reviews/optical-area.json`
+    const review = readJson(opticalFile)
+    const items = Array.isArray(review.items) ? review.items : []
+    if (review.count !== items.length) fault(`${where}: count ${review.count} for ${items.length} items`)
+    const tracked = new Map()
+    for (const item of items) {
+      if (tracked.has(item.file)) fault(`${where}: duplicate item ${item.file}`)
+      tracked.set(item.file, item)
+      if (!OPTICAL_STATUS.has(item.status)) { fault(`${where}: ${item.file} has unknown status ${JSON.stringify(item.status)}`); continue }
+      if (!opticalWarned.has(item.file)) { fault(`${where}: ${item.file} no longer exceeds the optical area: move it to resolved`); continue }
+      if (item.status === 'accepted-optical-exception') {
+        if (!SHA256.test(item.sha256 ?? '') || !isText(item.decision?.by) || !isText(item.decision?.justification)) fault(`${where}: ${item.file} is accepted without the reviewed fingerprint, reviewer and justification`)
+        else if (fileInfo.get(item.file)?.sha256 !== item.sha256) fault(`${where}: ${item.file} changed since its exception was accepted: the new drawing needs a new art review`)
+      }
+    }
+    for (const file of opticalWarned) if (!tracked.has(file)) fault(`${at}/svg/${file}: exceeds the optical area and is not a known case (regression: correct the drawing, or record an art decision in ${where})`)
+  }
   // Provenance: one record per lot, one entry per master of the lot.
   const provFiles = existsSync(provenanceDir) ? readdirSync(provenanceDir).filter((f) => f.endsWith('.json')).sort() : []
   const covered = new Set()
