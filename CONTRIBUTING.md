@@ -27,15 +27,21 @@ Thank you for helping. Pictarel values meaning and consistency over volume: a ne
 
 ## Review and CI
 
-Every pull request runs, with a read-only token and no secrets:
+Every pull request runs, with a read-only token, no secret and no publishing right:
 
-- the zero-dependency and no-publishing policy,
-- the full repository check (catalog, policy, contract, variant rules, provenance, manifests, distribution lock),
+- the zero-dependency and no-publishing policy, and a scan for private resources,
+- the full repository check (catalog, policy, contract, variant rules, provenance, manifests, distribution locks, package metadata),
 - strict validation of every lot,
-- unit, property and pipeline tests,
-- a reproducible build compared with `packages/svg/dist.sha256`.
+- unit, property and pipeline tests, including hostile SVG inputs,
+- a reproducible build compared with every `packages/<pkg>/dist.sha256`,
+- the release rehearsal (exact package contents, identical tarballs when packed twice),
+- when packages change: the consumer suite in real React, Next.js, Vue, Nuxt, Svelte and SvelteKit projects,
+- when the portal, catalog or docs change: the portal build, its security audit, and the journeys in Chromium, Firefox and WebKit,
+- the DCO sign-off report.
 
-Green checks are necessary, not sufficient: maintainers also review the meaning, the drawing at small sizes and its neighbours. Changes to `catalog/`, `collections/`, `packages/core/`, `tools/` and `.github/` require a maintainer review (`CODEOWNERS`).
+Everything a pull request brings (SVG, JSON, Markdown) is treated as untrusted until these checks pass; see [SECURITY.md](SECURITY.md). Green checks are necessary, not sufficient: maintainers also review the meaning, the drawing at small sizes and its neighbours. Changes to `catalog/`, `collections/`, `packages/core/`, `tools/` and `.github/` require a maintainer review (`CODEOWNERS`).
+
+Compatibility and deprecation rules: [docs/policies.md](docs/policies.md). Releases: [docs/release.md](docs/release.md).
 
 ## Commit messages
 
@@ -43,11 +49,11 @@ Conventional style: `feat(registre): add OS-45 lot`, `fix(core): ...`, `docs: ..
 
 ## Sign-off (proposed)
 
-External contributions will require a Developer Certificate of Origin sign-off (`git commit -s`), including for drawings. See [docs/legal/DCO.md](docs/legal/DCO.md). Not enforced until the public release.
+External contributions will require a Developer Certificate of Origin sign-off (`git commit -s`), including for drawings. See [docs/legal/DCO.md](docs/legal/DCO.md). CI already reports missing sign-offs; it refuses them once the DCO is adopted.
 
 ## Distribution packages
 
-`packages/react`, `packages/vue`, `packages/svelte` and `packages/svg` are generated: edit the generators in `packages/core/src/targets/`, never `dist/`. After a change, run `npm run manifest` and review the `dist.sha256` diffs, then `npm run consumers` on a machine that can install the frameworks (the dev VPS or CI). See [docs/frameworks.md](docs/frameworks.md).
+`packages/react`, `packages/vue`, `packages/svelte` and `packages/svg` are generated: edit the generators in `packages/core/src/targets/`, never `dist/`. After a change, run `npm run manifest` and review the `dist.sha256` diffs, then `npm run consumers` on a machine that can install the frameworks (CI, or a shared dev machine through `tools/dev/heavy.sh`). See [docs/frameworks.md](docs/frameworks.md).
 
 ## Conduct
 

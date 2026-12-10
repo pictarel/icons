@@ -6,7 +6,15 @@ import { countOf, expect, test } from './fixtures.mjs'
 
 const master = (name) => readFileSync(new URL(`../../collections/registre/svg/${name}.svg`, import.meta.url), 'utf8')
 
+// Firefox on GitHub-hosted runners spends 15 to 20 s on the catalog page (1,252 tiles)
+// before it answers, measured on every run since phase 3; the same build loads in under
+// 1.2 s in Firefox elsewhere, and Chromium and WebKit are fast on the same runners. Only
+// those tests get a longer budget; everything else keeps the default timeouts.
+// Mitigation only: the cause is tracked in issue #5.
+const slowCatalog = ({ browserName }) => browserName === 'firefox' && Boolean(process.env.CI)
+
 test.describe('catalog', () => {
+  test.slow(slowCatalog, 'Firefox on CI runners: catalog page')
   test('home shows the art direction and the whole catalog', async ({ page }) => {
     await page.goto('./')
     await expect(page).toHaveTitle(/Pictarel/)
@@ -96,6 +104,21 @@ test.describe('catalog', () => {
     await page.waitForLoadState('networkidle')
     expect(geometry.length).toBeLessThan(10)
   })
+
+  // Plain test: the failed request itself is logged by the browser, on purpose.
+  plain('a failed index request is reported, not thrown, and retried on next use', async ({ page }) => {
+    const errors = []
+    page.on('pageerror', (e) => errors.push(e.message))
+    let fail = true
+    await page.route('**/data/catalog.json', (route) => (fail ? route.fulfill({ status: 503, body: '' }) : route.continue()))
+    await page.goto('./?q=wallet')
+    await expect(page.getByText('The search index could not be loaded.', { exact: false })).toBeVisible()
+    fail = false
+    const search = page.getByRole('textbox', { name: 'Search icons' })
+    await search.fill('wallet ')
+    await expect(page.locator('[data-tiles] li:not([hidden])').first()).toHaveAttribute('data-name', /wallet/)
+    expect(errors).toEqual([])
+  })
 })
 
 test.describe('icon page', () => {
@@ -146,15 +169,16 @@ test.describe('icon page', () => {
     expect(await response.text()).toBe(master('status-success--signal'))
   })
 
-  test('generated mirrors are labeled as such', async ({ page }) => {
+  test('generated mirrors have their own labels and stay marked as generated', async ({ page }) => {
     await page.goto('icon/redo/')
-    await expect(page.getByRole('heading', { level: 1 })).toHaveText('redo')
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Redo')
     await expect(page.getByText('Generated mirror of undo')).toBeVisible()
   })
 })
 
 test.describe('site', () => {
-  test('theme toggle persists', async ({ page }) => {
+  test('theme toggle persists', async ({ page, browserName }) => {
+    test.slow(slowCatalog({ browserName }), 'Firefox on CI runners: catalog page')
     await page.emulateMedia({ colorScheme: 'light' })
     await page.goto('./')
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'light')
@@ -165,7 +189,8 @@ test.describe('site', () => {
     await expect(page.getByRole('button', { name: 'Light mode' })).toBeVisible()
   })
 
-  test('French is complete and switchable', async ({ page }) => {
+  test('French is complete and switchable', async ({ page, browserName }) => {
+    test.slow(slowCatalog({ browserName }), 'Firefox on CI runners: catalog page')
     await page.goto('fr/')
     await expect(page.locator('html')).toHaveAttribute('lang', 'fr')
     await expect(page.getByRole('textbox', { name: 'Rechercher une icône' })).toHaveAttribute('placeholder', 'Rechercher en français ou en anglais…')
@@ -193,7 +218,8 @@ test.describe('site', () => {
 
   for (const [name, path] of [['home', './'], ['icon', 'icon/git-branch/'], ['docs', 'docs/svelte/'], ['guide', 'fr/guide/'], ['contribute', 'contribute/']]) {
     for (const scheme of ['light', 'dark']) {
-      test(`axe: ${name} in ${scheme}`, async ({ page }) => {
+      test(`axe: ${name} in ${scheme}`, async ({ page, browserName }) => {
+        test.slow(name === 'home' && slowCatalog({ browserName }), 'Firefox on CI runners: catalog page')
         await page.emulateMedia({ colorScheme: scheme })
         await page.goto(path)
         await expect(page.locator('html')).toHaveAttribute('data-theme', scheme)

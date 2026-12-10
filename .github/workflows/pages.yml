@@ -49,8 +49,18 @@ jobs:
         with:
           node-version: 24
 
+      # The site is built from the catalog: never from one that fails the repository check.
+      - name: Repository check and strict lot validation
+        working-directory: .
+        run: |
+          node packages/core/bin/pictarel.mjs check
+          node packages/core/bin/pictarel.mjs validate --strict
+
       - name: Install pinned build dependencies
         run: npm ci --no-audit --no-fund
+
+      - name: Unit tests
+        run: npm run test:unit
 
       - name: Build
         run: npm run build

@@ -34,7 +34,7 @@ write('collections/demo/drawings.json', json({ schema: 'pictarel.drawings/1', co
   beta: { variants: { default: 'demo-1' }, generated: { bold: true } },
   gamma: { variants: { default: 'demo-2', signal: 'demo-2' } },
 } }))
-write('packages/svg/package.json', json({ name: '@pictarel/svg', version: '0.0.0-test', private: true, type: 'module', license: 'UNLICENSED', sideEffects: false, files: ['dist'], exports: { './demo/*.svg': './dist/demo/svg/*.svg' } }))
+write('packages/svg/package.json', json({ name: '@pictarel/svg', version: '0.0.0-test', private: true, type: 'module', license: 'UNLICENSED', sideEffects: false, files: ['dist'], exports: { './demo/*.svg': './dist/demo/svg/*.svg' }, repository: { type: 'git', url: 'git+https://github.com/pictarel/icons.git', directory: 'packages/svg' } }))
 mkdirSync(join(root, 'collections/demo/svg'), { recursive: true })
 
 const delivery = (name, files) => {
@@ -55,6 +55,15 @@ test('an unregistered lot is a usage error, never an implicit acceptance', () =>
   const dir = delivery('unregistered', { 'alpha.svg': ALPHA })
   assert.throws(() => checkDelivery(dir, loadRegistry(root), 'demo', 'demo-9'), UsageError)
   assert.throws(() => checkDelivery(dir, loadRegistry(root), 'nope', 'demo-1'), UsageError)
+})
+
+test('security: a lot id that would escape the provenance directory is refused, even if registered', () => {
+  const reg = loadRegistry(root)
+  const collection = reg.collections.get('demo')
+  for (const lot of ['../../escape', 'demo-1/../x', 'demo-1\\x', '']) {
+    collection.lots.set(lot, { id: lot, title: { en: 'hostile' } })
+    assert.throws(() => checkDelivery(delivery(`hostile-${lot.length}`, { 'alpha.svg': ALPHA }), reg, 'demo', lot), (e) => e instanceof UsageError && /invalid lot/.test(e.message))
+  }
 })
 
 test('partial and strict delivery verdicts', () => {

@@ -15,6 +15,38 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  # Test selection: heavy jobs run only when what they test changed. Pushes to main,
+  # and any change to the workflows, run everything. A job skipped here counts as
+  # passed for required checks, so keep the patterns generous.
+  changes:
+    name: Changed areas
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      packages: ${{ steps.areas.outputs.packages }}
+      portal: ${{ steps.areas.outputs.portal }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+
+      - id: areas
+        env:
+          EVENT: ${{ github.event_name }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          if [ "$EVENT" != "pull_request" ]; then
+            echo "packages=true" >> "$GITHUB_OUTPUT"; echo "portal=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          files=$(git diff --name-only "$BASE...$HEAD")
+          printf '%s\n' "$files"
+          all='^(\.github/|package\.json$)'
+          has() { printf '%s\n' "$files" | grep -Eq "$1|$all" && echo true || echo false; }
+          echo "packages=$(has '^(packages/|catalog/|collections/|tools/(consumers|release|audit)/)')" >> "$GITHUB_OUTPUT"
+          echo "portal=$(has '^(site/|packages/core/|catalog/|collections/|docs/|CHANGELOG\.md$|CONTRIBUTING\.md$|README\.md$)')" >> "$GITHUB_OUTPUT"
+
   verify:
     name: Verify (Node ${{ matrix.node }})
     runs-on: ubuntu-latest
@@ -85,7 +117,8 @@ jobs:
 
   consumers:
     name: Consumers (packed packages in React, Next.js, Vue, Nuxt, Svelte, SvelteKit)
-    needs: verify
+    needs: [verify, changes]
+    if: needs.changes.outputs.packages == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -107,11 +140,69 @@ jobs:
           git diff --exit-code
           test -z "$(git status --porcelain)"
 
-  portal:
-    name: Portal (build, audit, Chromium, Firefox, WebKit)
+  dco:
+    name: Sign-off (DCO, reported until adopted)
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+
+      # Enforced only once the owners set the repository variable DCO_REQUIRED to "true".
+      - name: Every commit signed off by its author
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+          REQUIRED: ${{ vars.DCO_REQUIRED }}
+        run: node tools/governance/dco.mjs "$BASE" "$HEAD" $([ "$REQUIRED" = "true" ] && echo --enforce)
+
+  release-rehearsal:
+    name: Release rehearsal (pack, checksums, gate report; nothing published)
     needs: verify
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+
+      # Same script as the release workflow; the publication gate is reported, not required.
+      - name: Rehearsal
+        run: node tools/release/rehearse.mjs --out "$RUNNER_TEMP/release"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-candidate
+          path: |
+            ${{ runner.temp }}/release/tarballs
+            ${{ runner.temp }}/release/SHA256SUMS
+            ${{ runner.temp }}/release/release-manifest.json
+            ${{ runner.temp }}/release/RELEASE_NOTES.md
+          retention-days: 14
+          if-no-files-found: error
+
+      - name: Working tree unchanged
+        run: |
+          git diff --exit-code
+          test -z "$(git status --porcelain)"
+
+  portal-build:
+    name: Portal build and audit (/icons/ and /)
+    needs: [verify, changes]
+    if: needs.changes.outputs.portal == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
     defaults:
       run:
         working-directory: site
@@ -125,6 +216,8 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
+          cache: npm
+          cache-dependency-path: site/package-lock.json
 
       # Pinned build-time packages from the public registry; nothing ships at runtime.
       - name: Install pinned build dependencies
@@ -132,26 +225,6 @@ jobs:
 
       - name: Unit tests (search ranking, renderer against every master, snippets, sanitizing)
         run: npm run test:unit
-
-      - name: Build for the project site (base /icons/) and audit the output
-        run: |
-          npm run build
-          node scripts/audit-build.mjs dist --base /icons/
-
-      - name: Browsers
-        run: npx playwright install --with-deps chromium firefox webkit
-
-      - name: User journeys and accessibility in Chromium, Firefox and WebKit (desktop and mobile)
-        run: npm run test:e2e
-
-      - name: Measurements and review screenshots
-        run: |
-          node scripts/serve.mjs dist --port 4321 --base /icons/ &
-          server=$!
-          sleep 1
-          node scripts/measure.mjs --runs 5 | tee measurements.json
-          kill "$server"
-          npm run screens
 
       - name: Build for a custom domain at the root (base /) and audit
         env:
@@ -161,19 +234,86 @@ jobs:
           npm run build
           node scripts/audit-build.mjs dist --base /
 
+      - name: Build for the project site (base /icons/) and audit the output
+        run: |
+          npm run build
+          node scripts/audit-build.mjs dist --base /icons/
+
+      # One build, tested by every browser job: what the browsers test is what was audited.
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: portal-dist
+          path: site/dist
+          retention-days: 3
+          if-no-files-found: error
+
+      - name: Working tree unchanged
+        run: |
+          git diff --exit-code
+          test -z "$(git status --porcelain)"
+
+  portal-browsers:
+    name: Portal in ${{ matrix.engine }}
+    needs: portal-build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    # One engine per runner: browsers never compete for the same CPUs.
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - engine: chromium
+            projects: --project=chromium --project=mobile-chromium
+          - engine: firefox
+            projects: --project=firefox
+          - engine: webkit
+            projects: --project=webkit --project=mobile-webkit
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - name: Install pinned test dependencies
+        run: npm ci --no-audit --no-fund
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: portal-dist
+          path: site/dist
+
+      - name: Browser
+        run: npx playwright install --with-deps ${{ matrix.engine }}
+
+      - name: User journeys and accessibility
+        run: npx playwright test ${{ matrix.projects }}
+
+      - name: Measurements and review screenshots
+        if: matrix.engine == 'chromium'
+        run: |
+          node scripts/serve.mjs dist --port 4321 --base /icons/ &
+          server=$!
+          sleep 1
+          node scripts/measure.mjs --runs 5 | tee measurements.json
+          kill "$server"
+          npm run screens
+
       - name: Reports
         if: ${{ !cancelled() }}
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: portal-reports
+          name: portal-reports-${{ matrix.engine }}
           path: |
             site/playwright-report
             site/screens
             site/measurements.json
           retention-days: 14
           if-no-files-found: ignore
-
-      - name: Working tree unchanged
-        run: |
-          git diff --exit-code
-          test -z "$(git status --porcelain)"

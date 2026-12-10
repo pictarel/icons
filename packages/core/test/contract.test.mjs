@@ -59,6 +59,17 @@ test('security: refuses DOCTYPE, entities and CDATA (XXE, billion laughs)', () =
   ]) assert.throws(() => normalize(text, 't.svg'), /DOCTYPE, entity or CDATA/)
 })
 
+test('security: only a leading XML declaration; no other processing instruction or character reference', () => {
+  const body = `<path d="M4 4H20" ${S}/>`
+  assert.equal(normalize(`<?xml version="1.0" encoding="UTF-8"?>\n${svg(body)}`, 't.svg').layers.length, 1)
+  assert.throws(() => normalize(`<?xml-stylesheet href="https://example.org/x.css"?>${svg(body)}`, 't.svg'), /processing instructions/)
+  assert.throws(() => normalize(svg(`<?php echo 1 ?>${body}`), 't.svg'), /processing instructions/)
+  assert.throws(() => normalize(`${svg(body)}<?xml version="1.0"?>`, 't.svg'), /processing instructions/)
+  refused(`<path d="M4 4H20" ${S} data-name="&#106;avascript:x"/>`, /character reference/)
+  refused(`<path d="M4 4H20" stroke="&#x75;rl(#a)" stroke-width="1.75"/>`, /character reference/)
+  refused(`<path d="M4 4H20" ${S} data-name="a<b"/>`, /character reference or markup/)
+})
+
 test('refuses malformed documents', () => {
   assert.throws(() => normalize(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g><path d="M4 4H20" ${S}/></svg>`, 't.svg'), /unbalanced|unclosed/)
   assert.throws(() => normalize('text only', 't.svg'), /unrecognized content|no <svg>/)
@@ -96,6 +107,39 @@ test('contract is data: a collection can declare another profile', () => {
   assert.throws(() => normalize(text.replaceAll(' data-tone="accent"', ''), 'f.svg', DEFAULT_CONTRACT), /stroke width/)
   assert.throws(() => resolveContract({ toneAttribute: 'onload' }), /data-\* attribute/)
   assert.throws(() => resolveContract({ grid: 32 }), /grid 32/)
+})
+
+// The only shape a master can take once normalized: the security guarantee shipped to
+// applications that inline it.
+const CANONICAL = /^<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg" viewBox="0 0 24 24" fill="none">\n(  <path( data-kz-tone="accent")? d="[MLHVCSQTAZ0-9 .-]+" (fill="currentColor"( fill-rule="evenodd")?|stroke="currentColor" stroke-width="1\.75" stroke-linecap="square" stroke-linejoin="round")\/>\n)+<\/svg>\n$/
+
+test('property: hostile mutations of real masters are refused or normalized to the canonical grammar', async () => {
+  const { readdirSync, readFileSync } = await import('node:fs')
+  const dir = new URL('../../../collections/registre/svg/', import.meta.url)
+  const masters = readdirSync(dir).sort().slice(0, 120).map((f) => readFileSync(new URL(f, dir), 'utf8'))
+  const payloads = [
+    '<script>alert(1)</script>', '<script/>', ' onload="alert(1)"', ' href="javascript:alert(1)"', ' xlink:href="data:x"',
+    '<!ENTITY x "y">', '<![CDATA[x]]>', '<?xml-stylesheet href="x"?>', '<foreignObject/>', ' style="fill:url(#a)"',
+    '<use href="#a"/>', ' fill="url(#a)"', '<image href="x"/>', ' transform="scale(9)"', '<a href="x"><path d="M1 1H2"/></a>',
+    ' data-name="&#106;s:"', '<!-- x -->', '<g>', '</g>', '<svg>', '"', "'", '>', '<', ' d="M0 0L999 999"', '\u0000',
+  ]
+  const r = rng(424242)
+  let accepted = 0
+  for (let i = 0; i < 3000; i++) {
+    const m = masters[Math.floor(r() * masters.length)]
+    const at = Math.floor(r() * m.length)
+    const text = m.slice(0, at) + payloads[Math.floor(r() * payloads.length)] + m.slice(at)
+    let result
+    try { result = normalize(text, `m${i}.svg`) } catch (err) {
+      assert.ok(err instanceof IconError, `case ${i}: non-contract error ${err?.constructor?.name}: ${err?.message}`)
+      continue
+    }
+    let master
+    try { master = masterSvg(result.layers) } catch (err) { assert.ok(err instanceof IconError); continue }
+    accepted++
+    assert.match(master, CANONICAL, `case ${i}: accepted output outside the canonical grammar`)
+  }
+  assert.ok(accepted > 0, 'the generator should also produce harmless mutations (comments)')
 })
 
 // Property-based checks with a seeded generator: no dependency, reproducible failures.

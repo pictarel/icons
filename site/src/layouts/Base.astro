@@ -3,6 +3,7 @@ import '../styles/global.css'
 import Icon from '../components/Icon.astro'
 import { contract, version } from '../lib/data.mjs'
 import { localized, t } from '../lib/i18n.mjs'
+import { THEME_SCRIPT } from '../lib/csp.mjs'
 
 interface Props {
   lang: string
@@ -40,21 +41,23 @@ const pageTitle = title === s.brand ? `${s.brand}: Registre` : `${title} · ${s.
     <meta name="referrer" content="no-referrer" />
     {standalone ? <meta name="robots" content="noindex" /> : <>
       <link rel="canonical" href={siteUrl(localized(lang, path))} />
+      {/* Link previews: text only, no image (there is no official logo yet). */}
+      <meta property="og:type" content="website" />
+      <meta property="og:site_name" content={s.brand} />
+      <meta property="og:title" content={pageTitle} />
+      {description && <meta property="og:description" content={description} />}
+      <meta property="og:url" content={siteUrl(localized(lang, path))} />
+      <meta property="og:locale" content={lang === 'fr' ? 'fr_FR' : 'en_US'} />
+      <meta property="og:locale:alternate" content={lang === 'fr' ? 'en_US' : 'fr_FR'} />
+      <meta name="twitter:card" content="summary" />
       <link rel="alternate" hreflang="en" href={siteUrl(localized('en', path))} />
       <link rel="alternate" hreflang="fr" href={siteUrl(localized('fr', path))} />
       <link rel="alternate" hreflang="x-default" href={siteUrl(localized('en', path))} />
     </>}
     <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
     <meta name="generator" content={`Pictarel ${version}`} />
-    <script is:inline>
-      // Theme before first paint: stored choice, else the system preference.
-      (function () {
-        var stored = null
-        try { stored = localStorage.getItem('pictarel-theme') } catch (e) {}
-        var dark = stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches
-        document.documentElement.dataset.theme = dark ? 'dark' : 'light'
-      })()
-    </script>
+    {/* Theme before first paint: stored choice, else the system preference (hashed in the CSP). */}
+    <script is:inline set:html={THEME_SCRIPT}></script>
   </head>
   <body>
     <a class="skip-link" href="#main">{s.skip}</a>

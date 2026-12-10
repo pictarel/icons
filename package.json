@@ -11,7 +11,7 @@
     "node": ">=22"
   },
   "scripts": {
-    "test": "node --test \"packages/*/test/*.test.mjs\"",
+    "test": "node --test \"packages/*/test/*.test.mjs\" \"tools/*/test/*.test.mjs\"",
     "consumers": "node tools/consumers/run.mjs",
     "check": "node packages/core/bin/pictarel.mjs check",
     "validate": "node packages/core/bin/pictarel.mjs validate",

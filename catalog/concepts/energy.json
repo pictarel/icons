@@ -846,15 +846,15 @@
     {
       "id": "hydropower",
       "labels": {
-        "en": "Dam",
+        "en": "Hydroelectric dam",
         "fr": "Barrage"
       },
       "meaning": {
-        "en": "Identify a hydroelectric structure.",
+        "en": "Identify a hydroelectric dam or power station: a dam wall holding water, with the penstocks that feed the turbines.",
         "fr": "Identifier un ouvrage hydroélectrique."
       },
       "usage": {
-        "en": "Identify a hydroelectric structure.",
+        "en": "Use for hydroelectric generation in energy mixes and site maps; for a plain water barrier without generation, describe it in the label.",
         "fr": "Identifier un ouvrage hydroélectrique."
       },
       "keywords": {

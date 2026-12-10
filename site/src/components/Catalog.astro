@@ -55,6 +55,8 @@ const counts = new Map(families.map((f) => [f.id, icons.filter((i) => i.family =
     </div>
   </div>
 
+  <p class="load-error" role="alert" data-load-error hidden>{s.loadError}</p>
+
   <div class="layout">
     <nav class="families" aria-label={s.familiesLabel}>
       <ul>
@@ -80,7 +82,7 @@ const counts = new Map(families.map((f) => [f.id, icons.filter((i) => i.family =
                 {i < PAINTED && <Icon name={icon.name} size={32} />}
               </span>
               <span class="tile-name">{icon.name}</span>
-              {!icon.derived && <span class="visually-hidden">{icon.labels[lang]}</span>}
+              <span class="visually-hidden">{icon.labels[lang]}</span>
             </a>
           </li>
         ))}
@@ -159,6 +161,7 @@ const counts = new Map(families.map((f) => [f.id, icons.filter((i) => i.family =
   .tile-icon { display: flex; justify-content: center; height: 32px; color: var(--ink); }
   .tile-name { font: 400 12px/1.2 var(--font-mono); color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
+  .load-error { margin: 0 0 16px; padding: 12px 16px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--card); color: var(--ink); font-size: 14px; }
   .empty { display: grid; justify-items: start; gap: 8px; padding: 40px 24px; border: 1px dashed var(--rule); border-radius: var(--radius-panel); color: var(--muted); }
   .empty-title { color: var(--ink); font-weight: 600; }
   .empty .btn { margin-top: 8px; }

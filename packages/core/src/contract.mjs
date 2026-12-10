@@ -50,7 +50,10 @@ export function resolveContract(partial = {}) {
 
 export function parseSvg(text, file = 'svg') {
   const fail = (msg) => { throw new IconError(`${file}: ${msg}`) }
-  const src = text.replace(/<\?xml[^>]*\?>/g, '').replace(/<!--[\s\S]*?-->/g, '').trim()
+  // Only a leading XML declaration is tolerated; any other processing instruction
+  // (xml-stylesheet in particular) is refused rather than silently dropped.
+  const src = text.replace(/^﻿?\s*<\?xml\s[^?>]*\?>/, '').replace(/<!--[\s\S]*?-->/g, '').trim()
+  if (/<\?/.test(src)) fail('processing instructions are not allowed (only a leading XML declaration)')
   if (/<!DOCTYPE|<!ENTITY|<!\[CDATA\[/i.test(src)) fail('DOCTYPE, entity or CDATA is not allowed')
   const tokens = [...src.matchAll(TAG)]
   const rest = src.replace(TAG, '').trim()
@@ -59,6 +62,8 @@ export function parseSvg(text, file = 'svg') {
     const out = {}
     for (const m of raw.matchAll(/([\w:-]+)\s*=\s*(?:"([^"]*)"|'([^']*)')/g)) {
       if (Object.hasOwn(out, m[1])) fail(`duplicate attribute ${m[1]}`)
+      // Character references would let a value hide what the checks below look for.
+      if (/[&<]/.test(m[2] ?? m[3])) fail(`character reference or markup in attribute ${m[1]}`)
       out[m[1]] = m[2] ?? m[3]
     }
     return out

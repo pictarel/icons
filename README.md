@@ -2,7 +2,7 @@
 
 Pictarel is an open-source icon library built around a semantic catalog and precise, carefully reviewed drawings. Every icon starts from a named concept with labels, usage notes, keywords and neighbours, then receives a master drawing that passes a strict, machine-checked SVG contract.
 
-> Status: **pre-release (0.1.0, unreleased)**. The repository is private while the foundations stabilize. Packages are not published yet and the license is not yet adopted (see [docs/licensing.md](docs/licensing.md)).
+> Status: **release candidate 0.1.0-rc.1, not published**. The repository is private while the foundations stabilize. Packages are not published yet and the license is not yet adopted (see [docs/licensing.md](docs/licensing.md)).
 
 ## Registre, the first collection
 

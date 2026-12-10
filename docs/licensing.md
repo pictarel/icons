@@ -39,6 +39,10 @@ The project owners stated a preference for **MIT for code and drawings**, a **se
 - [legal/TRADEMARKS.draft.md](legal/TRADEMARKS.draft.md): name and logo policy;
 - [legal/DCO.md](legal/DCO.md): sign-off rule and the DCO 1.1 text.
 
+## Rights chain
+
+What is verified from the repository, what the owners must state and what counsel must confirm is recorded in [legal/rights-chain.md](legal/rights-chain.md); third-party material shipped with the portal is listed in [legal/NOTICE.draft](legal/NOTICE.draft); the resemblance measurement against open icon libraries is in [review/resemblance.md](review/resemblance.md). No copyright holder is written anywhere until the owners name one: Pictarel and Kadryza are names, not legal entities, until stated otherwise.
+
 ## Reservations on redistribution rights
 
 These points must be cleared before any license is applied; the license can only pass on rights the licensor holds.

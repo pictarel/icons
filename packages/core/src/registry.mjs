@@ -63,7 +63,8 @@ export function loadCollection(dir) {
     const mirror = d.generated?.mirror
     if (mirror?.id) {
       if (!CONCEPT_ID.test(mirror.id)) throw new Error(`${meta.id}/drawings.json: invalid mirror id "${mirror.id}"`)
-      derived.set(mirror.id, { from: concept, kind: 'mirror' })
+      // Optional text of its own (labels, meaning, usage, keywords); otherwise the source's.
+      derived.set(mirror.id, { from: concept, kind: 'mirror', ...Object.fromEntries(['labels', 'meaning', 'usage', 'keywords'].filter((k) => mirror[k]).map((k) => [k, mirror[k]])) })
     }
   }
   return {

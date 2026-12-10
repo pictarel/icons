@@ -7,7 +7,7 @@ import { test } from 'node:test'
 import { buildDistribution, collectionIcons } from '../src/build.mjs'
 import { checkRepository } from '../src/check.mjs'
 import { normalize } from '../src/contract.mjs'
-import { REPO_ROOT } from '../src/registry.mjs'
+import { REPO_ROOT, loadRegistry } from '../src/registry.mjs'
 
 const result = checkRepository(REPO_ROOT)
 const { registry } = result
@@ -131,4 +131,19 @@ test('generated mirrors are exact mirrors of their source', () => {
   assert.equal(redo.derived.from, 'undo')
   assert.equal(redo.nodes.length, icons.get('undo').nodes.length)
   assert.notEqual(redo.nodes[0].d, icons.get('undo').nodes[0].d)
+})
+
+test('generated mirrors carry bilingual labels of their own, never their source wording', () => {
+  const meta = JSON.parse(buildDistribution(loadRegistry(REPO_ROOT)).get('registre/icons.json'))
+  const byName = new Map(meta.icons.map((i) => [i.name, i]))
+  for (const [mirror, source] of [['redo', 'undo'], ['refresh-sync-ccw', 'refresh-sync']]) {
+    const m = byName.get(mirror), s = byName.get(source)
+    assert.deepEqual(m.derived, { kind: 'mirror', from: source }, `${mirror} stays a generated mirror`)
+    for (const lang of ['en', 'fr']) {
+      assert.ok(m.labels[lang] && m.meaning[lang] && m.usage[lang], `${mirror}: complete in ${lang}`)
+      assert.notEqual(m.labels[lang], s.labels[lang], `${mirror}: label differs from ${source} in ${lang}`)
+    }
+    assert.deepEqual(m.related, [source])
+  }
+  assert.equal(byName.get('redo').labels.en, 'Redo')
 })

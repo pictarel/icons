@@ -121,3 +121,35 @@ test('interface strings are complete in both languages', () => {
     assert.ok(!s.includes('—'), `${lang}: em dash in "${s}"`)
   }
 })
+
+test('security: repository Markdown is reduced to inert markup', async () => {
+  const { sanitizeTree, sanitizeUrl } = await import('../src/lib/rehype-sanitize.mjs')
+  const el = (tagName, properties = {}, children = []) => ({ type: 'element', tagName, properties, children })
+  const tree = { type: 'root', children: [
+    { type: 'raw', value: '<script>alert(1)</script>' },
+    el('script', {}, [{ type: 'text', value: 'alert(1)' }]),
+    el('iframe', { src: 'https://example.org' }),
+    el('p', { onClick: 'x', style: 'color:red', className: ['note'] }, [
+      el('a', { href: 'javascript:alert(1)' }, [{ type: 'text', value: 'bad' }]),
+      el('a', { href: ' JaVa\tscript:alert(1)' }),
+      el('a', { href: 'https://github.com/pictarel/icons' }),
+      el('a', { href: '../docs/svg-contract.md#rules' }),
+      el('img', { src: 'data:image/svg+xml,<svg onload=alert(1)>' }),
+    ]),
+  ] }
+  sanitizeTree(tree)
+  assert.deepEqual(tree.children.map((n) => n.tagName ?? n.type), ['p'])
+  const [p] = tree.children
+  assert.deepEqual(Object.keys(p.properties), ['className'])
+  assert.deepEqual(p.children.map((a) => a.properties.href ?? a.properties.src ?? null), [null, null, 'https://github.com/pictarel/icons', '../docs/svg-contract.md#rules', null])
+  assert.equal(sanitizeUrl('mailto:x@example.org'), 'mailto:x@example.org')
+  assert.equal(sanitizeUrl('vbscript:x'), null)
+})
+
+test('security: the CSP hash matches the inline theme script', async () => {
+  const { createHash } = await import('node:crypto')
+  const { CSP_DIRECTIVES, THEME_SCRIPT, THEME_SCRIPT_HASH } = await import('../src/lib/csp.mjs')
+  assert.equal(THEME_SCRIPT_HASH, `sha256-${createHash('sha256').update(THEME_SCRIPT).digest('base64')}`)
+  assert.ok(!/[\n<]/.test(THEME_SCRIPT))
+  assert.ok(CSP_DIRECTIVES.includes("default-src 'none'"))
+})
