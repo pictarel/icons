@@ -173,6 +173,18 @@ test.describe('icon page', () => {
     await page.goto('icon/redo/')
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Redo')
     await expect(page.getByText('Generated mirror of undo')).toBeVisible()
+    await expect(page.getByRole('link', { name: 'Download generated SVG' })).toHaveAttribute('download', 'redo.svg')
+    await page.goto('icon/undo/')
+    await expect(page.getByRole('link', { name: 'Download master' })).toHaveAttribute('download', 'undo.svg')
+  })
+
+  test('the inspector names a mirror download as generated, and the home explains 1,250 and 1,252', async ({ page, browserName }) => {
+    test.slow(slowCatalog({ browserName }), 'Firefox on CI runners: catalog page')
+    await page.goto('./?icon=redo')
+    await expect(page.locator('[data-i="download"]')).toHaveText('Download generated SVG')
+    await expect(page.getByText(/1,250 drawn masters and 2 generated mirrors \(redo, refresh-sync-ccw\): 1,252 icons/)).toBeVisible()
+    await page.goto('./?icon=undo')
+    await expect(page.locator('[data-i="download"]')).toHaveText('Download master')
   })
 })
 

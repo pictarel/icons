@@ -13,7 +13,7 @@ const icon = byName.get(name)!
 const family = familyById.get(icon.family)!
 ---
 <aside class="inspector" aria-labelledby="inspector-title" data-inspector
-  data-l-accent={s.accentLayer} data-l-mono={s.noAccent} data-l-bold={s.boldAvailable}
+  data-l-accent={s.accentLayer} data-l-mono={s.noAccent} data-l-bold={s.boldAvailable} data-l-master={s.downloadMaster} data-l-generated={s.downloadGenerated}
   data-l-copied={s.copied} data-l-failed={s.copyFailed} data-l-copy={s.copySvg}>
   <p class="eyebrow" data-i="family">{family.labels[lang]}</p>
   <h2 id="inspector-title" class="title" data-i="label">{icon.labels[lang]}</h2>
@@ -35,7 +35,7 @@ const family = familyById.get(icon.family)!
   <p class="meaning" data-i="meaning">{icon.meaning[lang]}</p>
   <div class="actions">
     <a class="btn btn-primary" data-i="download" href={`${base}svg/${icon.name}.svg`} download={`${icon.name}.svg`}>
-      <Icon name="download-export" size={16} />{s.downloadMaster}
+      <Icon name="download-export" size={16} /><span data-download-text>{icon.derived ? s.downloadGenerated : s.downloadMaster}</span>
     </a>
     <button type="button" class="btn btn-quiet" data-i="copy">
       <Icon name="copy" size={16} /><span data-copy-text>{s.copySvg}</span>

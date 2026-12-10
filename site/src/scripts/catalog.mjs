@@ -296,10 +296,11 @@ function init(root) {
     const download = I('download')
     download.href = `${root.dataset.svg}${name}.svg`
     download.setAttribute('download', `${name}.svg`)
+    download.querySelector('[data-download-text]').textContent = byName.get(name)?.dataset.kind === 'mirror' ? inspector.dataset.lGenerated : inspector.dataset.lMaster
     I('detail').href = `${root.dataset.detail}${name}/`
   }
 
-  // Copy the exact master file.
+  // Copy the exact file served for download (the master, or the generated mirror).
   const copyButton = I('copy')
   copyButton?.addEventListener('click', async () => {
     const label = copyButton.querySelector('[data-copy-text]')

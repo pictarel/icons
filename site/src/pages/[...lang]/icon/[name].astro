@@ -155,7 +155,7 @@ const tile = (n: string) => byName.get(n)!
           </div>
           <div class="code-actions">
             <button type="button" class="btn btn-primary" data-copy><Icon name="copy" size={16} /><span data-copy-text>{d.copyCode}</span></button>
-            <a class="btn btn-quiet" href={`${base}svg/${name}.svg`} download={`${name}.svg`}><Icon name="download-export" size={16} />{s.downloadMaster}</a>
+            <a class="btn btn-quiet" href={`${base}svg/${name}.svg`} download={`${name}.svg`}><Icon name="download-export" size={16} />{icon.derived ? s.downloadGenerated : s.downloadMaster}</a>
             <button type="button" class="btn btn-quiet" data-download-custom><Icon name="download-export" size={16} />{d.downloadCustom}</button>
             <span class="visually-hidden" aria-live="polite" data-copy-status></span>
           </div>

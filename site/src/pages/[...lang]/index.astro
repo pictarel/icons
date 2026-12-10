@@ -18,6 +18,7 @@ const facts = [
   [s.about.live, svgContract.liveArea ? `${svgContract.liveArea.target.join('..')} · ${svgContract.liveArea.optical.join('..')}` : ''],
   [s.about.masters, n(stats.masters)],
   [s.about.mirrors, n(stats.icons - stats.masters)],
+  [s.about.available, n(stats.icons)],
   [s.about.accent, n(stats.accent)],
   [s.about.bold, `${n(stats.bold)} · ${dec(contract.bold)}`],
 ].filter(([, v]) => v)
@@ -32,6 +33,7 @@ const facts = [
         <h2 id="about-title">{s.about.title}</h2>
         <p>{s.about.pictarel}</p>
         <p>{s.about.registre}</p>
+        <p>{s.about.counts(stats)}</p>
       </div>
       <div>
         <p class="eyebrow">{s.about.facts}</p>
