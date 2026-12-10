@@ -17,6 +17,7 @@ function init(root) {
   const input = root.querySelector('[data-search]')
   const clear = root.querySelector('[data-clear]')
   const status = root.querySelector('[data-search-status]')
+  const loadError = root.querySelector('[data-load-error]')
   const countEl = root.querySelector('[data-count]')
   const empty = root.querySelector('[data-empty]')
   const familyButtons = [...root.querySelectorAll('[data-family]')].filter((b) => b.tagName === 'BUTTON')
@@ -109,7 +110,7 @@ function init(root) {
     let names
     if (state.query.trim() && !rows) {
       status.textContent = strings.loading
-      loadIndex().then(apply, () => { status.textContent = strings.loadError })
+      loadIndex().then(apply, () => { status.textContent = ''; loadError.hidden = false })
       return
     }
     if (rows) names = search(rows, { query: state.query, family: state.family, kind: state.kind })
@@ -132,6 +133,7 @@ function init(root) {
     countEl.textContent = n === total ? (n === 1 ? strings.one : strings.many).replace('{n}', nf.format(n))
       : strings.of.replace('{n}', nf.format(n)).replace('{total}', nf.format(total))
     status.textContent = ''
+    loadError.hidden = true
     empty.hidden = n > 0
     list.hidden = n === 0
     clear.hidden = !state.query

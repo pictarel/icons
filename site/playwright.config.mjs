@@ -11,8 +11,7 @@ export default defineConfig({
   fullyParallel: true,
   forbidOnly: Boolean(process.env.CI),
   retries: 0,
-  // Shared runners: the home page carries 1 252 tiles, Firefox needs headroom under load.
-  timeout: 60_000,
+  // CI runs one engine per runner (see ci.yml), so the default timeouts hold.
   workers: process.env.CI ? 2 : 3,
   reporter: [['list'], ['html', { open: 'never', outputFolder: 'playwright-report' }]],
   use: {

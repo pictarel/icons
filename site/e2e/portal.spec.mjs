@@ -96,6 +96,21 @@ test.describe('catalog', () => {
     await page.waitForLoadState('networkidle')
     expect(geometry.length).toBeLessThan(10)
   })
+
+  // Plain test: the failed request itself is logged by the browser, on purpose.
+  plain('a failed index request is reported, not thrown, and retried on next use', async ({ page }) => {
+    const errors = []
+    page.on('pageerror', (e) => errors.push(e.message))
+    let fail = true
+    await page.route('**/data/catalog.json', (route) => (fail ? route.fulfill({ status: 503, body: '' }) : route.continue()))
+    await page.goto('./?q=wallet')
+    await expect(page.getByText('The search index could not be loaded.', { exact: false })).toBeVisible()
+    fail = false
+    const search = page.getByRole('textbox', { name: 'Search icons' })
+    await search.fill('wallet ')
+    await expect(page.locator('[data-tiles] li:not([hidden])').first()).toHaveAttribute('data-name', /wallet/)
+    expect(errors).toEqual([])
+  })
 })
 
 test.describe('icon page', () => {
