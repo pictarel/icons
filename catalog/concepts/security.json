@@ -2279,21 +2279,23 @@
     {
       "id": "signature-hmac",
       "labels": {
-        "en": "Integrity signature",
+        "en": "HMAC signature",
         "fr": "Signature cryptographique"
       },
       "meaning": {
-        "en": "Identify the integrity signature of a request or an event.",
+        "en": "Identify the HMAC of a request or an event: an integrity and authenticity check computed with a shared secret key, not a public-key digital signature.",
         "fr": "Identifier la signature d’intégrité d’une requête ou d’un événement."
       },
       "usage": {
-        "en": "Identify the integrity signature of a request or an event.",
+        "en": "Use for webhook and API request verification; for a public-key digital signature, prefer a signature or certificate icon.",
         "fr": "Identifier la signature d’intégrité d’une requête ou d’un événement."
       },
       "keywords": {
         "en": [
           "signature",
-          "HMAC"
+          "HMAC",
+          "message authentication code",
+          "webhook signature"
         ],
         "fr": [
           "authenticité",

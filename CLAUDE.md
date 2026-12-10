@@ -46,7 +46,7 @@ Root `npm test` runs `packages/*/test/*.test.mjs` only; never plain `node --test
 - The 44 optical-area warnings are tracked in `collections/registre/reviews/optical-area.json` for an art review; leave those drawings unchanged.
 - French metadata is never replaced or dropped; English is added alongside. `meaning` and `usage` are required in both languages (`pictarel check`).
 - The portal build must pass `site/scripts/audit-build.mjs`: no third-party request, no private name or resource, masters identical to the distribution, every internal link resolving.
-- Generated mirrors never show their source's label as theirs. A mirror shows its own text only when `drawings.json` gives it complete bilingual `labels`, `meaning`, `usage` (and keywords); `redo` and `refresh-sync-ccw` carry such proposed text, pending owner approval. Their identifiers and generated status do not change.
+- Generated mirrors never show their source's label as theirs. A mirror shows its own text only when `drawings.json` gives it complete bilingual `labels`, `meaning`, `usage` (and keywords); `redo` and `refresh-sync-ccw` carry such text, approved in principle by the owners. Their identifiers and generated status do not change.
 - `.github/workflows/pages.yml` is manual only and publishes only with `deploy: true`: never trigger a deployment without an explicit release decision.
 - `.github/workflows/release.yml` is manual only and publishes only with `publish: true` on `main`, behind the `npm` environment and the publication gate (`rehearse.mjs --require-publishable`): never dispatch it with `publish` without an explicit release decision. No npm token in the repository or its secrets: trusted publishing only.
 - Every portal page carries a CSP; repository Markdown is sanitized (`site/src/lib/rehype-sanitize.mjs`); `audit-build.mjs` enforces both. Never add inline `style=` attributes or unhashed inline scripts.
@@ -62,7 +62,8 @@ Never copy into this repository: Kadryza Pay catalog fields (`apps`, `code_refs`
 - Public API (component names, props, subpaths) is pre-1.0: changes are allowed but must update docs and fixtures together.
 - Branch protection is unavailable on the current plan: CI and review discipline are the safeguards.
 - Heavy work (framework installs, bundler builds, browsers, consumer tests, review tooling) runs in CI or on the shared dev machine through `tools/dev/heavy.sh`, not on the local workstation. Pictarel CI stays on GitHub-hosted runners (`docs/infrastructure.md`).
-- Release candidate 0.1.0-rc.1; recommended first public version 0.1.0. Launch conditions: `docs/launch-checklist.md`.
+- Release candidate 0.1.0-rc.1; first public version 0.1.0 (target validated by the owners). Launch conditions: `docs/launch-checklist.md`. Publication gates stay closed (private, `UNLICENSED`) until the owners decide.
+- Known CI limitation: Firefox is slow on the catalog page on GitHub-hosted runners (issue #5); `test.slow()` there is a mitigation, never remove it or extend it without addressing the cause.
 
 ## Conventions
 

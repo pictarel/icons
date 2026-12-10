@@ -35,7 +35,7 @@ All notable changes are documented here. The project follows [Semantic Versionin
 ### Changed
 
 - Version 0.1.0-rc.1 for every package; package metadata gives the repository, its directory, the homepage and the issue tracker.
-- English labels: `signature-hmac` is "Integrity signature" (was "Cryptographic signature", inaccurate for an HMAC); `hydropower` is "Hydroelectric dam" (was "Dam"). French labels unchanged.
+- English labels: `signature-hmac` is "HMAC signature" (was "Cryptographic signature", which reads as a public-key signature), with a meaning that says so; `hydropower` is "Hydroelectric dam" (was "Dam"). French labels unchanged.
 - CI: the portal is built once and tested with one browser engine per runner; heavy jobs run only when what they test changed; npm cache for the portal; default Playwright timeouts.
 
 ### Security

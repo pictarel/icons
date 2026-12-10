@@ -94,7 +94,7 @@ The home page HTML carries every tile so the catalog works without JavaScript an
 - `npm install` lines in the documentation show future commands: the packages are private.
 - Not tested: real screen readers (NVDA, VoiceOver), Safari on a physical iPhone (WebKit engine only), and slow networks.
 - The measurements above are laboratory figures on one machine, not guarantees for real devices or networks.
-- **Firefox on CI runners** takes 15 to 20 s to become responsive on the catalog page, against 0.5 to 1.2 s for the same build elsewhere; cause not identified (see `docs/infrastructure.md`). To investigate with a Firefox profile on such a runner before the catalog grows.
+- **Firefox on CI runners** takes 15 to 20 s to become responsive on the catalog page, against 0.5 to 1.2 s for the same build elsewhere; cause not identified, tracked in issue #5 (see `docs/infrastructure.md`). The longer test budget is a mitigation, not a fix.
 
 ## GitHub Pages
 

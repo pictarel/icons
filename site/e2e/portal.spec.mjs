@@ -10,6 +10,7 @@ const master = (name) => readFileSync(new URL(`../../collections/registre/svg/${
 // before it answers, measured on every run since phase 3; the same build loads in under
 // 1.2 s in Firefox elsewhere, and Chromium and WebKit are fast on the same runners. Only
 // those tests get a longer budget; everything else keeps the default timeouts.
+// Mitigation only: the cause is tracked in issue #5.
 const slowCatalog = ({ browserName }) => browserName === 'firefox' && Boolean(process.env.CI)
 
 test.describe('catalog', () => {

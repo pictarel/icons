@@ -2,7 +2,7 @@
 
 Four lists, kept apart on purpose: what machines verify, what needs a legal decision, what only the owners can do in GitHub and npm, and the explicit authorizations. A public release needs every line of all four.
 
-State on 2026-12-10, release candidate **0.1.0-rc.1**.
+State on 2026-12-10, release candidate **0.1.0-rc.1**. Target first public version: **0.1.0** (validated by the owners).
 
 ## 1. Technical controls (automated)
 
@@ -20,7 +20,7 @@ State on 2026-12-10, release candidate **0.1.0-rc.1**.
 | DCO sign-off | CI `dco` | reports; enforced when `DCO_REQUIRED=true` |
 | Resemblance measurement against nine open icon libraries | `tools/review/resemblance.mjs` | run; cases listed for review ([review/resemblance.md](review/resemblance.md)) |
 
-Not automated and still open: a screen reader pass (VoiceOver, NVDA) and real devices; the art review of the 44 optical-area warnings and of the resemblance cases (Astra).
+Not automated and still open: a screen reader pass (VoiceOver, NVDA) and real devices; the art review of the 44 optical-area warnings and of the resemblance cases (Astra, dossier delivered 2026-12-10). Masters stay unchanged until that review is delivered and imported. Known CI limitation: Firefox on GitHub-hosted runners (issue #5).
 
 ## 2. Legal decisions
 
