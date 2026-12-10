@@ -286,8 +286,7 @@ function init(root) {
     const fr = lang === 'fr'
     const fam = data.families[row[1]]
     I('family').textContent = fr ? fam[2] : fam[1]
-    // Generated mirrors (kind 3) have no labels of their own.
-    I('label').textContent = row[2] === 3 ? name : fr ? row[5] : row[4]
+    I('label').textContent = fr ? row[5] : row[4]
     I('name').textContent = name
     I('meaning').textContent = fr ? row[7] : row[6]
     I('specimen').replaceChildren(svgElement(layers, data.contract, { size: 72 }, { class: 'pi' }))

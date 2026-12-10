@@ -24,7 +24,7 @@ export function collectionIcons(collection) {
     const src = icons.get(d.from)
     const fail = (m) => { throw new Error(`${id}: ${m}`) }
     const nodes = src.nodes.map((l) => ({ ...l, d: serialize(mirrorX(absolutize(parsePath(l.d, fail)))) }))
-    icons.set(id, { concept: d.from, variant: 'default', lot: src.lot, file: `${id}.svg`, nodes, master: masterSvg(nodes, collection.contract), derived: { kind: d.kind, from: d.from } })
+    icons.set(id, { concept: d.from, variant: 'default', lot: src.lot, file: `${id}.svg`, nodes, master: masterSvg(nodes, collection.contract), derived: { kind: d.kind, from: d.from }, text: d.labels ? d : null })
   }
   return new Map([...icons].sort(([a], [b]) => (a < b ? -1 : 1)))
 }
@@ -110,12 +110,13 @@ export function buildDistribution(registry) {
           concept: icon.concept,
           variant: icon.variant,
           family: concept.family,
-          labels: concept.labels,
-          meaning: concept.meaning,
-          usage: concept.usage,
-          keywords: concept.keywords,
-          synonyms: concept.synonyms,
-          related: concept.related,
+          // A generated mirror with text of its own does not borrow its source's wording.
+          labels: (icon.text ?? concept).labels,
+          meaning: (icon.text ?? concept).meaning,
+          usage: (icon.text ?? concept).usage,
+          keywords: icon.text ? icon.text.keywords ?? { en: [], fr: [] } : concept.keywords,
+          synonyms: icon.text ? { en: [], fr: [] } : concept.synonyms,
+          related: icon.text ? [icon.concept] : concept.related,
           // Same capability flags as the framework packages: one rule for every distribution.
           accent: Boolean(flags & ICON_ACCENT),
           bold: Boolean(flags & ICON_BOLD),

@@ -132,7 +132,28 @@ for (const f of files.filter((x) => extOf(x) === '.html')) {
   if (/<(?:iframe|object|embed|frame|form|base)\b/i.test(tags)) fail(f, 'embedding or form element')
 }
 
+// 7. Sitemap: every listed URL is a page of this build, every indexable page is listed,
+// and robots.txt points to it.
+const sitemapFile = join(dist, 'sitemap.xml')
+const listed = new Set()
+if (!existsSync(sitemapFile)) findings.push('sitemap.xml: missing')
+else {
+  const xml = readFileSync(sitemapFile, 'utf8')
+  for (const [, loc] of xml.matchAll(/<loc>([^<]+)<\/loc>/g)) {
+    const { pathname } = new URL(loc)
+    if (!pathname.startsWith(base) || !existsSync(join(dist, decodeURIComponent(pathname.slice(base.length)), 'index.html'))) findings.push(`sitemap.xml: ${loc} is not a page of the build`)
+    listed.add(pathname)
+  }
+  for (const f of files.filter((x) => extOf(x) === '.html' && x.endsWith(`${sep}index.html`))) {
+    if (/<meta name="robots" content="noindex"/.test(readFileSync(f, 'utf8'))) continue
+    const page = `${base}${rel(f).replace(/index\.html$/, '')}`
+    if (!listed.has(page)) findings.push(`sitemap.xml: ${page} is not listed`)
+  }
+  const robots = existsSync(join(dist, 'robots.txt')) ? readFileSync(join(dist, 'robots.txt'), 'utf8') : ''
+  if (!/^Sitemap: \S+\/sitemap\.xml$/m.test(robots)) findings.push('robots.txt: missing or without the sitemap')
+}
+
 for (const f of findings) console.error(f)
-const summary = `${files.length} files, ${textFiles.length} scanned, ${pages} pages with CSP and no active content, ${checked} masters identical, ${links} internal links (base ${base})`
+const summary = `${files.length} files, ${textFiles.length} scanned, ${pages} pages with CSP and no active content, ${listed.size} sitemap URLs, ${checked} masters identical, ${links} internal links (base ${base})`
 console.log(findings.length ? `FAILED: ${findings.length} finding(s); ${summary}` : `OK: ${summary}`)
 process.exit(findings.length ? 1 : 0)

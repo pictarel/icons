@@ -82,7 +82,7 @@ const counts = new Map(families.map((f) => [f.id, icons.filter((i) => i.family =
                 {i < PAINTED && <Icon name={icon.name} size={32} />}
               </span>
               <span class="tile-name">{icon.name}</span>
-              {!icon.derived && <span class="visually-hidden">{icon.labels[lang]}</span>}
+              <span class="visually-hidden">{icon.labels[lang]}</span>
             </a>
           </li>
         ))}

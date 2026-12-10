@@ -6479,7 +6479,33 @@
       },
       "generated": {
         "mirror": {
-          "id": "refresh-sync-ccw"
+          "id": "refresh-sync-ccw",
+          "labels": {
+            "en": "Refresh, counterclockwise",
+            "fr": "Actualiser, sens antihoraire"
+          },
+          "meaning": {
+            "en": "Request a refresh of the displayed data, drawn turning counterclockwise.",
+            "fr": "Demander une actualisation des données affichées, dessinée en sens antihoraire."
+          },
+          "usage": {
+            "en": "Use where the opposite rotation carries meaning, such as a reverse sync; otherwise prefer Refresh.",
+            "fr": "À utiliser quand la rotation inverse a un sens, par exemple une synchronisation inverse ; sinon préférer Actualiser."
+          },
+          "keywords": {
+            "en": [
+              "refresh",
+              "reload",
+              "reverse sync",
+              "counterclockwise"
+            ],
+            "fr": [
+              "actualiser",
+              "recharger",
+              "synchronisation inverse",
+              "antihoraire"
+            ]
+          }
         }
       }
     },
@@ -8880,7 +8906,30 @@
       "generated": {
         "accent": true,
         "mirror": {
-          "id": "redo"
+          "id": "redo",
+          "labels": {
+            "en": "Redo",
+            "fr": "Rétablir la dernière modification"
+          },
+          "meaning": {
+            "en": "Go forward one step in the editing history, restoring what was undone.",
+            "fr": "Avancer d’une étape dans l’historique d’édition, en rétablissant ce qui a été annulé."
+          },
+          "usage": {
+            "en": "Pair with Undo in editors and history toolbars.",
+            "fr": "À associer à Annuler dans les éditeurs et les barres d’historique."
+          },
+          "keywords": {
+            "en": [
+              "redo",
+              "repeat",
+              "restore edit"
+            ],
+            "fr": [
+              "rétablir",
+              "refaire"
+            ]
+          }
         }
       }
     },

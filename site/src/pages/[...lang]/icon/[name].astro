@@ -23,7 +23,7 @@ const family = familyById.get(icon.family)!
 const kind = kindOf(icon)
 // Generated mirrors have no catalog entry of their own: show their identifier,
 // never the label of their source (redo is not "Undo").
-const heading = icon.derived ? name : icon.labels[lang]
+const heading = icon.labels[lang]
 const variants = variantsOf(icon.derived?.from ?? icon.concept).filter((v) => v.name !== name)
 const concept = icon.derived?.from ?? icon.concept
 const related = (icon.related ?? []).filter((id: string) => byName.has(id))
@@ -58,7 +58,7 @@ const accentSwatches = [
 const tabs = [['svg', 'SVG'], ['react', 'React'], ['vue', 'Vue'], ['svelte', 'Svelte'], ['master', d.master]]
 const tile = (n: string) => byName.get(n)!
 ---
-<Base lang={lang} title={icon.derived ? name : `${icon.labels[lang]} (${name})`} path={`icon/${name}/`} current="catalog" description={icon.meaning[lang]}>
+<Base lang={lang} title={`${icon.labels[lang]} (${name})`} path={`icon/${name}/`} current="catalog" description={icon.meaning[lang]}>
   <article class="detail wrap" aria-labelledby="icon-title">
     <a class="back" href={`${href('')}?icon=${name}#catalog`}><Icon name="arrow-left" size={16} />{d.back}</a>
 

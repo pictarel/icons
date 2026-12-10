@@ -135,6 +135,11 @@ export function verifyCollection(collection, catalog, { reserved = new Set() } =
     if (catalog.concepts.has(mid) || files.has(`${mid}.svg`)) fault(`${at}: generated mirror ${mid} collides with a concept or a master`)
     if (!CONCEPT_ID.test(mid)) fault(`${at}: generated mirror id ${mid} is invalid`)
     if (!drawings.has(m.from)) fault(`${at}: generated mirror ${mid} has no source`)
+    // A mirror with text of its own has it complete in both languages, like a concept.
+    if (m.labels || m.meaning || m.usage || m.keywords) {
+      for (const k of ['labels', 'meaning', 'usage']) for (const lang of ['en', 'fr']) if (typeof m[k]?.[lang] !== 'string' || !m[k][lang].trim()) fault(`${at}: generated mirror ${mid} needs ${k}.${lang}`)
+      for (const lang of ['en', 'fr']) if (m.keywords && !(Array.isArray(m.keywords[lang]) && m.keywords[lang].every((w) => typeof w === 'string' && w.trim()))) fault(`${at}: generated mirror ${mid} keywords.${lang} must be a list of words`)
+    }
   }
   // Masters on disk.
   const onDisk = existsSync(svgDir) ? readdirSync(svgDir).filter((f) => f.endsWith('.svg')).sort() : []

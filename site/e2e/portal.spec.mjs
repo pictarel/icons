@@ -161,9 +161,9 @@ test.describe('icon page', () => {
     expect(await response.text()).toBe(master('status-success--signal'))
   })
 
-  test('generated mirrors are labeled as such', async ({ page }) => {
+  test('generated mirrors have their own labels and stay marked as generated', async ({ page }) => {
     await page.goto('icon/redo/')
-    await expect(page.getByRole('heading', { level: 1 })).toHaveText('redo')
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Redo')
     await expect(page.getByText('Generated mirror of undo')).toBeVisible()
   })
 })
