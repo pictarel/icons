@@ -36,13 +36,26 @@ that a domain reviewer should confirm. None of them changes the meaning of a dra
 | `single-sign-on` | Single sign-on | French label says "connexion fédérée"; federation and SSO overlap but are not identical. |
 | `session-closed-door` | Account closure | The meaning covers both a closed account and an ended session. |
 | `hash-reference` | Identifier | Generic label for a readable object identifier (short hash). |
-| `flag-golive` | Milestone flag | Distinct from `milestone` (Project milestone); both mark milestones. |
+| `flag-golive` | Milestone flag | Distinct from `milestone` (Project milestone); both mark milestones. **Phase 4.1**: the English usage now says "Go-live" for a launch and points to Project milestone for calendar events; the two concepts are linked as a comparison. **Open for the owners**: French "Mise en service" for a launch (label kept as "Jalon" until the existing uses are checked). |
 | `tap-and-die` | Thread tapping | French "taraudage" names internal threading only. |
 | `caliper` | Vernier caliper | French "pied à coulisse" also covers dial and digital calipers. |
 | `hydropower` | Hydroelectric dam | **Resolved (phase 4)**: was "Dam". The drawing shows a dam wall, the water and two penstocks (accent); "Hydroelectric dam" names both the drawing and the concept. French "Barrage" unchanged. |
 | `fire` | Flame | French label "flamme"; the meaning is a fire on an incident map. |
 | `iv-drip` | IV bag | Medical term to confirm with a clinical reviewer (bag vs drip set). |
-| `audio-crossfade`, `cross-dissolve` | Audio crossfade, Cross dissolve | Both are "fondu enchaîné" in French (acknowledged homonym); English keeps two terms. |
+| `audio-crossfade`, `cross-dissolve` | Audio crossfade, Video cross-dissolve | Both are "fondu enchaîné" in French (acknowledged homonym). **Phase 4.1**: the English label names the medium ("Video cross-dissolve"), each usage points to the other, and they are linked as a comparison. **Open for the owners**: French labels "Fondu enchaîné audio" and "Fondu enchaîné vidéo", keeping "fondu enchaîné" as a search term for both. |
+
+## Phase 4.1 review (art review of 2026-12-10)
+
+English text only; every French field is unchanged. Changes follow the editorial recommendations of the art review, approved in principle by the owners.
+
+- `book-docs` / `book-open`: the drawings now differ (closed manual with a bookmark, open book). English usage gives the command wording "Read the documentation" and "Read the chapter".
+- `shipment` / `truck`: the shipment drawing is now a parcel on its way. English usage gives "Track delivery" and "Road freight"; "Truck" stays for vehicle inventories. Linked as a comparison.
+- `redo` (generated mirror): help wording "Restore the edit that was undone"; the keyword "repeat" is removed, because a repeat command is a different action. Identifier and generated status unchanged.
+- `refresh-sync-ccw` (generated mirror): catalog label kept; interface text "Refresh"; "reverse sync" is reserved for products that really reverse the data flow.
+- Sensitive families (refund, payment-cancel, payout-withdraw, passkey, api-key, authenticator-app, biometric-iris, face-scan, heart-organ, test-tube, backup, replication, server-region): English usage notes now say the moment, the beneficiary or the neighbouring concept to use instead.
+- Relations: 750 concepts already typed a graphic neighbour as `visual-neighbour`; a target typed only that way is now published under `lookalikes` in `icons.json` and shown under "Graphically close" on the portal, never as a related concept. Retyped in this pass: blood-drop/test-tube (a software test is not a laboratory neighbour; blood-drop is now related to specimen-slide), shipment/sdk-package, authenticator-app/mobile-money (now related to passkey), flag-golive/settings, audio-crossfade/mail-envelope, cross-dissolve/unsubscribe.
+- Proposed French wording, for an owner decision (not applied): "Consulter la documentation" / "Lire le chapitre", "Suivre la livraison" / "Transport routier", "Rembourser le payeur", "Annuler avant paiement", "Reverser au bénéficiaire", "Biométrie iris" where an eye show/hide control is nearby.
+- Legal code vs book-docs: the art review asks to compare the two manuals; no change, kept for the next catalog review.
 
 ## Phase 4 review
 

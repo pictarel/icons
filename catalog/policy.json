@@ -78,7 +78,7 @@
         "audio-crossfade",
         "cross-dissolve"
       ],
-      "note": "Audio crossfade and video cross-dissolve share the French term; families (music, media) and English labels disambiguate."
+      "note": "Audio crossfade and video cross-dissolve share the French term \"Fondu enchaîné\"; the English labels name the medium (\"Audio crossfade\", \"Video cross-dissolve\") and the families (music, media) disambiguate. French labels naming the medium are proposed for an owner decision."
     }
   ],
   "close_pairs": [
@@ -87,14 +87,14 @@
         "book-docs",
         "book-open"
       ],
-      "guidance": "Silhouettes are close and say little about the exact function. book-docs opens reference documentation; book-open reads a chapter. When both commands appear together, keep their functional labels visible."
+      "guidance": "Since the 2026-12-10 art review the drawings differ: book-docs is a closed manual with a bookmark, book-open an open book. book-docs opens reference documentation; book-open reads a chapter. When both commands appear together, label them \"Read the documentation\" and \"Read the chapter\"."
     },
     {
       "ids": [
         "shipment",
         "truck"
       ],
-      "guidance": "shipment follows the routing of a physical order; truck tracks road freight. When both appear together, keep their functional labels visible."
+      "guidance": "Since the 2026-12-10 art review the drawings differ: shipment is a parcel on its way, truck the vehicle. Label them \"Track delivery\" and \"Road freight\" in operational views; keep \"Truck\" in a vehicle inventory."
     }
   ]
 }

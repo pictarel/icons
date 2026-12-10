@@ -47,17 +47,19 @@
         "fr": "Documentation"
       },
       "meaning": {
-        "en": "Open reference documentation or a manual.",
+        "en": "Open reference documentation or a manual: a closed manual with a bookmark.",
         "fr": "Ouvrir une documentation de référence ou un manuel."
       },
       "usage": {
-        "en": "Open reference documentation or a manual.",
+        "en": "Open reference documentation or a manual. Next to Open book, label the commands \"Read the documentation\" and \"Read the chapter\".",
         "fr": "Ouvrir une documentation de référence ou un manuel."
       },
       "keywords": {
         "en": [
           "manual",
-          "docs"
+          "docs",
+          "reference manual",
+          "handbook"
         ],
         "fr": [
           "guide",

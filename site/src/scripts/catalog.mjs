@@ -180,6 +180,12 @@ function init(root) {
   const setFamily = (id) => {
     state.family = id
     for (const b of familyButtons) b.setAttribute('aria-pressed', String(b.dataset.family === id))
+    // On narrow screens the families scroll sideways: keep the active one in view.
+    const active = familyButtons.find((b) => b.dataset.family === id)
+    const row = active?.closest('ul')
+    if (row && row.scrollWidth > row.clientWidth) {
+      row.scrollLeft = active.offsetLeft - (row.clientWidth - active.offsetWidth) / 2
+    }
   }
   for (const b of familyButtons) b.addEventListener('click', () => { setFamily(b.dataset.family); apply() })
 

@@ -12,7 +12,7 @@ One file per family, `catalog/concepts/<family>.json`, concepts sorted by identi
 | `keywords`, `synonyms` | yes | search terms, `en` and `fr` |
 | `related` | yes | at least one neighbour; a concept, or a drawn variant (`status-info--filled`) when the neighbour is visual |
 | `subcategory` | no | finer grouping inside the family |
-| `relationships` | no | typed links (`compare`, `visual-neighbour`) |
+| `relationships` | no | typed links: `compare` (a concept to compare with, meaningful), `visual-neighbour` (the drawings look alike, the meanings do not). A target typed only `visual-neighbour` is never presented as a related concept: `icons.json` lists it under `lookalikes`, apart from `related` |
 
 Unknown fields are refused, so private or tool-specific data cannot slip into the catalog.
 

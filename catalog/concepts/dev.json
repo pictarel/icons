@@ -2666,7 +2666,7 @@
         "fr": "Afficher une suite de tests ou son exécution."
       },
       "usage": {
-        "en": "Show a test suite or its run.",
+        "en": "Use for automated software tests in developer tools; for a laboratory sample, use Blood drop or Labeled slide.",
         "fr": "Afficher une suite de tests ou son exécution."
       },
       "keywords": {

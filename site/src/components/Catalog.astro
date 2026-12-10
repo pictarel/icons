@@ -14,6 +14,8 @@ const { lang } = Astro.props
 const s = t(lang)
 const base = import.meta.env.BASE_URL
 const ordered = catalogOrder(icons, families.map((f) => f.id))
+// The inspector opens on the first tile of the grid, so what it shows is what the eye meets first.
+const first = ordered[0].name
 const PAINTED = 40
 const familyLabel = (f: { labels: Record<string, string> }) => f.labels[lang] ?? f.labels.en
 const kinds = ['all', 'default', 'filled', 'signal', 'mirror', 'bold'] as const
@@ -77,7 +79,7 @@ const counts = new Map(families.map((f) => [f.id, icons.filter((i) => i.family =
         {ordered.map((icon, i) => (
           <li data-name={icon.name} data-family={icon.family} data-kind={kindOf(icon)} data-bold={icon.bold ? '1' : undefined}>
             <a class="tile" href={`${base}${localized(lang, `icon/${icon.name}/`)}`} tabindex={i === 0 ? 0 : -1} data-tile
-              aria-current={icon.name === 'git-branch' ? 'true' : undefined}>
+              aria-current={icon.name === first ? 'true' : undefined}>
               <span class="tile-icon" data-painted={i < PAINTED ? '1' : undefined}>
                 {i < PAINTED && <Icon name={icon.name} size={32} />}
               </span>
@@ -95,7 +97,7 @@ const counts = new Map(families.map((f) => [f.id, icons.filter((i) => i.family =
       </div>
     </div>
 
-    <Inspector lang={lang} name="git-branch" />
+    <Inspector lang={lang} name={first} />
   </div>
   <script type="application/json" data-strings set:html={jsonForScript({
     one: s.count(1).replace('1', '{n}'),
@@ -169,7 +171,13 @@ const counts = new Map(families.map((f) => [f.id, icons.filter((i) => i.family =
   @media (max-width: 1180px) {
     .layout { grid-template-columns: minmax(0, 1fr) 300px; }
     .families { grid-column: 1 / -1; }
-    .families ul { position: static; display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; scrollbar-width: thin; }
+    .families ul {
+      position: static; display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; scrollbar-width: thin;
+      overscroll-behavior-x: contain; scroll-padding-inline: 24px;
+      /* The row scrolls: fade its trailing edge so more families read as reachable. */
+      mask-image: linear-gradient(to right, black calc(100% - 32px), transparent);
+      padding-right: 32px;
+    }
     .family { white-space: nowrap; width: auto; }
     .family-count { display: none; }
   }

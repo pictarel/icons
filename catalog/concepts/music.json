@@ -115,7 +115,7 @@
         "fr": "Enchaîner deux sources par un fondu croisé."
       },
       "usage": {
-        "en": "Blend two sources with a crossfade.",
+        "en": "Use for blending two audio sources; for a transition between video shots, use Video cross-dissolve.",
         "fr": "Enchaîner deux sources par un fondu croisé."
       },
       "keywords": {
@@ -141,7 +141,8 @@
       },
       "related": [
         "waveform",
-        "mail-envelope"
+        "mail-envelope",
+        "cross-dissolve"
       ],
       "subcategory": "notation-et-studio",
       "relationships": [
@@ -152,6 +153,10 @@
         {
           "type": "visual-neighbour",
           "target": "mail-envelope"
+        },
+        {
+          "type": "compare",
+          "target": "cross-dissolve"
         }
       ]
     },

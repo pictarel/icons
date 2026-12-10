@@ -148,7 +148,7 @@ Framework packages are collection-aware: the runtime holds a contract per active
 
 The portal (`site/`, see [portal.md](portal.md)) reads only generated data:
 
-- `@pictarel/svg/registre/icons.json` for search: name, concept, family, English and French labels, keywords, synonyms, related, accent, bold, fingerprint;
+- `@pictarel/svg/registre/icons.json` for search: name, concept, family, English and French labels, keywords, synonyms, related (semantic neighbours), lookalikes (icons that only look alike), accent, bold, fingerprint;
 - `@pictarel/svg/families.json` and `index.json` for navigation;
 - the component name is derived, never stored: `componentName(name)` from `@pictarel/core`;
 - per icon, the page shows the SVG, the import line for each package (`import { XIcon } from '@pictarel/react'`), the deep import path, accent and bold availability, and the close pairs from `catalog/policy.json`;

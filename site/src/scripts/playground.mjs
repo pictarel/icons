@@ -73,6 +73,12 @@ function init(root, icon) {
   for (const b of root.querySelectorAll('[data-color]')) b.addEventListener('click', () => { state.color = b.dataset.color; clearHex('color'); render() })
   for (const b of root.querySelectorAll('[data-accent]')) b.addEventListener('click', () => { state.accent = b.dataset.accent; clearHex('accent'); render() })
   root.querySelector('[data-bold]')?.addEventListener('click', () => { state.bold = !state.bold; render() })
+  // Phone layout: one preview at a time; the choice is presentational and is not kept in the URL.
+  const stages = root.querySelector('[data-stage-shown]')
+  for (const b of root.querySelectorAll('[data-stage]')) b.addEventListener('click', () => {
+    stages.dataset.stageShown = b.dataset.stage
+    for (const o of root.querySelectorAll('[data-stage]')) o.setAttribute('aria-pressed', String(o === b))
+  })
 
   const hexInputs = Object.fromEntries([...root.querySelectorAll('[data-hex]')].map((el) => [el.dataset.hex, el]))
   const clearHex = (key) => { const el = hexInputs[key]; if (el) { el.value = ''; el.removeAttribute('aria-invalid') } ; updateError() }

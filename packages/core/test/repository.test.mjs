@@ -163,6 +163,24 @@ test('optical review: a new warning, a changed accepted drawing or a stale entry
   }
 })
 
+test('icons.json separates semantic neighbours from look-alikes', () => {
+  const icons = new Map(JSON.parse(buildDistribution(registry).get('registre/icons.json')).icons.map((i) => [i.name, i]))
+  for (const [name, icon] of icons) {
+    assert.ok(Array.isArray(icon.lookalikes), name)
+    assert.ok(icon.related.length > 0, `${name} keeps at least one semantic neighbour`)
+    const concept = concepts.get(icon.concept)
+    const visualOnly = (id) => (concept.relationships ?? []).some((r) => r.type === 'visual-neighbour' && r.target === id) &&
+      !(concept.relationships ?? []).some((r) => r.type === 'compare' && r.target === id)
+    if (!icon.derived) for (const id of icon.related) assert.ok(!visualOnly(id), `${name}: ${id} only looks alike`)
+  }
+  // Cases from the art review: a software test tube is not a laboratory neighbour of a blood drop.
+  assert.deepEqual(icons.get('blood-drop').related, ['specimen-slide'])
+  assert.deepEqual(icons.get('blood-drop').lookalikes, ['test-tube'])
+  assert.deepEqual(icons.get('shipment').related, ['truck'])
+  assert.ok(icons.get('audio-crossfade').related.includes('cross-dissolve'))
+  assert.notEqual(icons.get('audio-crossfade').labels.en, icons.get('cross-dissolve').labels.en)
+})
+
 test('generated mirrors are exact mirrors of their source', () => {
   const icons = collectionIcons(registre)
   const redo = icons.get('redo')

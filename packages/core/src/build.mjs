@@ -68,6 +68,11 @@ function sprite(collection, icons) {
  * Builds the SVG distribution (packages/svg/dist) for every active collection.
  * @returns {Map<string, string>} relative path -> content
  */
+/** Concepts linked only because the drawings look alike (typed `visual-neighbour`). */
+const lookalikesOf = (concept) => (concept.relationships ?? []).filter((r) => r.type === 'visual-neighbour').map((r) => r.target)
+/** A link that is only visual: typed `visual-neighbour` and not also `compare`. */
+const onlyLookalike = (concept, id) => lookalikesOf(concept).includes(id) && !(concept.relationships ?? []).some((r) => r.type === 'compare' && r.target === id)
+
 export function buildDistribution(registry) {
   const version = distributionVersion(registry.root)
   const out = new Map()
@@ -116,7 +121,9 @@ export function buildDistribution(registry) {
           usage: (icon.text ?? concept).usage,
           keywords: icon.text ? icon.text.keywords ?? { en: [], fr: [] } : concept.keywords,
           synonyms: icon.text ? { en: [], fr: [] } : concept.synonyms,
-          related: icon.text ? [icon.concept] : concept.related,
+          // Semantic neighbours only; concepts that merely look alike are listed apart.
+          related: icon.text ? [icon.concept] : concept.related.filter((id) => !onlyLookalike(concept, id)),
+          lookalikes: icon.text ? [] : lookalikesOf(concept),
           // Same capability flags as the framework packages: one rule for every distribution.
           accent: Boolean(flags & ICON_ACCENT),
           bold: Boolean(flags & ICON_BOLD),

@@ -10,7 +10,7 @@ The native distribution of Pictarel: one SVG file per icon, a symbol sprite, the
 |---|---|
 | `@pictarel/svg/registre/<name>.svg` | one SVG per icon (1 250 masters and 2 generated mirrors) |
 | `@pictarel/svg/registre/sprite.svg` | all icons as `<symbol id="pictarel-registre-<name>">` |
-| `@pictarel/svg/registre/icons.json` | metadata: concept, family, labels (en, fr), keywords, synonyms, related, accent, bold, fingerprint |
+| `@pictarel/svg/registre/icons.json` | metadata: concept, family, labels (en, fr), keywords, synonyms, related (semantic neighbours), lookalikes (drawings that look alike), accent, bold, fingerprint |
 | `@pictarel/svg/registre/nodes.json` | normalized layers per icon and the rendering contract |
 | `@pictarel/svg/families.json`, `index.json` | families and collections |
 

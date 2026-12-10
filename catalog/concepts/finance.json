@@ -1337,7 +1337,7 @@
         "fr": "Permettre au payeur de se retirer avant le débit."
       },
       "usage": {
-        "en": "Let the payer withdraw before the debit.",
+        "en": "Label it \"Cancel before payment\", before any debit; after a confirmed payment, use Refund.",
         "fr": "Permettre au payeur de se retirer avant le débit."
       },
       "keywords": {
@@ -1375,7 +1375,7 @@
         "fr": "Présenter un versement sortant vers le bénéficiaire avec un libellé explicite."
       },
       "usage": {
-        "en": "Present an outgoing payout to the beneficiary with an explicit label.",
+        "en": "Label it \"Pay out to the beneficiary\"; avoid \"Withdraw\" alone on a payout action.",
         "fr": "Présenter un versement sortant vers le bénéficiaire avec un libellé explicite."
       },
       "keywords": {
@@ -1731,7 +1731,7 @@
         "fr": "Restituer tout ou partie d’un paiement confirmé selon les règles du produit."
       },
       "usage": {
-        "en": "Return all or part of a confirmed payment according to the product rules.",
+        "en": "Label it \"Refund the payer\" for a confirmed operation; before the debit, use Cancel before payment.",
         "fr": "Restituer tout ou partie d’un paiement confirmé selon les règles du produit."
       },
       "keywords": {
@@ -1905,17 +1905,19 @@
         "fr": "Livraison"
       },
       "meaning": {
-        "en": "Track the delivery of a physical order.",
+        "en": "Track the delivery of a physical order: the parcel on its way.",
         "fr": "Consulter l’acheminement d’une commande physique."
       },
       "usage": {
-        "en": "Track the delivery of a physical order.",
+        "en": "Label it \"Track delivery\" in operational views; for the vehicle itself, use Truck.",
         "fr": "Consulter l’acheminement d’une commande physique."
       },
       "keywords": {
         "en": [
           "delivery",
-          "shipping"
+          "shipping",
+          "parcel",
+          "package tracking"
         ],
         "fr": [
           "expédition",
@@ -1933,7 +1935,18 @@
         ]
       },
       "related": [
-        "sdk-package"
+        "sdk-package",
+        "truck"
+      ],
+      "relationships": [
+        {
+          "type": "compare",
+          "target": "truck"
+        },
+        {
+          "type": "visual-neighbour",
+          "target": "sdk-package"
+        }
       ]
     },
     {
