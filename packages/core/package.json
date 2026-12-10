@@ -1,6 +1,6 @@
 {
   "name": "@pictarel/core",
-  "version": "0.1.0",
+  "version": "0.1.0-rc.1",
   "private": true,
   "description": "Pictarel core: SVG contract, catalog and collection loaders, validators, deterministic generators and CLI. Zero dependencies.",
   "type": "module",

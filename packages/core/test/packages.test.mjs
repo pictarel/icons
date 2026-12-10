@@ -16,6 +16,7 @@ const good = (pkg, extra = {}) => ({
   files: ['dist'],
   exports: { '.': { types: './dist/index.d.ts', default: './dist/index.js' }, './registre/*': './dist/registre/*.js', './package.json': './package.json' },
   peerDependencies: { react: '^19.0.0' },
+  repository: { type: 'git', url: 'git+https://github.com/pictarel/icons.git', directory: `packages/${pkg}` },
   ...extra,
 })
 const outputs = new Map([['index.js', ''], ['index.d.ts', ''], ['registre/check.js', '']])
@@ -28,6 +29,14 @@ function verify(meta) {
 }
 
 test('a conforming package passes', () => assert.deepEqual(verify(good('react')), []))
+
+test('release metadata: semantic version, repository directory for provenance, no scripts', () => {
+  assert.deepEqual(verify(good('react', { version: '0.1.0-rc.1' })), [])
+  assert.match(verify(good('react', { version: 'next' })).join('\n'), /semantic version/)
+  assert.match(verify(good('react', { repository: undefined })).join('\n'), /repository must give/)
+  assert.match(verify(good('react', { repository: { type: 'git', url: 'git+https://github.com/pictarel/icons.git', directory: 'packages/vue' } })).join('\n'), /directory packages\/react/)
+  assert.match(verify(good('react', { scripts: { test: 'x' } })).join('\n'), /scripts are not allowed/)
+})
 
 test('runtime dependencies, install scripts and a public publish config are refused', () => {
   assert.match(verify(good('react', { dependencies: { clsx: '1' } })).join(), /dependencies is not allowed/)

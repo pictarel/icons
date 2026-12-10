@@ -44,6 +44,10 @@ export function verifyPackages(root, built) {
     if (meta.private !== true) errors.push(`${where}: must stay private until the release decision`)
     if (meta.license !== 'UNLICENSED') errors.push(`${where}: license must stay UNLICENSED until the license decision`)
     if (meta.type !== 'module') errors.push(`${where}: type must be module`)
+    if (!/^\d+\.\d+\.\d+(-[0-9A-Za-z.-]+)?$/.test(meta.version ?? '')) errors.push(`${where}: version must be a semantic version`)
+    // Provenance ties a tarball to this repository and directory: both must be declared.
+    if (meta.repository?.directory !== `packages/${pkg}` || !/^git\+https:\/\/github\.com\/[\w.-]+\/[\w.-]+\.git$/.test(meta.repository?.url ?? '')) errors.push(`${where}: repository must give the GitHub URL and directory packages/${pkg}`)
+    if (meta.scripts && Object.keys(meta.scripts).length) errors.push(`${where}: scripts are not allowed in a distribution package`)
     if (meta.sideEffects !== false) errors.push(`${where}: sideEffects must be false`)
     if (JSON.stringify(meta.files) !== '["dist"]') errors.push(`${where}: files must be ["dist"]`)
     for (const field of ['dependencies', 'optionalDependencies', 'bundleDependencies', 'bundledDependencies']) {

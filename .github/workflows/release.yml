@@ -1,0 +1,137 @@
+name: Release
+
+# Manual only. The default run is a rehearsal: it builds, checks and packs the release
+# candidate and uploads it as an artifact, with a read-only token. Publishing needs all
+# of the following, on purpose:
+#   - the "publish" input set to true by a maintainer, on the main branch;
+#   - the "npm" environment (required reviewers once the repository is public);
+#   - the publication gate open: license adopted, packages no longer private
+#     (tools/release/rehearse.mjs --require-publishable);
+#   - npm trusted publishing configured for each package (OIDC, no npm token stored).
+# Pull requests never run this workflow and never receive these permissions.
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish the candidate to npm (release decision; fails while the gate is closed)
+        type: boolean
+        default: false
+
+permissions: {}
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  candidate:
+    name: Release candidate (rehearsal, nothing published)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    outputs:
+      version: ${{ steps.manifest.outputs.version }}
+      dist_tag: ${{ steps.manifest.outputs.dist_tag }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+
+      - name: Tests
+        run: npm test
+
+      - name: Private resources scan
+        run: node tools/audit/private-resources.mjs
+
+      - name: Rehearsal (versions, changelog, check, strict validation, reproducible packing)
+        run: node tools/release/rehearse.mjs --out "$RUNNER_TEMP/release"
+
+      - id: manifest
+        name: Candidate identity
+        run: |
+          node -e '
+            const m = require(process.env.RUNNER_TEMP + "/release/release-manifest.json");
+            require("fs").appendFileSync(process.env.GITHUB_OUTPUT, `version=${m.version}\ndist_tag=${m.dist_tag}\n`);
+            console.log(`${m.version} (${m.dist_tag}), publishable: ${m.publishable}`);'
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-candidate
+          path: |
+            ${{ runner.temp }}/release/tarballs
+            ${{ runner.temp }}/release/SHA256SUMS
+            ${{ runner.temp }}/release/release-manifest.json
+            ${{ runner.temp }}/release/RELEASE_NOTES.md
+          retention-days: 30
+          if-no-files-found: error
+
+  attest:
+    name: Build provenance attestation
+    needs: candidate
+    # GitHub attests private repositories only on Enterprise Cloud: public repository only.
+    if: github.event.repository.visibility == 'public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: release-candidate
+          path: release
+
+      - uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        with:
+          subject-path: release/tarballs/*.tgz
+
+  publish:
+    name: Publish to npm (trusted publishing)
+    needs: candidate
+    if: inputs.publish && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: npm
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # No registry-url: no NODE_AUTH_TOKEN placeholder that would shadow the OIDC exchange.
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: release-candidate
+          path: release
+
+      - name: Publication gate (license adopted, packages public) and integrity of the candidate
+        run: |
+          node tools/release/rehearse.mjs --out "$RUNNER_TEMP/gate" --require-publishable
+          (cd release && sha256sum -c SHA256SUMS)
+          # The tarballs to publish are the ones rebuilt here, byte for byte.
+          (cd "$RUNNER_TEMP/gate" && sha256sum -c "$GITHUB_WORKSPACE/release/SHA256SUMS")
+
+      - name: npm version (trusted publishing needs 11.5.1 or later)
+        run: |
+          npm --version
+          node -e 'const [a,b,c]=process.argv[1].split(".").map(Number); process.exit(a>11||(a===11&&(b>5||(b===5&&c>=1)))?0:1)' "$(npm --version)"
+
+      - name: Publish (svg first, then the framework packages)
+        env:
+          DIST_TAG: ${{ needs.candidate.outputs.dist_tag }}
+        run: |
+          for pkg in svg react vue svelte; do
+            npm publish release/tarballs/pictarel-$pkg-*.tgz --tag "$DIST_TAG" --access public
+          done

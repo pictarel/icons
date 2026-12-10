@@ -2,7 +2,7 @@
 
 All notable changes are documented here. The project follows [Semantic Versioning](https://semver.org/) for its public surface (identifiers, node format, distribution paths, metadata schemas).
 
-## [Unreleased] - 0.1.0
+## [0.1.0-rc.1] - release candidate, not published
 
 ### Added
 

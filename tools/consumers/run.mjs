@@ -1,8 +1,7 @@
 #!/usr/bin/env node
 // Consumer suite: tests the packages as a developer receives them.
-//   1. stage and `npm pack` every distribution package; the tarball must contain
-//      exactly package.json, README.md and the generated dist, and packing twice
-//      must give the same bytes;
+//   1. stage and `npm pack` every distribution package (tools/release/pack.mjs):
+//      exact contents, identical bytes when packed twice, no private resource;
 //   2. lint the packed metadata (publint, Are the Types Wrong);
 //   3. copy each fixture outside the monorepo, install the tarballs and pinned
 //      framework versions, and run its `verify` script (type check, build, SSR,
@@ -13,8 +12,9 @@ import { spawnSync } from 'node:child_process'
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { PACKAGES, buildPackages } from '../../packages/core/src/build.mjs'
-import { loadRegistry, REPO_ROOT } from '../../packages/core/src/registry.mjs'
+import { PACKAGES } from '../../packages/core/src/build.mjs'
+import { REPO_ROOT } from '../../packages/core/src/registry.mjs'
+import { packAll } from '../release/pack.mjs'
 
 const here = dirname(fileURLToPath(import.meta.url))
 const args = process.argv.slice(2)
@@ -44,7 +44,7 @@ if (existsSync(work)) {
 }
 mkdirSync(work, { recursive: true })
 writeFileSync(join(work, MARKER), 'Created by tools/consumers/run.mjs; deleted and recreated on each run.\n')
-for (const d of ['stage', 'tarballs', 'tarballs-again', 'fixtures', 'logs']) mkdirSync(join(work, d), { recursive: true })
+for (const d of ['fixtures', 'logs']) mkdirSync(join(work, d), { recursive: true })
 
 const report = { node: process.version, npm: null, packages: [], lint: [], fixtures: [] }
 let failed = 0
@@ -59,47 +59,11 @@ function run(cmd, cmdArgs, cwd, log) {
 const tail = (s, n = 25) => s.trim().split('\n').slice(-n).join('\n')
 report.npm = run('npm', ['--version'], work).output.trim()
 
-// 1. Stage and pack.
-const built = buildPackages(loadRegistry(REPO_ROOT))
-const tarballs = {}
-for (const pkg of PACKAGES) {
-  const stage = join(work, 'stage', pkg)
-  const src = join(REPO_ROOT, 'packages', pkg)
-  mkdirSync(stage, { recursive: true })
-  cpSync(join(src, 'package.json'), join(stage, 'package.json'))
-  if (existsSync(join(src, 'README.md'))) cpSync(join(src, 'README.md'), join(stage, 'README.md'))
-  for (const [path, content] of built.get(pkg)) {
-    const target = join(stage, 'dist', path)
-    mkdirSync(dirname(target), { recursive: true })
-    writeFileSync(target, content)
-  }
-  const packed = run('npm', ['pack', '--json', '--pack-destination', join(work, 'tarballs')], stage, `pack-${pkg}.log`)
-  const again = run('npm', ['pack', '--json', '--pack-destination', join(work, 'tarballs-again')], stage)
-  const entry = { name: `@pictarel/${pkg}`, ok: packed.ok && again.ok }
-  if (entry.ok) {
-    const [info] = JSON.parse(packed.output.slice(packed.output.indexOf('[')))
-    const [info2] = JSON.parse(again.output.slice(again.output.indexOf('[')))
-    const files = info.files.map((f) => f.path).sort()
-    const expected = ['package.json', ...(existsSync(join(src, 'README.md')) ? ['README.md'] : []), ...[...built.get(pkg).keys()].map((p) => `dist/${p}`)].sort()
-    const unexpected = files.filter((f) => !expected.includes(f))
-    const missing = expected.filter((f) => !files.includes(f))
-    Object.assign(entry, {
-      tarball: info.filename,
-      files: info.entryCount,
-      size: info.size,
-      unpackedSize: info.unpackedSize,
-      integrity: info.integrity,
-      reproducible: info.integrity === info2.integrity,
-      unexpected,
-      missing,
-    })
-    entry.ok = !unexpected.length && !missing.length && entry.reproducible
-    tarballs[pkg] = join(work, 'tarballs', info.filename)
-  } else entry.error = tail(packed.output)
-  if (!entry.ok) failed++
-  report.packages.push(entry)
-  console.log(`${entry.ok ? 'PASS' : 'FAIL'} pack ${entry.name}: ${entry.files ?? '-'} files, ${entry.size ?? '-'} B packed, ${entry.unpackedSize ?? '-'} B unpacked, reproducible ${entry.reproducible}${entry.unexpected?.length ? `, unexpected ${entry.unexpected.slice(0, 5)}` : ''}${entry.missing?.length ? `, missing ${entry.missing.slice(0, 5)}` : ''}`)
-}
+// 1. Stage and pack (shared with the release rehearsal).
+const packed = packAll(work, { env, log: console.log })
+report.packages = packed.entries
+failed += packed.failed
+const tarballs = packed.tarballs
 
 // 2. Lint the packed packages.
 if (!skipLint) {

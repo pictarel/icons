@@ -34,7 +34,7 @@ write('collections/demo/drawings.json', json({ schema: 'pictarel.drawings/1', co
   beta: { variants: { default: 'demo-1' }, generated: { bold: true } },
   gamma: { variants: { default: 'demo-2', signal: 'demo-2' } },
 } }))
-write('packages/svg/package.json', json({ name: '@pictarel/svg', version: '0.0.0-test', private: true, type: 'module', license: 'UNLICENSED', sideEffects: false, files: ['dist'], exports: { './demo/*.svg': './dist/demo/svg/*.svg' } }))
+write('packages/svg/package.json', json({ name: '@pictarel/svg', version: '0.0.0-test', private: true, type: 'module', license: 'UNLICENSED', sideEffects: false, files: ['dist'], exports: { './demo/*.svg': './dist/demo/svg/*.svg' }, repository: { type: 'git', url: 'git+https://github.com/pictarel/icons.git', directory: 'packages/svg' } }))
 mkdirSync(join(root, 'collections/demo/svg'), { recursive: true })
 
 const delivery = (name, files) => {
