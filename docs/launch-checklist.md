@@ -20,10 +20,11 @@ Each line is enforced in CI on every pull request; "passing" means green on the 
 | Consumer suite: packed tarballs in React, React 18, Next.js, Vue, Nuxt, Svelte, SvelteKit; four bundlers and tree-shaking; publint, Are the Types Wrong | CI `consumers` | passing |
 | Release rehearsal: exact tarball contents, identical bytes twice, no private resource, checksums | CI `release-rehearsal` | passing; publication gate closed (expected) |
 | Four tarballs identical across machines, architectures and systems (Linux x86_64, Linux arm64, macOS arm64) | `verification.yml` | passing ([release.md](release.md#exercised-so-far)) |
-| Resemblance measured before and after the refinements in one environment; no icon entered review | `verification.yml`, `tools/review/resemblance-compare.mjs` | done ([review/resemblance.md](review/resemblance.md)) |
+| Resemblance measured before and after the refinements in one environment, and again on rc.3 (masters unchanged, counts identical); no icon entered review | `verification.yml`, `tools/review/resemblance-compare.mjs` | done ([review/resemblance.md](review/resemblance.md)) |
 | Portal built and audited at `/icons/` and `/`: CSP on every page, no third-party request, masters identical to the distribution, links and sitemap resolve | CI `portal-build` | passing |
 | Portal in Chromium, Firefox, WebKit, desktop and mobile, axe WCAG 2.2 AA | CI `portal-browsers` | passing |
 | No private resource in tracked files | CI private-resource scan | passing |
+| Deploy script refuses links, traversal, oversized archives, extra or malformed arguments, client locales; one operation at a time | `tools/deploy/test/deploy.test.mjs` (Linux) | passing |
 
 Not automated and still open: a screen reader pass (VoiceOver, NVDA) and real devices. Known CI limitation: Firefox on GitHub-hosted runners is slow on the catalog page (issue #5); the `test.slow()` there is a mitigation, not a fix.
 
@@ -34,7 +35,7 @@ Recorded on 2026-12-10, after the pre-release art review (Astra), approved by th
 - Eight drawings replaced: binary-heap, trie, ring-topology (optical area), mail-opened, mail-envelope, trophy (distance from common open-source drawings), book-docs, shipment (meaning). Imported through `pictarel import`; see the provenance `revisions`.
 - 41 optical-area exceptions accepted, with an individual justification each ([../collections/registre/reviews/optical-area.json](../collections/registre/reviews/optical-area.json)). A future change of one of these drawings requires a new art review.
 - 22 resemblance cases reviewed: 19 kept with a justification (including git-commit), 3 redrawn ([review/resemblance.md](review/resemblance.md)). Measured again on the release candidate: 2 near-identical and 17 marked cases remain, all kept by the review; the three redrawn ones are now distinct. This is a design review, not a legal opinion on originality.
-- Editorial wording for close pairs, homonyms, mirrors and sensitive families, applied in English; French proposals await the owners ([i18n-review.md](i18n-review.md)).
+- Editorial wording for close pairs, homonyms, mirrors and sensitive families: English applied in rc.2; French decided by the owners and applied in rc.3 (flag-golive Mise en service / Go-live, signature-hmac Code d’authentification HMAC / Message authentication code (HMAC), biometric-iris Reconnaissance de l’iris, redo Rétablir, refresh-sync-ccw label kept distinct) ([i18n-review.md](i18n-review.md)).
 - Portal adjustments, art direction unchanged ([portal.md](portal.md)).
 
 ## 3. Remaining legal decisions
@@ -72,14 +73,15 @@ From [hosting.md](hosting.md). Each line changes the production server: owner ac
 - [x] Read-only inspection of the server (2026-12-10): nginx, certbot, logrotate, SSH daemon and isolation checked; configuration adjusted to it ([hosting.md](hosting.md#result-of-the-inspection-2026-12-10-read-only)). Nothing changed on the server.
 - [ ] Host name chosen: a subdomain of the company domain at first; DNS record created.
 - [ ] System user `pictarel` and `/srv/pictarel`; `pictarel-release` installed in `/usr/local/bin`.
-- [ ] Deploy key installed with `restrict,command="/usr/local/bin/pictarel-release"`; its host key fingerprint checked before it goes into `PORTAL_KNOWN_HOSTS`.
+- [ ] Deploy key installed with `restrict,command="/usr/local/bin/pictarel-release"`, in a location owned by root at every level (home, `.ssh`, `authorized_keys`), checked with `namei -l`, so the deployment user cannot modify or replace it; its host key fingerprint checked before it goes into `PORTAL_KNOWN_HOSTS`.
 - [ ] Virtual host from `tools/deploy/nginx/` (the server runs nginx), certificate with certbot in webroot mode like the other sites, configuration test passed, reload.
 - [ ] Log retention: the existing nginx logrotate rule applies (52 days, compressed) unless the owners want shorter; the existing monitoring probing `/release.json`, `/`, `/fr/` and the certificate expiry.
 - [ ] `portal-server.yml` dispatched with `build` (no server change): artifact inspected.
 
 ## 6. npm settings
 
-- [ ] Scope decided by the owners; organization created (for `@pictarel`: the organization `pictarel`).
+- [ ] Owners’ existing npm account usable (multi-factor authentication being restored by the owners on 2026-12-10). No new account is created on their behalf.
+- [ ] Scope decided by the owners; organization created from that account (for `@pictarel`: the organization `pictarel`).
 - [ ] Two-factor authentication required for every member.
 - [ ] Trusted publisher configured for each package (repository `pictarel/icons`, workflow `release.yml`, environment `npm`), as in [release.md](release.md#trusted-publishing-conditions). No token in the repository or its secrets.
 - [ ] After the first publication: token publishing disallowed in each package's settings.

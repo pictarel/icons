@@ -27,6 +27,14 @@ One version for `@pictarel/svg`, `react`, `vue`, `svelte` (and the private `core
 On the dev machine and in CI, without publishing:
 
 - two rehearsals give byte-identical tarballs (same `SHA256SUMS`);
+- **0.1.0-rc.3** (French wording, only `@pictarel/svg` changes in content): rebuilt by `verification.yml` on Linux x86_64, Linux aarch64 and macOS arm64 from one commit, identical:
+
+  ```
+  e1791ce53df6058d721a4884e6f25ddcef720d5e9536208de9fc991c1f30b327  pictarel-react-0.1.0-rc.3.tgz
+  9c31e7ff8b5adb437992cdf4f72057a4c7338c4945e1c7118b7105f352f78ee6  pictarel-svelte-0.1.0-rc.3.tgz
+  0e928e35226815aa2e3c96a7cf576576a3e50cd78fd2fa31994a4e31127692c5  pictarel-svg-0.1.0-rc.3.tgz
+  3ab5208eb50a3288f51cb0b64a941638b61c5bad7ddeb9c2ea8e20cd3de3491b  pictarel-vue-0.1.0-rc.3.tgz
+  ```
 - **0.1.0-rc.2**: `.github/workflows/verification.yml` rebuilt the four tarballs from one commit on three fresh GitHub-hosted runners, Linux x86_64 (Node 24.22.3), Linux aarch64 (Node 24.22.3) and macOS arm64 (Node 24.23.0): identical `SHA256SUMS`, also identical to the CI `release-candidate` artifact. That is reproducibility across machines, across architectures (x86_64 and arm64) and across operating systems (Linux and macOS):
 
   ```

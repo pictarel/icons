@@ -152,7 +152,7 @@ jobs:
         env:
           TARGET: ${{ inputs.rollback_to }}
         run: |
-          case "$TARGET" in ''|[0-9a-f]*) ;; *) echo "::error::rollback_to must be a commit SHA"; exit 1 ;; esac
+          if [ -n "$TARGET" ] && ! [[ "$TARGET" =~ ^[0-9a-f]{40}$ ]]; then echo "::error::rollback_to must be a 40-character commit SHA"; exit 1; fi
           ssh portal "rollback $TARGET"
 
       - name: Verify the live site
