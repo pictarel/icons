@@ -29,6 +29,9 @@ function tarball(dir, files, extra = []) {
 }
 const site = (id) => ({ 'index.html': `<h1>${id}</h1>`, '404.html': 'nf', 'release.json': `{ "commit": "${id}" }` })
 
+// Received releases are read-only on purpose; make them writable again to remove the fixture.
+const cleanup = (dir) => { spawnSync('chmod', ['-R', 'u+w', dir]); rmSync(dir, { recursive: true, force: true }) }
+
 function run(root, args, input) {
   const r = spawnSync('bash', [script, ...args], { input, env: { ...process.env, PICTAREL_ROOT: root, PICTAREL_KEEP: '1' } })
   return { code: r.status, out: r.stdout.toString(), err: r.stderr.toString() }
@@ -60,7 +63,7 @@ test('releases are received, switched atomically, rolled back and pruned', { ski
     // The forced-command form reads the operation from SSH_ORIGINAL_COMMAND.
     const r = spawnSync('bash', [script], { env: { ...process.env, PICTAREL_ROOT: root, SSH_ORIGINAL_COMMAND: 'current' } })
     assert.equal(r.stdout.toString().trim(), ID3)
-  } finally { rmSync(dir, { recursive: true, force: true }) }
+  } finally { cleanup(dir) }
 })
 
 test('a release is refused on checksum, unsafe content, missing pages, foreign commit or bad id', { skip: !linux }, () => {
@@ -80,7 +83,7 @@ test('a release is refused on checksum, unsafe content, missing pages, foreign c
     assert.match(run(root, ['rollback']).err, /no previous release/)
     assert.match(run(root, ['rm', '-rf', '/']).err, /unknown operation/)
     assert.ok(!existsSync(join(root, 'releases', ID1)), 'nothing refused is kept')
-  } finally { rmSync(dir, { recursive: true, force: true }) }
+  } finally { cleanup(dir) }
 })
 
 test('precompression writes smaller, faithful, deterministic variants of text files only', () => {
