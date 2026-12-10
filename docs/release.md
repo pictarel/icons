@@ -20,7 +20,7 @@ Pull requests, including from forks, never run `release.yml` and never get `id-t
 
 ## Versioning
 
-One version for `@pictarel/svg`, `react`, `vue`, `svelte` (and the private `core`), checked by `pictarel check` and the rehearsal. The current candidate is **0.1.0-rc.2**; the recommended first public version is **0.1.0**: the catalog and contract are stable, but the public API is young (one collection, framework adapters a few weeks old, no external user yet), so 1.0.0 would promise more than the project has tested. See [policies.md](policies.md).
+One version for `@pictarel/svg`, `react`, `vue`, `svelte` (and the private `core`), checked by `pictarel check` and the rehearsal. The current candidate is **0.1.0-rc.3**; the recommended first public version is **0.1.0**: the catalog and contract are stable, but the public API is young (one collection, framework adapters a few weeks old, no external user yet), so 1.0.0 would promise more than the project has tested. See [policies.md](policies.md).
 
 ## Exercised so far
 

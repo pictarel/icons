@@ -507,7 +507,7 @@
       "id": "biometric-iris",
       "labels": {
         "en": "Iris biometrics",
-        "fr": "Iris biométrique"
+        "fr": "Reconnaissance de l’iris"
       },
       "meaning": {
         "en": "Identify an eye-based biometric factor.",
@@ -515,7 +515,7 @@
       },
       "usage": {
         "en": "Label it \"Iris biometrics\" where the same screen also has a show or hide control drawn as an eye.",
-        "fr": "Identifier un facteur biométrique oculaire."
+        "fr": "Libeller « Reconnaissance de l’iris » lorsque le même écran comporte une commande afficher ou masquer dessinée comme un œil."
       },
       "keywords": {
         "en": [
@@ -2286,37 +2286,44 @@
     {
       "id": "signature-hmac",
       "labels": {
-        "en": "HMAC signature",
-        "fr": "Signature cryptographique"
+        "en": "Message authentication code (HMAC)",
+        "fr": "Code d’authentification HMAC"
       },
       "meaning": {
-        "en": "Identify the HMAC of a request or an event: an integrity and authenticity check computed with a shared secret key, not a public-key digital signature.",
-        "fr": "Identifier la signature d’intégrité d’une requête ou d’un événement."
+        "en": "Identify the message authentication code (HMAC) of a request or an event: an integrity and authenticity check computed with a shared secret key, not a public-key digital signature.",
+        "fr": "Identifier le code d’authentification de message (HMAC) d’une requête ou d’un événement : un contrôle d’intégrité et d’authenticité calculé avec une clé secrète partagée, distinct d’une signature numérique à clé publique."
       },
       "usage": {
-        "en": "Use for webhook and API request verification; for a public-key digital signature, prefer a signature or certificate icon.",
-        "fr": "Identifier la signature d’intégrité d’une requête ou d’un événement."
+        "en": "Use for webhook and API request verification, where it is often called a signature; for a public-key digital signature, prefer a signature or certificate icon.",
+        "fr": "À utiliser pour la vérification des webhooks et des requêtes d’API, où on parle souvent de signature ; pour une signature numérique à clé publique, préférer une icône de signature ou de certificat."
       },
       "keywords": {
         "en": [
           "signature",
           "HMAC",
           "message authentication code",
-          "webhook signature"
+          "webhook signature",
+          "MAC"
         ],
         "fr": [
           "authenticité",
-          "signature"
+          "signature",
+          "HMAC",
+          "code d’authentification de message",
+          "signature de webhook"
         ]
       },
       "synonyms": {
         "en": [
           "signature",
-          "HMAC"
+          "HMAC",
+          "message authentication code"
         ],
         "fr": [
           "authenticité",
-          "signature"
+          "signature",
+          "HMAC",
+          "code d’authentification de message"
         ]
       },
       "related": [

@@ -2,6 +2,15 @@
 
 All notable changes are documented here. The project follows [Semantic Versioning](https://semver.org/) for its public surface (identifiers, node format, distribution paths, metadata schemas).
 
+## [0.1.0-rc.3] - release candidate, not published
+
+### Changed
+
+- **French wording decided by the owners** (proposals of the 2026-12-10 art review, `docs/i18n-review.md`). Labels: flag-golive "Mise en service", signature-hmac "Code d'authentification HMAC", biometric-iris "Reconnaissance de l'iris", audio-crossfade "Fondu enchaîné audio", cross-dissolve "Fondu enchaîné vidéo", the redo mirror "Rétablir". Usage recommendations, distinct from descriptions: book-docs, book-open, shipment, truck, refund, payment-cancel, payout-withdraw, biometric-iris, the two crossfades, flag-golive, signature-hmac and both mirrors.
+- English made exact to match: signature-hmac is "Message authentication code (HMAC)" (it is not a digital signature; "signature" stays a keyword), flag-golive is "Go-live" ("milestone flag" stays a keyword).
+- The French homonym "Fondu enchaîné" is resolved; its policy entry is removed.
+- Identifiers, synonyms, drawings and public API unchanged. Only `@pictarel/svg` changes in content (`icons.json`); the other packages change only by version.
+
 ## [0.1.0-rc.2] - release candidate, not published
 
 ### Changed

@@ -20,7 +20,7 @@ Unknown fields are refused, so private or tool-specific data cannot slip into th
 
 - `reserved`: identifiers archived before Pictarel. They are not produced; a generic concept under one of these names needs a catalog decision first.
 - `reactivations`: identifiers brought back for generic use, with date and scope. `share` and `cloud-connected` were reactivated on 2026-12-06 for general-purpose interfaces; this reactivates no archived product-specific concept.
-- `homonyms`: label collisions accepted on purpose, with a reason. Example: the French term *Fondu enchaîné* names both the audio crossfade and the video cross-dissolve.
+- `homonyms`: label collisions accepted on purpose, with a reason. None is recorded today: the French *Fondu enchaîné* once named both the audio crossfade and the video cross-dissolve, now *Fondu enchaîné audio* and *Fondu enchaîné vidéo*.
 - `close_pairs`: concepts whose silhouettes are close. They stay distinct concepts; the guidance tells integrators to keep functional labels when both appear together. Today: `book-docs` / `book-open`, `shipment` / `truck`.
 
 ## Families

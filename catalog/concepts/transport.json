@@ -2067,7 +2067,7 @@
       },
       "usage": {
         "en": "Label it \"Road freight\" in operational views; keep \"Truck\" in a vehicle inventory. For an order on its way, use Delivery.",
-        "fr": "Suivre un transport de fret routier."
+        "fr": "Libeller « Transport routier » dans les vues opérationnelles ; garder « Camion » dans un inventaire de véhicules. Pour une commande en cours d’acheminement, utiliser Livraison."
       },
       "keywords": {
         "en": [

@@ -1338,7 +1338,7 @@
       },
       "usage": {
         "en": "Label it \"Cancel before payment\", before any debit; after a confirmed payment, use Refund.",
-        "fr": "Permettre au payeur de se retirer avant le débit."
+        "fr": "Libeller « Annuler avant paiement », avant tout débit ; après un paiement confirmé, utiliser Remboursement."
       },
       "keywords": {
         "en": [
@@ -1376,7 +1376,7 @@
       },
       "usage": {
         "en": "Label it \"Pay out to the beneficiary\"; avoid \"Withdraw\" alone on a payout action.",
-        "fr": "Présenter un versement sortant vers le bénéficiaire avec un libellé explicite."
+        "fr": "Libeller « Reverser au bénéficiaire » ; éviter « Retirer » seul sur une action de reversement."
       },
       "keywords": {
         "en": [
@@ -1732,7 +1732,7 @@
       },
       "usage": {
         "en": "Label it \"Refund the payer\" for a confirmed operation; before the debit, use Cancel before payment.",
-        "fr": "Restituer tout ou partie d’un paiement confirmé selon les règles du produit."
+        "fr": "Libeller « Rembourser le payeur » pour une opération confirmée ; avant le débit, utiliser Annulation avant paiement."
       },
       "keywords": {
         "en": [
@@ -1910,7 +1910,7 @@
       },
       "usage": {
         "en": "Label it \"Track delivery\" in operational views; for the vehicle itself, use Truck.",
-        "fr": "Consulter l’acheminement d’une commande physique."
+        "fr": "Libeller « Suivre la livraison » dans les vues opérationnelles ; pour le véhicule lui-même, utiliser Camion."
       },
       "keywords": {
         "en": [

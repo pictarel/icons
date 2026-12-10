@@ -70,17 +70,7 @@
       "scope": "Generic use: a cloud service connection is available. Reactivated for general-purpose interfaces; this does not reactivate any archived product-specific concept."
     }
   ],
-  "homonyms": [
-    {
-      "locale": "fr",
-      "label": "Fondu enchaîné",
-      "ids": [
-        "audio-crossfade",
-        "cross-dissolve"
-      ],
-      "note": "Audio crossfade and video cross-dissolve share the French term \"Fondu enchaîné\"; the English labels name the medium (\"Audio crossfade\", \"Video cross-dissolve\") and the families (music, media) disambiguate. French labels naming the medium are proposed for an owner decision."
-    }
-  ],
+  "homonyms": [],
   "close_pairs": [
     {
       "ids": [

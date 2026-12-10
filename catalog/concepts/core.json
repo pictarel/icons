@@ -1485,35 +1485,43 @@
     {
       "id": "flag-golive",
       "labels": {
-        "en": "Milestone flag",
-        "fr": "Jalon"
+        "en": "Go-live",
+        "fr": "Mise en service"
       },
       "meaning": {
-        "en": "Highlight a milestone in a timeline.",
-        "fr": "Mettre en évidence un jalon dans une chronologie."
+        "en": "Mark a go-live, the moment a product or system enters service, in a timeline.",
+        "fr": "Marquer dans une chronologie la mise en service d’un produit ou d’un système."
       },
       "usage": {
-        "en": "For a launch, label it \"Go-live\"; for an event on a project calendar, prefer Project milestone.",
-        "fr": "Mettre en évidence un jalon dans une chronologie."
+        "en": "Label it \"Go-live\" for a launch; for an event on a project calendar, prefer Project milestone.",
+        "fr": "Libeller « Mise en service » pour un lancement ; pour un événement du calendrier de projet, préférer Jalon de projet."
       },
       "keywords": {
         "en": [
           "milestone",
-          "launch"
+          "launch",
+          "go-live",
+          "milestone flag"
         ],
         "fr": [
           "lancement",
-          "étape clé"
+          "étape clé",
+          "jalon",
+          "mise en production"
         ]
       },
       "synonyms": {
         "en": [
           "milestone",
-          "launch"
+          "launch",
+          "go-live",
+          "milestone flag"
         ],
         "fr": [
           "lancement",
-          "étape clé"
+          "étape clé",
+          "jalon",
+          "mise en production"
         ]
       },
       "related": [
