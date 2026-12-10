@@ -9,9 +9,11 @@
         "fr": "Accordéon"
       },
       "meaning": {
+        "en": "Identify a bellows instrument.",
         "fr": "Identifier un instrument à soufflet."
       },
       "usage": {
+        "en": "Identify a bellows instrument.",
         "fr": "Identifier un instrument à soufflet."
       },
       "keywords": {
@@ -58,9 +60,11 @@
         "fr": "Compresseur audio"
       },
       "meaning": {
+        "en": "Adjust dynamic range compression.",
         "fr": "Ajuster la compression de dynamique."
       },
       "usage": {
+        "en": "Adjust dynamic range compression.",
         "fr": "Ajuster la compression de dynamique."
       },
       "keywords": {
@@ -107,9 +111,11 @@
         "fr": "Fondu enchaîné"
       },
       "meaning": {
+        "en": "Blend two sources with a crossfade.",
         "fr": "Enchaîner deux sources par un fondu croisé."
       },
       "usage": {
+        "en": "Blend two sources with a crossfade.",
         "fr": "Enchaîner deux sources par un fondu croisé."
       },
       "keywords": {
@@ -152,13 +158,15 @@
     {
       "id": "audio-fader",
       "labels": {
-        "en": "Audio fader",
+        "en": "Track fader",
         "fr": "Fader de piste"
       },
       "meaning": {
+        "en": "Set the level of a track.",
         "fr": "Régler le niveau d’une piste."
       },
       "usage": {
+        "en": "Set the level of a track.",
         "fr": "Régler le niveau d’une piste."
       },
       "keywords": {
@@ -201,13 +209,15 @@
     {
       "id": "audio-gate",
       "labels": {
-        "en": "Audio gate",
+        "en": "Noise gate",
         "fr": "Porte de bruit"
       },
       "meaning": {
+        "en": "Attenuate a signal below a threshold.",
         "fr": "Atténuer un signal sous un seuil."
       },
       "usage": {
+        "en": "Attenuate a signal below a threshold.",
         "fr": "Atténuer un signal sous un seuil."
       },
       "keywords": {
@@ -250,13 +260,15 @@
     {
       "id": "audio-limiter",
       "labels": {
-        "en": "Audio limiter",
+        "en": "Peak limiter",
         "fr": "Limiteur de crête"
       },
       "meaning": {
+        "en": "Limit the peaks above a ceiling.",
         "fr": "Limiter les crêtes dépassant un plafond."
       },
       "usage": {
+        "en": "Limit the peaks above a ceiling.",
         "fr": "Limiter les crêtes dépassant un plafond."
       },
       "keywords": {
@@ -303,9 +315,11 @@
         "fr": "Crescendo"
       },
       "meaning": {
+        "en": "Mark a gradual increase in intensity.",
         "fr": "Marquer une augmentation progressive de l’intensité."
       },
       "usage": {
+        "en": "Mark a gradual increase in intensity.",
         "fr": "Marquer une augmentation progressive de l’intensité."
       },
       "keywords": {
@@ -352,9 +366,11 @@
         "fr": "Cymbale"
       },
       "meaning": {
+        "en": "Identify a cymbal on a stand.",
         "fr": "Identifier une cymbale sur pied."
       },
       "usage": {
+        "en": "Identify a cymbal on a stand.",
         "fr": "Identifier une cymbale sur pied."
       },
       "keywords": {
@@ -397,13 +413,15 @@
     {
       "id": "drum",
       "labels": {
-        "en": "Drum",
+        "en": "Snare drum",
         "fr": "Caisse claire"
       },
       "meaning": {
+        "en": "Identify snare drum percussion.",
         "fr": "Identifier les percussions de caisse claire."
       },
       "usage": {
+        "en": "Identify snare drum percussion.",
         "fr": "Identifier les percussions de caisse claire."
       },
       "keywords": {
@@ -450,9 +468,11 @@
         "fr": "Point d’orgue"
       },
       "meaning": {
+        "en": "Hold a note or a rest.",
         "fr": "Prolonger une note ou un silence."
       },
       "usage": {
+        "en": "Hold a note or a rest.",
         "fr": "Prolonger une note ou un silence."
       },
       "keywords": {
@@ -499,9 +519,11 @@
         "fr": "Guitare"
       },
       "meaning": {
+        "en": "Identify the guitar track.",
         "fr": "Identifier la piste de guitare."
       },
       "usage": {
+        "en": "Identify the guitar track.",
         "fr": "Identifier la piste de guitare."
       },
       "keywords": {
@@ -548,9 +570,11 @@
         "fr": "Harpe"
       },
       "meaning": {
+        "en": "Identify a harp part.",
         "fr": "Identifier une partie de harpe."
       },
       "usage": {
+        "en": "Identify a harp part.",
         "fr": "Identifier une partie de harpe."
       },
       "keywords": {
@@ -597,9 +621,11 @@
         "fr": "Boucle de lecture"
       },
       "meaning": {
+        "en": "Repeat a range of the track.",
         "fr": "Répéter une plage de la piste."
       },
       "usage": {
+        "en": "Repeat a range of the track.",
         "fr": "Répéter une plage de la piste."
       },
       "keywords": {
@@ -646,9 +672,11 @@
         "fr": "Métronome"
       },
       "meaning": {
+        "en": "Set a steady beat.",
         "fr": "Régler une pulsation régulière."
       },
       "usage": {
+        "en": "Set a steady beat.",
         "fr": "Régler une pulsation régulière."
       },
       "keywords": {
@@ -695,9 +723,11 @@
         "fr": "Multipiste"
       },
       "meaning": {
+        "en": "Edit several synchronized tracks.",
         "fr": "Éditer plusieurs pistes synchrones."
       },
       "usage": {
+        "en": "Edit several synchronized tracks.",
         "fr": "Éditer plusieurs pistes synchrones."
       },
       "keywords": {
@@ -744,9 +774,11 @@
         "fr": "Baie de brassage audio"
       },
       "meaning": {
+        "en": "Route signals between inputs and outputs.",
         "fr": "Router des signaux entre entrées et sorties."
       },
       "usage": {
+        "en": "Route signals between inputs and outputs.",
         "fr": "Router des signaux entre entrées et sorties."
       },
       "keywords": {
@@ -789,13 +821,15 @@
     {
       "id": "piano-keys",
       "labels": {
-        "en": "Piano keys",
+        "en": "Piano keyboard",
         "fr": "Clavier de piano"
       },
       "meaning": {
+        "en": "Choose a keyboard part.",
         "fr": "Choisir une partie de clavier."
       },
       "usage": {
+        "en": "Choose a keyboard part.",
         "fr": "Choisir une partie de clavier."
       },
       "keywords": {
@@ -838,13 +872,15 @@
     {
       "id": "repeat-bar",
       "labels": {
-        "en": "Repeat bar",
+        "en": "Repeat barline",
         "fr": "Barre de reprise"
       },
       "meaning": {
+        "en": "Mark a repeat in the score.",
         "fr": "Marquer une reprise dans la partition."
       },
       "usage": {
+        "en": "Mark a repeat in the score.",
         "fr": "Marquer une reprise dans la partition."
       },
       "keywords": {
@@ -891,9 +927,11 @@
         "fr": "Panoramique stéréo"
       },
       "meaning": {
+        "en": "Position a track between the left and right channels.",
         "fr": "Positionner une piste entre les canaux gauche et droit."
       },
       "usage": {
+        "en": "Position a track between the left and right channels.",
         "fr": "Positionner une piste entre les canaux gauche et droit."
       },
       "keywords": {
@@ -940,9 +978,11 @@
         "fr": "Enceinte de studio"
       },
       "meaning": {
+        "en": "Select a monitoring speaker.",
         "fr": "Sélectionner une enceinte de contrôle."
       },
       "usage": {
+        "en": "Select a monitoring speaker.",
         "fr": "Sélectionner une enceinte de contrôle."
       },
       "keywords": {
@@ -989,9 +1029,11 @@
         "fr": "Tambourin"
       },
       "meaning": {
+        "en": "Identify a tambourine player.",
         "fr": "Identifier un percussionniste au tambourin."
       },
       "usage": {
+        "en": "Identify a tambourine player.",
         "fr": "Identifier un percussionniste au tambourin."
       },
       "keywords": {
@@ -1038,9 +1080,11 @@
         "fr": "Trompette"
       },
       "meaning": {
+        "en": "Identify a brass part.",
         "fr": "Identifier une partie de cuivre."
       },
       "usage": {
+        "en": "Identify a brass part.",
         "fr": "Identifier une partie de cuivre."
       },
       "keywords": {
@@ -1087,9 +1131,11 @@
         "fr": "Diapason"
       },
       "meaning": {
+        "en": "Show a tuning reference.",
         "fr": "Afficher une référence d’accordage."
       },
       "usage": {
+        "en": "Show a tuning reference.",
         "fr": "Afficher une référence d’accordage."
       },
       "keywords": {
@@ -1136,9 +1182,11 @@
         "fr": "Violon"
       },
       "meaning": {
+        "en": "Identify a violin part.",
         "fr": "Identifier une partie de violon."
       },
       "usage": {
+        "en": "Identify a violin part.",
         "fr": "Identifier une partie de violon."
       },
       "keywords": {
@@ -1185,9 +1233,11 @@
         "fr": "Pause musicale"
       },
       "meaning": {
+        "en": "Insert a one-bar rest in standard notation.",
         "fr": "Insérer un silence d’une mesure en notation usuelle."
       },
       "usage": {
+        "en": "Insert a one-bar rest in standard notation.",
         "fr": "Insérer un silence d’une mesure en notation usuelle."
       },
       "keywords": {

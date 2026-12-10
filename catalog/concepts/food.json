@@ -5,13 +5,15 @@
     {
       "id": "apple-fruit",
       "labels": {
-        "en": "Apple fruit",
+        "en": "Apple",
         "fr": "Pomme"
       },
       "meaning": {
+        "en": "Identify an apple harvest.",
         "fr": "Identifier une récolte de pommes."
       },
       "usage": {
+        "en": "Identify an apple harvest.",
         "fr": "Identifier une récolte de pommes."
       },
       "keywords": {
@@ -58,9 +60,11 @@
         "fr": "Carotte"
       },
       "meaning": {
+        "en": "Catalog root vegetables.",
         "fr": "Classer des légumes-racines."
       },
       "usage": {
+        "en": "Catalog root vegetables.",
         "fr": "Classer des légumes-racines."
       },
       "keywords": {
@@ -103,13 +107,15 @@
     {
       "id": "cheese-wedge",
       "labels": {
-        "en": "Cheese wedge",
+        "en": "Cheese",
         "fr": "Fromage"
       },
       "meaning": {
+        "en": "Catalog cheese products.",
         "fr": "Classer les produits fromagers."
       },
       "usage": {
+        "en": "Catalog cheese products.",
         "fr": "Classer les produits fromagers."
       },
       "keywords": {
@@ -150,13 +156,15 @@
     {
       "id": "cloche",
       "labels": {
-        "en": "Cloche",
+        "en": "Serving cloche",
         "fr": "Cloche de service"
       },
       "meaning": {
+        "en": "Mark a dish ready to be served.",
         "fr": "Marquer un plat prêt à être servi."
       },
       "usage": {
+        "en": "Mark a dish ready to be served.",
         "fr": "Marquer un plat prêt à être servi."
       },
       "keywords": {
@@ -199,13 +207,15 @@
     {
       "id": "coffee-cup",
       "labels": {
-        "en": "Coffee cup",
+        "en": "Coffee",
         "fr": "Café"
       },
       "meaning": {
+        "en": "Show a coffee break or a hot drink.",
         "fr": "Afficher une pause café ou une boisson chaude."
       },
       "usage": {
+        "en": "Show a coffee break or a hot drink.",
         "fr": "Afficher une pause café ou une boisson chaude."
       },
       "keywords": {
@@ -252,9 +262,11 @@
         "fr": "Passoire"
       },
       "meaning": {
+        "en": "Drain a preparation.",
         "fr": "Égoutter une préparation."
       },
       "usage": {
+        "en": "Drain a preparation.",
         "fr": "Égoutter une préparation."
       },
       "keywords": {
@@ -301,9 +313,11 @@
         "fr": "Tire-bouchon"
       },
       "meaning": {
+        "en": "Open a corked bottle.",
         "fr": "Ouvrir une bouteille bouchée."
       },
       "usage": {
+        "en": "Open a corked bottle.",
         "fr": "Ouvrir une bouteille bouchée."
       },
       "keywords": {
@@ -350,9 +364,11 @@
         "fr": "Planche à découper"
       },
       "meaning": {
+        "en": "Identify a cutting surface.",
         "fr": "Identifier une surface de découpe."
       },
       "usage": {
+        "en": "Identify a cutting surface.",
         "fr": "Identifier une surface de découpe."
       },
       "keywords": {
@@ -395,13 +411,15 @@
     {
       "id": "dining-cutlery",
       "labels": {
-        "en": "Dining cutlery",
+        "en": "Cutlery",
         "fr": "Couverts"
       },
       "meaning": {
+        "en": "Indicate a food service.",
         "fr": "Indiquer un service de restauration."
       },
       "usage": {
+        "en": "Indicate a food service.",
         "fr": "Indiquer un service de restauration."
       },
       "keywords": {
@@ -448,9 +466,11 @@
         "fr": "Œuf"
       },
       "meaning": {
+        "en": "Identify an egg-based ingredient.",
         "fr": "Identifier un ingrédient à base d’œuf."
       },
       "usage": {
+        "en": "Identify an egg-based ingredient.",
         "fr": "Identifier un ingrédient à base d’œuf."
       },
       "keywords": {
@@ -493,13 +513,15 @@
     {
       "id": "fish-food",
       "labels": {
-        "en": "Fish food",
+        "en": "Fish",
         "fr": "Poisson"
       },
       "meaning": {
+        "en": "Identify a seafood product.",
         "fr": "Identifier un produit de poissonnerie."
       },
       "usage": {
+        "en": "Identify a seafood product.",
         "fr": "Identifier un produit de poissonnerie."
       },
       "keywords": {
@@ -546,9 +568,11 @@
         "fr": "Poêle"
       },
       "meaning": {
+        "en": "Select pan cooking.",
         "fr": "Sélectionner une cuisson à la poêle."
       },
       "usage": {
+        "en": "Select pan cooking.",
         "fr": "Sélectionner une cuisson à la poêle."
       },
       "keywords": {
@@ -595,9 +619,11 @@
         "fr": "Râpe"
       },
       "meaning": {
+        "en": "Grate an ingredient.",
         "fr": "Râper un ingrédient."
       },
       "usage": {
+        "en": "Grate an ingredient.",
         "fr": "Râper un ingrédient."
       },
       "keywords": {
@@ -644,9 +670,11 @@
         "fr": "Bouilloire"
       },
       "meaning": {
+        "en": "Heat water in a room or kitchen.",
         "fr": "Faire chauffer l’eau en chambre ou en cuisine."
       },
       "usage": {
+        "en": "Heat water in a room or kitchen.",
         "fr": "Faire chauffer l’eau en chambre ou en cuisine."
       },
       "keywords": {
@@ -693,9 +721,11 @@
         "fr": "Louche"
       },
       "meaning": {
+        "en": "Serve a portion of soup.",
         "fr": "Servir une portion de soupe."
       },
       "usage": {
+        "en": "Serve a portion of soup.",
         "fr": "Servir une portion de soupe."
       },
       "keywords": {
@@ -738,13 +768,15 @@
     {
       "id": "loaf-bread",
       "labels": {
-        "en": "Loaf bread",
+        "en": "Loaf of bread",
         "fr": "Pain en miche"
       },
       "meaning": {
+        "en": "Identify bakery products.",
         "fr": "Identifier les produits de boulangerie."
       },
       "usage": {
+        "en": "Identify bakery products.",
         "fr": "Identifier les produits de boulangerie."
       },
       "keywords": {
@@ -791,9 +823,11 @@
         "fr": "Verre doseur"
       },
       "meaning": {
+        "en": "Measure the volume of an ingredient.",
         "fr": "Mesurer le volume d’un ingrédient."
       },
       "usage": {
+        "en": "Measure the volume of an ingredient.",
         "fr": "Mesurer le volume d’un ingrédient."
       },
       "keywords": {
@@ -840,9 +874,11 @@
         "fr": "Brique de lait"
       },
       "meaning": {
+        "en": "Catalog packaged dairy drinks.",
         "fr": "Classer les boissons laitières conditionnées."
       },
       "usage": {
+        "en": "Catalog packaged dairy drinks.",
         "fr": "Classer les boissons laitières conditionnées."
       },
       "keywords": {
@@ -889,9 +925,11 @@
         "fr": "Champignon"
       },
       "meaning": {
+        "en": "Catalog mushrooms in a food inventory.",
         "fr": "Classer des champignons dans un inventaire alimentaire."
       },
       "usage": {
+        "en": "Catalog mushrooms in a food inventory.",
         "fr": "Classer des champignons dans un inventaire alimentaire."
       },
       "keywords": {
@@ -938,9 +976,11 @@
         "fr": "Gant de four"
       },
       "meaning": {
+        "en": "Indicate the handling of a hot dish.",
         "fr": "Signaler une manipulation de plat chaud."
       },
       "usage": {
+        "en": "Indicate the handling of a hot dish.",
         "fr": "Signaler une manipulation de plat chaud."
       },
       "keywords": {
@@ -987,9 +1027,11 @@
         "fr": "Rouleau à pâtisserie"
       },
       "meaning": {
+        "en": "Roll out dough with a rolling pin.",
         "fr": "Étaler une pâte au rouleau."
       },
       "usage": {
+        "en": "Roll out dough with a rolling pin.",
         "fr": "Étaler une pâte au rouleau."
       },
       "keywords": {
@@ -1036,9 +1078,11 @@
         "fr": "Spatule"
       },
       "meaning": {
+        "en": "Turn a preparation while cooking.",
         "fr": "Retourner une préparation en cuisson."
       },
       "usage": {
+        "en": "Turn a preparation while cooking.",
         "fr": "Retourner une préparation en cuisson."
       },
       "keywords": {
@@ -1085,9 +1129,11 @@
         "fr": "Marmite"
       },
       "meaning": {
+        "en": "Identify a large-volume cooking pot.",
         "fr": "Identifier un récipient de cuisson à grand volume."
       },
       "usage": {
+        "en": "Identify a large-volume cooking pot.",
         "fr": "Identifier un récipient de cuisson à grand volume."
       },
       "keywords": {
@@ -1134,9 +1180,11 @@
         "fr": "Fouet de cuisine"
       },
       "meaning": {
+        "en": "Identify equipment for whisking a preparation.",
         "fr": "Identifier le matériel pour battre une préparation."
       },
       "usage": {
+        "en": "Identify equipment for whisking a preparation.",
         "fr": "Identifier le matériel pour battre une préparation."
       },
       "keywords": {
@@ -1183,9 +1231,11 @@
         "fr": "Verre à pied"
       },
       "meaning": {
+        "en": "Identify a wine service.",
         "fr": "Identifier un service de vin."
       },
       "usage": {
+        "en": "Identify a wine service.",
         "fr": "Identifier un service de vin."
       },
       "keywords": {

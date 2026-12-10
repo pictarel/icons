@@ -9,9 +9,11 @@
         "fr": "Expiration d’accès"
       },
       "meaning": {
+        "en": "Indicate that a permission is expiring.",
         "fr": "Indiquer qu’une permission expire."
       },
       "usage": {
+        "en": "Indicate that a permission is expiring.",
         "fr": "Indiquer qu’une permission expire."
       },
       "keywords": {
@@ -54,13 +56,15 @@
     {
       "id": "access-recertification",
       "labels": {
-        "en": "Access recertification",
+        "en": "Access review",
         "fr": "Revue des habilitations"
       },
       "meaning": {
+        "en": "Periodically review the access granted.",
         "fr": "Réexaminer périodiquement les accès accordés."
       },
       "usage": {
+        "en": "Periodically review the access granted.",
         "fr": "Réexaminer périodiquement les accès accordés."
       },
       "keywords": {
@@ -105,9 +109,11 @@
         "fr": "Demande d’accès"
       },
       "meaning": {
+        "en": "Request a permission for a resource.",
         "fr": "Demander une permission pour une ressource."
       },
       "usage": {
+        "en": "Request a permission for a resource.",
         "fr": "Demander une permission pour une ressource."
       },
       "keywords": {
@@ -150,13 +156,15 @@
     {
       "id": "account-locked",
       "labels": {
-        "en": "Account locked",
+        "en": "Locked account",
         "fr": "Compte verrouillé"
       },
       "meaning": {
+        "en": "Show the state of an account whose access is locked.",
         "fr": "Afficher l’état d’un compte dont l’accès est verrouillé."
       },
       "usage": {
+        "en": "Show the state of an account whose access is locked.",
         "fr": "Afficher l’état d’un compte dont l’accès est verrouillé."
       },
       "keywords": {
@@ -186,13 +194,15 @@
     {
       "id": "account-restore",
       "labels": {
-        "en": "Account restore",
+        "en": "Account restoration",
         "fr": "Restauration du compte"
       },
       "meaning": {
+        "en": "Reopen a previously closed account.",
         "fr": "Rouvrir un compte précédemment fermé."
       },
       "usage": {
+        "en": "Reopen a previously closed account.",
         "fr": "Rouvrir un compte précédemment fermé."
       },
       "keywords": {
@@ -226,9 +236,11 @@
         "fr": "Anonymisation"
       },
       "meaning": {
+        "en": "Indicate an anonymized record.",
         "fr": "Signaler un enregistrement anonymisé."
       },
       "usage": {
+        "en": "Indicate an anonymized record.",
         "fr": "Signaler un enregistrement anonymisé."
       },
       "keywords": {
@@ -271,13 +283,15 @@
     {
       "id": "api-key",
       "labels": {
-        "en": "Api key",
+        "en": "API key",
         "fr": "Clé API"
       },
       "meaning": {
+        "en": "Create, view or revoke an API access credential.",
         "fr": "Créer, consulter ou révoquer un identifiant d’accès à une API."
       },
       "usage": {
+        "en": "Create, view or revoke an API access credential.",
         "fr": "Créer, consulter ou révoquer un identifiant d’accès à une API."
       },
       "keywords": {
@@ -307,13 +321,15 @@
     {
       "id": "attribute-policy",
       "labels": {
-        "en": "Attribute policy",
+        "en": "Attribute-based rule",
         "fr": "Règle par attribut"
       },
       "meaning": {
+        "en": "Define an access condition based on attributes.",
         "fr": "Définir une condition d’accès fondée sur des attributs."
       },
       "usage": {
+        "en": "Define an access condition based on attributes.",
         "fr": "Définir une condition d’accès fondée sur des attributs."
       },
       "keywords": {
@@ -360,9 +376,11 @@
         "fr": "Échantillon d’audit"
       },
       "meaning": {
+        "en": "Isolate one item among the items under audit.",
         "fr": "Isoler une pièce parmi des éléments de contrôle."
       },
       "usage": {
+        "en": "Isolate one item among the items under audit.",
         "fr": "Isoler une pièce parmi des éléments de contrôle."
       },
       "keywords": {
@@ -409,9 +427,11 @@
         "fr": "Piste d’audit"
       },
       "meaning": {
+        "en": "Browse the events attributed to actors.",
         "fr": "Parcourir les événements attribués à des acteurs."
       },
       "usage": {
+        "en": "Browse the events attributed to actors.",
         "fr": "Parcourir les événements attribués à des acteurs."
       },
       "keywords": {
@@ -445,9 +465,11 @@
         "fr": "Application d’authentification"
       },
       "meaning": {
+        "en": "Open the setup of the app that provides the second factor.",
         "fr": "Ouvrir la configuration de l’application qui fournit le second facteur."
       },
       "usage": {
+        "en": "Open the setup of the app that provides the second factor.",
         "fr": "Ouvrir la configuration de l’application qui fournit le second facteur."
       },
       "keywords": {
@@ -477,13 +499,15 @@
     {
       "id": "biometric-iris",
       "labels": {
-        "en": "Biometric iris",
+        "en": "Iris biometrics",
         "fr": "Iris biométrique"
       },
       "meaning": {
+        "en": "Identify an eye-based biometric factor.",
         "fr": "Identifier un facteur biométrique oculaire."
       },
       "usage": {
+        "en": "Identify an eye-based biometric factor.",
         "fr": "Identifier un facteur biométrique oculaire."
       },
       "keywords": {
@@ -513,13 +537,15 @@
     {
       "id": "break-glass-access",
       "labels": {
-        "en": "Break glass access",
+        "en": "Break-glass access",
         "fr": "Accès d’urgence"
       },
       "meaning": {
+        "en": "Identify an emergency access that must be logged.",
         "fr": "Identifier un accès exceptionnel à tracer."
       },
       "usage": {
+        "en": "Identify an emergency access that must be logged.",
         "fr": "Identifier un accès exceptionnel à tracer."
       },
       "keywords": {
@@ -566,9 +592,11 @@
         "fr": "Certificat"
       },
       "meaning": {
+        "en": "View a document certifying a quality or an identity.",
         "fr": "Consulter un document certifiant une qualité ou une identité."
       },
       "usage": {
+        "en": "View a document certifying a quality or an identity.",
         "fr": "Consulter un document certifiant une qualité ou une identité."
       },
       "keywords": {
@@ -602,9 +630,11 @@
         "fr": "Chaîne de certificats"
       },
       "meaning": {
+        "en": "Walk through the authorities and the end-entity certificate.",
         "fr": "Parcourir les autorités et le certificat final."
       },
       "usage": {
+        "en": "Walk through the authorities and the end-entity certificate.",
         "fr": "Parcourir les autorités et le certificat final."
       },
       "keywords": {
@@ -651,9 +681,11 @@
         "fr": "Échéance de certificat"
       },
       "meaning": {
+        "en": "View the expiry date of a certificate.",
         "fr": "Consulter l’échéance d’un certificat."
       },
       "usage": {
+        "en": "View the expiry date of a certificate.",
         "fr": "Consulter l’échéance d’un certificat."
       },
       "keywords": {
@@ -700,9 +732,11 @@
         "fr": "Trace de consentement"
       },
       "meaning": {
+        "en": "View the proof of a consent given.",
         "fr": "Consulter la preuve d’un consentement donné."
       },
       "usage": {
+        "en": "View the proof of a consent given.",
         "fr": "Consulter la preuve d’un consentement donné."
       },
       "keywords": {
@@ -749,9 +783,11 @@
         "fr": "Classification des données"
       },
       "meaning": {
+        "en": "Assign a sensitivity level.",
         "fr": "Attribuer un niveau de sensibilité."
       },
       "usage": {
+        "en": "Assign a sensitivity level.",
         "fr": "Attribuer un niveau de sensibilité."
       },
       "keywords": {
@@ -798,9 +834,11 @@
         "fr": "Résidence des données"
       },
       "meaning": {
+        "en": "Indicate the designated storage territory.",
         "fr": "Indiquer le territoire de stockage désigné."
       },
       "usage": {
+        "en": "Indicate the designated storage territory.",
         "fr": "Indiquer le territoire de stockage désigné."
       },
       "keywords": {
@@ -843,13 +881,15 @@
     {
       "id": "data-retention",
       "labels": {
-        "en": "Data retention",
+        "en": "Retention period",
         "fr": "Durée de conservation"
       },
       "meaning": {
+        "en": "Define how long data is retained.",
         "fr": "Définir la durée de conservation des données."
       },
       "usage": {
+        "en": "Define how long data is retained.",
         "fr": "Définir la durée de conservation des données."
       },
       "keywords": {
@@ -896,9 +936,11 @@
         "fr": "Délégation d’accès"
       },
       "meaning": {
+        "en": "Authorize a third party to act within a defined scope.",
         "fr": "Autoriser un tiers à agir dans un périmètre défini."
       },
       "usage": {
+        "en": "Authorize a third party to act within a defined scope.",
         "fr": "Autoriser un tiers à agir dans un périmètre défini."
       },
       "keywords": {
@@ -941,13 +983,15 @@
     {
       "id": "device-trust",
       "labels": {
-        "en": "Device trust",
+        "en": "Trusted device",
         "fr": "Appareil approuvé"
       },
       "meaning": {
+        "en": "View the trust status of a device.",
         "fr": "Consulter le statut de confiance d’un terminal."
       },
       "usage": {
+        "en": "View the trust status of a device.",
         "fr": "Consulter le statut de confiance d’un terminal."
       },
       "keywords": {
@@ -994,9 +1038,11 @@
         "fr": "Stockage chiffré"
       },
       "meaning": {
+        "en": "Identify a volume protected by encryption.",
         "fr": "Identifier un volume protégé par chiffrement."
       },
       "usage": {
+        "en": "Identify a volume protected by encryption.",
         "fr": "Identifier un volume protégé par chiffrement."
       },
       "keywords": {
@@ -1043,9 +1089,11 @@
         "fr": "Clignement des yeux"
       },
       "meaning": {
+        "en": "Ask the person to blink during a liveness check.",
         "fr": "Inviter la personne à cligner des yeux pendant une vérification de présence."
       },
       "usage": {
+        "en": "Ask the person to blink during a liveness check.",
         "fr": "Inviter la personne à cligner des yeux pendant une vérification de présence."
       },
       "keywords": {
@@ -1075,13 +1123,15 @@
     {
       "id": "eye-hide",
       "labels": {
-        "en": "Eye hide",
+        "en": "Hide",
         "fr": "Masquer"
       },
       "meaning": {
+        "en": "Hide a sensitive value that is visible.",
         "fr": "Masquer une valeur sensible déjà visible."
       },
       "usage": {
+        "en": "Hide a sensitive value that is visible.",
         "fr": "Masquer une valeur sensible déjà visible."
       },
       "keywords": {
@@ -1112,13 +1162,15 @@
     {
       "id": "eye-show",
       "labels": {
-        "en": "Eye show",
+        "en": "Show",
         "fr": "Afficher"
       },
       "meaning": {
+        "en": "Reveal a hidden value on explicit request.",
         "fr": "Révéler une valeur masquée sur demande explicite."
       },
       "usage": {
+        "en": "Reveal a hidden value on explicit request.",
         "fr": "Révéler une valeur masquée sur demande explicite."
       },
       "keywords": {
@@ -1152,9 +1204,11 @@
         "fr": "Visage cadré"
       },
       "meaning": {
+        "en": "Ask the person to frame their face in front of the camera.",
         "fr": "Inviter la personne à cadrer son visage devant la caméra."
       },
       "usage": {
+        "en": "Ask the person to frame their face in front of the camera.",
         "fr": "Inviter la personne à cadrer son visage devant la caméra."
       },
       "keywords": {
@@ -1188,9 +1242,11 @@
         "fr": "Empreinte digitale"
       },
       "meaning": {
+        "en": "Choose a fingerprint check.",
         "fr": "Choisir un contrôle par empreinte digitale."
       },
       "usage": {
+        "en": "Choose a fingerprint check.",
         "fr": "Choisir un contrôle par empreinte digitale."
       },
       "keywords": {
@@ -1224,9 +1280,11 @@
         "fr": "Jeton matériel"
       },
       "meaning": {
+        "en": "Identify a hardware authentication factor.",
         "fr": "Identifier un facteur d’authentification matériel."
       },
       "usage": {
+        "en": "Identify a hardware authentication factor.",
         "fr": "Identifier un facteur d’authentification matériel."
       },
       "keywords": {
@@ -1260,9 +1318,11 @@
         "fr": "Fournisseur d’identité"
       },
       "meaning": {
+        "en": "Designate the authority that issues identities.",
         "fr": "Désigner l’autorité émettrice d’identités."
       },
       "usage": {
+        "en": "Designate the authority that issues identities.",
         "fr": "Désigner l’autorité émettrice d’identités."
       },
       "keywords": {
@@ -1309,9 +1369,11 @@
         "fr": "Chronologie d’incident"
       },
       "meaning": {
+        "en": "Examine the order of events in an incident.",
         "fr": "Examiner l’ordre des événements d’un incident."
       },
       "usage": {
+        "en": "Examine the order of events in an incident.",
         "fr": "Examiner l’ordre des événements d’un incident."
       },
       "keywords": {
@@ -1358,9 +1420,11 @@
         "fr": "Séquestre de clé"
       },
       "meaning": {
+        "en": "Identify a recovery key held in escrow.",
         "fr": "Identifier une clé de récupération placée en dépôt."
       },
       "usage": {
+        "en": "Identify a recovery key held in escrow.",
         "fr": "Identifier une clé de récupération placée en dépôt."
       },
       "keywords": {
@@ -1407,9 +1471,11 @@
         "fr": "Rotation de clé"
       },
       "meaning": {
+        "en": "Replace an access key during its lifecycle.",
         "fr": "Remplacer une clé d’accès pendant son cycle de vie."
       },
       "usage": {
+        "en": "Replace an access key during its lifecycle.",
         "fr": "Remplacer une clé d’accès pendant son cycle de vie."
       },
       "keywords": {
@@ -1439,13 +1505,15 @@
     {
       "id": "kyc-identity",
       "labels": {
-        "en": "Kyc identity",
+        "en": "Identity verification",
         "fr": "Vérification d’identité"
       },
       "meaning": {
+        "en": "Represent an identity verification or the related document.",
         "fr": "Représenter une vérification d’identité ou la pièce associée."
       },
       "usage": {
+        "en": "Represent an identity verification or the related document.",
         "fr": "Représenter une vérification d’identité ou la pièce associée."
       },
       "keywords": {
@@ -1475,13 +1543,15 @@
     {
       "id": "lock",
       "labels": {
-        "en": "Lock",
+        "en": "Locked",
         "fr": "Verrouillé"
       },
       "meaning": {
+        "en": "Indicate that a resource is protected or locked.",
         "fr": "Indiquer qu’une ressource est protégée ou verrouillée."
       },
       "usage": {
+        "en": "Indicate that a resource is protected or locked.",
         "fr": "Indiquer qu’une ressource est protégée ou verrouillée."
       },
       "keywords": {
@@ -1511,13 +1581,15 @@
     {
       "id": "lock-open",
       "labels": {
-        "en": "Lock open",
+        "en": "Unlocked",
         "fr": "Déverrouillé"
       },
       "meaning": {
+        "en": "Indicate that a resource is unlocked.",
         "fr": "Indiquer qu’une ressource est déverrouillée."
       },
       "usage": {
+        "en": "Indicate that a resource is unlocked.",
         "fr": "Indiquer qu’une ressource est déverrouillée."
       },
       "keywords": {
@@ -1547,13 +1619,15 @@
     {
       "id": "logout",
       "labels": {
-        "en": "Logout",
+        "en": "Sign out",
         "fr": "Déconnexion"
       },
       "meaning": {
+        "en": "End the active session.",
         "fr": "Mettre fin à la session active."
       },
       "usage": {
+        "en": "End the active session.",
         "fr": "Mettre fin à la session active."
       },
       "keywords": {
@@ -1587,9 +1661,11 @@
         "fr": "Clé d’accès"
       },
       "meaning": {
+        "en": "Offer sign-in or confirmation with a passkey.",
         "fr": "Proposer une connexion ou une confirmation par clé d’accès."
       },
       "usage": {
+        "en": "Offer sign-in or confirmation with a passkey.",
         "fr": "Proposer une connexion ou une confirmation par clé d’accès."
       },
       "keywords": {
@@ -1619,13 +1695,15 @@
     {
       "id": "password-pin",
       "labels": {
-        "en": "Password pin",
+        "en": "Secret code",
         "fr": "Code secret"
       },
       "meaning": {
+        "en": "Accompany the entry of a code or a secret.",
         "fr": "Accompagner la saisie d’un code ou d’un secret."
       },
       "usage": {
+        "en": "Accompany the entry of a code or a secret.",
         "fr": "Accompagner la saisie d’un code ou d’un secret."
       },
       "keywords": {
@@ -1659,9 +1737,11 @@
         "fr": "Écran confidentiel"
       },
       "meaning": {
+        "en": "Indicate a view with restricted visibility.",
         "fr": "Indiquer une vue à diffusion restreinte."
       },
       "usage": {
+        "en": "Indicate a view with restricted visibility.",
         "fr": "Indiquer une vue à diffusion restreinte."
       },
       "keywords": {
@@ -1695,9 +1775,11 @@
         "fr": "Mise en quarantaine"
       },
       "meaning": {
+        "en": "Identify a resource isolated for review.",
         "fr": "Repérer une ressource isolée pour examen."
       },
       "usage": {
+        "en": "Identify a resource isolated for review.",
         "fr": "Repérer une ressource isolée pour examen."
       },
       "keywords": {
@@ -1744,9 +1826,11 @@
         "fr": "Codes de secours"
       },
       "meaning": {
+        "en": "Show or regenerate single-use backup codes.",
         "fr": "Afficher ou renouveler des codes de secours à usage unique."
       },
       "usage": {
+        "en": "Show or regenerate single-use backup codes.",
         "fr": "Afficher ou renouveler des codes de secours à usage unique."
       },
       "keywords": {
@@ -1780,9 +1864,11 @@
         "fr": "Occultation"
       },
       "meaning": {
+        "en": "Hide a passage before disclosure.",
         "fr": "Masquer un passage avant communication."
       },
       "usage": {
+        "en": "Hide a passage before disclosure.",
         "fr": "Masquer un passage avant communication."
       },
       "keywords": {
@@ -1825,13 +1911,15 @@
     {
       "id": "role-based-access",
       "labels": {
-        "en": "Role based access",
+        "en": "Role-based access",
         "fr": "Accès par rôle"
       },
       "meaning": {
+        "en": "Associate permissions with a role.",
         "fr": "Associer des autorisations à un rôle."
       },
       "usage": {
+        "en": "Associate permissions with a role.",
         "fr": "Associer des autorisations à un rôle."
       },
       "keywords": {
@@ -1874,13 +1962,15 @@
     {
       "id": "secret-vault",
       "labels": {
-        "en": "Secret vault",
+        "en": "Secrets vault",
         "fr": "Coffre de secrets"
       },
       "meaning": {
+        "en": "Select an application secrets store.",
         "fr": "Sélectionner un magasin de secrets applicatifs."
       },
       "usage": {
+        "en": "Select an application secrets store.",
         "fr": "Sélectionner un magasin de secrets applicatifs."
       },
       "keywords": {
@@ -1914,9 +2004,11 @@
         "fr": "Événement de sécurité"
       },
       "meaning": {
+        "en": "Identify a security log entry.",
         "fr": "Identifier une entrée de journal de sécurité."
       },
       "usage": {
+        "en": "Identify a security log entry.",
         "fr": "Identifier une entrée de journal de sécurité."
       },
       "keywords": {
@@ -1959,13 +2051,15 @@
     {
       "id": "session-closed-door",
       "labels": {
-        "en": "Session closed door",
+        "en": "Account closure",
         "fr": "Clôture de compte"
       },
       "meaning": {
+        "en": "Indicate that an account is closed or that a session has ended.",
         "fr": "Indiquer qu’un compte est fermé ou qu’une session a pris fin."
       },
       "usage": {
+        "en": "Indicate that an account is closed or that a session has ended.",
         "fr": "Indiquer qu’un compte est fermé ou qu’une session a pris fin."
       },
       "keywords": {
@@ -1999,9 +2093,11 @@
         "fr": "Expiration de session"
       },
       "meaning": {
+        "en": "Indicate the time limit of a session.",
         "fr": "Indiquer la limite de durée d’une session."
       },
       "usage": {
+        "en": "Indicate the time limit of a session.",
         "fr": "Indiquer la limite de durée d’une session."
       },
       "keywords": {
@@ -2031,13 +2127,15 @@
     {
       "id": "shield-alert",
       "labels": {
-        "en": "Shield alert",
+        "en": "Security alert",
         "fr": "Alerte de sécurité"
       },
       "meaning": {
+        "en": "Report an event that requires a security review.",
         "fr": "Signaler un événement nécessitant une revue de sécurité."
       },
       "usage": {
+        "en": "Report an event that requires a security review.",
         "fr": "Signaler un événement nécessitant une revue de sécurité."
       },
       "keywords": {
@@ -2067,13 +2165,15 @@
     {
       "id": "shield-off",
       "labels": {
-        "en": "Shield off",
+        "en": "Protection off",
         "fr": "Protection désactivée"
       },
       "meaning": {
+        "en": "Show that a protection mechanism is turned off.",
         "fr": "Montrer qu’un mécanisme de protection est désactivé."
       },
       "usage": {
+        "en": "Show that a protection mechanism is turned off.",
         "fr": "Montrer qu’un mécanisme de protection est désactivé."
       },
       "keywords": {
@@ -2103,13 +2203,15 @@
     {
       "id": "shield-policy",
       "labels": {
-        "en": "Shield policy",
+        "en": "Security policy",
         "fr": "Politique de sécurité"
       },
       "meaning": {
+        "en": "View the rules applied to a resource.",
         "fr": "Consulter les règles appliquées à une ressource."
       },
       "usage": {
+        "en": "View the rules applied to a resource.",
         "fr": "Consulter les règles appliquées à une ressource."
       },
       "keywords": {
@@ -2139,13 +2241,15 @@
     {
       "id": "shield-protection",
       "labels": {
-        "en": "Shield protection",
+        "en": "Protection",
         "fr": "Protection"
       },
       "meaning": {
+        "en": "Represent an active protection on a security screen.",
         "fr": "Représenter une protection active dans un écran de sécurité."
       },
       "usage": {
+        "en": "Represent an active protection on a security screen.",
         "fr": "Représenter une protection active dans un écran de sécurité."
       },
       "keywords": {
@@ -2175,13 +2279,15 @@
     {
       "id": "signature-hmac",
       "labels": {
-        "en": "Signature hmac",
+        "en": "Cryptographic signature",
         "fr": "Signature cryptographique"
       },
       "meaning": {
+        "en": "Identify the integrity signature of a request or an event.",
         "fr": "Identifier la signature d’intégrité d’une requête ou d’un événement."
       },
       "usage": {
+        "en": "Identify the integrity signature of a request or an event.",
         "fr": "Identifier la signature d’intégrité d’une requête ou d’un événement."
       },
       "keywords": {
@@ -2211,13 +2317,15 @@
     {
       "id": "single-sign-on",
       "labels": {
-        "en": "Single sign on",
+        "en": "Single sign-on",
         "fr": "Connexion fédérée"
       },
       "meaning": {
+        "en": "Access several services with one identity.",
         "fr": "Accéder à plusieurs services avec une identité."
       },
       "usage": {
+        "en": "Access several services with one identity.",
         "fr": "Accéder à plusieurs services avec une identité."
       },
       "keywords": {
@@ -2258,13 +2366,15 @@
     {
       "id": "status-verified-seal",
       "labels": {
-        "en": "Status verified seal",
+        "en": "Verified status",
         "fr": "Statut vérifié"
       },
       "meaning": {
+        "en": "Distinguish an item whose verification has been confirmed.",
         "fr": "Distinguer un élément dont la vérification a été confirmée."
       },
       "usage": {
+        "en": "Distinguish an item whose verification has been confirmed.",
         "fr": "Distinguer un élément dont la vérification a été confirmée."
       },
       "keywords": {
@@ -2294,13 +2404,15 @@
     {
       "id": "step-up-auth",
       "labels": {
-        "en": "Step up auth",
+        "en": "Step-up verification",
         "fr": "Vérification renforcée"
       },
       "meaning": {
+        "en": "Trigger an additional verification.",
         "fr": "Déclencher une vérification supplémentaire."
       },
       "usage": {
+        "en": "Trigger an additional verification.",
         "fr": "Déclencher une vérification supplémentaire."
       },
       "keywords": {
@@ -2343,13 +2455,15 @@
     {
       "id": "user-devices",
       "labels": {
-        "en": "User devices",
+        "en": "Linked devices",
         "fr": "Appareils associés"
       },
       "meaning": {
+        "en": "List the associated devices and their sessions.",
         "fr": "Lister les appareils associés et leurs sessions."
       },
       "usage": {
+        "en": "List the associated devices and their sessions.",
         "fr": "Lister les appareils associés et leurs sessions."
       },
       "keywords": {

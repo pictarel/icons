@@ -9,9 +9,11 @@
         "fr": "Amphithéâtre"
       },
       "meaning": {
+        "en": "Show the tiered seating of a hall.",
         "fr": "Afficher les places en gradins d’une salle."
       },
       "usage": {
+        "en": "Show the tiered seating of a hall.",
         "fr": "Afficher les places en gradins d’une salle."
       },
       "keywords": {
@@ -56,13 +58,15 @@
     {
       "id": "backstage-pass",
       "labels": {
-        "en": "Backstage pass",
+        "en": "Backstage access",
         "fr": "Accès aux coulisses"
       },
       "meaning": {
+        "en": "Identify a backstage access right.",
         "fr": "Identifier un droit d’accès aux coulisses."
       },
       "usage": {
+        "en": "Identify a backstage access right.",
         "fr": "Identifier un droit d’accès aux coulisses."
       },
       "keywords": {
@@ -107,13 +111,15 @@
     {
       "id": "badge-lanyard",
       "labels": {
-        "en": "Badge lanyard",
+        "en": "Lanyard",
         "fr": "Tour de cou"
       },
       "meaning": {
+        "en": "Prepare badges worn around the neck.",
         "fr": "Préparer les badges à porter autour du cou."
       },
       "usage": {
+        "en": "Prepare badges worn around the neck.",
         "fr": "Préparer les badges à porter autour du cou."
       },
       "keywords": {
@@ -162,9 +168,11 @@
         "fr": "Table de banquet"
       },
       "meaning": {
+        "en": "Plan the seating of a group meal.",
         "fr": "Organiser le placement d’un repas de groupe."
       },
       "usage": {
+        "en": "Plan the seating of a group meal.",
         "fr": "Organiser le placement d’un repas de groupe."
       },
       "keywords": {
@@ -213,9 +221,11 @@
         "fr": "Guichet de billetterie"
       },
       "meaning": {
+        "en": "Find the on-site ticket counter.",
         "fr": "Trouver le guichet de vente sur place."
       },
       "usage": {
+        "en": "Find the on-site ticket counter.",
         "fr": "Trouver le guichet de vente sur place."
       },
       "keywords": {
@@ -264,9 +274,11 @@
         "fr": "Plateau de réception"
       },
       "meaning": {
+        "en": "Locate the drinks service at a reception.",
         "fr": "Localiser le service de boissons lors d’une réception."
       },
       "usage": {
+        "en": "Locate the drinks service at a reception.",
         "fr": "Localiser le service de boissons lors d’une réception."
       },
       "keywords": {
@@ -315,9 +327,11 @@
         "fr": "Vestiaire public"
       },
       "meaning": {
+        "en": "Indicate where to leave a coat.",
         "fr": "Indiquer où déposer un manteau."
       },
       "usage": {
+        "en": "Indicate where to leave a coat.",
         "fr": "Indiquer où déposer un manteau."
       },
       "keywords": {
@@ -366,9 +380,11 @@
         "fr": "Piste de danse"
       },
       "meaning": {
+        "en": "Mark a dance area on the plan.",
         "fr": "Délimiter une zone de danse sur le plan."
       },
       "usage": {
+        "en": "Mark a dance area on the plan.",
         "fr": "Délimiter une zone de danse sur le plan."
       },
       "keywords": {
@@ -413,13 +429,15 @@
     {
       "id": "event-tent",
       "labels": {
-        "en": "Event tent",
+        "en": "Marquee",
         "fr": "Chapiteau"
       },
       "meaning": {
+        "en": "Place a marquee on an event site.",
         "fr": "Placer un chapiteau sur un site événementiel."
       },
       "usage": {
+        "en": "Place a marquee on an event site.",
         "fr": "Placer un chapiteau sur un site événementiel."
       },
       "keywords": {
@@ -468,9 +486,11 @@
         "fr": "Stand d’exposition"
       },
       "meaning": {
+        "en": "Book an exhibitor space.",
         "fr": "Réserver un emplacement d’exposant."
       },
       "usage": {
+        "en": "Book an exhibitor space.",
         "fr": "Réserver un emplacement d’exposant."
       },
       "keywords": {
@@ -519,9 +539,11 @@
         "fr": "Poursuite de scène"
       },
       "meaning": {
+        "en": "Assign a follow spotlight to the show.",
         "fr": "Assigner un projecteur de poursuite au spectacle."
       },
       "usage": {
+        "en": "Assign a follow spotlight to the show.",
         "fr": "Assigner un projecteur de poursuite au spectacle."
       },
       "keywords": {
@@ -570,9 +592,11 @@
         "fr": "Liste d’invités"
       },
       "meaning": {
+        "en": "Check expected guests at the entrance.",
         "fr": "Contrôler les invités attendus à l’accueil."
       },
       "usage": {
+        "en": "Check expected guests at the entrance.",
         "fr": "Contrôler les invités attendus à l’accueil."
       },
       "keywords": {
@@ -621,9 +645,11 @@
         "fr": "Pupitre de conférence"
       },
       "meaning": {
+        "en": "Assign a speaking position.",
         "fr": "Affecter un emplacement de prise de parole."
       },
       "usage": {
+        "en": "Assign a speaking position.",
         "fr": "Affecter un emplacement de prise de parole."
       },
       "keywords": {
@@ -672,9 +698,11 @@
         "fr": "Pont lumière"
       },
       "meaning": {
+        "en": "Draw a stage rigging truss.",
         "fr": "Dessiner un pont d’accrochage scénique."
       },
       "usage": {
+        "en": "Draw a stage rigging truss.",
         "fr": "Dessiner un pont d’accrochage scénique."
       },
       "keywords": {
@@ -723,9 +751,11 @@
         "fr": "Quai de livraison"
       },
       "meaning": {
+        "en": "Indicate the access reserved for deliveries.",
         "fr": "Indiquer l’accès réservé aux livraisons."
       },
       "usage": {
+        "en": "Indicate the access reserved for deliveries.",
         "fr": "Indiquer l’accès réservé aux livraisons."
       },
       "keywords": {
@@ -774,9 +804,11 @@
         "fr": "Fosse d’orchestre"
       },
       "meaning": {
+        "en": "Locate the pit between the stage and the audience.",
         "fr": "Repérer la fosse entre la scène et le public."
       },
       "usage": {
+        "en": "Locate the pit between the stage and the audience.",
         "fr": "Repérer la fosse entre la scène et le public."
       },
       "keywords": {
@@ -821,13 +853,15 @@
     {
       "id": "portable-restroom",
       "labels": {
-        "en": "Portable restroom",
+        "en": "Portable restrooms",
         "fr": "Sanitaires mobiles"
       },
       "meaning": {
+        "en": "Locate a temporary toilet cabin.",
         "fr": "Localiser une cabine sanitaire temporaire."
       },
       "usage": {
+        "en": "Locate a temporary toilet cabin.",
         "fr": "Localiser une cabine sanitaire temporaire."
       },
       "keywords": {
@@ -872,13 +906,15 @@
     {
       "id": "queue-barrier",
       "labels": {
-        "en": "Queue barrier",
+        "en": "Queue lane",
         "fr": "File en serpentin"
       },
       "meaning": {
+        "en": "Lay out a queue on the plan.",
         "fr": "Aménager une file d’attente sur le plan."
       },
       "usage": {
+        "en": "Lay out a queue on the plan.",
         "fr": "Aménager une file d’attente sur le plan."
       },
       "keywords": {
@@ -923,13 +959,15 @@
     {
       "id": "seat-aisle",
       "labels": {
-        "en": "Seat aisle",
+        "en": "Aisle seat",
         "fr": "Place côté allée"
       },
       "meaning": {
+        "en": "Locate the end of a row.",
         "fr": "Repérer le bord d’une rangée."
       },
       "usage": {
+        "en": "Locate the end of a row.",
         "fr": "Repérer le bord d’une rangée."
       },
       "keywords": {
@@ -978,9 +1016,11 @@
         "fr": "Rangée de fauteuils"
       },
       "meaning": {
+        "en": "Choose a row on a seating plan.",
         "fr": "Choisir un rang sur un plan de salle."
       },
       "usage": {
+        "en": "Choose a row on a seating plan.",
         "fr": "Choisir un rang sur un plan de salle."
       },
       "keywords": {
@@ -1029,9 +1069,11 @@
         "fr": "Retour de scène"
       },
       "meaning": {
+        "en": "Place a stage monitor facing the performer.",
         "fr": "Placer un retour sonore orienté vers l’artiste."
       },
       "usage": {
+        "en": "Place a stage monitor facing the performer.",
         "fr": "Placer un retour sonore orienté vers l’artiste."
       },
       "keywords": {
@@ -1080,9 +1122,11 @@
         "fr": "Rouleau de billets"
       },
       "meaning": {
+        "en": "Track the stock of stub tickets.",
         "fr": "Suivre le stock de billets à souche."
       },
       "usage": {
+        "en": "Track the stock of stub tickets.",
         "fr": "Suivre le stock de billets à souche."
       },
       "keywords": {
@@ -1131,9 +1175,11 @@
         "fr": "Tourniquet"
       },
       "meaning": {
+        "en": "Locate a turnstile entry control.",
         "fr": "Localiser un contrôle d’entrée à tourniquet."
       },
       "usage": {
+        "en": "Locate a turnstile entry control.",
         "fr": "Localiser un contrôle d’entrée à tourniquet."
       },
       "keywords": {
@@ -1178,13 +1224,15 @@
     {
       "id": "waste-station",
       "labels": {
-        "en": "Waste station",
+        "en": "Sorting station",
         "fr": "Point de tri"
       },
       "meaning": {
+        "en": "Indicate where to sort event waste.",
         "fr": "Indiquer où trier les déchets d’un événement."
       },
       "usage": {
+        "en": "Indicate where to sort event waste.",
         "fr": "Indiquer où trier les déchets d’un événement."
       },
       "keywords": {
@@ -1229,13 +1277,15 @@
     {
       "id": "wristband",
       "labels": {
-        "en": "Wristband",
+        "en": "Access wristband",
         "fr": "Bracelet d’accès"
       },
       "meaning": {
+        "en": "Assign a wristband to a participant.",
         "fr": "Attribuer un bracelet à un participant."
       },
       "usage": {
+        "en": "Assign a wristband to a participant.",
         "fr": "Attribuer un bracelet à un participant."
       },
       "keywords": {

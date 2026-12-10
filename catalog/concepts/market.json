@@ -9,9 +9,11 @@
         "fr": "Emplacement publicitaire"
       },
       "meaning": {
+        "en": "Reserve a placement on a page.",
         "fr": "Réserver un emplacement dans une page."
       },
       "usage": {
+        "en": "Reserve a placement on a page.",
         "fr": "Réserver un emplacement dans une page."
       },
       "keywords": {
@@ -60,9 +62,11 @@
         "fr": "Mémorisation de marque"
       },
       "meaning": {
+        "en": "Track a brand recognition indicator.",
         "fr": "Suivre un indicateur de reconnaissance de marque."
       },
       "usage": {
+        "en": "Track a brand recognition indicator.",
         "fr": "Suivre un indicateur de reconnaissance de marque."
       },
       "keywords": {
@@ -107,13 +111,15 @@
     {
       "id": "brochure-fold",
       "labels": {
-        "en": "Brochure fold",
+        "en": "Trifold brochure",
         "fr": "Dépliant"
       },
       "meaning": {
+        "en": "Choose a three-panel printed medium.",
         "fr": "Choisir un support imprimé à trois volets."
       },
       "usage": {
+        "en": "Choose a three-panel printed medium.",
         "fr": "Choisir un support imprimé à trois volets."
       },
       "keywords": {
@@ -162,9 +168,11 @@
         "fr": "Conversion cible"
       },
       "meaning": {
+        "en": "Mark the final action measured for a campaign.",
         "fr": "Marquer l’action finale mesurée pour une campagne."
       },
       "usage": {
+        "en": "Mark the final action measured for a campaign.",
         "fr": "Marquer l’action finale mesurée pour une campagne."
       },
       "keywords": {
@@ -213,9 +221,11 @@
         "fr": "Parcours client"
       },
       "meaning": {
+        "en": "Connect the successive stages of a customer journey.",
         "fr": "Relier les étapes successives d’un parcours client."
       },
       "usage": {
+        "en": "Connect the successive stages of a customer journey.",
         "fr": "Relier les étapes successives d’un parcours client."
       },
       "keywords": {
@@ -264,9 +274,11 @@
         "fr": "Tête de gondole"
       },
       "meaning": {
+        "en": "Plan an end-of-aisle display.",
         "fr": "Planifier une mise en avant en bout de rayon."
       },
       "usage": {
+        "en": "Plan an end-of-aisle display.",
         "fr": "Planifier une mise en avant en bout de rayon."
       },
       "keywords": {
@@ -315,9 +327,11 @@
         "fr": "Drapeau publicitaire"
       },
       "meaning": {
+        "en": "Indicate an outdoor feather flag.",
         "fr": "Indiquer un drapeau de signalement extérieur."
       },
       "usage": {
+        "en": "Indicate an outdoor feather flag.",
         "fr": "Indiquer un drapeau de signalement extérieur."
       },
       "keywords": {
@@ -366,9 +380,11 @@
         "fr": "Borne de satisfaction"
       },
       "meaning": {
+        "en": "Collect a rating at the exit of a venue.",
         "fr": "Recueillir une appréciation à la sortie d’un lieu."
       },
       "usage": {
+        "en": "Collect a rating at the exit of a venue.",
         "fr": "Recueillir une appréciation à la sortie d’un lieu."
       },
       "keywords": {
@@ -417,9 +433,11 @@
         "fr": "Plafond de diffusion"
       },
       "meaning": {
+        "en": "Limit repeated exposure to a message.",
         "fr": "Limiter les expositions répétées à un message."
       },
       "usage": {
+        "en": "Limit repeated exposure to a message.",
         "fr": "Limiter les expositions répétées à un message."
       },
       "keywords": {
@@ -468,9 +486,11 @@
         "fr": "Ressource d’acquisition"
       },
       "meaning": {
+        "en": "Link downloadable content to contact collection.",
         "fr": "Associer un contenu téléchargeable à une collecte de contacts."
       },
       "usage": {
+        "en": "Link downloadable content to contact collection.",
         "fr": "Associer un contenu téléchargeable à une collecte de contacts."
       },
       "keywords": {
@@ -519,9 +539,11 @@
         "fr": "Notation des prospects"
       },
       "meaning": {
+        "en": "Rank prospects by their level of interest.",
         "fr": "Classer les prospects selon leur niveau d’intérêt."
       },
       "usage": {
+        "en": "Rank prospects by their level of interest.",
         "fr": "Classer les prospects selon leur niveau d’intérêt."
       },
       "keywords": {
@@ -566,13 +588,15 @@
     {
       "id": "link-attribution",
       "labels": {
-        "en": "Link attribution",
+        "en": "Campaign attribution",
         "fr": "Attribution de campagne"
       },
       "meaning": {
+        "en": "Attribute a conversion to touchpoints.",
         "fr": "Attribuer une conversion aux points de contact."
       },
       "usage": {
+        "en": "Attribute a conversion to touchpoints.",
         "fr": "Attribuer une conversion aux points de contact."
       },
       "keywords": {
@@ -617,13 +641,15 @@
     {
       "id": "loyalty-stamps",
       "labels": {
-        "en": "Loyalty stamps",
+        "en": "Stamp card",
         "fr": "Carte à tampons"
       },
       "meaning": {
+        "en": "Record a visit in a loyalty program.",
         "fr": "Enregistrer une visite dans un programme de fidélité."
       },
       "usage": {
+        "en": "Record a visit in a loyalty program.",
         "fr": "Enregistrer une visite dans un programme de fidélité."
       },
       "keywords": {
@@ -672,9 +698,11 @@
         "fr": "Portée organique"
       },
       "meaning": {
+        "en": "Distinguish reach from organic distribution.",
         "fr": "Distinguer la portée issue de la diffusion organique."
       },
       "usage": {
+        "en": "Distinguish reach from organic distribution.",
         "fr": "Distinguer la portée issue de la diffusion organique."
       },
       "keywords": {
@@ -723,9 +751,11 @@
         "fr": "Portée payante"
       },
       "meaning": {
+        "en": "Identify the audience reached through paid media.",
         "fr": "Identifier l’audience touchée par achat média."
       },
       "usage": {
+        "en": "Identify the audience reached through paid media.",
         "fr": "Identifier l’audience touchée par achat média."
       },
       "keywords": {
@@ -770,13 +800,15 @@
     {
       "id": "points-redeem",
       "labels": {
-        "en": "Points redeem",
+        "en": "Points redemption",
         "fr": "Échange de points"
       },
       "meaning": {
+        "en": "Turn a points balance into a benefit.",
         "fr": "Transformer un solde de points en avantage."
       },
       "usage": {
+        "en": "Turn a points balance into a benefit.",
         "fr": "Transformer un solde de points en avantage."
       },
       "keywords": {
@@ -825,9 +857,11 @@
         "fr": "Échantillon produit"
       },
       "meaning": {
+        "en": "Assign a sample to a promotional operation.",
         "fr": "Attribuer un échantillon à une opération promotionnelle."
       },
       "usage": {
+        "en": "Assign a sample to a promotional operation.",
         "fr": "Attribuer un échantillon à une opération promotionnelle."
       },
       "keywords": {
@@ -872,13 +906,15 @@
     {
       "id": "punch-coupon",
       "labels": {
-        "en": "Punch coupon",
+        "en": "Punch card",
         "fr": "Coupon à perforer"
       },
       "meaning": {
+        "en": "Record the use of a physical coupon.",
         "fr": "Enregistrer l’utilisation d’un coupon physique."
       },
       "usage": {
+        "en": "Record the use of a physical coupon.",
         "fr": "Enregistrer l’utilisation d’un coupon physique."
       },
       "keywords": {
@@ -927,9 +963,11 @@
         "fr": "Lien de parrainage"
       },
       "meaning": {
+        "en": "Identify an invitation link attributed to a referrer.",
         "fr": "Identifier un lien d’invitation attribué à un parrain."
       },
       "usage": {
+        "en": "Identify an invitation link attributed to a referrer.",
         "fr": "Identifier un lien d’invitation attribué à un parrain."
       },
       "keywords": {
@@ -978,9 +1016,11 @@
         "fr": "Reciblage"
       },
       "meaning": {
+        "en": "Reach visitors who have already interacted with an offer.",
         "fr": "Retrouver les visiteurs ayant déjà interagi avec une offre."
       },
       "usage": {
+        "en": "Reach visitors who have already interacted with an offer.",
         "fr": "Retrouver les visiteurs ayant déjà interagi avec une offre."
       },
       "keywords": {
@@ -1029,9 +1069,11 @@
         "fr": "Palier de récompense"
       },
       "meaning": {
+        "en": "Indicate a member's reward tier.",
         "fr": "Indiquer le niveau de récompense d’un membre."
       },
       "usage": {
+        "en": "Indicate a member's reward tier.",
         "fr": "Indiquer le niveau de récompense d’un membre."
       },
       "keywords": {
@@ -1076,13 +1118,15 @@
     {
       "id": "roadside-billboard",
       "labels": {
-        "en": "Roadside billboard",
+        "en": "Billboard",
         "fr": "Panneau publicitaire"
       },
       "meaning": {
+        "en": "Locate a large roadside billboard.",
         "fr": "Localiser un panneau grand format en bord de route."
       },
       "usage": {
+        "en": "Locate a large roadside billboard.",
         "fr": "Localiser un panneau grand format en bord de route."
       },
       "keywords": {
@@ -1127,13 +1171,15 @@
     {
       "id": "roll-up-banner",
       "labels": {
-        "en": "Roll up banner",
+        "en": "Roll-up banner",
         "fr": "Bannière enroulable"
       },
       "meaning": {
+        "en": "Prepare a vertical banner for a trade show.",
         "fr": "Préparer une bannière verticale pour un salon."
       },
       "usage": {
+        "en": "Prepare a vertical banner for a trade show.",
         "fr": "Préparer une bannière verticale pour un salon."
       },
       "keywords": {
@@ -1182,9 +1228,11 @@
         "fr": "Chevalet de trottoir"
       },
       "meaning": {
+        "en": "List a local display board.",
         "fr": "Répertorier un support de communication de proximité."
       },
       "usage": {
+        "en": "List a local display board.",
         "fr": "Répertorier un support de communication de proximité."
       },
       "keywords": {
@@ -1233,9 +1281,11 @@
         "fr": "Désinscription marketing"
       },
       "meaning": {
+        "en": "Open the removal from a mailing list.",
         "fr": "Accéder au retrait d’une liste de diffusion."
       },
       "usage": {
+        "en": "Open the removal from a mailing list.",
         "fr": "Accéder au retrait d’une liste de diffusion."
       },
       "keywords": {

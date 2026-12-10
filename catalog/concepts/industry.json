@@ -9,9 +9,11 @@
         "fr": "Presse d’établi"
       },
       "meaning": {
+        "en": "Prepare a press-fit operation.",
         "fr": "Préparer une opération d’emmanchement."
       },
       "usage": {
+        "en": "Prepare a press-fit operation.",
         "fr": "Préparer une opération d’emmanchement."
       },
       "keywords": {
@@ -60,9 +62,11 @@
         "fr": "Roulement"
       },
       "meaning": {
+        "en": "Identify a bearing in the bill of materials.",
         "fr": "Identifier un roulement dans la nomenclature."
       },
       "usage": {
+        "en": "Identify a bearing in the bill of materials.",
         "fr": "Identifier un roulement dans la nomenclature."
       },
       "keywords": {
@@ -96,9 +100,11 @@
         "fr": "Extracteur de roulement"
       },
       "meaning": {
+        "en": "Plan the removal of a bearing.",
         "fr": "Prévoir la dépose d’un roulement."
       },
       "usage": {
+        "en": "Plan the removal of a bearing.",
         "fr": "Prévoir la dépose d’un roulement."
       },
       "keywords": {
@@ -147,9 +153,11 @@
         "fr": "Étau d’établi"
       },
       "meaning": {
+        "en": "Locate a bench clamping station.",
         "fr": "Repérer un poste de serrage sur établi."
       },
       "usage": {
+        "en": "Locate a bench clamping station.",
         "fr": "Repérer un poste de serrage sur établi."
       },
       "keywords": {
@@ -198,9 +206,11 @@
         "fr": "Étalonnage"
       },
       "meaning": {
+        "en": "Reference a standard for a measurement.",
         "fr": "Référencer un étalon pour une mesure."
       },
       "usage": {
+        "en": "Reference a standard for a measurement.",
         "fr": "Référencer un étalon pour une mesure."
       },
       "keywords": {
@@ -230,13 +240,15 @@
     {
       "id": "caliper",
       "labels": {
-        "en": "Caliper",
+        "en": "Vernier caliper",
         "fr": "Pied à coulisse"
       },
       "meaning": {
+        "en": "Show a dimensional measurement of a part.",
         "fr": "Afficher une mesure dimensionnelle de pièce."
       },
       "usage": {
+        "en": "Show a dimensional measurement of a part.",
         "fr": "Afficher une mesure dimensionnelle de pièce."
       },
       "keywords": {
@@ -270,9 +282,11 @@
         "fr": "Arbre à cames"
       },
       "meaning": {
+        "en": "Identify a transmission with periodic lift.",
         "fr": "Identifier une transmission à levée périodique."
       },
       "usage": {
+        "en": "Identify a transmission with periodic lift.",
         "fr": "Identifier une transmission à levée périodique."
       },
       "keywords": {
@@ -317,13 +331,15 @@
     {
       "id": "circuit-board",
       "labels": {
-        "en": "Circuit board",
+        "en": "Printed circuit board",
         "fr": "Circuit imprimé"
       },
       "meaning": {
+        "en": "Identify a board in an assembly.",
         "fr": "Identifier une carte dans un assemblage."
       },
       "usage": {
+        "en": "Identify a board in an assembly.",
         "fr": "Identifier une carte dans un assemblage."
       },
       "keywords": {
@@ -357,9 +373,11 @@
         "fr": "Ressort de compression"
       },
       "meaning": {
+        "en": "Identify a helical compression spring.",
         "fr": "Identifier un ressort hélicoïdal en compression."
       },
       "usage": {
+        "en": "Identify a helical compression spring.",
         "fr": "Identifier un ressort hélicoïdal en compression."
       },
       "keywords": {
@@ -408,9 +426,11 @@
         "fr": "Convoyeur"
       },
       "meaning": {
+        "en": "Monitor a material handling line.",
         "fr": "Suivre une ligne de manutention."
       },
       "usage": {
+        "en": "Monitor a material handling line.",
         "fr": "Suivre une ligne de manutention."
       },
       "keywords": {
@@ -444,9 +464,11 @@
         "fr": "Goupille fendue"
       },
       "meaning": {
+        "en": "Identify a split pin in the bill of materials.",
         "fr": "Identifier une goupille à rabattre dans la nomenclature."
       },
       "usage": {
+        "en": "Identify a split pin in the bill of materials.",
         "fr": "Identifier une goupille à rabattre dans la nomenclature."
       },
       "keywords": {
@@ -495,9 +517,11 @@
         "fr": "Fraisure"
       },
       "meaning": {
+        "en": "Specify a countersunk screw head recess.",
         "fr": "Spécifier un logement de tête de vis fraisée."
       },
       "usage": {
+        "en": "Specify a countersunk screw head recess.",
         "fr": "Spécifier un logement de tête de vis fraisée."
       },
       "keywords": {
@@ -546,9 +570,11 @@
         "fr": "Grue"
       },
       "meaning": {
+        "en": "Identify a lifting machine on site.",
         "fr": "Identifier un engin de levage sur chantier."
       },
       "usage": {
+        "en": "Identify a lifting machine on site.",
         "fr": "Identifier un engin de levage sur chantier."
       },
       "keywords": {
@@ -582,9 +608,11 @@
         "fr": "Comparateur à cadran"
       },
       "meaning": {
+        "en": "Measure a small displacement with a probe.",
         "fr": "Mesurer un faible déplacement à l’aide d’un palpeur."
       },
       "usage": {
+        "en": "Measure a small displacement with a probe.",
         "fr": "Mesurer un faible déplacement à l’aide d’un palpeur."
       },
       "keywords": {
@@ -633,9 +661,11 @@
         "fr": "Perceuse à colonne"
       },
       "meaning": {
+        "en": "Assign a drilling operation to a fixed machine.",
         "fr": "Affecter une opération de perçage à une machine fixe."
       },
       "usage": {
+        "en": "Assign a drilling operation to a fixed machine.",
         "fr": "Affecter une opération de perçage à une machine fixe."
       },
       "keywords": {
@@ -684,9 +714,11 @@
         "fr": "Fraise en bout"
       },
       "meaning": {
+        "en": "Select a flat-end milling cutter.",
         "fr": "Sélectionner un outil de fraisage à bout plat."
       },
       "usage": {
+        "en": "Select a flat-end milling cutter.",
         "fr": "Sélectionner un outil de fraisage à bout plat."
       },
       "keywords": {
@@ -735,9 +767,11 @@
         "fr": "Tour conventionnel"
       },
       "meaning": {
+        "en": "Plan the turning of a part.",
         "fr": "Planifier le tournage d’une pièce."
       },
       "usage": {
+        "en": "Plan the turning of a part.",
         "fr": "Planifier le tournage d’une pièce."
       },
       "keywords": {
@@ -786,9 +820,11 @@
         "fr": "Usine"
       },
       "meaning": {
+        "en": "Locate a production plant.",
         "fr": "Localiser une usine de production."
       },
       "usage": {
+        "en": "Locate a production plant.",
         "fr": "Localiser une usine de production."
       },
       "keywords": {
@@ -822,9 +858,11 @@
         "fr": "Jeu de cales"
       },
       "meaning": {
+        "en": "Check a mechanical clearance with blades.",
         "fr": "Contrôler un jeu mécanique à l’aide de lames."
       },
       "usage": {
+        "en": "Check a mechanical clearance with blades.",
         "fr": "Contrôler un jeu mécanique à l’aide de lames."
       },
       "keywords": {
@@ -873,9 +911,11 @@
         "fr": "Cales étalons"
       },
       "meaning": {
+        "en": "Build up a reference length.",
         "fr": "Composer une longueur de référence."
       },
       "usage": {
+        "en": "Build up a reference length.",
         "fr": "Composer une longueur de référence."
       },
       "keywords": {
@@ -924,9 +964,11 @@
         "fr": "Marteau"
       },
       "meaning": {
+        "en": "Identify striking or fastening work.",
         "fr": "Identifier les travaux de frappe ou de fixation."
       },
       "usage": {
+        "en": "Identify striking or fastening work.",
         "fr": "Identifier les travaux de frappe ou de fixation."
       },
       "keywords": {
@@ -960,9 +1002,11 @@
         "fr": "Casque de chantier"
       },
       "meaning": {
+        "en": "Indicate head protection equipment.",
         "fr": "Signaler l’équipement de protection de tête."
       },
       "usage": {
+        "en": "Indicate head protection equipment.",
         "fr": "Signaler l’équipement de protection de tête."
       },
       "keywords": {
@@ -996,9 +1040,11 @@
         "fr": "Micromètre extérieur"
       },
       "meaning": {
+        "en": "Check an outside dimension with a micrometer.",
         "fr": "Contrôler une cote extérieure au micromètre."
       },
       "usage": {
+        "en": "Check an outside dimension with a micrometer.",
         "fr": "Contrôler une cote extérieure au micromètre."
       },
       "keywords": {
@@ -1041,13 +1087,15 @@
     {
       "id": "pulley-belt",
       "labels": {
-        "en": "Pulley belt",
+        "en": "Belt drive",
         "fr": "Courroie de transmission"
       },
       "meaning": {
+        "en": "Identify a pulley and belt drive.",
         "fr": "Repérer une transmission par poulies et courroie."
       },
       "usage": {
+        "en": "Identify a pulley and belt drive.",
         "fr": "Repérer une transmission par poulies et courroie."
       },
       "keywords": {
@@ -1096,9 +1144,11 @@
         "fr": "Anneau d’arrêt"
       },
       "meaning": {
+        "en": "Select a retaining ring for a shaft.",
         "fr": "Sélectionner un anneau d’arrêt pour un axe."
       },
       "usage": {
+        "en": "Select a retaining ring for a shaft.",
         "fr": "Sélectionner un anneau d’arrêt pour un axe."
       },
       "keywords": {
@@ -1147,9 +1197,11 @@
         "fr": "Bras robotisé"
       },
       "meaning": {
+        "en": "Identify a robotic cell.",
         "fr": "Identifier une cellule robotisée."
       },
       "usage": {
+        "en": "Identify a robotic cell.",
         "fr": "Identifier une cellule robotisée."
       },
       "keywords": {
@@ -1183,9 +1235,11 @@
         "fr": "Contrôle du faux-rond"
       },
       "meaning": {
+        "en": "Check the radial runout of a rotating part.",
         "fr": "Vérifier le battement radial d’une pièce en rotation."
       },
       "usage": {
+        "en": "Check the radial runout of a rotating part.",
         "fr": "Vérifier le battement radial d’une pièce en rotation."
       },
       "keywords": {
@@ -1234,9 +1288,11 @@
         "fr": "Tournevis"
       },
       "meaning": {
+        "en": "Identify a hand screwdriving tool.",
         "fr": "Identifier un outil de vissage manuel."
       },
       "usage": {
+        "en": "Identify a hand screwdriving tool.",
         "fr": "Identifier un outil de vissage manuel."
       },
       "keywords": {
@@ -1270,9 +1326,11 @@
         "fr": "Accouplement d’arbres"
       },
       "meaning": {
+        "en": "Connect two drive shafts.",
         "fr": "Relier deux arbres de transmission."
       },
       "usage": {
+        "en": "Connect two drive shafts.",
         "fr": "Relier deux arbres de transmission."
       },
       "keywords": {
@@ -1321,9 +1379,11 @@
         "fr": "Clavette"
       },
       "meaning": {
+        "en": "Specify the connection between a shaft and its hub.",
         "fr": "Spécifier la liaison entre un arbre et son moyeu."
       },
       "usage": {
+        "en": "Specify the connection between a shaft and its hub.",
         "fr": "Spécifier la liaison entre un arbre et son moyeu."
       },
       "keywords": {
@@ -1372,9 +1432,11 @@
         "fr": "Marbre de contrôle"
       },
       "meaning": {
+        "en": "Identify a flat reference surface.",
         "fr": "Identifier une surface plane de référence."
       },
       "usage": {
+        "en": "Identify a flat reference surface.",
         "fr": "Identifier une surface plane de référence."
       },
       "keywords": {
@@ -1419,13 +1481,15 @@
     {
       "id": "surface-roughness",
       "labels": {
-        "en": "Surface roughness",
+        "en": "Surface finish",
         "fr": "État de surface"
       },
       "meaning": {
+        "en": "Indicate the expected finish of a machined surface.",
         "fr": "Indiquer la finition attendue d’une surface usinée."
       },
       "usage": {
+        "en": "Indicate the expected finish of a machined surface.",
         "fr": "Indiquer la finition attendue d’une surface usinée."
       },
       "keywords": {
@@ -1470,13 +1534,15 @@
     {
       "id": "tap-and-die",
       "labels": {
-        "en": "Tap and die",
+        "en": "Thread tapping",
         "fr": "Taraudage"
       },
       "meaning": {
+        "en": "Plan the cutting of an internal thread.",
         "fr": "Planifier la création d’un filetage intérieur."
       },
       "usage": {
+        "en": "Plan the cutting of an internal thread.",
         "fr": "Planifier la création d’un filetage intérieur."
       },
       "keywords": {
@@ -1525,9 +1591,11 @@
         "fr": "Jauge de filetage"
       },
       "meaning": {
+        "en": "Identify the pitch of a thread.",
         "fr": "Identifier le pas d’un filetage."
       },
       "usage": {
+        "en": "Identify the pitch of a thread.",
         "fr": "Identifier le pas d’un filetage."
       },
       "keywords": {
@@ -1576,9 +1644,11 @@
         "fr": "Clé dynamométrique"
       },
       "meaning": {
+        "en": "Record a controlled-torque tightening.",
         "fr": "Renseigner un serrage au couple contrôlé."
       },
       "usage": {
+        "en": "Record a controlled-torque tightening.",
         "fr": "Renseigner un serrage au couple contrôlé."
       },
       "keywords": {
@@ -1627,9 +1697,11 @@
         "fr": "Vanne"
       },
       "meaning": {
+        "en": "Identify a valve on a circuit.",
         "fr": "Identifier une vanne sur un circuit."
       },
       "usage": {
+        "en": "Identify a valve on a circuit.",
         "fr": "Identifier une vanne sur un circuit."
       },
       "keywords": {
@@ -1663,9 +1735,11 @@
         "fr": "Vis sans fin"
       },
       "meaning": {
+        "en": "Identify a worm drive.",
         "fr": "Identifier une transmission à vis sans fin."
       },
       "usage": {
+        "en": "Identify a worm drive.",
         "fr": "Identifier une transmission à vis sans fin."
       },
       "keywords": {
@@ -1710,13 +1784,15 @@
     {
       "id": "wrench",
       "labels": {
-        "en": "Wrench",
+        "en": "Open-end wrench",
         "fr": "Clé plate"
       },
       "meaning": {
+        "en": "Open a mechanical maintenance job.",
         "fr": "Ouvrir une intervention de maintenance mécanique."
       },
       "usage": {
+        "en": "Open a mechanical maintenance job.",
         "fr": "Ouvrir une intervention de maintenance mécanique."
       },
       "keywords": {

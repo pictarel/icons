@@ -9,9 +9,11 @@
         "fr": "Apoapside"
       },
       "meaning": {
+        "en": "Mark the farthest point of the orbit.",
         "fr": "Marquer le point le plus éloigné de l’orbite."
       },
       "usage": {
+        "en": "Mark the farthest point of the orbit.",
         "fr": "Marquer le point le plus éloigné de l’orbite."
       },
       "keywords": {
@@ -60,9 +62,11 @@
         "fr": "Astéroïde"
       },
       "meaning": {
+        "en": "Catalog an irregular rocky body.",
         "fr": "Classer un corps rocheux irrégulier."
       },
       "usage": {
+        "en": "Catalog an irregular rocky body.",
         "fr": "Classer un corps rocheux irrégulier."
       },
       "keywords": {
@@ -111,9 +115,11 @@
         "fr": "Atome"
       },
       "meaning": {
+        "en": "Identify atomic physics.",
         "fr": "Identifier la physique atomique."
       },
       "usage": {
+        "en": "Identify atomic physics.",
         "fr": "Identifier la physique atomique."
       },
       "keywords": {
@@ -147,9 +153,11 @@
         "fr": "Étoile double"
       },
       "meaning": {
+        "en": "Identify a bound pair of stars.",
         "fr": "Identifier un couple d’étoiles liées."
       },
       "usage": {
+        "en": "Identify a bound pair of stars.",
         "fr": "Identifier un couple d’étoiles liées."
       },
       "keywords": {
@@ -198,9 +206,11 @@
         "fr": "Équateur céleste"
       },
       "meaning": {
+        "en": "Show the great reference circle of the sky.",
         "fr": "Afficher le grand cercle de référence du ciel."
       },
       "usage": {
+        "en": "Show the great reference circle of the sky.",
         "fr": "Afficher le grand cercle de référence du ciel."
       },
       "keywords": {
@@ -249,9 +259,11 @@
         "fr": "Comète"
       },
       "meaning": {
+        "en": "Identify a visible comet.",
         "fr": "Identifier une comète visible."
       },
       "usage": {
+        "en": "Identify a visible comet.",
         "fr": "Identifier une comète visible."
       },
       "keywords": {
@@ -300,9 +312,11 @@
         "fr": "Constellation"
       },
       "meaning": {
+        "en": "Connect the stars of a celestial figure.",
         "fr": "Relier les étoiles d’une figure céleste."
       },
       "usage": {
+        "en": "Connect the stars of a celestial figure.",
         "fr": "Relier les étoiles d’une figure céleste."
       },
       "keywords": {
@@ -347,13 +361,15 @@
     {
       "id": "dna-helix",
       "labels": {
-        "en": "Dna helix",
+        "en": "Double helix",
         "fr": "Double hélice"
       },
       "meaning": {
+        "en": "Identify a genetic sequence.",
         "fr": "Identifier une séquence génétique."
       },
       "usage": {
+        "en": "Identify a genetic sequence.",
         "fr": "Identifier une séquence génétique."
       },
       "keywords": {
@@ -383,13 +399,15 @@
     {
       "id": "flask",
       "labels": {
-        "en": "Flask",
+        "en": "Erlenmeyer flask",
         "fr": "Fiole conique"
       },
       "meaning": {
+        "en": "Identify a laboratory procedure.",
         "fr": "Identifier une manipulation en laboratoire."
       },
       "usage": {
+        "en": "Identify a laboratory procedure.",
         "fr": "Identifier une manipulation en laboratoire."
       },
       "keywords": {
@@ -419,13 +437,15 @@
     {
       "id": "formula",
       "labels": {
-        "en": "Formula",
+        "en": "Mathematical formula",
         "fr": "Formule mathématique"
       },
       "meaning": {
+        "en": "Insert a mathematical expression.",
         "fr": "Insérer une expression mathématique."
       },
       "usage": {
+        "en": "Insert a mathematical expression.",
         "fr": "Insérer une expression mathématique."
       },
       "keywords": {
@@ -455,13 +475,15 @@
     {
       "id": "galaxy",
       "labels": {
-        "en": "Galaxy",
+        "en": "Spiral galaxy",
         "fr": "Galaxie spirale"
       },
       "meaning": {
+        "en": "Identify a galaxy in a sky atlas.",
         "fr": "Identifier une galaxie dans un atlas du ciel."
       },
       "usage": {
+        "en": "Identify a galaxy in a sky atlas.",
         "fr": "Identifier une galaxie dans un atlas du ciel."
       },
       "keywords": {
@@ -510,9 +532,11 @@
         "fr": "Atterrisseur"
       },
       "meaning": {
+        "en": "Identify a module set down on a celestial body.",
         "fr": "Identifier un module posé sur un astre."
       },
       "usage": {
+        "en": "Identify a module set down on a celestial body.",
         "fr": "Identifier un module posé sur un astre."
       },
       "keywords": {
@@ -561,9 +585,11 @@
         "fr": "Éclipse de Lune"
       },
       "meaning": {
+        "en": "Identify the passage of the Moon into the shadow.",
         "fr": "Identifier le passage de la Lune dans l’ombre."
       },
       "usage": {
+        "en": "Identify the passage of the Moon into the shadow.",
         "fr": "Identifier le passage de la Lune dans l’ombre."
       },
       "keywords": {
@@ -610,9 +636,11 @@
         "fr": "Champ magnétique"
       },
       "meaning": {
+        "en": "Visualize field lines.",
         "fr": "Visualiser des lignes de champ."
       },
       "usage": {
+        "en": "Visualize field lines.",
         "fr": "Visualiser des lignes de champ."
       },
       "keywords": {
@@ -646,9 +674,11 @@
         "fr": "Pluie de météores"
       },
       "meaning": {
+        "en": "Find the period of a meteor shower.",
         "fr": "Repérer la période d’un essaim de météores."
       },
       "usage": {
+        "en": "Find the period of a meteor shower.",
         "fr": "Repérer la période d’un essaim de météores."
       },
       "keywords": {
@@ -695,9 +725,11 @@
         "fr": "Microscope"
       },
       "meaning": {
+        "en": "Identify a microscopic observation.",
         "fr": "Identifier une observation microscopique."
       },
       "usage": {
+        "en": "Identify a microscopic observation.",
         "fr": "Identifier une observation microscopique."
       },
       "keywords": {
@@ -727,13 +759,15 @@
     {
       "id": "mission-capsule",
       "labels": {
-        "en": "Mission capsule",
+        "en": "Space capsule",
         "fr": "Capsule spatiale"
       },
       "meaning": {
+        "en": "Identify a pressurized return module.",
         "fr": "Identifier un module pressurisé de retour."
       },
       "usage": {
+        "en": "Identify a pressurized return module.",
         "fr": "Identifier un module pressurisé de retour."
       },
       "keywords": {
@@ -782,9 +816,11 @@
         "fr": "Télémesure de mission"
       },
       "meaning": {
+        "en": "Monitor the measurements sent by a probe.",
         "fr": "Suivre les mesures transmises par une sonde."
       },
       "usage": {
+        "en": "Monitor the measurements sent by a probe.",
         "fr": "Suivre les mesures transmises par une sonde."
       },
       "keywords": {
@@ -833,9 +869,11 @@
         "fr": "Molécule"
       },
       "meaning": {
+        "en": "Represent a molecular structure.",
         "fr": "Représenter une structure moléculaire."
       },
       "usage": {
+        "en": "Represent a molecular structure.",
         "fr": "Représenter une structure moléculaire."
       },
       "keywords": {
@@ -869,9 +907,11 @@
         "fr": "Phases lunaires"
       },
       "meaning": {
+        "en": "View the cycle of the phases of the Moon.",
         "fr": "Consulter le cycle des phases de la Lune."
       },
       "usage": {
+        "en": "View the cycle of the phases of the Moon.",
         "fr": "Consulter le cycle des phases de la Lune."
       },
       "keywords": {
@@ -920,9 +960,11 @@
         "fr": "Coupole d’observatoire"
       },
       "meaning": {
+        "en": "Locate an observatory with a dome.",
         "fr": "Localiser un observatoire équipé d’une coupole."
       },
       "usage": {
+        "en": "Locate an observatory with a dome.",
         "fr": "Localiser un observatoire équipé d’une coupole."
       },
       "keywords": {
@@ -969,9 +1011,11 @@
         "fr": "Insertion en orbite"
       },
       "meaning": {
+        "en": "Mark the entry of a probe into a bound trajectory.",
         "fr": "Marquer l’entrée d’une sonde sur une trajectoire liée."
       },
       "usage": {
+        "en": "Mark the entry of a probe into a bound trajectory.",
         "fr": "Marquer l’entrée d’une sonde sur une trajectoire liée."
       },
       "keywords": {
@@ -1020,9 +1064,11 @@
         "fr": "Périapside"
       },
       "meaning": {
+        "en": "Mark the closest approach to the central body.",
         "fr": "Marquer le passage au plus près du corps central."
       },
       "usage": {
+        "en": "Mark the closest approach to the central body.",
         "fr": "Marquer le passage au plus près du corps central."
       },
       "keywords": {
@@ -1071,9 +1117,11 @@
         "fr": "Boîte de Petri"
       },
       "meaning": {
+        "en": "Catalog sample images.",
         "fr": "Classer des images d’échantillons."
       },
       "usage": {
+        "en": "Catalog sample images.",
         "fr": "Classer des images d’échantillons."
       },
       "keywords": {
@@ -1103,13 +1151,15 @@
     {
       "id": "pipette-lab",
       "labels": {
-        "en": "Pipette lab",
+        "en": "Graduated pipette",
         "fr": "Pipette graduée"
       },
       "meaning": {
+        "en": "Identify a liquid transfer instrument.",
         "fr": "Identifier un instrument de transfert de liquide."
       },
       "usage": {
+        "en": "Identify a liquid transfer instrument.",
         "fr": "Identifier un instrument de transfert de liquide."
       },
       "keywords": {
@@ -1139,13 +1189,15 @@
     {
       "id": "planet-rings",
       "labels": {
-        "en": "Planet rings",
+        "en": "Ringed planet",
         "fr": "Planète à anneaux"
       },
       "meaning": {
+        "en": "Identify a planetary object.",
         "fr": "Identifier un objet planétaire."
       },
       "usage": {
+        "en": "Identify a planetary object.",
         "fr": "Identifier un objet planétaire."
       },
       "keywords": {
@@ -1175,13 +1227,15 @@
     {
       "id": "radiotelescope",
       "labels": {
-        "en": "Radiotelescope",
+        "en": "Radio telescope",
         "fr": "Radiotélescope"
       },
       "meaning": {
+        "en": "Identify a radio observation instrument.",
         "fr": "Identifier un instrument d’observation radio."
       },
       "usage": {
+        "en": "Identify a radio observation instrument.",
         "fr": "Identifier un instrument d’observation radio."
       },
       "keywords": {
@@ -1230,9 +1284,11 @@
         "fr": "Robot d’exploration"
       },
       "meaning": {
+        "en": "Show the observations of a planetary vehicle.",
         "fr": "Afficher les observations d’un véhicule planétaire."
       },
       "usage": {
+        "en": "Show the observations of a planetary vehicle.",
         "fr": "Afficher les observations d’un véhicule planétaire."
       },
       "keywords": {
@@ -1281,9 +1337,11 @@
         "fr": "Satellite artificiel"
       },
       "meaning": {
+        "en": "Identify an orbiting platform.",
         "fr": "Identifier une plateforme en orbite."
       },
       "usage": {
+        "en": "Identify an orbiting platform.",
         "fr": "Identifier une plateforme en orbite."
       },
       "keywords": {
@@ -1332,9 +1390,11 @@
         "fr": "Éclipse de Soleil"
       },
       "meaning": {
+        "en": "Show an occultation of the Sun.",
         "fr": "Afficher une occultation du Soleil."
       },
       "usage": {
+        "en": "Show an occultation of the Sun.",
         "fr": "Afficher une occultation du Soleil."
       },
       "keywords": {
@@ -1381,9 +1441,11 @@
         "fr": "Station orbitale"
       },
       "meaning": {
+        "en": "Recognize an orbital habitat fitted with panels.",
         "fr": "Reconnaître un habitat orbital équipé de panneaux."
       },
       "usage": {
+        "en": "Recognize an orbital habitat fitted with panels.",
         "fr": "Reconnaître un habitat orbital équipé de panneaux."
       },
       "keywords": {
@@ -1428,13 +1490,15 @@
     {
       "id": "specimen-slide",
       "labels": {
-        "en": "Specimen slide",
+        "en": "Labeled slide",
         "fr": "Lame étiquetée"
       },
       "meaning": {
+        "en": "List an observation slide.",
         "fr": "Répertorier une lame d’observation."
       },
       "usage": {
+        "en": "List an observation slide.",
         "fr": "Répertorier une lame d’observation."
       },
       "keywords": {
@@ -1468,9 +1532,11 @@
         "fr": "Catalogue stellaire"
       },
       "meaning": {
+        "en": "Explore the objects of a sky survey.",
         "fr": "Explorer les objets d’un relevé du ciel."
       },
       "usage": {
+        "en": "Explore the objects of a sky survey.",
         "fr": "Explorer les objets d’un relevé du ciel."
       },
       "keywords": {
@@ -1519,9 +1585,11 @@
         "fr": "Filés d’étoiles"
       },
       "meaning": {
+        "en": "Recognize a long exposure of the sky.",
         "fr": "Reconnaître une pose longue du ciel."
       },
       "usage": {
+        "en": "Recognize a long exposure of the sky.",
         "fr": "Reconnaître une pose longue du ciel."
       },
       "keywords": {
@@ -1564,13 +1632,15 @@
     {
       "id": "star-transit",
       "labels": {
-        "en": "Star transit",
+        "en": "Planetary transit",
         "fr": "Transit planétaire"
       },
       "meaning": {
+        "en": "Detect a dip in brightness caused by a transit.",
         "fr": "Repérer une baisse de luminosité due à un transit."
       },
       "usage": {
+        "en": "Detect a dip in brightness caused by a transit.",
         "fr": "Repérer une baisse de luminosité due à un transit."
       },
       "keywords": {
@@ -1619,9 +1689,11 @@
         "fr": "Chronomètre"
       },
       "meaning": {
+        "en": "Measure the duration of a trial.",
         "fr": "Mesurer la durée d’un essai."
       },
       "usage": {
+        "en": "Measure the duration of a trial.",
         "fr": "Mesurer la durée d’un essai."
       },
       "keywords": {
@@ -1655,9 +1727,11 @@
         "fr": "Supernova"
       },
       "meaning": {
+        "en": "Report a supernova event.",
         "fr": "Signaler un événement de supernova."
       },
       "usage": {
+        "en": "Report a supernova event.",
         "fr": "Signaler un événement de supernova."
       },
       "keywords": {
@@ -1706,9 +1780,11 @@
         "fr": "Télescope"
       },
       "meaning": {
+        "en": "Open astronomical observations.",
         "fr": "Accéder aux observations astronomiques."
       },
       "usage": {
+        "en": "Open astronomical observations.",
         "fr": "Accéder aux observations astronomiques."
       },
       "keywords": {
@@ -1742,9 +1818,11 @@
         "fr": "Thermomètre"
       },
       "meaning": {
+        "en": "Show a temperature reading.",
         "fr": "Afficher un relevé de température."
       },
       "usage": {
+        "en": "Show a temperature reading.",
         "fr": "Afficher un relevé de température."
       },
       "keywords": {

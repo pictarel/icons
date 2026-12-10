@@ -9,9 +9,11 @@
         "fr": "Flèche vers le bas"
       },
       "meaning": {
+        "en": "Move an item down.",
         "fr": "Déplacer un élément vers le bas."
       },
       "usage": {
+        "en": "Move an item down.",
         "fr": "Déplacer un élément vers le bas."
       },
       "keywords": {
@@ -41,13 +43,15 @@
     {
       "id": "arrow-external",
       "labels": {
-        "en": "Arrow external",
+        "en": "External link",
         "fr": "Ouvrir un lien externe"
       },
       "meaning": {
+        "en": "Indicate that a link leads to an external resource.",
         "fr": "Annoncer qu’un lien mène à une ressource externe."
       },
       "usage": {
+        "en": "Indicate that a link leads to an external resource.",
         "fr": "Annoncer qu’un lien mène à une ressource externe."
       },
       "keywords": {
@@ -77,13 +81,15 @@
     {
       "id": "arrow-left",
       "labels": {
-        "en": "Arrow left",
+        "en": "Previous",
         "fr": "Précédent"
       },
       "meaning": {
+        "en": "Go back to the previous view or item.",
         "fr": "Revenir à la vue ou à l’élément précédent."
       },
       "usage": {
+        "en": "Go back to the previous view or item.",
         "fr": "Revenir à la vue ou à l’élément précédent."
       },
       "keywords": {
@@ -113,13 +119,15 @@
     {
       "id": "arrow-right",
       "labels": {
-        "en": "Arrow right",
+        "en": "Next",
         "fr": "Suivant"
       },
       "meaning": {
+        "en": "Move forward to the next step or item.",
         "fr": "Avancer vers l’étape ou l’élément suivant."
       },
       "usage": {
+        "en": "Move forward to the next step or item.",
         "fr": "Avancer vers l’étape ou l’élément suivant."
       },
       "keywords": {
@@ -153,9 +161,11 @@
         "fr": "Flèche vers le haut"
       },
       "meaning": {
+        "en": "Move an item up.",
         "fr": "Déplacer un élément vers le haut."
       },
       "usage": {
+        "en": "Move an item up.",
         "fr": "Déplacer un élément vers le haut."
       },
       "keywords": {
@@ -185,13 +195,15 @@
     {
       "id": "blockquote",
       "labels": {
-        "en": "Blockquote",
+        "en": "Quotation",
         "fr": "Citation"
       },
       "meaning": {
+        "en": "Set apart the words of another author.",
         "fr": "Isoler les mots d’un autre auteur."
       },
       "usage": {
+        "en": "Set apart the words of another author.",
         "fr": "Isoler les mots d’un autre auteur."
       },
       "keywords": {
@@ -240,9 +252,11 @@
         "fr": "Gras"
       },
       "meaning": {
+        "en": "Emphasize a selected passage.",
         "fr": "Renforcer un passage sélectionné."
       },
       "usage": {
+        "en": "Emphasize a selected passage.",
         "fr": "Renforcer un passage sélectionné."
       },
       "keywords": {
@@ -287,13 +301,15 @@
     {
       "id": "bolt-quick-action",
       "labels": {
-        "en": "Bolt quick action",
+        "en": "Quick action",
         "fr": "Action rapide"
       },
       "meaning": {
+        "en": "Open a shortcut to a frequent operation.",
         "fr": "Ouvrir un raccourci vers une opération fréquente."
       },
       "usage": {
+        "en": "Open a shortcut to a frequent operation.",
         "fr": "Ouvrir un raccourci vers une opération fréquente."
       },
       "keywords": {
@@ -327,9 +343,11 @@
         "fr": "Marque-page"
       },
       "meaning": {
+        "en": "Save a location to return to it.",
         "fr": "Conserver un emplacement pour y revenir."
       },
       "usage": {
+        "en": "Save a location to return to it.",
         "fr": "Conserver un emplacement pour y revenir."
       },
       "keywords": {
@@ -364,9 +382,11 @@
         "fr": "Fil d’Ariane"
       },
       "meaning": {
+        "en": "Show the levels leading to the current page.",
         "fr": "Afficher les niveaux qui mènent à la page courante."
       },
       "usage": {
+        "en": "Show the levels leading to the current page.",
         "fr": "Afficher les niveaux qui mènent à la page courante."
       },
       "keywords": {
@@ -396,13 +416,15 @@
     {
       "id": "calendar-date",
       "labels": {
-        "en": "Calendar date",
+        "en": "Date",
         "fr": "Date"
       },
       "meaning": {
+        "en": "Open a date picker or show a period.",
         "fr": "Ouvrir un sélecteur de date ou afficher une période."
       },
       "usage": {
+        "en": "Open a date picker or show a period.",
         "fr": "Ouvrir un sélecteur de date ou afficher une période."
       },
       "keywords": {
@@ -432,13 +454,15 @@
     {
       "id": "check",
       "labels": {
-        "en": "Check",
+        "en": "Confirm",
         "fr": "Valider"
       },
       "meaning": {
+        "en": "Confirm a selection or check an item.",
         "fr": "Confirmer une sélection ou cocher un élément."
       },
       "usage": {
+        "en": "Confirm a selection or check an item.",
         "fr": "Confirmer une sélection ou cocher un élément."
       },
       "keywords": {
@@ -472,9 +496,11 @@
         "fr": "Case à cocher"
       },
       "meaning": {
+        "en": "Select several independent items.",
         "fr": "Sélectionner plusieurs éléments indépendants."
       },
       "usage": {
+        "en": "Select several independent items.",
         "fr": "Sélectionner plusieurs éléments indépendants."
       },
       "keywords": {
@@ -504,13 +530,15 @@
     {
       "id": "chevron-down",
       "labels": {
-        "en": "Chevron down",
+        "en": "Expand",
         "fr": "Déplier"
       },
       "meaning": {
+        "en": "Expand a section or open a list of choices.",
         "fr": "Déplier une section ou ouvrir une liste de choix."
       },
       "usage": {
+        "en": "Expand a section or open a list of choices.",
         "fr": "Déplier une section ou ouvrir une liste de choix."
       },
       "keywords": {
@@ -540,13 +568,15 @@
     {
       "id": "chevron-left",
       "labels": {
-        "en": "Chevron left",
+        "en": "Up one level",
         "fr": "Remonter d’un niveau"
       },
       "meaning": {
+        "en": "Go back to the parent level of a navigation.",
         "fr": "Revenir au niveau parent d’une navigation."
       },
       "usage": {
+        "en": "Go back to the parent level of a navigation.",
         "fr": "Revenir au niveau parent d’une navigation."
       },
       "keywords": {
@@ -576,13 +606,15 @@
     {
       "id": "chevron-right",
       "labels": {
-        "en": "Chevron right",
+        "en": "Go to details",
         "fr": "Aller au détail"
       },
       "meaning": {
+        "en": "Open the details of a row or go down a tree.",
         "fr": "Ouvrir le détail d’une ligne ou descendre dans une arborescence."
       },
       "usage": {
+        "en": "Open the details of a row or go down a tree.",
         "fr": "Ouvrir le détail d’une ligne ou descendre dans une arborescence."
       },
       "keywords": {
@@ -612,13 +644,15 @@
     {
       "id": "chevron-sort",
       "labels": {
-        "en": "Chevron sort",
+        "en": "Sort order",
         "fr": "Choisir un ordre"
       },
       "meaning": {
+        "en": "Indicate that a column offers a sort order.",
         "fr": "Signaler qu’une colonne propose un ordre de tri."
       },
       "usage": {
+        "en": "Indicate that a column offers a sort order.",
         "fr": "Signaler qu’une colonne propose un ordre de tri."
       },
       "keywords": {
@@ -652,9 +686,11 @@
         "fr": "Chevron vers le haut"
       },
       "meaning": {
+        "en": "Collapse the content of an open section.",
         "fr": "Replier le contenu d’une section ouverte."
       },
       "usage": {
+        "en": "Collapse the content of an open section.",
         "fr": "Replier le contenu d’une section ouverte."
       },
       "keywords": {
@@ -684,13 +720,15 @@
     {
       "id": "clock-time",
       "labels": {
-        "en": "Clock time",
+        "en": "Time",
         "fr": "Heure"
       },
       "meaning": {
+        "en": "Show a time of day or an elapsed duration.",
         "fr": "Présenter une heure ou une durée écoulée."
       },
       "usage": {
+        "en": "Show a time of day or an elapsed duration.",
         "fr": "Présenter une heure ou une durée écoulée."
       },
       "keywords": {
@@ -720,13 +758,15 @@
     {
       "id": "close-x",
       "labels": {
-        "en": "Close x",
+        "en": "Close",
         "fr": "Fermer"
       },
       "meaning": {
+        "en": "Close a dialog or clear a field, according to its label.",
         "fr": "Fermer une boîte de dialogue ou effacer un champ selon son libellé."
       },
       "usage": {
+        "en": "Close a dialog or clear a field, according to its label.",
         "fr": "Fermer une boîte de dialogue ou effacer un champ selon son libellé."
       },
       "keywords": {
@@ -756,13 +796,15 @@
     {
       "id": "collapse",
       "labels": {
-        "en": "Collapse",
+        "en": "Restore view size",
         "fr": "Réduire la vue"
       },
       "meaning": {
+        "en": "Restore an expanded view to its normal size.",
         "fr": "Rétablir la taille normale d’une vue étendue."
       },
       "usage": {
+        "en": "Restore an expanded view to its normal size.",
         "fr": "Rétablir la taille normale d’une vue étendue."
       },
       "keywords": {
@@ -797,9 +839,11 @@
         "fr": "Palette de commandes"
       },
       "meaning": {
+        "en": "Search for an action from the keyboard across the whole application.",
         "fr": "Chercher une action au clavier dans toute l’application."
       },
       "usage": {
+        "en": "Search for an action from the keyboard across the whole application.",
         "fr": "Chercher une action au clavier dans toute l’application."
       },
       "keywords": {
@@ -829,13 +873,15 @@
     {
       "id": "cursor-select",
       "labels": {
-        "en": "Cursor select",
+        "en": "Pointer selection",
         "fr": "Sélection au pointeur"
       },
       "meaning": {
+        "en": "Turn on pointer selection in an editor.",
         "fr": "Activer la sélection par pointeur dans un éditeur."
       },
       "usage": {
+        "en": "Turn on pointer selection in an editor.",
         "fr": "Activer la sélection par pointeur dans un éditeur."
       },
       "keywords": {
@@ -865,13 +911,15 @@
     {
       "id": "dashboard-home",
       "labels": {
-        "en": "Dashboard home",
+        "en": "Overview",
         "fr": "Vue d’ensemble"
       },
       "meaning": {
+        "en": "Open the overview of an application with several indicators.",
         "fr": "Ouvrir la synthèse d’une application comportant plusieurs indicateurs."
       },
       "usage": {
+        "en": "Open the overview of an application with several indicators.",
         "fr": "Ouvrir la synthèse d’une application comportant plusieurs indicateurs."
       },
       "keywords": {
@@ -901,13 +949,15 @@
     {
       "id": "dock-bottom",
       "labels": {
-        "en": "Dock bottom",
+        "en": "Bottom panel",
         "fr": "Panneau inférieur"
       },
       "meaning": {
+        "en": "Show a tool panel below the content.",
         "fr": "Afficher un panneau d’outils sous le contenu."
       },
       "usage": {
+        "en": "Show a tool panel below the content.",
         "fr": "Afficher un panneau d’outils sous le contenu."
       },
       "keywords": {
@@ -941,9 +991,11 @@
         "fr": "Poignée de déplacement"
       },
       "meaning": {
+        "en": "Grab a row to change its order.",
         "fr": "Saisir une ligne pour en changer l’ordre."
       },
       "usage": {
+        "en": "Grab a row to change its order.",
         "fr": "Saisir une ligne pour en changer l’ordre."
       },
       "keywords": {
@@ -973,13 +1025,15 @@
     {
       "id": "dropdown-field",
       "labels": {
-        "en": "Dropdown field",
+        "en": "Dropdown list",
         "fr": "Liste déroulante"
       },
       "meaning": {
+        "en": "Choose a value in a form field.",
         "fr": "Choisir une valeur dans un champ de formulaire."
       },
       "usage": {
+        "en": "Choose a value in a form field.",
         "fr": "Choisir une valeur dans un champ de formulaire."
       },
       "keywords": {
@@ -1009,13 +1063,15 @@
     {
       "id": "empty-result",
       "labels": {
-        "en": "Empty result",
+        "en": "No results",
         "fr": "Aucun résultat"
       },
       "meaning": {
+        "en": "Indicate that a query returns no match.",
         "fr": "Indiquer qu’une requête ne renvoie aucune correspondance."
       },
       "usage": {
+        "en": "Indicate that a query returns no match.",
         "fr": "Indiquer qu’une requête ne renvoie aucune correspondance."
       },
       "keywords": {
@@ -1062,9 +1118,11 @@
         "fr": "Gomme"
       },
       "meaning": {
+        "en": "Erase part of a drawing.",
         "fr": "Effacer une partie du tracé."
       },
       "usage": {
+        "en": "Erase part of a drawing.",
         "fr": "Effacer une partie du tracé."
       },
       "keywords": {
@@ -1109,13 +1167,15 @@
     {
       "id": "expand",
       "labels": {
-        "en": "Expand",
+        "en": "Enlarge view",
         "fr": "Agrandir la vue"
       },
       "meaning": {
+        "en": "Expand a view to fill the available space.",
         "fr": "Étendre une vue pour occuper l’espace disponible."
       },
       "usage": {
+        "en": "Expand a view to fill the available space.",
         "fr": "Étendre une vue pour occuper l’espace disponible."
       },
       "keywords": {
@@ -1145,13 +1205,15 @@
     {
       "id": "facet-counts",
       "labels": {
-        "en": "Facet counts",
+        "en": "Search facets",
         "fr": "Facettes de recherche"
       },
       "meaning": {
+        "en": "Show the number of results per criterion.",
         "fr": "Afficher le nombre de résultats par critère."
       },
       "usage": {
+        "en": "Show the number of results per criterion.",
         "fr": "Afficher le nombre de résultats par critère."
       },
       "keywords": {
@@ -1198,9 +1260,11 @@
         "fr": "Filtrer"
       },
       "meaning": {
+        "en": "Narrow a list to the items matching the chosen criteria.",
         "fr": "Restreindre une liste aux éléments correspondant aux critères choisis."
       },
       "usage": {
+        "en": "Narrow a list to the items matching the chosen criteria.",
         "fr": "Restreindre une liste aux éléments correspondant aux critères choisis."
       },
       "keywords": {
@@ -1230,13 +1294,15 @@
     {
       "id": "filter-branch",
       "labels": {
-        "en": "Filter branch",
+        "en": "Condition group",
         "fr": "Groupe de conditions"
       },
       "meaning": {
+        "en": "Nest conditions in a query.",
         "fr": "Imbriquer des conditions dans une requête."
       },
       "usage": {
+        "en": "Nest conditions in a query.",
         "fr": "Imbriquer des conditions dans une requête."
       },
       "keywords": {
@@ -1279,13 +1345,15 @@
     {
       "id": "filter-chip",
       "labels": {
-        "en": "Filter chip",
+        "en": "Active filter",
         "fr": "Critère actif"
       },
       "meaning": {
+        "en": "Remove an active condition from a search.",
         "fr": "Retirer une condition active d’une recherche."
       },
       "usage": {
+        "en": "Remove an active condition from a search.",
         "fr": "Retirer une condition active d’une recherche."
       },
       "keywords": {
@@ -1328,13 +1396,15 @@
     {
       "id": "filter-reset",
       "labels": {
-        "en": "Filter reset",
+        "en": "Reset filters",
         "fr": "Réinitialiser les filtres"
       },
       "meaning": {
+        "en": "Restore the initial criteria.",
         "fr": "Restaurer les critères initiaux."
       },
       "usage": {
+        "en": "Restore the initial criteria.",
         "fr": "Restaurer les critères initiaux."
       },
       "keywords": {
@@ -1381,9 +1451,11 @@
         "fr": "Première page"
       },
       "meaning": {
+        "en": "Go to the first page of a paginated list.",
         "fr": "Atteindre la première page d’une liste paginée."
       },
       "usage": {
+        "en": "Go to the first page of a paginated list.",
         "fr": "Atteindre la première page d’une liste paginée."
       },
       "keywords": {
@@ -1413,13 +1485,15 @@
     {
       "id": "flag-golive",
       "labels": {
-        "en": "Flag golive",
+        "en": "Milestone flag",
         "fr": "Jalon"
       },
       "meaning": {
+        "en": "Highlight a milestone in a timeline.",
         "fr": "Mettre en évidence un jalon dans une chronologie."
       },
       "usage": {
+        "en": "Highlight a milestone in a timeline.",
         "fr": "Mettre en évidence un jalon dans une chronologie."
       },
       "keywords": {
@@ -1449,13 +1523,15 @@
     {
       "id": "globe-language",
       "labels": {
-        "en": "Globe language",
+        "en": "Language",
         "fr": "Langue"
       },
       "meaning": {
+        "en": "Open the language or region choice.",
         "fr": "Ouvrir le choix de la langue ou de la région."
       },
       "usage": {
+        "en": "Open the language or region choice.",
         "fr": "Ouvrir le choix de la langue ou de la région."
       },
       "keywords": {
@@ -1489,9 +1565,11 @@
         "fr": "Vue en grille"
       },
       "meaning": {
+        "en": "Present a collection as tiles of equal rank.",
         "fr": "Présenter une collection en vignettes de même rang."
       },
       "usage": {
+        "en": "Present a collection as tiles of equal rank.",
         "fr": "Présenter une collection en vignettes de même rang."
       },
       "keywords": {
@@ -1521,13 +1599,15 @@
     {
       "id": "hand-tap",
       "labels": {
-        "en": "Hand tap",
+        "en": "Tap",
         "fr": "Sélection tactile"
       },
       "meaning": {
+        "en": "Indicate a touch interaction point.",
         "fr": "Indiquer un emplacement d’interaction tactile."
       },
       "usage": {
+        "en": "Indicate a touch interaction point.",
         "fr": "Indiquer un emplacement d’interaction tactile."
       },
       "keywords": {
@@ -1557,13 +1637,15 @@
     {
       "id": "history-search",
       "labels": {
-        "en": "History search",
+        "en": "Search history",
         "fr": "Rechercher dans l’historique"
       },
       "meaning": {
+        "en": "Find a previous search.",
         "fr": "Retrouver une recherche antérieure."
       },
       "usage": {
+        "en": "Find a previous search.",
         "fr": "Retrouver une recherche antérieure."
       },
       "keywords": {
@@ -1610,9 +1692,11 @@
         "fr": "Accueil"
       },
       "meaning": {
+        "en": "Open the entry point of a site.",
         "fr": "Ouvrir le point d’entrée d’un site."
       },
       "usage": {
+        "en": "Open the entry point of a site.",
         "fr": "Ouvrir le point d’entrée d’un site."
       },
       "keywords": {
@@ -1646,9 +1730,11 @@
         "fr": "Filet horizontal"
       },
       "meaning": {
+        "en": "Insert a break between two blocks.",
         "fr": "Insérer une rupture entre deux blocs."
       },
       "usage": {
+        "en": "Insert a break between two blocks.",
         "fr": "Insérer une rupture entre deux blocs."
       },
       "keywords": {
@@ -1697,9 +1783,11 @@
         "fr": "Italique"
       },
       "meaning": {
+        "en": "Set an expression in italics.",
         "fr": "Composer une expression en italique."
       },
       "usage": {
+        "en": "Set an expression in italics.",
         "fr": "Composer une expression en italique."
       },
       "keywords": {
@@ -1744,13 +1832,15 @@
     {
       "id": "lasso-select",
       "labels": {
-        "en": "Lasso select",
+        "en": "Lasso selection",
         "fr": "Sélection au lasso"
       },
       "meaning": {
+        "en": "Draw around a group of objects to select them.",
         "fr": "Entourer un groupe d’objets à sélectionner."
       },
       "usage": {
+        "en": "Draw around a group of objects to select them.",
         "fr": "Entourer un groupe d’objets à sélectionner."
       },
       "keywords": {
@@ -1784,9 +1874,11 @@
         "fr": "Dernière page"
       },
       "meaning": {
+        "en": "Go to the last page of a paginated list.",
         "fr": "Atteindre la dernière page d’une liste paginée."
       },
       "usage": {
+        "en": "Go to the last page of a paginated list.",
         "fr": "Atteindre la dernière page d’une liste paginée."
       },
       "keywords": {
@@ -1816,13 +1908,15 @@
     {
       "id": "launch-rocket",
       "labels": {
-        "en": "Launch rocket",
+        "en": "Quick start",
         "fr": "Démarrage rapide"
       },
       "meaning": {
+        "en": "Introduce the getting-started flow of a tool.",
         "fr": "Introduire le parcours de démarrage d’un outil."
       },
       "usage": {
+        "en": "Introduce the getting-started flow of a tool.",
         "fr": "Introduire le parcours de démarrage d’un outil."
       },
       "keywords": {
@@ -1852,13 +1946,15 @@
     {
       "id": "layout-columns",
       "labels": {
-        "en": "Layout columns",
+        "en": "Column layout",
         "fr": "Disposition en colonnes"
       },
       "meaning": {
+        "en": "Divide a workspace into columns of equal rank.",
         "fr": "Répartir une zone de travail en colonnes de même rang."
       },
       "usage": {
+        "en": "Divide a workspace into columns of equal rank.",
         "fr": "Répartir une zone de travail en colonnes de même rang."
       },
       "keywords": {
@@ -1893,9 +1989,11 @@
         "fr": "Approche"
       },
       "meaning": {
+        "en": "Adjust the spacing between letters.",
         "fr": "Ajuster l’intervalle entre lettres."
       },
       "usage": {
+        "en": "Adjust the spacing between letters.",
         "fr": "Ajuster l’intervalle entre lettres."
       },
       "keywords": {
@@ -1944,9 +2042,11 @@
         "fr": "Interligne"
       },
       "meaning": {
+        "en": "Set the distance between lines.",
         "fr": "Régler la distance entre lignes."
       },
       "usage": {
+        "en": "Set the distance between lines.",
         "fr": "Régler la distance entre lignes."
       },
       "keywords": {
@@ -1995,9 +2095,11 @@
         "fr": "Vue en liste"
       },
       "meaning": {
+        "en": "Present a collection as rows.",
         "fr": "Présenter une collection sous forme de lignes."
       },
       "usage": {
+        "en": "Present a collection as rows.",
         "fr": "Présenter une collection sous forme de lignes."
       },
       "keywords": {
@@ -2027,13 +2129,15 @@
     {
       "id": "loading-spinner",
       "labels": {
-        "en": "Loading spinner",
+        "en": "Indeterminate loading",
         "fr": "Chargement indéterminé"
       },
       "meaning": {
+        "en": "Indicate that an operation is in progress, without a measured progress.",
         "fr": "Indiquer qu’une opération est en cours sans progression chiffrée."
       },
       "usage": {
+        "en": "Indicate that an operation is in progress, without a measured progress.",
         "fr": "Indiquer qu’une opération est en cours sans progression chiffrée."
       },
       "keywords": {
@@ -2063,13 +2167,15 @@
     {
       "id": "location-pin",
       "labels": {
-        "en": "Location pin",
+        "en": "Location",
         "fr": "Localisation"
       },
       "meaning": {
+        "en": "Mark a geographic location or open an address.",
         "fr": "Marquer un emplacement géographique ou ouvrir une adresse."
       },
       "usage": {
+        "en": "Mark a geographic location or open an address.",
         "fr": "Marquer un emplacement géographique ou ouvrir une adresse."
       },
       "keywords": {
@@ -2103,9 +2209,11 @@
         "fr": "Respecter la casse"
       },
       "meaning": {
+        "en": "Distinguish uppercase from lowercase.",
         "fr": "Distinguer majuscules et minuscules."
       },
       "usage": {
+        "en": "Distinguish uppercase from lowercase.",
         "fr": "Distinguer majuscules et minuscules."
       },
       "keywords": {
@@ -2148,13 +2256,15 @@
     {
       "id": "menu-context",
       "labels": {
-        "en": "Menu context",
+        "en": "Context menu",
         "fr": "Menu contextuel"
       },
       "meaning": {
+        "en": "Open the actions specific to the pointed object.",
         "fr": "Ouvrir les actions propres à l’objet pointé."
       },
       "usage": {
+        "en": "Open the actions specific to the pointed object.",
         "fr": "Ouvrir les actions propres à l’objet pointé."
       },
       "keywords": {
@@ -2184,13 +2294,15 @@
     {
       "id": "menu-list",
       "labels": {
-        "en": "Menu list",
+        "en": "Menu",
         "fr": "Menu"
       },
       "meaning": {
+        "en": "Open or close the main navigation menu.",
         "fr": "Ouvrir ou fermer le menu de navigation principal."
       },
       "usage": {
+        "en": "Open or close the main navigation menu.",
         "fr": "Ouvrir ou fermer le menu de navigation principal."
       },
       "keywords": {
@@ -2220,13 +2332,15 @@
     {
       "id": "minus-remove",
       "labels": {
-        "en": "Minus remove",
+        "en": "Subtract",
         "fr": "Soustraire"
       },
       "meaning": {
+        "en": "Decrease a quantity in a stepper.",
         "fr": "Diminuer une quantité dans un sélecteur."
       },
       "usage": {
+        "en": "Decrease a quantity in a stepper.",
         "fr": "Diminuer une quantité dans un sélecteur."
       },
       "keywords": {
@@ -2256,13 +2370,15 @@
     {
       "id": "modal-dialog",
       "labels": {
-        "en": "Modal dialog",
+        "en": "Dialog",
         "fr": "Boîte de dialogue"
       },
       "meaning": {
+        "en": "Open a confirmation step above the view.",
         "fr": "Ouvrir une étape de confirmation au-dessus de la vue."
       },
       "usage": {
+        "en": "Open a confirmation step above the view.",
         "fr": "Ouvrir une étape de confirmation au-dessus de la vue."
       },
       "keywords": {
@@ -2292,13 +2408,15 @@
     {
       "id": "more-overflow",
       "labels": {
-        "en": "More overflow",
+        "en": "More options",
         "fr": "Autres options"
       },
       "meaning": {
+        "en": "Show additional actions for an item.",
         "fr": "Afficher les actions complémentaires d’un élément."
       },
       "usage": {
+        "en": "Show additional actions for an item.",
         "fr": "Afficher les actions complémentaires d’un élément."
       },
       "keywords": {
@@ -2328,13 +2446,15 @@
     {
       "id": "move-tool",
       "labels": {
-        "en": "Move tool",
+        "en": "Free move",
         "fr": "Déplacer librement"
       },
       "meaning": {
+        "en": "Move an object along both axes.",
         "fr": "Déplacer un objet dans les deux axes."
       },
       "usage": {
+        "en": "Move an object along both axes.",
         "fr": "Déplacer un objet dans les deux axes."
       },
       "keywords": {
@@ -2368,9 +2488,11 @@
         "fr": "Liste numérotée"
       },
       "meaning": {
+        "en": "Order the steps of a procedure.",
         "fr": "Ordonner les étapes d’une procédure."
       },
       "usage": {
+        "en": "Order the steps of a procedure.",
         "fr": "Ordonner les étapes d’une procédure."
       },
       "keywords": {
@@ -2415,13 +2537,15 @@
     {
       "id": "open-new-window",
       "labels": {
-        "en": "Open new window",
+        "en": "New window",
         "fr": "Nouvelle fenêtre"
       },
       "meaning": {
+        "en": "Detach a tool into a second window.",
         "fr": "Détacher un outil dans une seconde fenêtre."
       },
       "usage": {
+        "en": "Detach a tool into a second window.",
         "fr": "Détacher un outil dans une seconde fenêtre."
       },
       "keywords": {
@@ -2455,9 +2579,11 @@
         "fr": "Saut de page"
       },
       "meaning": {
+        "en": "Start the content on a new page.",
         "fr": "Commencer le contenu sur une nouvelle page."
       },
       "usage": {
+        "en": "Start the content on a new page.",
         "fr": "Commencer le contenu sur une nouvelle page."
       },
       "keywords": {
@@ -2504,9 +2630,11 @@
         "fr": "Paragraphe"
       },
       "meaning": {
+        "en": "Show paragraph marks.",
         "fr": "Afficher les marques de paragraphe."
       },
       "usage": {
+        "en": "Show paragraph marks.",
         "fr": "Afficher les marques de paragraphe."
       },
       "keywords": {
@@ -2551,13 +2679,15 @@
     {
       "id": "plus-add",
       "labels": {
-        "en": "Plus add",
+        "en": "Add",
         "fr": "Ajouter"
       },
       "meaning": {
+        "en": "Create an object or increase a quantity.",
         "fr": "Créer un objet ou augmenter une quantité."
       },
       "usage": {
+        "en": "Create an object or increase a quantity.",
         "fr": "Créer un objet ou augmenter une quantité."
       },
       "keywords": {
@@ -2587,13 +2717,15 @@
     {
       "id": "progress-bar",
       "labels": {
-        "en": "Progress bar",
+        "en": "Measured progress",
         "fr": "Progression mesurée"
       },
       "meaning": {
+        "en": "Show the completed fraction of a task.",
         "fr": "Afficher la fraction accomplie d’une tâche."
       },
       "usage": {
+        "en": "Show the completed fraction of a task.",
         "fr": "Afficher la fraction accomplie d’une tâche."
       },
       "keywords": {
@@ -2623,13 +2755,15 @@
     {
       "id": "radio-choice",
       "labels": {
-        "en": "Radio choice",
+        "en": "Single choice",
         "fr": "Choix unique"
       },
       "meaning": {
+        "en": "Choose a single value in a group.",
         "fr": "Choisir une seule valeur dans un groupe."
       },
       "usage": {
+        "en": "Choose a single value in a group.",
         "fr": "Choisir une seule valeur dans un groupe."
       },
       "keywords": {
@@ -2659,13 +2793,15 @@
     {
       "id": "range-control",
       "labels": {
-        "en": "Range control",
+        "en": "Adjustable range",
         "fr": "Intervalle réglable"
       },
       "meaning": {
+        "en": "Set both bounds of an interval.",
         "fr": "Définir les deux bornes d’un intervalle."
       },
       "usage": {
+        "en": "Set both bounds of an interval.",
         "fr": "Définir les deux bornes d’un intervalle."
       },
       "keywords": {
@@ -2695,13 +2831,15 @@
     {
       "id": "refresh-sync",
       "labels": {
-        "en": "Refresh sync",
+        "en": "Refresh",
         "fr": "Actualiser"
       },
       "meaning": {
+        "en": "Request a refresh of the displayed data.",
         "fr": "Demander une actualisation des données affichées."
       },
       "usage": {
+        "en": "Request a refresh of the displayed data.",
         "fr": "Demander une actualisation des données affichées."
       },
       "keywords": {
@@ -2735,9 +2873,11 @@
         "fr": "Poignée de redimensionnement"
       },
       "meaning": {
+        "en": "Resize a window from its corner.",
         "fr": "Ajuster la taille d’une fenêtre depuis son coin."
       },
       "usage": {
+        "en": "Resize a window from its corner.",
         "fr": "Ajuster la taille d’une fenêtre depuis son coin."
       },
       "keywords": {
@@ -2771,9 +2911,11 @@
         "fr": "Recherche enregistrée"
       },
       "meaning": {
+        "en": "Recall a reusable query.",
         "fr": "Rappeler une requête réutilisable."
       },
       "usage": {
+        "en": "Recall a reusable query.",
         "fr": "Rappeler une requête réutilisable."
       },
       "keywords": {
@@ -2816,13 +2958,15 @@
     {
       "id": "scroll-to-top",
       "labels": {
-        "en": "Scroll to top",
+        "en": "Back to top",
         "fr": "Haut de page"
       },
       "meaning": {
+        "en": "Go back to the top of a long page.",
         "fr": "Revenir au sommet d’une page longue."
       },
       "usage": {
+        "en": "Go back to the top of a long page.",
         "fr": "Revenir au sommet d’une page longue."
       },
       "keywords": {
@@ -2856,9 +3000,11 @@
         "fr": "Rechercher"
       },
       "meaning": {
+        "en": "Open search or run a query.",
         "fr": "Ouvrir la recherche ou lancer une requête."
       },
       "usage": {
+        "en": "Open search or run a query.",
         "fr": "Ouvrir la recherche ou lancer une requête."
       },
       "keywords": {
@@ -2888,13 +3034,15 @@
     {
       "id": "search-replace",
       "labels": {
-        "en": "Search replace",
+        "en": "Find and replace",
         "fr": "Rechercher et remplacer"
       },
       "meaning": {
+        "en": "Replace a term in a document.",
         "fr": "Substituer un terme dans un document."
       },
       "usage": {
+        "en": "Replace a term in a document.",
         "fr": "Substituer un terme dans un document."
       },
       "keywords": {
@@ -2941,9 +3089,11 @@
         "fr": "Tout sélectionner"
       },
       "meaning": {
+        "en": "Select all visible objects.",
         "fr": "Sélectionner tous les objets visibles."
       },
       "usage": {
+        "en": "Select all visible objects.",
         "fr": "Sélectionner tous les objets visibles."
       },
       "keywords": {
@@ -2977,9 +3127,11 @@
         "fr": "Paramètres"
       },
       "meaning": {
+        "en": "Open the general preferences of an application.",
         "fr": "Ouvrir les préférences générales d’une application."
       },
       "usage": {
+        "en": "Open the general preferences of an application.",
         "fr": "Ouvrir les préférences générales d’une application."
       },
       "keywords": {
@@ -3013,9 +3165,11 @@
         "fr": "Panneau latéral"
       },
       "meaning": {
+        "en": "Show a persistent navigation pane.",
         "fr": "Afficher un volet de navigation persistant."
       },
       "usage": {
+        "en": "Show a persistent navigation pane.",
         "fr": "Afficher un volet de navigation persistant."
       },
       "keywords": {
@@ -3045,13 +3199,15 @@
     {
       "id": "signpost",
       "labels": {
-        "en": "Signpost",
+        "en": "Wayfinding",
         "fr": "Orientation"
       },
       "meaning": {
+        "en": "Present several possible destinations.",
         "fr": "Présenter plusieurs destinations possibles."
       },
       "usage": {
+        "en": "Present several possible destinations.",
         "fr": "Présenter plusieurs destinations possibles."
       },
       "keywords": {
@@ -3081,13 +3237,15 @@
     {
       "id": "sliders",
       "labels": {
-        "en": "Sliders",
+        "en": "Fine adjustments",
         "fr": "Réglages fins"
       },
       "meaning": {
+        "en": "Open the adjustment controls of a view.",
         "fr": "Ouvrir les contrôles de réglage d’une vue."
       },
       "usage": {
+        "en": "Open the adjustment controls of a view.",
         "fr": "Ouvrir les contrôles de réglage d’une vue."
       },
       "keywords": {
@@ -3117,13 +3275,15 @@
     {
       "id": "sort-ascending",
       "labels": {
-        "en": "Sort ascending",
+        "en": "Ascending sort",
         "fr": "Tri croissant"
       },
       "meaning": {
+        "en": "Sort values from smallest to largest.",
         "fr": "Trier des valeurs du plus petit au plus grand."
       },
       "usage": {
+        "en": "Sort values from smallest to largest.",
         "fr": "Trier des valeurs du plus petit au plus grand."
       },
       "keywords": {
@@ -3153,13 +3313,15 @@
     {
       "id": "sort-descending",
       "labels": {
-        "en": "Sort descending",
+        "en": "Descending sort",
         "fr": "Tri décroissant"
       },
       "meaning": {
+        "en": "Sort values from largest to smallest.",
         "fr": "Trier des valeurs du plus grand au plus petit."
       },
       "usage": {
+        "en": "Sort values from largest to smallest.",
         "fr": "Trier des valeurs du plus grand au plus petit."
       },
       "keywords": {
@@ -3189,13 +3351,15 @@
     {
       "id": "sparkle-empty",
       "labels": {
-        "en": "Sparkle empty",
+        "en": "Highlight",
         "fr": "Mise en évidence"
       },
       "meaning": {
+        "en": "Highlight a suggestion in an empty state.",
         "fr": "Mettre en évidence une suggestion dans un état vide."
       },
       "usage": {
+        "en": "Highlight a suggestion in an empty state.",
         "fr": "Mettre en évidence une suggestion dans un état vide."
       },
       "keywords": {
@@ -3225,13 +3389,15 @@
     {
       "id": "spellcheck",
       "labels": {
-        "en": "Spellcheck",
+        "en": "Check spelling",
         "fr": "Vérifier l’orthographe"
       },
       "meaning": {
+        "en": "Check the spelling of a passage.",
         "fr": "Contrôler l’orthographe d’un passage."
       },
       "usage": {
+        "en": "Check the spelling of a passage.",
         "fr": "Contrôler l’orthographe d’un passage."
       },
       "keywords": {
@@ -3276,13 +3442,15 @@
     {
       "id": "split-horizontal",
       "labels": {
-        "en": "Split horizontal",
+        "en": "Split into rows",
         "fr": "Diviser en lignes"
       },
       "meaning": {
+        "en": "Split a space into two horizontal views.",
         "fr": "Partager un espace en deux vues horizontales."
       },
       "usage": {
+        "en": "Split a space into two horizontal views.",
         "fr": "Partager un espace en deux vues horizontales."
       },
       "keywords": {
@@ -3312,13 +3480,15 @@
     {
       "id": "star-favorite",
       "labels": {
-        "en": "Star favorite",
+        "en": "Favorite",
         "fr": "Favori"
       },
       "meaning": {
+        "en": "Add an item to favorites.",
         "fr": "Ajouter un élément aux favoris."
       },
       "usage": {
+        "en": "Add an item to favorites.",
         "fr": "Ajouter un élément aux favoris."
       },
       "keywords": {
@@ -3349,13 +3519,15 @@
     {
       "id": "status-blocked-cancelled",
       "labels": {
-        "en": "Status blocked cancelled",
+        "en": "Blocked state",
         "fr": "État bloqué"
       },
       "meaning": {
+        "en": "Label an item as blocked, cancelled or expired; name the exact state.",
         "fr": "Étiqueter un élément bloqué, annulé ou expiré ; nommer l’état précis."
       },
       "usage": {
+        "en": "Label an item as blocked, cancelled or expired; name the exact state.",
         "fr": "Étiqueter un élément bloqué, annulé ou expiré ; nommer l’état précis."
       },
       "keywords": {
@@ -3385,13 +3557,15 @@
     {
       "id": "status-error",
       "labels": {
-        "en": "Status error",
+        "en": "Failure",
         "fr": "Échec"
       },
       "meaning": {
+        "en": "Report that an operation failed and show a label explaining what can be done next.",
         "fr": "Signaler l’échec d’une opération et afficher un libellé expliquant la suite possible."
       },
       "usage": {
+        "en": "Report that an operation failed and show a label explaining what can be done next.",
         "fr": "Signaler l’échec d’une opération et afficher un libellé expliquant la suite possible."
       },
       "keywords": {
@@ -3421,13 +3595,15 @@
     {
       "id": "status-help-unknown",
       "labels": {
-        "en": "Status help unknown",
+        "en": "Help",
         "fr": "Aide"
       },
       "meaning": {
+        "en": "Offer help or explain an unknown value.",
         "fr": "Proposer de l’aide ou expliquer une valeur inconnue."
       },
       "usage": {
+        "en": "Offer help or explain an unknown value.",
         "fr": "Proposer de l’aide ou expliquer une valeur inconnue."
       },
       "keywords": {
@@ -3457,13 +3633,15 @@
     {
       "id": "status-info",
       "labels": {
-        "en": "Status info",
+        "en": "Information",
         "fr": "Information"
       },
       "meaning": {
+        "en": "Accompany additional information in a callout or a log.",
         "fr": "Accompagner une information complémentaire dans un encadré ou un journal."
       },
       "usage": {
+        "en": "Accompany additional information in a callout or a log.",
         "fr": "Accompagner une information complémentaire dans un encadré ou un journal."
       },
       "keywords": {
@@ -3493,13 +3671,15 @@
     {
       "id": "status-live-pulse",
       "labels": {
-        "en": "Status live pulse",
+        "en": "Live",
         "fr": "En direct"
       },
       "meaning": {
+        "en": "Indicate that a source or a process is live.",
         "fr": "Indiquer qu’une source ou un traitement est en direct."
       },
       "usage": {
+        "en": "Indicate that a source or a process is live.",
         "fr": "Indiquer qu’une source ou un traitement est en direct."
       },
       "keywords": {
@@ -3529,13 +3709,15 @@
     {
       "id": "status-pending-review",
       "labels": {
-        "en": "Status pending review",
+        "en": "Pending",
         "fr": "En attente"
       },
       "meaning": {
+        "en": "Indicate that a decision or a check is pending.",
         "fr": "Indiquer qu’une décision ou une vérification est en attente."
       },
       "usage": {
+        "en": "Indicate that a decision or a check is pending.",
         "fr": "Indiquer qu’une décision ou une vérification est en attente."
       },
       "keywords": {
@@ -3565,13 +3747,15 @@
     {
       "id": "status-success",
       "labels": {
-        "en": "Status success",
+        "en": "Success",
         "fr": "Succès"
       },
       "meaning": {
+        "en": "Mark a confirmed operation. The signal can accompany a compact badge.",
         "fr": "Marquer une opération confirmée. Le signal peut accompagner un badge compact."
       },
       "usage": {
+        "en": "Mark a confirmed operation. The signal can accompany a compact badge.",
         "fr": "Marquer une opération confirmée. Le signal peut accompagner un badge compact."
       },
       "keywords": {
@@ -3601,13 +3785,15 @@
     {
       "id": "status-warning",
       "labels": {
-        "en": "Status warning",
+        "en": "Warning",
         "fr": "Avertissement"
       },
       "meaning": {
+        "en": "Draw attention to a condition that deserves checking.",
         "fr": "Attirer l’attention sur une condition qui mérite vérification."
       },
       "usage": {
+        "en": "Draw attention to a condition that deserves checking.",
         "fr": "Attirer l’attention sur une condition qui mérite vérification."
       },
       "keywords": {
@@ -3641,9 +3827,11 @@
         "fr": "Barrer"
       },
       "meaning": {
+        "en": "Mark a passage as deleted.",
         "fr": "Marquer un passage comme supprimé."
       },
       "usage": {
+        "en": "Mark a passage as deleted.",
         "fr": "Marquer un passage comme supprimé."
       },
       "keywords": {
@@ -3692,9 +3880,11 @@
         "fr": "Indice"
       },
       "meaning": {
+        "en": "Place a character below the baseline.",
         "fr": "Placer un caractère sous la ligne de base."
       },
       "usage": {
+        "en": "Place a character below the baseline.",
         "fr": "Placer un caractère sous la ligne de base."
       },
       "keywords": {
@@ -3743,9 +3933,11 @@
         "fr": "Exposant"
       },
       "meaning": {
+        "en": "Place a character as a superscript.",
         "fr": "Placer un caractère en exposant."
       },
       "usage": {
+        "en": "Place a character as a superscript.",
         "fr": "Placer un caractère en exposant."
       },
       "keywords": {
@@ -3794,9 +3986,11 @@
         "fr": "Onglets"
       },
       "meaning": {
+        "en": "Organize sibling views in the same window.",
         "fr": "Organiser des vues sœurs dans une même fenêtre."
       },
       "usage": {
+        "en": "Organize sibling views in the same window.",
         "fr": "Organiser des vues sœurs dans une même fenêtre."
       },
       "keywords": {
@@ -3826,13 +4020,15 @@
     {
       "id": "tag-label",
       "labels": {
-        "en": "Tag label",
+        "en": "Tag",
         "fr": "Étiquette"
       },
       "meaning": {
+        "en": "Attach a free category to an item.",
         "fr": "Associer une catégorie libre à un élément."
       },
       "usage": {
+        "en": "Attach a free category to an item.",
         "fr": "Associer une catégorie libre à un élément."
       },
       "keywords": {
@@ -3863,13 +4059,15 @@
     {
       "id": "text-center",
       "labels": {
-        "en": "Text center",
+        "en": "Center text",
         "fr": "Centrer le texte"
       },
       "meaning": {
+        "en": "Center the lines around the axis of the paragraph.",
         "fr": "Centrer les lignes autour de l’axe du paragraphe."
       },
       "usage": {
+        "en": "Center the lines around the axis of the paragraph.",
         "fr": "Centrer les lignes autour de l’axe du paragraphe."
       },
       "keywords": {
@@ -3918,9 +4116,11 @@
         "fr": "Champ de saisie"
       },
       "meaning": {
+        "en": "Enter a free text value.",
         "fr": "Saisir une valeur textuelle libre."
       },
       "usage": {
+        "en": "Enter a free text value.",
         "fr": "Saisir une valeur textuelle libre."
       },
       "keywords": {
@@ -3950,13 +4150,15 @@
     {
       "id": "text-justify",
       "labels": {
-        "en": "Text justify",
+        "en": "Justify",
         "fr": "Justifier"
       },
       "meaning": {
+        "en": "Align both edges of the paragraph.",
         "fr": "Aligner les deux bords du paragraphe."
       },
       "usage": {
+        "en": "Align both edges of the paragraph.",
         "fr": "Aligner les deux bords du paragraphe."
       },
       "keywords": {
@@ -4001,13 +4203,15 @@
     {
       "id": "theme-auto",
       "labels": {
-        "en": "Theme auto",
+        "en": "Automatic theme",
         "fr": "Thème automatique"
       },
       "meaning": {
+        "en": "Follow the system theme preference.",
         "fr": "Suivre la préférence de thème du système."
       },
       "usage": {
+        "en": "Follow the system theme preference.",
         "fr": "Suivre la préférence de thème du système."
       },
       "keywords": {
@@ -4037,13 +4241,15 @@
     {
       "id": "theme-moon",
       "labels": {
-        "en": "Theme moon",
+        "en": "Dark theme",
         "fr": "Thème sombre"
       },
       "meaning": {
+        "en": "Choose the dark theme of the interface.",
         "fr": "Choisir le thème sombre de l’interface."
       },
       "usage": {
+        "en": "Choose the dark theme of the interface.",
         "fr": "Choisir le thème sombre de l’interface."
       },
       "keywords": {
@@ -4073,13 +4279,15 @@
     {
       "id": "theme-sun",
       "labels": {
-        "en": "Theme sun",
+        "en": "Light theme",
         "fr": "Thème clair"
       },
       "meaning": {
+        "en": "Choose the light theme of the interface.",
         "fr": "Choisir le thème clair de l’interface."
       },
       "usage": {
+        "en": "Choose the light theme of the interface.",
         "fr": "Choisir le thème clair de l’interface."
       },
       "keywords": {
@@ -4109,13 +4317,15 @@
     {
       "id": "timer-countdown",
       "labels": {
-        "en": "Timer countdown",
+        "en": "Countdown",
         "fr": "Compte à rebours"
       },
       "meaning": {
+        "en": "Show the time remaining before a deadline.",
         "fr": "Montrer le temps restant avant une échéance."
       },
       "usage": {
+        "en": "Show the time remaining before a deadline.",
         "fr": "Montrer le temps restant avant une échéance."
       },
       "keywords": {
@@ -4149,9 +4359,11 @@
         "fr": "Interrupteur"
       },
       "meaning": {
+        "en": "Represent a two-position setting; provide its value as text.",
         "fr": "Représenter un réglage à deux positions ; fournir sa valeur en texte."
       },
       "usage": {
+        "en": "Represent a two-position setting; provide its value as text.",
         "fr": "Représenter un réglage à deux positions ; fournir sa valeur en texte."
       },
       "keywords": {
@@ -4185,9 +4397,11 @@
         "fr": "Infobulle"
       },
       "meaning": {
+        "en": "Show a short hint next to a control.",
         "fr": "Afficher une indication courte à proximité d’une commande."
       },
       "usage": {
+        "en": "Show a short hint next to a control.",
         "fr": "Afficher une indication courte à proximité d’une commande."
       },
       "keywords": {
@@ -4221,9 +4435,11 @@
         "fr": "Arborescence"
       },
       "meaning": {
+        "en": "Explore nested items level by level.",
         "fr": "Explorer des éléments imbriqués par niveau."
       },
       "usage": {
+        "en": "Explore nested items level by level.",
         "fr": "Explorer des éléments imbriqués par niveau."
       },
       "keywords": {
@@ -4257,9 +4473,11 @@
         "fr": "Souligner"
       },
       "meaning": {
+        "en": "Underline a selection.",
         "fr": "Souligner une sélection."
       },
       "usage": {
+        "en": "Underline a selection.",
         "fr": "Souligner une sélection."
       },
       "keywords": {
@@ -4308,9 +4526,11 @@
         "fr": "Annuler la dernière modification"
       },
       "meaning": {
+        "en": "Go back one step in the editing history.",
         "fr": "Revenir d’une étape dans l’historique d’édition."
       },
       "usage": {
+        "en": "Go back one step in the editing history.",
         "fr": "Revenir d’une étape dans l’historique d’édition."
       },
       "keywords": {
@@ -4344,9 +4564,11 @@
         "fr": "Mot entier"
       },
       "meaning": {
+        "en": "Restrict results to whole words.",
         "fr": "Restreindre les résultats aux mots complets."
       },
       "usage": {
+        "en": "Restrict results to whole words.",
         "fr": "Restreindre les résultats aux mots complets."
       },
       "keywords": {
@@ -4393,9 +4615,11 @@
         "fr": "Retour à la ligne"
       },
       "meaning": {
+        "en": "Wrap long lines in the view.",
         "fr": "Replier les lignes longues dans la vue."
       },
       "usage": {
+        "en": "Wrap long lines in the view.",
         "fr": "Replier les lignes longues dans la vue."
       },
       "keywords": {
@@ -4444,9 +4668,11 @@
         "fr": "Zoom avant"
       },
       "meaning": {
+        "en": "Increase the zoom level of the content.",
         "fr": "Augmenter le niveau de zoom du contenu."
       },
       "usage": {
+        "en": "Increase the zoom level of the content.",
         "fr": "Augmenter le niveau de zoom du contenu."
       },
       "keywords": {
@@ -4480,9 +4706,11 @@
         "fr": "Zoom arrière"
       },
       "meaning": {
+        "en": "Decrease the zoom level of the content.",
         "fr": "Diminuer le niveau de zoom du contenu."
       },
       "usage": {
+        "en": "Decrease the zoom level of the content.",
         "fr": "Diminuer le niveau de zoom du contenu."
       },
       "keywords": {

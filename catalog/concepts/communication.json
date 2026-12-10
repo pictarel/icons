@@ -5,13 +5,15 @@
     {
       "id": "announcement-megaphone",
       "labels": {
-        "en": "Announcement megaphone",
+        "en": "Announcement",
         "fr": "Annonce"
       },
       "meaning": {
+        "en": "Present an announcement addressed to several people.",
         "fr": "Présenter une annonce destinée à plusieurs personnes."
       },
       "usage": {
+        "en": "Present an announcement addressed to several people.",
         "fr": "Présenter une annonce destinée à plusieurs personnes."
       },
       "keywords": {
@@ -45,9 +47,11 @@
         "fr": "Pièce jointe"
       },
       "meaning": {
+        "en": "Attach a file to a conversation.",
         "fr": "Joindre un fichier à une conversation."
       },
       "usage": {
+        "en": "Attach a file to a conversation.",
         "fr": "Joindre un fichier à une conversation."
       },
       "keywords": {
@@ -77,13 +81,15 @@
     {
       "id": "bell-notifications",
       "labels": {
-        "en": "Bell notifications",
+        "en": "Notifications",
         "fr": "Notifications"
       },
       "meaning": {
+        "en": "Open notifications and read new alerts.",
         "fr": "Ouvrir les notifications et consulter les nouvelles alertes."
       },
       "usage": {
+        "en": "Open notifications and read new alerts.",
         "fr": "Ouvrir les notifications et consulter les nouvelles alertes."
       },
       "keywords": {
@@ -113,13 +119,15 @@
     {
       "id": "bell-off",
       "labels": {
-        "en": "Bell off",
+        "en": "Notifications off",
         "fr": "Notifications coupées"
       },
       "meaning": {
+        "en": "Turn off notifications for a channel or thread.",
         "fr": "Désactiver les notifications d’un canal ou d’un fil."
       },
       "usage": {
+        "en": "Turn off notifications for a channel or thread.",
         "fr": "Désactiver les notifications d’un canal ou d’un fil."
       },
       "keywords": {
@@ -149,13 +157,15 @@
     {
       "id": "check-double",
       "labels": {
-        "en": "Check double",
+        "en": "Read receipt",
         "fr": "Accusé de lecture"
       },
       "meaning": {
+        "en": "Indicate that the recipient has read a message.",
         "fr": "Indiquer que le destinataire a lu un message."
       },
       "usage": {
+        "en": "Indicate that the recipient has read a message.",
         "fr": "Indiquer que le destinataire a lu un message."
       },
       "keywords": {
@@ -185,13 +195,15 @@
     {
       "id": "comment-add",
       "labels": {
-        "en": "Comment add",
+        "en": "Add comment",
         "fr": "Ajouter un commentaire"
       },
       "meaning": {
+        "en": "Open the input for a new comment.",
         "fr": "Ouvrir la saisie d’un nouveau commentaire."
       },
       "usage": {
+        "en": "Open the input for a new comment.",
         "fr": "Ouvrir la saisie d’un nouveau commentaire."
       },
       "keywords": {
@@ -225,9 +237,11 @@
         "fr": "Carnet d’adresses"
       },
       "meaning": {
+        "en": "Browse a contact directory.",
         "fr": "Parcourir un répertoire de contacts."
       },
       "usage": {
+        "en": "Browse a contact directory.",
         "fr": "Parcourir un répertoire de contacts."
       },
       "keywords": {
@@ -257,13 +271,15 @@
     {
       "id": "conversation-thread",
       "labels": {
-        "en": "Conversation thread",
+        "en": "Discussion thread",
         "fr": "Fil de discussion"
       },
       "meaning": {
+        "en": "Open the replies grouped around the same topic.",
         "fr": "Ouvrir les réponses regroupées autour d’un même sujet."
       },
       "usage": {
+        "en": "Open the replies grouped around the same topic.",
         "fr": "Ouvrir les réponses regroupées autour d’un même sujet."
       },
       "keywords": {
@@ -293,13 +309,15 @@
     {
       "id": "decision-gavel",
       "labels": {
-        "en": "Decision gavel",
+        "en": "Decision",
         "fr": "Décision"
       },
       "meaning": {
+        "en": "Identify a formal decision in a case file.",
         "fr": "Identifier une décision formelle dans un dossier."
       },
       "usage": {
+        "en": "Identify a formal decision in a case file.",
         "fr": "Identifier une décision formelle dans un dossier."
       },
       "keywords": {
@@ -329,13 +347,15 @@
     {
       "id": "flag-report",
       "labels": {
-        "en": "Flag report",
+        "en": "Report",
         "fr": "Signalement"
       },
       "meaning": {
+        "en": "Report content or an issue for review.",
         "fr": "Signaler un contenu ou un problème à examiner."
       },
       "usage": {
+        "en": "Report content or an issue for review.",
         "fr": "Signaler un contenu ou un problème à examiner."
       },
       "keywords": {
@@ -365,13 +385,15 @@
     {
       "id": "hand-raise",
       "labels": {
-        "en": "Hand raise",
+        "en": "Raised hand",
         "fr": "Main levée"
       },
       "meaning": {
+        "en": "Ask to speak during a meeting.",
         "fr": "Demander la parole pendant une réunion."
       },
       "usage": {
+        "en": "Ask to speak during a meeting.",
         "fr": "Demander la parole pendant une réunion."
       },
       "keywords": {
@@ -401,13 +423,15 @@
     {
       "id": "inbox-queue",
       "labels": {
-        "en": "Inbox queue",
+        "en": "Inbox",
         "fr": "Boîte de réception"
       },
       "meaning": {
+        "en": "Review received items waiting to be processed.",
         "fr": "Consulter les éléments reçus en attente de traitement."
       },
       "usage": {
+        "en": "Review received items waiting to be processed.",
         "fr": "Consulter les éléments reçus en attente de traitement."
       },
       "keywords": {
@@ -437,13 +461,15 @@
     {
       "id": "mail-bounced",
       "labels": {
-        "en": "Mail bounced",
+        "en": "Undelivered message",
         "fr": "Message non distribué"
       },
       "meaning": {
+        "en": "Indicate that an email was returned undelivered.",
         "fr": "Indiquer qu’un courriel a été renvoyé sans être distribué."
       },
       "usage": {
+        "en": "Indicate that an email was returned undelivered.",
         "fr": "Indiquer qu’un courriel a été renvoyé sans être distribué."
       },
       "keywords": {
@@ -473,13 +499,15 @@
     {
       "id": "mail-envelope",
       "labels": {
-        "en": "Mail envelope",
+        "en": "Email",
         "fr": "E-mail"
       },
       "meaning": {
+        "en": "Open the mailbox or offer contact by email.",
         "fr": "Ouvrir la messagerie ou proposer un contact par courriel."
       },
       "usage": {
+        "en": "Open the mailbox or offer contact by email.",
         "fr": "Ouvrir la messagerie ou proposer un contact par courriel."
       },
       "keywords": {
@@ -509,13 +537,15 @@
     {
       "id": "mail-opened",
       "labels": {
-        "en": "Mail opened",
+        "en": "Opened message",
         "fr": "Message ouvert"
       },
       "meaning": {
+        "en": "Indicate that an email has been opened.",
         "fr": "Indiquer qu’un courriel a été ouvert."
       },
       "usage": {
+        "en": "Indicate that an email has been opened.",
         "fr": "Indiquer qu’un courriel a été ouvert."
       },
       "keywords": {
@@ -549,9 +579,11 @@
         "fr": "Mention"
       },
       "meaning": {
+        "en": "Insert a mention of a person.",
         "fr": "Insérer la mention d’une personne."
       },
       "usage": {
+        "en": "Insert a mention of a person.",
         "fr": "Insérer la mention d’une personne."
       },
       "keywords": {
@@ -581,13 +613,15 @@
     {
       "id": "organization-building",
       "labels": {
-        "en": "Organization building",
+        "en": "Organization",
         "fr": "Organisation"
       },
       "meaning": {
+        "en": "Identify the company or organization linked to an account.",
         "fr": "Identifier l’entreprise ou l’organisation rattachée à un compte."
       },
       "usage": {
+        "en": "Identify the company or organization linked to an account.",
         "fr": "Identifier l’entreprise ou l’organisation rattachée à un compte."
       },
       "keywords": {
@@ -621,9 +655,11 @@
         "fr": "Appel téléphonique"
       },
       "meaning": {
+        "en": "Start a voice call.",
         "fr": "Lancer un appel vocal."
       },
       "usage": {
+        "en": "Start a voice call.",
         "fr": "Lancer un appel vocal."
       },
       "keywords": {
@@ -657,9 +693,11 @@
         "fr": "Épingler"
       },
       "meaning": {
+        "en": "Keep a message at the top of a conversation.",
         "fr": "Maintenir un message en tête d’une conversation."
       },
       "usage": {
+        "en": "Keep a message at the top of a conversation.",
         "fr": "Maintenir un message en tête d’une conversation."
       },
       "keywords": {
@@ -693,9 +731,11 @@
         "fr": "Sondage"
       },
       "meaning": {
+        "en": "Collect one choice among several answers.",
         "fr": "Recueillir un choix parmi plusieurs réponses."
       },
       "usage": {
+        "en": "Collect one choice among several answers.",
         "fr": "Recueillir un choix parmi plusieurs réponses."
       },
       "keywords": {
@@ -729,9 +769,11 @@
         "fr": "Répondre"
       },
       "meaning": {
+        "en": "Reply to a message in its thread.",
         "fr": "Répondre à un message dans son fil."
       },
       "usage": {
+        "en": "Reply to a message in its thread.",
         "fr": "Répondre à un message dans son fil."
       },
       "keywords": {
@@ -762,13 +804,15 @@
     {
       "id": "screen-share",
       "labels": {
-        "en": "Screen share",
+        "en": "Screen sharing",
         "fr": "Partage d’écran"
       },
       "meaning": {
+        "en": "Present your screen content in a meeting.",
         "fr": "Présenter le contenu de son écran en réunion."
       },
       "usage": {
+        "en": "Present your screen content in a meeting.",
         "fr": "Présenter le contenu de son écran en réunion."
       },
       "keywords": {
@@ -798,13 +842,15 @@
     {
       "id": "send-dispatch",
       "labels": {
-        "en": "Send dispatch",
+        "en": "Send",
         "fr": "Envoyer"
       },
       "meaning": {
+        "en": "Send the message or submit the current content.",
         "fr": "Envoyer le message ou soumettre le contenu courant."
       },
       "usage": {
+        "en": "Send the message or submit the current content.",
         "fr": "Envoyer le message ou soumettre le contenu courant."
       },
       "keywords": {
@@ -838,9 +884,11 @@
         "fr": "Partager"
       },
       "meaning": {
+        "en": "Open the sharing options of an item.",
         "fr": "Ouvrir les options de partage d’un élément."
       },
       "usage": {
+        "en": "Open the sharing options of an item.",
         "fr": "Ouvrir les options de partage d’un élément."
       },
       "keywords": {
@@ -870,13 +918,15 @@
     {
       "id": "sms-message",
       "labels": {
-        "en": "Sms message",
+        "en": "Text message",
         "fr": "Message court"
       },
       "meaning": {
+        "en": "Present a short message in a conversation.",
         "fr": "Présenter un message court dans une conversation."
       },
       "usage": {
+        "en": "Present a short message in a conversation.",
         "fr": "Présenter un message court dans une conversation."
       },
       "keywords": {
@@ -906,13 +956,15 @@
     {
       "id": "support-lifebuoy",
       "labels": {
-        "en": "Support lifebuoy",
+        "en": "Support",
         "fr": "Assistance"
       },
       "meaning": {
+        "en": "Open the help center or a support channel.",
         "fr": "Ouvrir le centre d’aide ou un canal d’assistance."
       },
       "usage": {
+        "en": "Open the help center or a support channel.",
         "fr": "Ouvrir le centre d’aide ou un canal d’assistance."
       },
       "keywords": {
@@ -942,13 +994,15 @@
     {
       "id": "team-users",
       "labels": {
-        "en": "Team users",
+        "en": "Team",
         "fr": "Équipe"
       },
       "meaning": {
+        "en": "View the group of people collaborating in a space.",
         "fr": "Consulter le groupe des personnes qui collaborent dans un espace."
       },
       "usage": {
+        "en": "View the group of people collaborating in a space.",
         "fr": "Consulter le groupe des personnes qui collaborent dans un espace."
       },
       "keywords": {
@@ -982,9 +1036,11 @@
         "fr": "Réponses en fil"
       },
       "meaning": {
+        "en": "Show the replies attached to a message.",
         "fr": "Afficher les réponses rattachées à un message."
       },
       "usage": {
+        "en": "Show the replies attached to a message.",
         "fr": "Afficher les réponses rattachées à un message."
       },
       "keywords": {
@@ -1014,13 +1070,15 @@
     {
       "id": "user-edit",
       "labels": {
-        "en": "User edit",
+        "en": "Edit member",
         "fr": "Modifier un membre"
       },
       "meaning": {
+        "en": "Edit a member's details or role.",
         "fr": "Modifier les informations ou le rôle d’un membre."
       },
       "usage": {
+        "en": "Edit a member's details or role.",
         "fr": "Modifier les informations ou le rôle d’un membre."
       },
       "keywords": {
@@ -1050,13 +1108,15 @@
     {
       "id": "user-invite",
       "labels": {
-        "en": "User invite",
+        "en": "Invite member",
         "fr": "Inviter un membre"
       },
       "meaning": {
+        "en": "Invite a person to join a shared space.",
         "fr": "Inviter une personne à rejoindre un espace partagé."
       },
       "usage": {
+        "en": "Invite a person to join a shared space.",
         "fr": "Inviter une personne à rejoindre un espace partagé."
       },
       "keywords": {
@@ -1086,13 +1146,15 @@
     {
       "id": "user-profile",
       "labels": {
-        "en": "User profile",
+        "en": "Profile",
         "fr": "Profil"
       },
       "meaning": {
+        "en": "Open a person's profile or account.",
         "fr": "Ouvrir le profil d’une personne ou son compte."
       },
       "usage": {
+        "en": "Open a person's profile or account.",
         "fr": "Ouvrir le profil d’une personne ou son compte."
       },
       "keywords": {
@@ -1123,13 +1185,15 @@
     {
       "id": "user-remove",
       "labels": {
-        "en": "User remove",
+        "en": "Remove member",
         "fr": "Retirer un membre"
       },
       "meaning": {
+        "en": "Remove a member from a group, naming the person concerned.",
         "fr": "Retirer un membre d’un groupe en nommant la personne concernée."
       },
       "usage": {
+        "en": "Remove a member from a group, naming the person concerned.",
         "fr": "Retirer un membre d’un groupe en nommant la personne concernée."
       },
       "keywords": {
@@ -1163,9 +1227,11 @@
         "fr": "Appel vidéo"
       },
       "meaning": {
+        "en": "Join a video conversation.",
         "fr": "Rejoindre une conversation vidéo."
       },
       "usage": {
+        "en": "Join a video conversation.",
         "fr": "Rejoindre une conversation vidéo."
       },
       "keywords": {

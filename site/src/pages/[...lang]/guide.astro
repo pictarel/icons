@@ -1,0 +1,71 @@
+---
+import Doc from '../../layouts/Doc.astro'
+import Icon from '../../components/Icon.astro'
+import { render } from 'astro:content'
+import { repoDoc } from '../../lib/repo-docs.mjs'
+import { contract, stats, svgContract } from '../../lib/data.mjs'
+import { fmt, langPaths, t } from '../../lib/i18n.mjs'
+
+export const getStaticPaths = langPaths
+const { lang } = Astro.props
+const s = t(lang)
+const fr = lang === 'fr'
+const dec = (v: number) => (fr ? String(v).replace('.', ',') : String(v))
+const { Content, headings } = await render(await repoDoc('docs/svg-contract.md'))
+const title = fr ? 'Conventions graphiques' : 'Graphic conventions'
+const rules = [
+  [fr ? 'Grille' : 'Grid', `${contract.grid} × ${contract.grid}`, fr ? 'viewBox 0 0 24 24, coordonnées numériques uniquement.' : 'viewBox 0 0 24 24, numeric coordinates only.'],
+  [fr ? 'Trait' : 'Stroke', dec(contract.width), fr ? 'Une seule épaisseur pour toute la collection.' : 'One width for the whole collection.'],
+  [fr ? 'Bouts' : 'Caps', fr ? 'carrés' : 'square', fr ? 'Les extrémités prolongent le trait d’une demi-épaisseur.' : 'Ends extend the stroke by half its width.'],
+  [fr ? 'Jonctions' : 'Joins', fr ? 'arrondies' : 'round', fr ? 'Angles adoucis sans perdre la géométrie.' : 'Softened corners that keep the geometry.'],
+  [fr ? 'Zone utile' : 'Live area', `${svgContract.liveArea.target.join('..')}`, fr ? `Dessin entre ${svgContract.liveArea.target.join(' et ')} ; dépassement optique toléré jusqu’à ${svgContract.liveArea.optical.join(' et ')}.` : `Drawing between ${svgContract.liveArea.target.join(' and ')}; optical overshoot allowed up to ${svgContract.liveArea.optical.join(' and ')}.`],
+  [fr ? 'Écart minimal' : 'Minimum gap', dec(svgContract.minGap), fr ? 'Entre deux traits parallèles, pour rester lisible à petite taille.' : 'Between parallel strokes, to stay legible when small.'],
+  [fr ? 'Taille minimale' : 'Minimum size', `${svgContract.minRenderSize} px`, fr ? 'Chaque dessin est éprouvé à 16 px.' : 'Every drawing is proofed at 16 px.'],
+  [fr ? 'Poids maximal' : 'Maximum weight', `${fmt(svgContract.maxMasterBytes, lang)} ${fr ? 'octets' : 'bytes'}`, fr ? 'Par fichier maître.' : 'Per master file.'],
+  [fr ? 'Accent' : 'Accent', `${svgContract.toneAttribute}="accent"`, fr ? `${fmt(stats.accent, lang)} icônes portent un calque d’accent fonctionnel, lisible aussi en monochrome.` : `${fmt(stats.accent, lang)} icons carry a functional accent layer, still legible in monochrome.`],
+  [fr ? 'Graisse forte' : 'Bold weight', dec(contract.bold), fr ? `Réservée aux ${stats.bold} icônes dessinées pour elle (signaux compacts).` : `Reserved to the ${stats.bold} icons drawn for it (compact signals).`],
+]
+---
+<Doc lang={lang} title={title} description={fr ? 'Grille, trait, accent et contrat SVG de Registre.' : 'Grid, stroke, accent and SVG contract of Registre.'} path="guide/" current="guide" headings={headings} contentLang="en">
+  <Fragment slot="before">
+    <h1 class="title">{title}</h1>
+    <p class="lead">{fr ? 'Registre dessine chaque concept sur une grille de 24 avec un trait unique. Les valeurs ci-dessous sont lues dans le contrat de la collection, celui qui valide chaque maître.' : 'Registre draws every concept on a 24 grid with a single stroke. The values below are read from the collection contract, the one that validates every master.'}</p>
+    <div class="specimens" aria-hidden="true">
+      {['git-branch', 'status-success--signal', 'calendar-date'].map((n) => (
+        <div class="specimen"><Icon name={n} size={96} /><span class="mono">{n}</span></div>
+      ))}
+    </div>
+    <dl class="rules">
+      {rules.map(([k, v, note]) => <div><dt>{k}</dt><dd><span class="mono num">{v}</span><span class="note">{note}</span></dd></div>)}
+    </dl>
+    <p class="ref-title eyebrow">{fr ? 'Document de référence' : 'Reference document'}</p>
+    {fr && <p class="notice"><Icon name="globe-language" size={18} />Le document de référence du dépôt est rédigé en anglais ; il est reproduit tel quel.</p>}
+  </Fragment>
+  <Content />
+</Doc>
+
+<style>
+  .title { font-size: 32px; letter-spacing: -0.02em; }
+  .lead { margin-top: 12px; max-width: 64ch; color: var(--muted); }
+  .specimens { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 24px; }
+  .specimen {
+    display: grid; justify-items: center; gap: 10px; padding: 22px 12px 14px; border: 1px solid var(--rule); border-radius: var(--radius-panel);
+    background-color: var(--card);
+    background-image: linear-gradient(to right, var(--rule) 1px, transparent 1px), linear-gradient(to bottom, var(--rule) 1px, transparent 1px);
+    background-size: 16px 16px; background-position: -1px -1px;
+  }
+  .specimen span { font-size: 11px; color: var(--muted); background: var(--card); padding: 0 4px; }
+  .rules { margin: 28px 0 0; border-top: 1px solid var(--rule); }
+  .rules div { display: grid; grid-template-columns: 180px 1fr; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--rule); }
+  .rules dt { color: var(--muted); font-size: 14px; }
+  .rules dd { margin: 0; display: grid; gap: 2px; }
+  .rules .mono { font-size: 14px; }
+  .rules .note { font-size: 13px; color: var(--muted); }
+  .ref-title { margin: 48px 0 4px; }
+  .notice { margin-bottom: 20px; }
+  @media (max-width: 760px) {
+    .specimens { grid-template-columns: 1fr 1fr; }
+    .specimens .specimen:last-child { display: none; }
+    .rules div { grid-template-columns: 1fr; gap: 4px; }
+  }
+</style>

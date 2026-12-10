@@ -9,9 +9,11 @@
         "fr": "Apprentissage actif"
       },
       "meaning": {
+        "en": "Select the examples that need annotation.",
         "fr": "Sélectionner les exemples qui nécessitent une annotation."
       },
       "usage": {
+        "en": "Select the examples that need annotation.",
         "fr": "Sélectionner les exemples qui nécessitent une annotation."
       },
       "keywords": {
@@ -58,9 +60,11 @@
         "fr": "Carte d’attention"
       },
       "meaning": {
+        "en": "Visualize the weighted links between elements of a sequence.",
         "fr": "Visualiser les liens pondérés entre éléments d’une séquence."
       },
       "usage": {
+        "en": "Visualize the weighted links between elements of a sequence.",
         "fr": "Visualiser les liens pondérés entre éléments d’une séquence."
       },
       "keywords": {
@@ -107,9 +111,11 @@
         "fr": "Entraînement par lots"
       },
       "meaning": {
+        "en": "Process a group of examples per update.",
         "fr": "Traiter un groupe d’exemples par mise à jour."
       },
       "usage": {
+        "en": "Process a group of examples per update.",
         "fr": "Traiter un groupe d’exemples par mise à jour."
       },
       "keywords": {
@@ -156,9 +162,11 @@
         "fr": "Boîte de détection"
       },
       "meaning": {
+        "en": "Annotate the rectangular bounds of an object.",
         "fr": "Annoter les limites rectangulaires d’un objet."
       },
       "usage": {
+        "en": "Annotate the rectangular bounds of an object.",
         "fr": "Annoter les limites rectangulaires d’un objet."
       },
       "keywords": {
@@ -192,9 +200,11 @@
         "fr": "Matrice de confusion"
       },
       "meaning": {
+        "en": "Compare predicted classes with actual classes.",
         "fr": "Comparer classes prédites et classes réelles."
       },
       "usage": {
+        "en": "Compare predicted classes with actual classes.",
         "fr": "Comparer classes prédites et classes réelles."
       },
       "keywords": {
@@ -241,9 +251,11 @@
         "fr": "Fenêtre de contexte"
       },
       "meaning": {
+        "en": "Show the extent of available context.",
         "fr": "Afficher l’étendue de contexte disponible."
       },
       "usage": {
+        "en": "Show the extent of available context.",
         "fr": "Afficher l’étendue de contexte disponible."
       },
       "keywords": {
@@ -290,9 +302,11 @@
         "fr": "Étiquetage des exemples"
       },
       "meaning": {
+        "en": "Assign labels to training examples.",
         "fr": "Associer des étiquettes aux exemples d’apprentissage."
       },
       "usage": {
+        "en": "Assign labels to training examples.",
         "fr": "Associer des étiquettes aux exemples d’apprentissage."
       },
       "keywords": {
@@ -339,9 +353,11 @@
         "fr": "Partition du jeu de données"
       },
       "meaning": {
+        "en": "Divide observations between training and evaluation.",
         "fr": "Répartir les observations entre entraînement et évaluation."
       },
       "usage": {
+        "en": "Divide observations between training and evaluation.",
         "fr": "Répartir les observations entre entraînement et évaluation."
       },
       "keywords": {
@@ -375,9 +391,11 @@
         "fr": "Arbre de décision"
       },
       "meaning": {
+        "en": "Examine a sequence of model decisions.",
         "fr": "Examiner une succession de décisions de modèle."
       },
       "usage": {
+        "en": "Examine a sequence of model decisions.",
         "fr": "Examiner une succession de décisions de modèle."
       },
       "keywords": {
@@ -411,9 +429,11 @@
         "fr": "Arrêt anticipé"
       },
       "meaning": {
+        "en": "Mark the chosen stopping point on a validation curve.",
         "fr": "Marquer le point d’arrêt choisi sur une courbe de validation."
       },
       "usage": {
+        "en": "Mark the chosen stopping point on a validation curve.",
         "fr": "Marquer le point d’arrêt choisi sur une courbe de validation."
       },
       "keywords": {
@@ -460,9 +480,11 @@
         "fr": "Vecteur de représentation"
       },
       "meaning": {
+        "en": "Identify the numerical representation of a piece of content.",
         "fr": "Identifier la représentation numérique d’un contenu."
       },
       "usage": {
+        "en": "Identify the numerical representation of a piece of content.",
         "fr": "Identifier la représentation numérique d’un contenu."
       },
       "keywords": {
@@ -493,13 +515,15 @@
     {
       "id": "ensemble-model",
       "labels": {
-        "en": "Ensemble model",
+        "en": "Model ensemble",
         "fr": "Ensemble de modèles"
       },
       "meaning": {
+        "en": "Combine the outputs of several estimators.",
         "fr": "Combiner les sorties de plusieurs estimateurs."
       },
       "usage": {
+        "en": "Combine the outputs of several estimators.",
         "fr": "Combiner les sorties de plusieurs estimateurs."
       },
       "keywords": {
@@ -546,9 +570,11 @@
         "fr": "Importance des variables"
       },
       "meaning": {
+        "en": "Compare the contribution of predictive variables.",
         "fr": "Comparer la contribution des variables prédictives."
       },
       "usage": {
+        "en": "Compare the contribution of predictive variables.",
         "fr": "Comparer la contribution des variables prédictives."
       },
       "keywords": {
@@ -591,13 +617,15 @@
     {
       "id": "fine-tuning",
       "labels": {
-        "en": "Fine tuning",
+        "en": "Fine-tuning",
         "fr": "Ajustement du modèle"
       },
       "meaning": {
+        "en": "Adapt a model to a specialized corpus.",
         "fr": "Adapter un modèle à un corpus spécialisé."
       },
       "usage": {
+        "en": "Adapt a model to a specialized corpus.",
         "fr": "Adapter un modèle à un corpus spécialisé."
       },
       "keywords": {
@@ -644,9 +672,11 @@
         "fr": "Descente de gradient"
       },
       "meaning": {
+        "en": "Follow the iterations toward a minimum.",
         "fr": "Suivre les itérations vers un minimum."
       },
       "usage": {
+        "en": "Follow the iterations toward a minimum.",
         "fr": "Suivre les itérations vers un minimum."
       },
       "keywords": {
@@ -693,9 +723,11 @@
         "fr": "Validation humaine"
       },
       "meaning": {
+        "en": "Send an output to a person for review.",
         "fr": "Transmettre une sortie à une personne pour examen."
       },
       "usage": {
+        "en": "Send an output to a person for review.",
         "fr": "Transmettre une sortie à une personne pour examen."
       },
       "keywords": {
@@ -738,13 +770,15 @@
     {
       "id": "image-classifier",
       "labels": {
-        "en": "Image classifier",
+        "en": "Image classification",
         "fr": "Classification d’image"
       },
       "meaning": {
+        "en": "Assign a class to a whole image.",
         "fr": "Attribuer une classe à une image entière."
       },
       "usage": {
+        "en": "Assign a class to a whole image.",
         "fr": "Attribuer une classe à une image entière."
       },
       "keywords": {
@@ -778,9 +812,11 @@
         "fr": "Taux d’apprentissage"
       },
       "meaning": {
+        "en": "Adjust the size of optimization steps.",
         "fr": "Ajuster la taille des pas d’optimisation."
       },
       "usage": {
+        "en": "Adjust the size of optimization steps.",
         "fr": "Ajuster la taille des pas d’optimisation."
       },
       "keywords": {
@@ -827,9 +863,11 @@
         "fr": "Courbe de perte"
       },
       "meaning": {
+        "en": "Track the loss over the iterations.",
         "fr": "Suivre la perte au cours des itérations."
       },
       "usage": {
+        "en": "Track the loss over the iterations.",
         "fr": "Suivre la perte au cours des itérations."
       },
       "keywords": {
@@ -876,9 +914,11 @@
         "fr": "Fiche de modèle"
       },
       "meaning": {
+        "en": "Read the documented uses and limitations of a model.",
         "fr": "Consulter les usages et limites documentés d’un modèle."
       },
       "usage": {
+        "en": "Read the documented uses and limitations of a model.",
         "fr": "Consulter les usages et limites documentés d’un modèle."
       },
       "keywords": {
@@ -925,9 +965,11 @@
         "fr": "Point de reprise du modèle"
       },
       "meaning": {
+        "en": "Resume training from saved weights.",
         "fr": "Reprendre un entraînement depuis des poids enregistrés."
       },
       "usage": {
+        "en": "Resume training from saved weights.",
         "fr": "Reprendre un entraînement depuis des poids enregistrés."
       },
       "keywords": {
@@ -961,9 +1003,11 @@
         "fr": "Dérive du modèle"
       },
       "meaning": {
+        "en": "Monitor shifts in prediction distributions.",
         "fr": "Surveiller le déplacement des distributions de prédiction."
       },
       "usage": {
+        "en": "Monitor shifts in prediction distributions.",
         "fr": "Surveiller le déplacement des distributions de prédiction."
       },
       "keywords": {
@@ -1010,9 +1054,11 @@
         "fr": "Évaluation de modèle"
       },
       "meaning": {
+        "en": "Compare model results with a reference.",
         "fr": "Comparer des résultats de modèle à une référence."
       },
       "usage": {
+        "en": "Compare model results with a reference.",
         "fr": "Comparer des résultats de modèle à une référence."
       },
       "keywords": {
@@ -1046,9 +1092,11 @@
         "fr": "Inférence de modèle"
       },
       "meaning": {
+        "en": "Run a model on an input to obtain a prediction.",
         "fr": "Exécuter un modèle sur une entrée pour obtenir une prédiction."
       },
       "usage": {
+        "en": "Run a model on an input to obtain a prediction.",
         "fr": "Exécuter un modèle sur une entrée pour obtenir une prédiction."
       },
       "keywords": {
@@ -1083,9 +1131,11 @@
         "fr": "Réseau neuronal"
       },
       "meaning": {
+        "en": "Show an architecture of connected layers.",
         "fr": "Afficher une architecture à couches connectées."
       },
       "usage": {
+        "en": "Show an architecture of connected layers.",
         "fr": "Afficher une architecture à couches connectées."
       },
       "keywords": {
@@ -1119,9 +1169,11 @@
         "fr": "Saisie d’une consigne"
       },
       "meaning": {
+        "en": "Write the instruction sent to a model.",
         "fr": "Rédiger l’instruction envoyée à un modèle."
       },
       "usage": {
+        "en": "Write the instruction sent to a model.",
         "fr": "Rédiger l’instruction envoyée à un modèle."
       },
       "keywords": {
@@ -1151,13 +1203,15 @@
     {
       "id": "reranker",
       "labels": {
-        "en": "Reranker",
+        "en": "Result reranking",
         "fr": "Reclassement des résultats"
       },
       "meaning": {
+        "en": "Reorder documents after retrieval.",
         "fr": "Réordonner les documents après récupération."
       },
       "usage": {
+        "en": "Reorder documents after retrieval.",
         "fr": "Réordonner les documents après récupération."
       },
       "keywords": {
@@ -1200,13 +1254,15 @@
     {
       "id": "retrieval-augmentation",
       "labels": {
-        "en": "Retrieval augmentation",
+        "en": "Retrieval-augmented generation",
         "fr": "Génération augmentée par recherche"
       },
       "meaning": {
+        "en": "Attach reference passages to a generation.",
         "fr": "Associer des passages de référence à une génération."
       },
       "usage": {
+        "en": "Attach reference passages to a generation.",
         "fr": "Associer des passages de référence à une génération."
       },
       "keywords": {
@@ -1253,9 +1309,11 @@
         "fr": "Masque de segmentation"
       },
       "meaning": {
+        "en": "Annotate an irregular region of an image.",
         "fr": "Annoter une région irrégulière d’une image."
       },
       "usage": {
+        "en": "Annotate an irregular region of an image.",
         "fr": "Annoter une région irrégulière d’une image."
       },
       "keywords": {
@@ -1289,9 +1347,11 @@
         "fr": "Segments sémantiques"
       },
       "meaning": {
+        "en": "Split a document into coherent passages.",
         "fr": "Découper un document en passages cohérents."
       },
       "usage": {
+        "en": "Split a document into coherent passages.",
         "fr": "Découper un document en passages cohérents."
       },
       "keywords": {
@@ -1338,9 +1398,11 @@
         "fr": "Synthèse vocale"
       },
       "meaning": {
+        "en": "Read a text aloud.",
         "fr": "Restituer un texte à voix haute."
       },
       "usage": {
+        "en": "Read a text aloud.",
         "fr": "Restituer un texte à voix haute."
       },
       "keywords": {
@@ -1387,9 +1449,11 @@
         "fr": "Transcription vocale"
       },
       "meaning": {
+        "en": "Transcribe speech.",
         "fr": "Transcrire une prise de parole."
       },
       "usage": {
+        "en": "Transcribe speech.",
         "fr": "Transcrire une prise de parole."
       },
       "keywords": {
@@ -1419,13 +1483,15 @@
     {
       "id": "text-summary",
       "labels": {
-        "en": "Text summary",
+        "en": "Automatic summary",
         "fr": "Résumé automatique"
       },
       "meaning": {
+        "en": "Condense a document into its key points.",
         "fr": "Condenser un document en points essentiels."
       },
       "usage": {
+        "en": "Condense a document into its key points.",
         "fr": "Condenser un document en points essentiels."
       },
       "keywords": {
@@ -1468,13 +1534,15 @@
     {
       "id": "text-tokenizer",
       "labels": {
-        "en": "Text tokenizer",
+        "en": "Tokenization",
         "fr": "Découpage en jetons"
       },
       "meaning": {
+        "en": "Show the token boundaries of a text.",
         "fr": "Afficher les frontières des jetons d’un texte."
       },
       "usage": {
+        "en": "Show the token boundaries of a text.",
         "fr": "Afficher les frontières des jetons d’un texte."
       },
       "keywords": {
@@ -1521,9 +1589,11 @@
         "fr": "Flux de jetons"
       },
       "meaning": {
+        "en": "Indicate a response produced progressively in fragments.",
         "fr": "Indiquer une réponse produite progressivement par fragments."
       },
       "usage": {
+        "en": "Indicate a response produced progressively in fragments.",
         "fr": "Indiquer une réponse produite progressivement par fragments."
       },
       "keywords": {
@@ -1557,9 +1627,11 @@
         "fr": "Appel d’outil"
       },
       "meaning": {
+        "en": "Show a structured tool invocation.",
         "fr": "Afficher une invocation structurée d’outil."
       },
       "usage": {
+        "en": "Show a structured tool invocation.",
         "fr": "Afficher une invocation structurée d’outil."
       },
       "keywords": {
@@ -1606,9 +1678,11 @@
         "fr": "Jeu d’entraînement"
       },
       "meaning": {
+        "en": "Choose a set of annotated examples to train a model.",
         "fr": "Choisir un jeu d’exemples annotés pour entraîner un modèle."
       },
       "usage": {
+        "en": "Choose a set of annotated examples to train a model.",
         "fr": "Choisir un jeu d’exemples annotés pour entraîner un modèle."
       },
       "keywords": {
@@ -1643,9 +1717,11 @@
         "fr": "Transfert d’apprentissage"
       },
       "meaning": {
+        "en": "Reuse learned representations for another task.",
         "fr": "Réutiliser des représentations apprises pour une autre tâche."
       },
       "usage": {
+        "en": "Reuse learned representations for another task.",
         "fr": "Réutiliser des représentations apprises pour une autre tâche."
       },
       "keywords": {
@@ -1692,9 +1768,11 @@
         "fr": "Traduction"
       },
       "meaning": {
+        "en": "Translate content between two languages.",
         "fr": "Traduire un contenu entre deux langues."
       },
       "usage": {
+        "en": "Translate content between two languages.",
         "fr": "Traduire un contenu entre deux langues."
       },
       "keywords": {
@@ -1741,9 +1819,11 @@
         "fr": "Recherche vectorielle"
       },
       "meaning": {
+        "en": "Explore the neighbors of a vector.",
         "fr": "Explorer les voisins d’un vecteur."
       },
       "usage": {
+        "en": "Explore the neighbors of a vector.",
         "fr": "Explorer les voisins d’un vecteur."
       },
       "keywords": {

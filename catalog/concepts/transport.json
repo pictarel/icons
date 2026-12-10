@@ -5,13 +5,15 @@
     {
       "id": "aircraft-chocks",
       "labels": {
-        "en": "Aircraft chocks",
+        "en": "Aircraft wheel chocks",
         "fr": "Cales de roue avion"
       },
       "meaning": {
+        "en": "Identify the chocking equipment on the apron.",
         "fr": "Identifier l’équipement de calage sur l’aire de trafic."
       },
       "usage": {
+        "en": "Identify the chocking equipment on the apron.",
         "fr": "Identifier l’équipement de calage sur l’aire de trafic."
       },
       "keywords": {
@@ -60,9 +62,11 @@
         "fr": "Guidage au sol"
       },
       "meaning": {
+        "en": "Identify the visual ground guidance position.",
         "fr": "Identifier le poste de guidage visuel au sol."
       },
       "usage": {
+        "en": "Identify the visual ground guidance position.",
         "fr": "Identifier le poste de guidage visuel au sol."
       },
       "keywords": {
@@ -111,9 +115,11 @@
         "fr": "Avion"
       },
       "meaning": {
+        "en": "Indicate an air journey.",
         "fr": "Indiquer un trajet aérien."
       },
       "usage": {
+        "en": "Indicate an air journey.",
         "fr": "Indiquer un trajet aérien."
       },
       "keywords": {
@@ -147,9 +153,11 @@
         "fr": "Ancre"
       },
       "meaning": {
+        "en": "Locate an anchorage area.",
         "fr": "Repérer une zone de mouillage."
       },
       "usage": {
+        "en": "Locate an anchorage area.",
         "fr": "Repérer une zone de mouillage."
       },
       "keywords": {
@@ -183,9 +191,11 @@
         "fr": "Vélo"
       },
       "meaning": {
+        "en": "Indicate a cycle route.",
         "fr": "Indiquer un itinéraire cyclable."
       },
       "usage": {
+        "en": "Indicate a cycle route.",
         "fr": "Indiquer un itinéraire cyclable."
       },
       "keywords": {
@@ -219,9 +229,11 @@
         "fr": "Passerelle d’embarquement"
       },
       "meaning": {
+        "en": "Indicate a pedestrian access between quay and ship.",
         "fr": "Indiquer un accès piéton entre quai et navire."
       },
       "usage": {
+        "en": "Indicate a pedestrian access between quay and ship.",
         "fr": "Indiquer un accès piéton entre quai et navire."
       },
       "keywords": {
@@ -270,9 +282,11 @@
         "fr": "Pont"
       },
       "meaning": {
+        "en": "Indicate a crossing on a map.",
         "fr": "Indiquer un franchissement sur une carte."
       },
       "usage": {
+        "en": "Indicate a crossing on a map.",
         "fr": "Indiquer un franchissement sur une carte."
       },
       "keywords": {
@@ -306,9 +320,11 @@
         "fr": "Heurtoir"
       },
       "meaning": {
+        "en": "Locate the physical end of a dead-end track.",
         "fr": "Repérer la fin physique d’une voie en impasse."
       },
       "usage": {
+        "en": "Locate the physical end of a dead-end track.",
         "fr": "Repérer la fin physique d’une voie en impasse."
       },
       "keywords": {
@@ -357,9 +373,11 @@
         "fr": "Bus"
       },
       "meaning": {
+        "en": "Show a public road transport service.",
         "fr": "Afficher un service de transport collectif routier."
       },
       "usage": {
+        "en": "Show a public road transport service.",
         "fr": "Afficher un service de transport collectif routier."
       },
       "keywords": {
@@ -393,9 +411,11 @@
         "fr": "Écluse"
       },
       "meaning": {
+        "en": "Indicate a passage between two water levels.",
         "fr": "Signaler un passage entre deux niveaux d’eau."
       },
       "usage": {
+        "en": "Indicate a passage between two water levels.",
         "fr": "Signaler un passage entre deux niveaux d’eau."
       },
       "keywords": {
@@ -444,9 +464,11 @@
         "fr": "Voiture"
       },
       "meaning": {
+        "en": "Choose a journey by car.",
         "fr": "Choisir un trajet en voiture."
       },
       "usage": {
+        "en": "Choose a journey by car.",
         "fr": "Choisir un trajet en voiture."
       },
       "keywords": {
@@ -480,9 +502,11 @@
         "fr": "Cargo"
       },
       "meaning": {
+        "en": "Identify maritime freight transport.",
         "fr": "Identifier un transport maritime de marchandises."
       },
       "usage": {
+        "en": "Identify maritime freight transport.",
         "fr": "Identifier un transport maritime de marchandises."
       },
       "keywords": {
@@ -516,9 +540,11 @@
         "fr": "Portique à conteneurs"
       },
       "meaning": {
+        "en": "Identify port handling equipment.",
         "fr": "Identifier un moyen de manutention portuaire."
       },
       "usage": {
+        "en": "Identify port handling equipment.",
         "fr": "Identifier un moyen de manutention portuaire."
       },
       "keywords": {
@@ -567,9 +593,11 @@
         "fr": "Tour de contrôle"
       },
       "meaning": {
+        "en": "Locate the tower on an airport plan.",
         "fr": "Localiser la vigie sur un plan d’aéroport."
       },
       "usage": {
+        "en": "Locate the tower on an airport plan.",
         "fr": "Localiser la vigie sur un plan d’aéroport."
       },
       "keywords": {
@@ -618,9 +646,11 @@
         "fr": "Cale sèche"
       },
       "meaning": {
+        "en": "Assign a ship to a maintenance dock.",
         "fr": "Affecter un navire à un bassin de maintenance."
       },
       "usage": {
+        "en": "Assign a ship to a maintenance dock.",
         "fr": "Affecter un navire à un bassin de maintenance."
       },
       "keywords": {
@@ -669,9 +699,11 @@
         "fr": "Ferry"
       },
       "meaning": {
+        "en": "Show a passenger crossing.",
         "fr": "Afficher une traversée pour passagers."
       },
       "usage": {
+        "en": "Show a passenger crossing.",
         "fr": "Afficher une traversée pour passagers."
       },
       "keywords": {
@@ -705,9 +737,11 @@
         "fr": "Chariot élévateur"
       },
       "meaning": {
+        "en": "Identify a handling machine.",
         "fr": "Identifier un engin de manutention."
       },
       "usage": {
+        "en": "Identify a handling machine.",
         "fr": "Identifier un engin de manutention."
       },
       "keywords": {
@@ -741,9 +775,11 @@
         "fr": "Wagon de marchandises"
       },
       "meaning": {
+        "en": "Choose a wagon for bulk freight.",
         "fr": "Choisir un wagon destiné au fret en vrac."
       },
       "usage": {
+        "en": "Choose a wagon for bulk freight.",
         "fr": "Choisir un wagon destiné au fret en vrac."
       },
       "keywords": {
@@ -792,9 +828,11 @@
         "fr": "Pompe à essence"
       },
       "meaning": {
+        "en": "Locate a fuel station.",
         "fr": "Repérer une station de carburant."
       },
       "usage": {
+        "en": "Locate a fuel station.",
         "fr": "Repérer une station de carburant."
       },
       "keywords": {
@@ -828,9 +866,11 @@
         "fr": "Groupe de parc"
       },
       "meaning": {
+        "en": "Assign a power unit to a parked aircraft.",
         "fr": "Affecter une unité électrique à un avion stationné."
       },
       "usage": {
+        "en": "Assign a power unit to a parked aircraft.",
         "fr": "Affecter une unité électrique à un avion stationné."
       },
       "keywords": {
@@ -879,9 +919,11 @@
         "fr": "Diable de manutention"
       },
       "meaning": {
+        "en": "Move parcels during delivery.",
         "fr": "Manutentionner des colis à la livraison."
       },
       "usage": {
+        "en": "Move parcels during delivery.",
         "fr": "Manutentionner des colis à la livraison."
       },
       "keywords": {
@@ -915,9 +957,11 @@
         "fr": "Passerelle télescopique"
       },
       "meaning": {
+        "en": "Indicate boarding directly from the terminal.",
         "fr": "Indiquer un embarquement directement depuis l’aérogare."
       },
       "usage": {
+        "en": "Indicate boarding directly from the terminal.",
         "fr": "Indiquer un embarquement directement depuis l’aérogare."
       },
       "keywords": {
@@ -966,9 +1010,11 @@
         "fr": "Passage à niveau"
       },
       "meaning": {
+        "en": "Indicate a crossing between a road and a railway.",
         "fr": "Signaler un croisement entre route et voie ferrée."
       },
       "usage": {
+        "en": "Indicate a crossing between a road and a railway.",
         "fr": "Signaler un croisement entre route et voie ferrée."
       },
       "keywords": {
@@ -1015,9 +1061,11 @@
         "fr": "Phare côtier"
       },
       "meaning": {
+        "en": "Locate a lighthouse on a nautical chart.",
         "fr": "Repérer un phare sur une carte maritime."
       },
       "usage": {
+        "en": "Locate a lighthouse on a nautical chart.",
         "fr": "Repérer un phare sur une carte maritime."
       },
       "keywords": {
@@ -1066,9 +1114,11 @@
         "fr": "Bollard d’amarrage"
       },
       "meaning": {
+        "en": "Identify a fixed mooring point on the quay.",
         "fr": "Identifier un point fixe d’amarrage à quai."
       },
       "usage": {
+        "en": "Identify a fixed mooring point on the quay.",
         "fr": "Identifier un point fixe d’amarrage à quai."
       },
       "keywords": {
@@ -1113,13 +1163,15 @@
     {
       "id": "motorbike",
       "labels": {
-        "en": "Motorbike",
+        "en": "Motorcycle",
         "fr": "Moto"
       },
       "meaning": {
+        "en": "Select a motorcycle courier.",
         "fr": "Sélectionner un coursier à moto."
       },
       "usage": {
+        "en": "Select a motorcycle courier.",
         "fr": "Sélectionner un coursier à moto."
       },
       "keywords": {
@@ -1153,9 +1205,11 @@
         "fr": "Bouée de balisage"
       },
       "meaning": {
+        "en": "Show a floating channel marker.",
         "fr": "Afficher une marque flottante du chenal."
       },
       "usage": {
+        "en": "Show a floating channel marker.",
         "fr": "Afficher une marque flottante du chenal."
       },
       "keywords": {
@@ -1204,9 +1258,11 @@
         "fr": "Caténaire"
       },
       "meaning": {
+        "en": "Locate the overhead power supply of a track.",
         "fr": "Localiser l’alimentation électrique aérienne d’une voie."
       },
       "usage": {
+        "en": "Locate the overhead power supply of a track.",
         "fr": "Localiser l’alimentation électrique aérienne d’une voie."
       },
       "keywords": {
@@ -1255,9 +1311,11 @@
         "fr": "Palette"
       },
       "meaning": {
+        "en": "Identify a handling unit.",
         "fr": "Identifier une unité de manutention."
       },
       "usage": {
+        "en": "Identify a handling unit.",
         "fr": "Identifier une unité de manutention."
       },
       "keywords": {
@@ -1291,9 +1349,11 @@
         "fr": "Stationnement"
       },
       "meaning": {
+        "en": "Locate a parking area.",
         "fr": "Repérer une zone de stationnement."
       },
       "usage": {
+        "en": "Locate a parking area.",
         "fr": "Repérer une zone de stationnement."
       },
       "keywords": {
@@ -1327,9 +1387,11 @@
         "fr": "Tracteur de repoussage"
       },
       "meaning": {
+        "en": "Assign a pushback tug for departure.",
         "fr": "Affecter un tracteur de repoussage au départ."
       },
       "usage": {
+        "en": "Assign a pushback tug for departure.",
         "fr": "Affecter un tracteur de repoussage au départ."
       },
       "keywords": {
@@ -1378,9 +1440,11 @@
         "fr": "Attelage ferroviaire"
       },
       "meaning": {
+        "en": "Identify the coupling between two wagons.",
         "fr": "Identifier la liaison entre deux wagons."
       },
       "usage": {
+        "en": "Identify the coupling between two wagons.",
         "fr": "Identifier la liaison entre deux wagons."
       },
       "keywords": {
@@ -1425,13 +1489,15 @@
     {
       "id": "rail-platform",
       "labels": {
-        "en": "Rail platform",
+        "en": "Railway platform",
         "fr": "Quai ferroviaire"
       },
       "meaning": {
+        "en": "Locate the platform for boarding trains.",
         "fr": "Repérer le quai d’accès aux trains."
       },
       "usage": {
+        "en": "Locate the platform for boarding trains.",
         "fr": "Repérer le quai d’accès aux trains."
       },
       "keywords": {
@@ -1476,13 +1542,15 @@
     {
       "id": "rail-sleeper",
       "labels": {
-        "en": "Rail sleeper",
+        "en": "Railroad tie",
         "fr": "Traverse de voie"
       },
       "meaning": {
+        "en": "Locate the sleepers to inspect on a section.",
         "fr": "Repérer les traverses à inspecter sur un tronçon."
       },
       "usage": {
+        "en": "Locate the sleepers to inspect on a section.",
         "fr": "Repérer les traverses à inspecter sur un tronçon."
       },
       "keywords": {
@@ -1531,9 +1599,11 @@
         "fr": "Aiguillage"
       },
       "meaning": {
+        "en": "Locate a switch on a rail network.",
         "fr": "Localiser un appareil de voie sur un réseau."
       },
       "usage": {
+        "en": "Locate a switch on a rail network.",
         "fr": "Localiser un appareil de voie sur un réseau."
       },
       "keywords": {
@@ -1582,9 +1652,11 @@
         "fr": "Route"
       },
       "meaning": {
+        "en": "Represent a road open to vehicles.",
         "fr": "Représenter une voie carrossable."
       },
       "usage": {
+        "en": "Represent a road open to vehicles.",
         "fr": "Représenter une voie carrossable."
       },
       "keywords": {
@@ -1614,13 +1686,15 @@
     {
       "id": "route-itinerary",
       "labels": {
-        "en": "Route itinerary",
+        "en": "Route",
         "fr": "Itinéraire"
       },
       "meaning": {
+        "en": "View the route between two stops.",
         "fr": "Consulter le parcours entre deux arrêts."
       },
       "usage": {
+        "en": "View the route between two stops.",
         "fr": "Consulter le parcours entre deux arrêts."
       },
       "keywords": {
@@ -1654,9 +1728,11 @@
         "fr": "Piste d’atterrissage"
       },
       "meaning": {
+        "en": "Identify a runway on an operations plan.",
         "fr": "Identifier une piste sur un plan d’exploitation."
       },
       "usage": {
+        "en": "Identify a runway on an operations plan.",
         "fr": "Identifier une piste sur un plan d’exploitation."
       },
       "keywords": {
@@ -1705,9 +1781,11 @@
         "fr": "Conteneur maritime"
       },
       "meaning": {
+        "en": "Track an intermodal container.",
         "fr": "Suivre un conteneur intermodal."
       },
       "usage": {
+        "en": "Track an intermodal container.",
         "fr": "Suivre un conteneur intermodal."
       },
       "keywords": {
@@ -1741,9 +1819,11 @@
         "fr": "Valise"
       },
       "meaning": {
+        "en": "Open baggage information.",
         "fr": "Ouvrir les informations bagages."
       },
       "usage": {
+        "en": "Open baggage information.",
         "fr": "Ouvrir les informations bagages."
       },
       "keywords": {
@@ -1777,9 +1857,11 @@
         "fr": "Voie de circulation avion"
       },
       "meaning": {
+        "en": "Show the taxi link between the runway and the apron.",
         "fr": "Afficher la liaison de roulage entre piste et aire de trafic."
       },
       "usage": {
+        "en": "Show the taxi link between the runway and the apron.",
         "fr": "Afficher la liaison de roulage entre piste et aire de trafic."
       },
       "keywords": {
@@ -1824,13 +1906,15 @@
     {
       "id": "ticket",
       "labels": {
-        "en": "Ticket",
+        "en": "Travel ticket",
         "fr": "Billet de transport"
       },
       "meaning": {
+        "en": "Show an access or travel ticket.",
         "fr": "Afficher un titre d’accès ou de transport."
       },
       "usage": {
+        "en": "Show an access or travel ticket.",
         "fr": "Afficher un titre d’accès ou de transport."
       },
       "keywords": {
@@ -1864,9 +1948,11 @@
         "fr": "Cône de chantier"
       },
       "meaning": {
+        "en": "Indicate a work zone.",
         "fr": "Signaler une zone en travaux."
       },
       "usage": {
+        "en": "Indicate a work zone.",
         "fr": "Signaler une zone en travaux."
       },
       "keywords": {
@@ -1900,9 +1986,11 @@
         "fr": "Feu tricolore"
       },
       "meaning": {
+        "en": "Locate a traffic light.",
         "fr": "Repérer un feu de circulation."
       },
       "usage": {
+        "en": "Locate a traffic light.",
         "fr": "Repérer un feu de circulation."
       },
       "keywords": {
@@ -1936,9 +2024,11 @@
         "fr": "Train"
       },
       "meaning": {
+        "en": "View rail departures.",
         "fr": "Consulter les départs ferroviaires."
       },
       "usage": {
+        "en": "View rail departures.",
         "fr": "Consulter les départs ferroviaires."
       },
       "keywords": {
@@ -1972,9 +2062,11 @@
         "fr": "Camion"
       },
       "meaning": {
+        "en": "Track road freight transport.",
         "fr": "Suivre un transport de fret routier."
       },
       "usage": {
+        "en": "Track road freight transport.",
         "fr": "Suivre un transport de fret routier."
       },
       "keywords": {
@@ -2004,13 +2096,15 @@
     {
       "id": "tugboat",
       "labels": {
-        "en": "Tugboat",
+        "en": "Harbor tug",
         "fr": "Remorqueur portuaire"
       },
       "meaning": {
+        "en": "Plan the assistance of a tugboat.",
         "fr": "Planifier l’assistance d’un remorqueur."
       },
       "usage": {
+        "en": "Plan the assistance of a tugboat.",
         "fr": "Planifier l’assistance d’un remorqueur."
       },
       "keywords": {
@@ -2059,9 +2153,11 @@
         "fr": "Entrepôt"
       },
       "meaning": {
+        "en": "Locate a storage site.",
         "fr": "Localiser un site de stockage."
       },
       "usage": {
+        "en": "Locate a storage site.",
         "fr": "Localiser un site de stockage."
       },
       "keywords": {
@@ -2095,9 +2191,11 @@
         "fr": "Pont-bascule"
       },
       "meaning": {
+        "en": "View a freight weighing.",
         "fr": "Consulter une pesée de fret."
       },
       "usage": {
+        "en": "View a freight weighing.",
         "fr": "Consulter une pesée de fret."
       },
       "keywords": {
@@ -2131,9 +2229,11 @@
         "fr": "Manche à air"
       },
       "meaning": {
+        "en": "Locate the visual wind indicator on the airfield.",
         "fr": "Repérer l’indicateur visuel de vent sur l’aérodrome."
       },
       "usage": {
+        "en": "Locate the visual wind indicator on the airfield.",
         "fr": "Repérer l’indicateur visuel de vent sur l’aérodrome."
       },
       "keywords": {

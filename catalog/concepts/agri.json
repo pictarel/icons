@@ -9,9 +9,11 @@
         "fr": "Grange"
       },
       "meaning": {
+        "en": "Locate a farm building.",
         "fr": "Localiser un bâtiment d’exploitation agricole."
       },
       "usage": {
+        "en": "Locate a farm building.",
         "fr": "Localiser un bâtiment d’exploitation agricole."
       },
       "keywords": {
@@ -58,9 +60,11 @@
         "fr": "Ruche"
       },
       "meaning": {
+        "en": "Locate a hive in an apiary.",
         "fr": "Localiser une ruche dans un rucher."
       },
       "usage": {
+        "en": "Locate a hive in an apiary.",
         "fr": "Localiser une ruche dans un rucher."
       },
       "keywords": {
@@ -107,9 +111,11 @@
         "fr": "Compost"
       },
       "meaning": {
+        "en": "Identify a compost bin.",
         "fr": "Identifier un bac de compostage."
       },
       "usage": {
+        "en": "Identify a compost bin.",
         "fr": "Identifier un bac de compostage."
       },
       "keywords": {
@@ -152,13 +158,15 @@
     {
       "id": "corn",
       "labels": {
-        "en": "Corn",
+        "en": "Ear of corn",
         "fr": "Épi de maïs"
       },
       "meaning": {
+        "en": "Identify a field of corn.",
         "fr": "Identifier une parcelle de maïs."
       },
       "usage": {
+        "en": "Identify a field of corn.",
         "fr": "Identifier une parcelle de maïs."
       },
       "keywords": {
@@ -201,13 +209,15 @@
     {
       "id": "field-rows",
       "labels": {
-        "en": "Field rows",
+        "en": "Crop rows",
         "fr": "Rangs de culture"
       },
       "meaning": {
+        "en": "Identify the cultivated rows of a field.",
         "fr": "Identifier les rangs cultivés d’une parcelle."
       },
       "usage": {
+        "en": "Identify the cultivated rows of a field.",
         "fr": "Identifier les rangs cultivés d’une parcelle."
       },
       "keywords": {
@@ -254,9 +264,11 @@
         "fr": "Fourche"
       },
       "meaning": {
+        "en": "Identify a tool for preparing soil.",
         "fr": "Identifier un outil de préparation du sol."
       },
       "usage": {
+        "en": "Identify a tool for preparing soil.",
         "fr": "Identifier un outil de préparation du sol."
       },
       "keywords": {
@@ -303,9 +315,11 @@
         "fr": "Silo à grains"
       },
       "meaning": {
+        "en": "Locate bulk grain storage.",
         "fr": "Localiser un stockage de céréales en vrac."
       },
       "usage": {
+        "en": "Locate bulk grain storage.",
         "fr": "Localiser un stockage de céréales en vrac."
       },
       "keywords": {
@@ -352,9 +366,11 @@
         "fr": "Serre"
       },
       "meaning": {
+        "en": "Identify a covered growing area.",
         "fr": "Identifier une zone de culture sous abri."
       },
       "usage": {
+        "en": "Identify a covered growing area.",
         "fr": "Identifier une zone de culture sous abri."
       },
       "keywords": {
@@ -401,9 +417,11 @@
         "fr": "Cagette de récolte"
       },
       "meaning": {
+        "en": "Track a portable unit of harvested produce.",
         "fr": "Suivre une unité de récolte transportable."
       },
       "usage": {
+        "en": "Track a portable unit of harvested produce.",
         "fr": "Suivre une unité de récolte transportable."
       },
       "keywords": {
@@ -450,9 +468,11 @@
         "fr": "Botte de foin"
       },
       "meaning": {
+        "en": "Count packaged forage in stock.",
         "fr": "Inventorier le fourrage conditionné."
       },
       "usage": {
+        "en": "Count packaged forage in stock.",
         "fr": "Inventorier le fourrage conditionné."
       },
       "keywords": {
@@ -499,9 +519,11 @@
         "fr": "Rayon de miel"
       },
       "meaning": {
+        "en": "Identify the combs ready for harvest.",
         "fr": "Identifier les rayons à récolter."
       },
       "usage": {
+        "en": "Identify the combs ready for harvest.",
         "fr": "Identifier les rayons à récolter."
       },
       "keywords": {
@@ -548,9 +570,11 @@
         "fr": "Irrigation"
       },
       "meaning": {
+        "en": "Schedule water supply to crops.",
         "fr": "Programmer l’apport d’eau aux cultures."
       },
       "usage": {
+        "en": "Schedule water supply to crops.",
         "fr": "Programmer l’apport d’eau aux cultures."
       },
       "keywords": {
@@ -593,13 +617,15 @@
     {
       "id": "livestock-tag",
       "labels": {
-        "en": "Livestock tag",
+        "en": "Livestock ear tag",
         "fr": "Boucle d’identification"
       },
       "meaning": {
+        "en": "Link a record to a farm animal.",
         "fr": "Associer une fiche à un animal d’élevage."
       },
       "usage": {
+        "en": "Link a record to a farm animal.",
         "fr": "Associer une fiche à un animal d’élevage."
       },
       "keywords": {
@@ -646,9 +672,11 @@
         "fr": "Bidon de lait"
       },
       "meaning": {
+        "en": "Identify a milk collection container.",
         "fr": "Identifier un contenant de collecte laitière."
       },
       "usage": {
+        "en": "Identify a milk collection container.",
         "fr": "Identifier un contenant de collecte laitière."
       },
       "keywords": {
@@ -695,9 +723,11 @@
         "fr": "Verger"
       },
       "meaning": {
+        "en": "Identify a plot of fruit trees.",
         "fr": "Identifier une parcelle d’arbres fruitiers."
       },
       "usage": {
+        "en": "Identify a plot of fruit trees.",
         "fr": "Identifier une parcelle d’arbres fruitiers."
       },
       "keywords": {
@@ -744,9 +774,11 @@
         "fr": "Pâturage"
       },
       "meaning": {
+        "en": "Identify an area used for grazing.",
         "fr": "Identifier une surface affectée au pâturage."
       },
       "usage": {
+        "en": "Identify an area used for grazing.",
         "fr": "Identifier une surface affectée au pâturage."
       },
       "keywords": {
@@ -793,9 +825,11 @@
         "fr": "Sécateur"
       },
       "meaning": {
+        "en": "Identify a tool for pruning plants.",
         "fr": "Identifier un outil de taille des végétaux."
       },
       "usage": {
+        "en": "Identify a tool for pruning plants.",
         "fr": "Identifier un outil de taille des végétaux."
       },
       "keywords": {
@@ -842,9 +876,11 @@
         "fr": "Sachet de graines"
       },
       "meaning": {
+        "en": "Reference a packaged seed lot.",
         "fr": "Référencer un lot de semences conditionnées."
       },
       "usage": {
+        "en": "Reference a packaged seed lot.",
         "fr": "Référencer un lot de semences conditionnées."
       },
       "keywords": {
@@ -889,9 +925,11 @@
         "fr": "Pelle"
       },
       "meaning": {
+        "en": "Identify a hand digging tool.",
         "fr": "Identifier un outil de terrassement manuel."
       },
       "usage": {
+        "en": "Identify a hand digging tool.",
         "fr": "Identifier un outil de terrassement manuel."
       },
       "keywords": {
@@ -934,13 +972,15 @@
     {
       "id": "soil-layers",
       "labels": {
-        "en": "Soil layers",
+        "en": "Soil horizons",
         "fr": "Horizons du sol"
       },
       "meaning": {
+        "en": "Document a soil profile.",
         "fr": "Documenter la coupe d’un sol."
       },
       "usage": {
+        "en": "Document a soil profile.",
         "fr": "Documenter la coupe d’un sol."
       },
       "keywords": {
@@ -987,9 +1027,11 @@
         "fr": "Humidité du sol"
       },
       "meaning": {
+        "en": "Read a soil moisture probe.",
         "fr": "Consulter une sonde d’humidité du sol."
       },
       "usage": {
+        "en": "Read a soil moisture probe.",
         "fr": "Consulter une sonde d’humidité du sol."
       },
       "keywords": {
@@ -1036,9 +1078,11 @@
         "fr": "Tracteur"
       },
       "meaning": {
+        "en": "Identify a farm traction vehicle.",
         "fr": "Identifier un véhicule de traction agricole."
       },
       "usage": {
+        "en": "Identify a farm traction vehicle.",
         "fr": "Identifier un véhicule de traction agricole."
       },
       "keywords": {
@@ -1085,9 +1129,11 @@
         "fr": "Arrosoir"
       },
       "meaning": {
+        "en": "Identify manual watering.",
         "fr": "Identifier l’arrosage manuel."
       },
       "usage": {
+        "en": "Identify manual watering.",
         "fr": "Identifier l’arrosage manuel."
       },
       "keywords": {
@@ -1130,13 +1176,15 @@
     {
       "id": "wheat",
       "labels": {
-        "en": "Wheat",
+        "en": "Ear of wheat",
         "fr": "Épi de blé"
       },
       "meaning": {
+        "en": "Identify a cereal crop.",
         "fr": "Identifier une culture céréalière."
       },
       "usage": {
+        "en": "Identify a cereal crop.",
         "fr": "Identifier une culture céréalière."
       },
       "keywords": {
@@ -1183,9 +1231,11 @@
         "fr": "Brouette"
       },
       "meaning": {
+        "en": "Identify the manual transport of materials.",
         "fr": "Identifier le transport manuel de matériaux."
       },
       "usage": {
+        "en": "Identify the manual transport of materials.",
         "fr": "Identifier le transport manuel de matériaux."
       },
       "keywords": {

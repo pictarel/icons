@@ -9,9 +9,11 @@
         "fr": "Bluetooth"
       },
       "meaning": {
+        "en": "Pair a compatible wireless accessory.",
         "fr": "Appairer un accessoire sans fil compatible."
       },
       "usage": {
+        "en": "Pair a compatible wireless accessory.",
         "fr": "Appairer un accessoire sans fil compatible."
       },
       "keywords": {
@@ -41,13 +43,15 @@
     {
       "id": "capslock",
       "labels": {
-        "en": "Capslock",
+        "en": "Caps lock",
         "fr": "Verrouillage majuscules"
       },
       "meaning": {
+        "en": "Indicate that caps lock is on.",
         "fr": "Signaler que le verrouillage des majuscules est actif."
       },
       "usage": {
+        "en": "Indicate that caps lock is on.",
         "fr": "Signaler que le verrouillage des majuscules est actif."
       },
       "keywords": {
@@ -77,13 +81,15 @@
     {
       "id": "computer-mouse",
       "labels": {
-        "en": "Computer mouse",
+        "en": "Mouse",
         "fr": "Souris"
       },
       "meaning": {
+        "en": "Configure a pointing device.",
         "fr": "Configurer un périphérique de pointage."
       },
       "usage": {
+        "en": "Configure a pointing device.",
         "fr": "Configurer un périphérique de pointage."
       },
       "keywords": {
@@ -113,13 +119,15 @@
     {
       "id": "cpu",
       "labels": {
-        "en": "Cpu",
+        "en": "Processor",
         "fr": "Processeur"
       },
       "meaning": {
+        "en": "Identify the computing resource of a device.",
         "fr": "Identifier la ressource de calcul d’un appareil."
       },
       "usage": {
+        "en": "Identify the computing resource of a device.",
         "fr": "Identifier la ressource de calcul d’un appareil."
       },
       "keywords": {
@@ -150,13 +158,15 @@
     {
       "id": "e-reader",
       "labels": {
-        "en": "E reader",
+        "en": "E-reader",
         "fr": "Liseuse"
       },
       "meaning": {
+        "en": "Select an electronic ink reader.",
         "fr": "Sélectionner une liseuse à encre électronique."
       },
       "usage": {
+        "en": "Select an electronic ink reader.",
         "fr": "Sélectionner une liseuse à encre électronique."
       },
       "keywords": {
@@ -190,9 +200,11 @@
         "fr": "Manette"
       },
       "meaning": {
+        "en": "Select a game controller.",
         "fr": "Sélectionner un périphérique de jeu."
       },
       "usage": {
+        "en": "Select a game controller.",
         "fr": "Sélectionner un périphérique de jeu."
       },
       "keywords": {
@@ -222,13 +234,15 @@
     {
       "id": "hard-drive",
       "labels": {
-        "en": "Hard drive",
+        "en": "Storage drive",
         "fr": "Disque de stockage"
       },
       "meaning": {
+        "en": "Identify a physical storage device.",
         "fr": "Identifier un support de stockage physique."
       },
       "usage": {
+        "en": "Identify a physical storage device.",
         "fr": "Identifier un support de stockage physique."
       },
       "keywords": {
@@ -263,9 +277,11 @@
         "fr": "Casque audio"
       },
       "meaning": {
+        "en": "Choose headphone audio output.",
         "fr": "Choisir une sortie audio au casque."
       },
       "usage": {
+        "en": "Choose headphone audio output.",
         "fr": "Choisir une sortie audio au casque."
       },
       "keywords": {
@@ -300,9 +316,11 @@
         "fr": "Clavier"
       },
       "meaning": {
+        "en": "Show the keyboard input settings.",
         "fr": "Afficher les réglages de saisie au clavier."
       },
       "usage": {
+        "en": "Show the keyboard input settings.",
         "fr": "Afficher les réglages de saisie au clavier."
       },
       "keywords": {
@@ -336,9 +354,11 @@
         "fr": "Ordinateur portable"
       },
       "meaning": {
+        "en": "Select a laptop computer.",
         "fr": "Sélectionner un ordinateur portable."
       },
       "usage": {
+        "en": "Select a laptop computer.",
         "fr": "Sélectionner un ordinateur portable."
       },
       "keywords": {
@@ -372,9 +392,11 @@
         "fr": "Microphone"
       },
       "meaning": {
+        "en": "Turn on voice input.",
         "fr": "Activer une entrée vocale."
       },
       "usage": {
+        "en": "Turn on voice input.",
         "fr": "Activer une entrée vocale."
       },
       "keywords": {
@@ -408,9 +430,11 @@
         "fr": "Moniteur"
       },
       "meaning": {
+        "en": "Choose a desktop monitor as the display format.",
         "fr": "Choisir un écran de bureau comme format d’affichage."
       },
       "usage": {
+        "en": "Choose a desktop monitor as the display format.",
         "fr": "Choisir un écran de bureau comme format d’affichage."
       },
       "keywords": {
@@ -440,13 +464,15 @@
     {
       "id": "nfc-tap",
       "labels": {
-        "en": "Nfc tap",
+        "en": "Contactless tap",
         "fr": "Lecture sans contact"
       },
       "meaning": {
+        "en": "Hold a device to a proximity reader.",
         "fr": "Présenter un appareil à un lecteur de proximité."
       },
       "usage": {
+        "en": "Hold a device to a proximity reader.",
         "fr": "Présenter un appareil à un lecteur de proximité."
       },
       "keywords": {
@@ -480,9 +506,11 @@
         "fr": "Téléphone"
       },
       "meaning": {
+        "en": "Preview an interface in phone format.",
         "fr": "Prévisualiser une interface au format téléphone."
       },
       "usage": {
+        "en": "Preview an interface in phone format.",
         "fr": "Prévisualiser une interface au format téléphone."
       },
       "keywords": {
@@ -512,13 +540,15 @@
     {
       "id": "qr-code",
       "labels": {
-        "en": "Qr code",
+        "en": "QR code",
         "fr": "Code QR"
       },
       "meaning": {
+        "en": "Identify a QR code in an interface; provide a real code for scanning.",
         "fr": "Identifier un code QR dans une interface ; fournir un vrai code pour le scan."
       },
       "usage": {
+        "en": "Identify a QR code in an interface; provide a real code for scanning.",
         "fr": "Identifier un code QR dans une interface ; fournir un vrai code pour le scan."
       },
       "keywords": {
@@ -548,13 +578,15 @@
     {
       "id": "signal-cellular",
       "labels": {
-        "en": "Signal cellular",
+        "en": "Cellular network",
         "fr": "Réseau cellulaire"
       },
       "meaning": {
+        "en": "Present the quality of a mobile network signal.",
         "fr": "Présenter la qualité d’un signal de réseau mobile."
       },
       "usage": {
+        "en": "Present the quality of a mobile network signal.",
         "fr": "Présenter la qualité d’un signal de réseau mobile."
       },
       "keywords": {
@@ -588,9 +620,11 @@
         "fr": "Montre connectée"
       },
       "meaning": {
+        "en": "Select a wrist-worn watch.",
         "fr": "Sélectionner une montre portée au poignet."
       },
       "usage": {
+        "en": "Select a wrist-worn watch.",
         "fr": "Sélectionner une montre portée au poignet."
       },
       "keywords": {
@@ -620,13 +654,15 @@
     {
       "id": "speaker-volume",
       "labels": {
-        "en": "Speaker volume",
+        "en": "Volume",
         "fr": "Volume sonore"
       },
       "meaning": {
+        "en": "Adjust the output volume.",
         "fr": "Régler le volume de sortie."
       },
       "usage": {
+        "en": "Adjust the output volume.",
         "fr": "Régler le volume de sortie."
       },
       "keywords": {
@@ -660,9 +696,11 @@
         "fr": "Tablette"
       },
       "meaning": {
+        "en": "Preview an interface in tablet format.",
         "fr": "Prévisualiser une interface au format tablette."
       },
       "usage": {
+        "en": "Preview an interface in tablet format.",
         "fr": "Prévisualiser une interface au format tablette."
       },
       "keywords": {
@@ -693,13 +731,15 @@
     {
       "id": "usb-plug",
       "labels": {
-        "en": "Usb plug",
+        "en": "USB connector",
         "fr": "Connecteur USB"
       },
       "meaning": {
+        "en": "Identify a physical USB connection.",
         "fr": "Identifier une connexion physique USB."
       },
       "usage": {
+        "en": "Identify a physical USB connection.",
         "fr": "Identifier une connexion physique USB."
       },
       "keywords": {
@@ -729,13 +769,15 @@
     {
       "id": "vibrate-push",
       "labels": {
-        "en": "Vibrate push",
+        "en": "Phone vibration",
         "fr": "Vibration du téléphone"
       },
       "meaning": {
+        "en": "Indicate a haptic notification or a device vibration.",
         "fr": "Indiquer une notification tactile ou une vibration de l’appareil."
       },
       "usage": {
+        "en": "Indicate a haptic notification or a device vibration.",
         "fr": "Indiquer une notification tactile ou une vibration de l’appareil."
       },
       "keywords": {
@@ -765,13 +807,15 @@
     {
       "id": "wifi",
       "labels": {
-        "en": "Wifi",
+        "en": "Wi-Fi network",
         "fr": "Réseau Wi-Fi"
       },
       "meaning": {
+        "en": "Show the availability of the wireless network.",
         "fr": "Afficher la disponibilité du réseau sans fil."
       },
       "usage": {
+        "en": "Show the availability of the wireless network.",
         "fr": "Afficher la disponibilité du réseau sans fil."
       },
       "keywords": {

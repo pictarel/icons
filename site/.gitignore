@@ -1,0 +1,5 @@
+.astro/
+test-results/
+playwright-report/
+screens/
+measurements.json

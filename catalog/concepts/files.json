@@ -5,13 +5,15 @@
     {
       "id": "archive-box",
       "labels": {
-        "en": "Archive box",
+        "en": "Archive",
         "fr": "Archiver"
       },
       "meaning": {
+        "en": "Remove an item from the active view while keeping it.",
         "fr": "Retirer un élément de la vue active tout en le conservant."
       },
       "usage": {
+        "en": "Remove an item from the active view while keeping it.",
         "fr": "Retirer un élément de la vue active tout en le conservant."
       },
       "keywords": {
@@ -41,13 +43,15 @@
     {
       "id": "book-docs",
       "labels": {
-        "en": "Book docs",
+        "en": "Documentation",
         "fr": "Documentation"
       },
       "meaning": {
+        "en": "Open reference documentation or a manual.",
         "fr": "Ouvrir une documentation de référence ou un manuel."
       },
       "usage": {
+        "en": "Open reference documentation or a manual.",
         "fr": "Ouvrir une documentation de référence ou un manuel."
       },
       "keywords": {
@@ -77,13 +81,15 @@
     {
       "id": "brand-palette",
       "labels": {
-        "en": "Brand palette",
+        "en": "Color palette",
         "fr": "Palette de couleurs"
       },
       "meaning": {
+        "en": "Choose the colors of a visual identity.",
         "fr": "Choisir les couleurs d’une identité visuelle."
       },
       "usage": {
+        "en": "Choose the colors of a visual identity.",
         "fr": "Choisir les couleurs d’une identité visuelle."
       },
       "keywords": {
@@ -113,13 +119,15 @@
     {
       "id": "camera-media",
       "labels": {
-        "en": "Camera media",
+        "en": "Camera",
         "fr": "Appareil photo"
       },
       "meaning": {
+        "en": "Take or request a photo.",
         "fr": "Déclencher ou demander une capture photographique."
       },
       "usage": {
+        "en": "Take or request a photo.",
         "fr": "Déclencher ou demander une capture photographique."
       },
       "keywords": {
@@ -149,13 +157,15 @@
     {
       "id": "checklist-verify",
       "labels": {
-        "en": "Checklist verify",
+        "en": "Checklist",
         "fr": "Liste de vérification"
       },
       "meaning": {
+        "en": "Go through the items of a multi-point check.",
         "fr": "Parcourir les éléments d’une vérification en plusieurs points."
       },
       "usage": {
+        "en": "Go through the items of a multi-point check.",
         "fr": "Parcourir les éléments d’une vérification en plusieurs points."
       },
       "keywords": {
@@ -189,9 +199,11 @@
         "fr": "Presse-papiers"
       },
       "meaning": {
+        "en": "Open the clipboard content.",
         "fr": "Accéder au contenu du presse-papiers."
       },
       "usage": {
+        "en": "Open the clipboard content.",
         "fr": "Accéder au contenu du presse-papiers."
       },
       "keywords": {
@@ -225,9 +237,11 @@
         "fr": "Copier"
       },
       "meaning": {
+        "en": "Copy content to the clipboard.",
         "fr": "Copier un contenu dans le presse-papiers."
       },
       "usage": {
+        "en": "Copy content to the clipboard.",
         "fr": "Copier un contenu dans le presse-papiers."
       },
       "keywords": {
@@ -261,9 +275,11 @@
         "fr": "Recadrer"
       },
       "meaning": {
+        "en": "Change the framing of an image.",
         "fr": "Modifier le cadrage d’une image."
       },
       "usage": {
+        "en": "Change the framing of an image.",
         "fr": "Modifier le cadrage d’une image."
       },
       "keywords": {
@@ -294,13 +310,15 @@
     {
       "id": "delete-trash",
       "labels": {
-        "en": "Delete trash",
+        "en": "Delete",
         "fr": "Supprimer"
       },
       "meaning": {
+        "en": "Remove an object; state in the interface whether it can be recovered.",
         "fr": "Retirer un objet ; préciser la possibilité de récupération dans l’interface."
       },
       "usage": {
+        "en": "Remove an object; state in the interface whether it can be recovered.",
         "fr": "Retirer un objet ; préciser la possibilité de récupération dans l’interface."
       },
       "keywords": {
@@ -330,13 +348,15 @@
     {
       "id": "document-file",
       "labels": {
-        "en": "Document file",
+        "en": "Document",
         "fr": "Document"
       },
       "meaning": {
+        "en": "Open a generic file.",
         "fr": "Ouvrir un fichier de type générique."
       },
       "usage": {
+        "en": "Open a generic file.",
         "fr": "Ouvrir un fichier de type générique."
       },
       "keywords": {
@@ -366,13 +386,15 @@
     {
       "id": "download-export",
       "labels": {
-        "en": "Download export",
+        "en": "Download",
         "fr": "Télécharger"
       },
       "meaning": {
+        "en": "Save a file to the user's device.",
         "fr": "Récupérer un fichier sur l’appareil de l’utilisateur."
       },
       "usage": {
+        "en": "Save a file to the user's device.",
         "fr": "Récupérer un fichier sur l’appareil de l’utilisateur."
       },
       "keywords": {
@@ -402,13 +424,15 @@
     {
       "id": "edit-pencil",
       "labels": {
-        "en": "Edit pencil",
+        "en": "Edit",
         "fr": "Modifier"
       },
       "meaning": {
+        "en": "Switch an existing object to edit mode.",
         "fr": "Passer un objet existant en mode édition."
       },
       "usage": {
+        "en": "Switch an existing object to edit mode.",
         "fr": "Passer un objet existant en mode édition."
       },
       "keywords": {
@@ -438,13 +462,15 @@
     {
       "id": "file-add",
       "labels": {
-        "en": "File add",
+        "en": "New file",
         "fr": "Créer un fichier"
       },
       "meaning": {
+        "en": "Create a blank document.",
         "fr": "Créer un document vierge."
       },
       "usage": {
+        "en": "Create a blank document.",
         "fr": "Créer un document vierge."
       },
       "keywords": {
@@ -474,13 +500,15 @@
     {
       "id": "file-zip",
       "labels": {
-        "en": "File zip",
+        "en": "Compressed archive",
         "fr": "Archive compressée"
       },
       "meaning": {
+        "en": "Identify a file that contains compressed data.",
         "fr": "Identifier un fichier contenant des données compressées."
       },
       "usage": {
+        "en": "Identify a file that contains compressed data.",
         "fr": "Identifier un fichier contenant des données compressées."
       },
       "keywords": {
@@ -511,13 +539,15 @@
     {
       "id": "folder-dossier",
       "labels": {
-        "en": "Folder dossier",
+        "en": "Folder",
         "fr": "Dossier"
       },
       "meaning": {
+        "en": "Identify a folder in a tree.",
         "fr": "Identifier un dossier dans une arborescence."
       },
       "usage": {
+        "en": "Identify a folder in a tree.",
         "fr": "Identifier un dossier dans une arborescence."
       },
       "keywords": {
@@ -547,13 +577,15 @@
     {
       "id": "folder-open",
       "labels": {
-        "en": "Folder open",
+        "en": "Open folder",
         "fr": "Dossier ouvert"
       },
       "meaning": {
+        "en": "Identify the currently open folder.",
         "fr": "Identifier le dossier actuellement ouvert."
       },
       "usage": {
+        "en": "Identify the currently open folder.",
         "fr": "Identifier le dossier actuellement ouvert."
       },
       "keywords": {
@@ -587,9 +619,11 @@
         "fr": "Image"
       },
       "meaning": {
+        "en": "Choose an existing image in a file picker.",
         "fr": "Choisir une image existante dans un sélecteur de fichiers."
       },
       "usage": {
+        "en": "Choose an existing image in a file picker.",
         "fr": "Choisir une image existante dans un sélecteur de fichiers."
       },
       "keywords": {
@@ -619,13 +653,15 @@
     {
       "id": "link-broken",
       "labels": {
-        "en": "Link broken",
+        "en": "Broken link",
         "fr": "Lien rompu"
       },
       "meaning": {
+        "en": "Indicate that a link no longer reaches its destination.",
         "fr": "Indiquer qu’un lien ne mène plus à sa destination."
       },
       "usage": {
+        "en": "Indicate that a link no longer reaches its destination.",
         "fr": "Indiquer qu’un lien ne mène plus à sa destination."
       },
       "keywords": {
@@ -655,13 +691,15 @@
     {
       "id": "link-url",
       "labels": {
-        "en": "Link url",
+        "en": "Link",
         "fr": "Lien"
       },
       "meaning": {
+        "en": "Insert or open a web address.",
         "fr": "Insérer ou ouvrir une adresse web."
       },
       "usage": {
+        "en": "Insert or open a web address.",
         "fr": "Insérer ou ouvrir une adresse web."
       },
       "keywords": {
@@ -695,9 +733,11 @@
         "fr": "Pause"
       },
       "meaning": {
+        "en": "Pause playback or a running process.",
         "fr": "Suspendre une lecture ou un traitement en cours."
       },
       "usage": {
+        "en": "Pause playback or a running process.",
         "fr": "Suspendre une lecture ou un traitement en cours."
       },
       "keywords": {
@@ -727,13 +767,15 @@
     {
       "id": "play-resume",
       "labels": {
-        "en": "Play resume",
+        "en": "Play",
         "fr": "Lecture"
       },
       "meaning": {
+        "en": "Start or resume playback or execution.",
         "fr": "Démarrer ou reprendre la lecture ou l’exécution."
       },
       "usage": {
+        "en": "Start or resume playback or execution.",
         "fr": "Démarrer ou reprendre la lecture ou l’exécution."
       },
       "keywords": {
@@ -767,9 +809,11 @@
         "fr": "Imprimer"
       },
       "meaning": {
+        "en": "Print the displayed document.",
         "fr": "Lancer l’impression du document affiché."
       },
       "usage": {
+        "en": "Print the displayed document.",
         "fr": "Lancer l’impression du document affiché."
       },
       "keywords": {
@@ -803,9 +847,11 @@
         "fr": "Enregistrer"
       },
       "meaning": {
+        "en": "Write the changes to the document.",
         "fr": "Écrire les modifications dans le document."
       },
       "usage": {
+        "en": "Write the changes to the document.",
         "fr": "Écrire les modifications dans le document."
       },
       "keywords": {
@@ -836,13 +882,15 @@
     {
       "id": "scissors",
       "labels": {
-        "en": "Scissors",
+        "en": "Cut",
         "fr": "Couper"
       },
       "meaning": {
+        "en": "Cut the selection to move it.",
         "fr": "Couper la sélection pour la déplacer."
       },
       "usage": {
+        "en": "Cut the selection to move it.",
         "fr": "Couper la sélection pour la déplacer."
       },
       "keywords": {
@@ -873,13 +921,15 @@
     {
       "id": "upload-import",
       "labels": {
-        "en": "Upload import",
+        "en": "Upload file",
         "fr": "Importer un fichier"
       },
       "meaning": {
+        "en": "Send a local file to an application.",
         "fr": "Transmettre un fichier local à une application."
       },
       "usage": {
+        "en": "Send a local file to an application.",
         "fr": "Transmettre un fichier local à une application."
       },
       "keywords": {
@@ -913,9 +963,11 @@
         "fr": "Vidéo"
       },
       "meaning": {
+        "en": "Choose to record or play a video.",
         "fr": "Choisir la capture ou la lecture d’une vidéo."
       },
       "usage": {
+        "en": "Choose to record or play a video.",
         "fr": "Choisir la capture ou la lecture d’une vidéo."
       },
       "keywords": {

@@ -9,9 +9,11 @@
         "fr": "Altitude"
       },
       "meaning": {
+        "en": "Show the height above the reference level.",
         "fr": "Afficher la hauteur au-dessus du niveau de référence."
       },
       "usage": {
+        "en": "Show the height above the reference level.",
         "fr": "Afficher la hauteur au-dessus du niveau de référence."
       },
       "keywords": {
@@ -45,9 +47,11 @@
         "fr": "Azimut"
       },
       "meaning": {
+        "en": "Read a bearing relative to north.",
         "fr": "Lire un relèvement par rapport au nord."
       },
       "usage": {
+        "en": "Read a bearing relative to north.",
         "fr": "Lire un relèvement par rapport au nord."
       },
       "keywords": {
@@ -96,9 +100,11 @@
         "fr": "Littoral"
       },
       "meaning": {
+        "en": "Show the boundary between land and sea.",
         "fr": "Afficher la limite entre terre et mer."
       },
       "usage": {
+        "en": "Show the boundary between land and sea.",
         "fr": "Afficher la limite entre terre et mer."
       },
       "keywords": {
@@ -147,9 +153,11 @@
         "fr": "Boussole"
       },
       "meaning": {
+        "en": "Orient the map to a heading.",
         "fr": "Orienter la carte selon un cap."
       },
       "usage": {
+        "en": "Orient the map to a heading.",
         "fr": "Orienter la carte selon un cap."
       },
       "keywords": {
@@ -183,9 +191,11 @@
         "fr": "Équidistance"
       },
       "meaning": {
+        "en": "Set the vertical spacing between two contour lines.",
         "fr": "Régler l’écart vertical entre deux isolignes."
       },
       "usage": {
+        "en": "Set the vertical spacing between two contour lines.",
         "fr": "Régler l’écart vertical entre deux isolignes."
       },
       "keywords": {
@@ -232,9 +242,11 @@
         "fr": "Courbes de niveau"
       },
       "meaning": {
+        "en": "Show the elevations of a terrain.",
         "fr": "Afficher les altitudes d’un terrain."
       },
       "usage": {
+        "en": "Show the elevations of a terrain.",
         "fr": "Afficher les altitudes d’un terrain."
       },
       "keywords": {
@@ -268,9 +280,11 @@
         "fr": "Carroyage"
       },
       "meaning": {
+        "en": "Overlay coordinate guides on the map.",
         "fr": "Superposer des repères de coordonnées à la carte."
       },
       "usage": {
+        "en": "Overlay coordinate guides on the map.",
         "fr": "Superposer des repères de coordonnées à la carte."
       },
       "keywords": {
@@ -315,13 +329,15 @@
     {
       "id": "crosshair-location",
       "labels": {
-        "en": "Crosshair location",
+        "en": "Center on position",
         "fr": "Centrer la position"
       },
       "meaning": {
+        "en": "Recenter the map on the current position.",
         "fr": "Recentrer la carte sur la position courante."
       },
       "usage": {
+        "en": "Recenter the map on the current position.",
         "fr": "Recentrer la carte sur la position courante."
       },
       "keywords": {
@@ -355,9 +371,11 @@
         "fr": "Profil altimétrique"
       },
       "meaning": {
+        "en": "Read the elevation change along a route.",
         "fr": "Lire le dénivelé le long d’un trajet."
       },
       "usage": {
+        "en": "Read the elevation change along a route.",
         "fr": "Lire le dénivelé le long d’un trajet."
       },
       "keywords": {
@@ -404,9 +422,11 @@
         "fr": "Carte pliée"
       },
       "meaning": {
+        "en": "Explore a base map.",
         "fr": "Explorer un fond de carte."
       },
       "usage": {
+        "en": "Explore a base map.",
         "fr": "Explorer un fond de carte."
       },
       "keywords": {
@@ -440,9 +460,11 @@
         "fr": "Géocodage"
       },
       "meaning": {
+        "en": "Convert an address into a map position.",
         "fr": "Convertir une adresse en position cartographique."
       },
       "usage": {
+        "en": "Convert an address into a map position.",
         "fr": "Convertir une adresse en position cartographique."
       },
       "keywords": {
@@ -491,9 +513,11 @@
         "fr": "Zone de géorepérage"
       },
       "meaning": {
+        "en": "Trigger an action when crossing a virtual boundary.",
         "fr": "Déclencher une action à la traversée d’une limite virtuelle."
       },
       "usage": {
+        "en": "Trigger an action when crossing a virtual boundary.",
         "fr": "Déclencher une action à la traversée d’une limite virtuelle."
       },
       "keywords": {
@@ -542,9 +566,11 @@
         "fr": "Île"
       },
       "meaning": {
+        "en": "Locate an island on a base map.",
         "fr": "Repérer une île sur un fond de carte."
       },
       "usage": {
+        "en": "Locate an island on a base map.",
         "fr": "Repérer une île sur un fond de carte."
       },
       "keywords": {
@@ -578,9 +604,11 @@
         "fr": "Isobathe"
       },
       "meaning": {
+        "en": "Show bathymetric contour lines.",
         "fr": "Afficher les courbes bathymétriques."
       },
       "usage": {
+        "en": "Show bathymetric contour lines.",
         "fr": "Afficher les courbes bathymétriques."
       },
       "keywords": {
@@ -629,9 +657,11 @@
         "fr": "Latitude"
       },
       "meaning": {
+        "en": "Read a north or south coordinate.",
         "fr": "Lire une coordonnée nord ou sud."
       },
       "usage": {
+        "en": "Read a north or south coordinate.",
         "fr": "Lire une coordonnée nord ou sud."
       },
       "keywords": {
@@ -680,9 +710,11 @@
         "fr": "Longitude"
       },
       "meaning": {
+        "en": "Read an east or west coordinate.",
         "fr": "Lire une coordonnée est ou ouest."
       },
       "usage": {
+        "en": "Read an east or west coordinate.",
         "fr": "Lire une coordonnée est ou ouest."
       },
       "keywords": {
@@ -727,13 +759,15 @@
     {
       "id": "map-boundary",
       "labels": {
-        "en": "Map boundary",
+        "en": "Territory boundary",
         "fr": "Limite de territoire"
       },
       "meaning": {
+        "en": "Delimit a geographic area.",
         "fr": "Délimiter une zone géographique."
       },
       "usage": {
+        "en": "Delimit a geographic area.",
         "fr": "Délimiter une zone géographique."
       },
       "keywords": {
@@ -767,9 +801,11 @@
         "fr": "Pont sur carte"
       },
       "meaning": {
+        "en": "Mark a crossing on a topographic map.",
         "fr": "Marquer un franchissement sur une carte topographique."
       },
       "usage": {
+        "en": "Mark a crossing on a topographic map.",
         "fr": "Marquer un franchissement sur une carte topographique."
       },
       "keywords": {
@@ -818,9 +854,11 @@
         "fr": "Légende cartographique"
       },
       "meaning": {
+        "en": "Read the meaning of map symbols.",
         "fr": "Consulter le sens des symboles de carte."
       },
       "usage": {
+        "en": "Read the meaning of map symbols.",
         "fr": "Consulter le sens des symboles de carte."
       },
       "keywords": {
@@ -865,13 +903,15 @@
     {
       "id": "map-scale-lock",
       "labels": {
-        "en": "Map scale lock",
+        "en": "Scale lock",
         "fr": "Verrouillage d’échelle"
       },
       "meaning": {
+        "en": "Keep the scale while panning.",
         "fr": "Conserver l’échelle pendant un déplacement."
       },
       "usage": {
+        "en": "Keep the scale while panning.",
         "fr": "Conserver l’échelle pendant un déplacement."
       },
       "keywords": {
@@ -920,9 +960,11 @@
         "fr": "Tuiles cartographiques"
       },
       "meaning": {
+        "en": "Identify the loading units of the base map.",
         "fr": "Identifier les unités de chargement du fond de carte."
       },
       "usage": {
+        "en": "Identify the loading units of the base map.",
         "fr": "Identifier les unités de chargement du fond de carte."
       },
       "keywords": {
@@ -971,9 +1013,11 @@
         "fr": "Montagne"
       },
       "meaning": {
+        "en": "Locate a mountain range or a high elevation.",
         "fr": "Repérer un massif ou une altitude élevée."
       },
       "usage": {
+        "en": "Locate a mountain range or a high elevation.",
         "fr": "Repérer un massif ou une altitude élevée."
       },
       "keywords": {
@@ -1007,9 +1051,11 @@
         "fr": "Flèche du nord"
       },
       "meaning": {
+        "en": "Orient a map to the north.",
         "fr": "Orienter une carte vers le nord."
       },
       "usage": {
+        "en": "Orient a map to the north.",
         "fr": "Orienter une carte vers le nord."
       },
       "keywords": {
@@ -1054,13 +1100,15 @@
     {
       "id": "river-confluence",
       "labels": {
-        "en": "River confluence",
+        "en": "Confluence",
         "fr": "Confluence"
       },
       "meaning": {
+        "en": "Mark the meeting of two watercourses.",
         "fr": "Marquer la rencontre de deux cours d’eau."
       },
       "usage": {
+        "en": "Mark the meeting of two watercourses.",
         "fr": "Marquer la rencontre de deux cours d’eau."
       },
       "keywords": {
@@ -1109,9 +1157,11 @@
         "fr": "Échelle graphique"
       },
       "meaning": {
+        "en": "Read a distance on a map.",
         "fr": "Lire une distance sur une carte."
       },
       "usage": {
+        "en": "Read a distance on a map.",
         "fr": "Lire une distance sur une carte."
       },
       "keywords": {
@@ -1160,9 +1210,11 @@
         "fr": "Repère de nivellement"
       },
       "meaning": {
+        "en": "Reference a point of known height.",
         "fr": "Référencer un point de hauteur connue."
       },
       "usage": {
+        "en": "Reference a point of known height.",
         "fr": "Référencer un point de hauteur connue."
       },
       "keywords": {
@@ -1211,9 +1263,11 @@
         "fr": "Piquet d’implantation"
       },
       "meaning": {
+        "en": "Mark a setting-out point on the ground.",
         "fr": "Matérialiser un point d’implantation sur le terrain."
       },
       "usage": {
+        "en": "Mark a setting-out point on the ground.",
         "fr": "Matérialiser un point d’implantation sur le terrain."
       },
       "keywords": {
@@ -1258,13 +1312,15 @@
     {
       "id": "swath",
       "labels": {
-        "en": "Swath",
+        "en": "Survey swath",
         "fr": "Bande de levé"
       },
       "meaning": {
+        "en": "Visualize the strip covered by one sensor pass.",
         "fr": "Visualiser la bande couverte par un passage du capteur."
       },
       "usage": {
+        "en": "Visualize the strip covered by one sensor pass.",
         "fr": "Visualiser la bande couverte par un passage du capteur."
       },
       "keywords": {
@@ -1313,9 +1369,11 @@
         "fr": "Départ de sentier"
       },
       "meaning": {
+        "en": "Locate the marked start of a trail.",
         "fr": "Localiser le départ balisé d’un sentier."
       },
       "usage": {
+        "en": "Locate the marked start of a trail.",
         "fr": "Localiser le départ balisé d’un sentier."
       },
       "keywords": {
@@ -1364,9 +1422,11 @@
         "fr": "Transect"
       },
       "meaning": {
+        "en": "Distribute observations along a survey line.",
         "fr": "Distribuer des observations le long d’une ligne de levé."
       },
       "usage": {
+        "en": "Distribute observations along a survey line.",
         "fr": "Distribuer des observations le long d’une ligne de levé."
       },
       "keywords": {
@@ -1415,9 +1475,11 @@
         "fr": "Triangulation"
       },
       "meaning": {
+        "en": "Locate a point by intersecting sightlines.",
         "fr": "Localiser un point par visées croisées."
       },
       "usage": {
+        "en": "Locate a point by intersecting sightlines.",
         "fr": "Localiser un point par visées croisées."
       },
       "keywords": {
@@ -1466,9 +1528,11 @@
         "fr": "Bassin versant"
       },
       "meaning": {
+        "en": "Delimit the flows converging on an outlet.",
         "fr": "Délimiter les écoulements convergeant vers un exutoire."
       },
       "usage": {
+        "en": "Delimit the flows converging on an outlet.",
         "fr": "Délimiter les écoulements convergeant vers un exutoire."
       },
       "keywords": {
@@ -1513,13 +1577,15 @@
     {
       "id": "waypoint",
       "labels": {
-        "en": "Waypoint",
+        "en": "GPS waypoint",
         "fr": "Point de passage GPS"
       },
       "meaning": {
+        "en": "Add an intermediate coordinate to the route.",
         "fr": "Ajouter une coordonnée intermédiaire au trajet."
       },
       "usage": {
+        "en": "Add an intermediate coordinate to the route.",
         "fr": "Ajouter une coordonnée intermédiaire au trajet."
       },
       "keywords": {

@@ -9,9 +9,11 @@
         "fr": "Amphore"
       },
       "meaning": {
+        "en": "Identify a two-handled ceramic vessel.",
         "fr": "Identifier une céramique à deux anses."
       },
       "usage": {
+        "en": "Identify a two-handled ceramic vessel.",
         "fr": "Identifier une céramique à deux anses."
       },
       "keywords": {
@@ -56,13 +58,15 @@
     {
       "id": "archaeology-trench",
       "labels": {
-        "en": "Archaeology trench",
+        "en": "Archaeological trench",
         "fr": "Sondage archéologique"
       },
       "meaning": {
+        "en": "Document an excavation unit.",
         "fr": "Documenter une unité de fouille."
       },
       "usage": {
+        "en": "Document an excavation unit.",
         "fr": "Documenter une unité de fouille."
       },
       "keywords": {
@@ -107,13 +111,15 @@
     {
       "id": "artifact-id",
       "labels": {
-        "en": "Artifact id",
+        "en": "Object inventory number",
         "fr": "Numéro d’inventaire d’œuvre"
       },
       "meaning": {
+        "en": "Link an object to its inventory reference.",
         "fr": "Associer un objet à sa référence d’inventaire."
       },
       "usage": {
+        "en": "Link an object to its inventory reference.",
         "fr": "Associer un objet à sa référence d’inventaire."
       },
       "keywords": {
@@ -162,9 +168,11 @@
         "fr": "Audioguide"
       },
       "meaning": {
+        "en": "Listen to the commentary for a work.",
         "fr": "Écouter le commentaire associé à une œuvre."
       },
       "usage": {
+        "en": "Listen to the commentary for a work.",
         "fr": "Écouter le commentaire associé à une œuvre."
       },
       "keywords": {
@@ -213,9 +221,11 @@
         "fr": "Constat d’état"
       },
       "meaning": {
+        "en": "Record the physical condition of a work.",
         "fr": "Consigner l’état matériel d’une œuvre."
       },
       "usage": {
+        "en": "Record the physical condition of a work.",
         "fr": "Consigner l’état matériel d’une œuvre."
       },
       "keywords": {
@@ -260,13 +270,15 @@
     {
       "id": "curator-tour",
       "labels": {
-        "en": "Curator tour",
+        "en": "Guided tour",
         "fr": "Visite guidée"
       },
       "meaning": {
+        "en": "Join a guided tour.",
         "fr": "Rejoindre un parcours accompagné."
       },
       "usage": {
+        "en": "Join a guided tour.",
         "fr": "Rejoindre un parcours accompagné."
       },
       "keywords": {
@@ -311,13 +323,15 @@
     {
       "id": "display-case",
       "labels": {
-        "en": "Display case",
+        "en": "Museum display case",
         "fr": "Vitrine de musée"
       },
       "meaning": {
+        "en": "Assign an object to a display case.",
         "fr": "Affecter un objet à une vitrine."
       },
       "usage": {
+        "en": "Assign an object to a display case.",
         "fr": "Affecter un objet à une vitrine."
       },
       "keywords": {
@@ -362,13 +376,15 @@
     {
       "id": "exhibit-light",
       "labels": {
-        "en": "Exhibit light",
+        "en": "Exhibition lighting",
         "fr": "Éclairage d’exposition"
       },
       "meaning": {
+        "en": "Adjust the spotlighting of a work.",
         "fr": "Régler l’éclairage ciblé d’une œuvre."
       },
       "usage": {
+        "en": "Adjust the spotlighting of a work.",
         "fr": "Régler l’éclairage ciblé d’une œuvre."
       },
       "keywords": {
@@ -413,13 +429,15 @@
     {
       "id": "exhibit-loan",
       "labels": {
-        "en": "Exhibit loan",
+        "en": "Artwork loan",
         "fr": "Prêt d’œuvre"
       },
       "meaning": {
+        "en": "Track a work on loan to an institution.",
         "fr": "Suivre une œuvre prêtée à une institution."
       },
       "usage": {
+        "en": "Track a work on loan to an institution.",
         "fr": "Suivre une œuvre prêtée à une institution."
       },
       "keywords": {
@@ -468,9 +486,11 @@
         "fr": "Bobine de cinéma"
       },
       "meaning": {
+        "en": "Catalog an analog film medium.",
         "fr": "Classer un support cinématographique analogique."
       },
       "usage": {
+        "en": "Catalog an analog film medium.",
         "fr": "Classer un support cinématographique analogique."
       },
       "keywords": {
@@ -515,13 +535,15 @@
     {
       "id": "gallery-wall",
       "labels": {
-        "en": "Gallery wall",
+        "en": "Picture hanging",
         "fr": "Accrochage"
       },
       "meaning": {
+        "en": "Arrange several works on a wall.",
         "fr": "Organiser plusieurs œuvres sur un mur."
       },
       "usage": {
+        "en": "Arrange several works on a wall.",
         "fr": "Organiser plusieurs œuvres sur un mur."
       },
       "keywords": {
@@ -570,9 +592,11 @@
         "fr": "Encrier"
       },
       "meaning": {
+        "en": "Identify a calligraphy supply.",
         "fr": "Identifier une fourniture de calligraphie."
       },
       "usage": {
+        "en": "Identify a calligraphy supply.",
         "fr": "Identifier une fourniture de calligraphie."
       },
       "keywords": {
@@ -617,13 +641,15 @@
     {
       "id": "manuscript-scroll",
       "labels": {
-        "en": "Manuscript scroll",
+        "en": "Ancient manuscript",
         "fr": "Manuscrit ancien"
       },
       "meaning": {
+        "en": "Catalog a written work on a scroll.",
         "fr": "Classer une œuvre écrite sur rouleau."
       },
       "usage": {
+        "en": "Catalog a written work on a scroll.",
         "fr": "Classer une œuvre écrite sur rouleau."
       },
       "keywords": {
@@ -672,9 +698,11 @@
         "fr": "Mosaïque"
       },
       "meaning": {
+        "en": "Catalog a decoration made of tesserae.",
         "fr": "Classer un décor formé de tesselles."
       },
       "usage": {
+        "en": "Catalog a decoration made of tesserae.",
         "fr": "Classer un décor formé de tesselles."
       },
       "keywords": {
@@ -723,9 +751,11 @@
         "fr": "Cartel d’œuvre"
       },
       "meaning": {
+        "en": "Show the title and provenance of a work.",
         "fr": "Afficher le titre et la provenance d’une œuvre."
       },
       "usage": {
+        "en": "Show the title and provenance of a work.",
         "fr": "Afficher le titre et la provenance d’une œuvre."
       },
       "keywords": {
@@ -774,9 +804,11 @@
         "fr": "Cadre d’exposition"
       },
       "meaning": {
+        "en": "Identify the physical frame of a work.",
         "fr": "Identifier l’encadrement matériel d’une œuvre."
       },
       "usage": {
+        "en": "Identify the physical frame of a work.",
         "fr": "Identifier l’encadrement matériel d’une œuvre."
       },
       "keywords": {
@@ -825,9 +857,11 @@
         "fr": "Tour de potier"
       },
       "meaning": {
+        "en": "Identify a ceramic throwing station.",
         "fr": "Identifier un poste de tournage céramique."
       },
       "usage": {
+        "en": "Identify a ceramic throwing station.",
         "fr": "Identifier un poste de tournage céramique."
       },
       "keywords": {
@@ -872,13 +906,15 @@
     {
       "id": "quill",
       "labels": {
-        "en": "Quill",
+        "en": "Quill pen",
         "fr": "Plume d’écriture"
       },
       "meaning": {
+        "en": "Identify handwriting activity.",
         "fr": "Identifier une activité d’écriture manuscrite."
       },
       "usage": {
+        "en": "Identify handwriting activity.",
         "fr": "Identifier une activité d’écriture manuscrite."
       },
       "keywords": {
@@ -923,13 +959,15 @@
     {
       "id": "sculpture-bust",
       "labels": {
-        "en": "Sculpture bust",
+        "en": "Sculpted bust",
         "fr": "Buste sculpté"
       },
       "meaning": {
+        "en": "Catalog a bust sculpture.",
         "fr": "Classer une sculpture en buste."
       },
       "usage": {
+        "en": "Catalog a bust sculpture.",
         "fr": "Classer une sculpture en buste."
       },
       "keywords": {
@@ -978,9 +1016,11 @@
         "fr": "Rideau de scène"
       },
       "meaning": {
+        "en": "Identify the performance space.",
         "fr": "Identifier l’espace de représentation."
       },
       "usage": {
+        "en": "Identify the performance space.",
         "fr": "Identifier l’espace de représentation."
       },
       "keywords": {
@@ -1029,9 +1069,11 @@
         "fr": "Vitrail"
       },
       "meaning": {
+        "en": "Identify a heritage stained-glass window.",
         "fr": "Identifier une verrière de patrimoine."
       },
       "usage": {
+        "en": "Identify a heritage stained-glass window.",
         "fr": "Identifier une verrière de patrimoine."
       },
       "keywords": {
@@ -1076,13 +1118,15 @@
     {
       "id": "statue-plinth",
       "labels": {
-        "en": "Statue plinth",
+        "en": "Sculpture plinth",
         "fr": "Socle de sculpture"
       },
       "meaning": {
+        "en": "Reference a display base.",
         "fr": "Référencer un support de présentation."
       },
       "usage": {
+        "en": "Reference a display base.",
         "fr": "Référencer un support de présentation."
       },
       "keywords": {
@@ -1127,13 +1171,15 @@
     {
       "id": "theatre-masks",
       "labels": {
-        "en": "Theatre masks",
+        "en": "Theater masks",
         "fr": "Masques de théâtre"
       },
       "meaning": {
+        "en": "Identify a theater performance.",
         "fr": "Identifier une représentation théâtrale."
       },
       "usage": {
+        "en": "Identify a theater performance.",
         "fr": "Identifier une représentation théâtrale."
       },
       "keywords": {
@@ -1180,9 +1226,11 @@
         "fr": "Cordon de visite"
       },
       "meaning": {
+        "en": "Mark a boundary of the visitor route.",
         "fr": "Matérialiser une limite du parcours de visite."
       },
       "usage": {
+        "en": "Mark a boundary of the visitor route.",
         "fr": "Matérialiser une limite du parcours de visite."
       },
       "keywords": {
@@ -1231,9 +1279,11 @@
         "fr": "Métier à tisser"
       },
       "meaning": {
+        "en": "Identify a weaving workshop.",
         "fr": "Identifier un atelier de tissage."
       },
       "usage": {
+        "en": "Identify a weaving workshop.",
         "fr": "Identifier un atelier de tissage."
       },
       "keywords": {

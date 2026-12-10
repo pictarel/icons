@@ -1,0 +1,26 @@
+---
+import Doc from '../../layouts/Doc.astro'
+import Icon from '../../components/Icon.astro'
+import { render } from 'astro:content'
+import { repoDoc } from '../../lib/repo-docs.mjs'
+import { version } from '../../lib/data.mjs'
+import { langPaths } from '../../lib/i18n.mjs'
+
+export const getStaticPaths = langPaths
+const { lang } = Astro.props
+const fr = lang === 'fr'
+const { Content, headings } = await render(await repoDoc('CHANGELOG.md'))
+---
+<Doc lang={lang} title={fr ? 'Versions' : 'Versions'} description={fr ? `Historique des versions de Pictarel, version actuelle ${version}.` : `Release history of Pictarel, current version ${version}.`}
+  path="changelog/" current="versions" headings={headings} contentLang="en" eyebrow={`${fr ? 'Version des paquets' : 'Package version'} ${version}`}>
+  <Fragment slot="before">
+    <h1 class="title">Versions</h1>
+    {fr &&<p class="notice"><Icon name="globe-language" size={18} />Le journal des modifications du dépôt est rédigé en anglais ; il est reproduit tel quel.</p>}
+  </Fragment>
+  <Content />
+</Doc>
+
+<style>
+  .title { font-size: 32px; letter-spacing: -0.02em; margin-bottom: 18px; }
+  .notice { margin-bottom: 20px; }
+</style>

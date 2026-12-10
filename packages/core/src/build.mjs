@@ -8,7 +8,7 @@ import { json, sha256 } from './hash.mjs'
 import { absolutize, mirrorX, parsePath, serialize } from './path.mjs'
 import { distributionVersion } from './registry.mjs'
 import { reactTarget } from './targets/react.mjs'
-import { targetIcons } from './targets/shared.mjs'
+import { ICON_ACCENT, ICON_BOLD, iconFlags, targetIcons } from './targets/shared.mjs'
 import { svelteTarget } from './targets/svelte.mjs'
 import { vueTarget } from './targets/vue.mjs'
 
@@ -104,18 +104,21 @@ export function buildDistribution(registry) {
       count: icons.size,
       icons: [...icons].map(([name, icon]) => {
         const concept = catalog.concepts.get(icon.concept)
-        const generated = collection.drawings.get(icon.concept)?.generated ?? {}
+        const flags = iconFlags(collection, name, icon)
         return {
           name,
           concept: icon.concept,
           variant: icon.variant,
           family: concept.family,
           labels: concept.labels,
+          meaning: concept.meaning,
+          usage: concept.usage,
           keywords: concept.keywords,
           synonyms: concept.synonyms,
           related: concept.related,
-          accent: icon.nodes.some((l) => l.tone === 'accent'),
-          bold: icon.variant === 'default' && !icon.derived && Boolean(generated.bold),
+          // Same capability flags as the framework packages: one rule for every distribution.
+          accent: Boolean(flags & ICON_ACCENT),
+          bold: Boolean(flags & ICON_BOLD),
           ...(icon.derived ? { derived: icon.derived } : {}),
           sha256: sha256(icon.master),
         }

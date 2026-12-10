@@ -1,0 +1,79 @@
+---
+// Inspector of the selected icon (Figma "Inspecteur · sélection"). Rendered for a
+// default icon at build time; the catalog script updates it on selection.
+import Icon from './Icon.astro'
+import { byName, familyById } from '../lib/data.mjs'
+import { localized, t } from '../lib/i18n.mjs'
+
+interface Props { lang: string; name: string }
+const { lang, name } = Astro.props
+const s = t(lang)
+const base = import.meta.env.BASE_URL
+const icon = byName.get(name)!
+const family = familyById.get(icon.family)!
+---
+<aside class="inspector" aria-labelledby="inspector-title" data-inspector
+  data-l-accent={s.accentLayer} data-l-mono={s.noAccent} data-l-bold={s.boldAvailable}
+  data-l-copied={s.copied} data-l-failed={s.copyFailed} data-l-copy={s.copySvg}>
+  <p class="eyebrow" data-i="family">{family.labels[lang]}</p>
+  <h2 id="inspector-title" class="title" data-i="label">{icon.labels[lang]}</h2>
+  <p class="mono name" data-i="name">{icon.name}</p>
+  <div class="specimen" data-i="specimen">
+    <Icon name={icon.name} size={72} />
+  </div>
+  <div class="row">
+    <span>{s.realSize}</span>
+    <span class="mono num">24 px</span>
+  </div>
+  <hr class="rule" />
+  <div class="row cap">
+    <span class="actual" data-i="actual"><Icon name={icon.name} size={24} /></span>
+    <span data-i="accent">{icon.accent ? s.accentLayer : s.noAccent}</span>
+    <span class="badge" data-i="bold" hidden={!icon.bold}>{s.boldAvailable}</span>
+  </div>
+  <hr class="rule" />
+  <p class="meaning" data-i="meaning">{icon.meaning[lang]}</p>
+  <div class="actions">
+    <a class="btn btn-primary" data-i="download" href={`${base}svg/${icon.name}.svg`} download={`${icon.name}.svg`}>
+      <Icon name="download-export" size={16} />{s.downloadMaster}
+    </a>
+    <button type="button" class="btn btn-quiet" data-i="copy">
+      <Icon name="copy" size={16} /><span data-copy-text>{s.copySvg}</span>
+    </button>
+    <a class="detail-link" data-i="detail" href={`${base}${localized(lang, `icon/${icon.name}/`)}`}>
+      {s.openDetail}<Icon name="arrow-right" size={16} />
+    </a>
+  </div>
+  <p class="visually-hidden" aria-live="polite" data-copy-status></p>
+</aside>
+
+<style>
+  .inspector {
+    position: sticky; top: calc(var(--header) + 16px);
+    padding: 16px 17px 22px; border: 1px solid var(--rule); border-radius: var(--radius-panel); background: var(--card);
+  }
+  .title { margin-top: 10px; font-size: 25px; letter-spacing: -0.02em; }
+  .name { margin-top: 9px; font-size: 13px; color: var(--muted); }
+  .specimen {
+    display: flex; align-items: center; justify-content: center;
+    height: 118px; margin-top: 10px; border: 1px solid var(--rule); border-radius: 3px; color: var(--ink);
+    background-color: var(--specimen);
+    background-image:
+      linear-gradient(to right, var(--rule) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--rule) 1px, transparent 1px);
+    background-size: 16px 16px; background-position: -1px -1px;
+  }
+  .row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 22px 0 12px; font-size: 14px; color: var(--muted); }
+  .row .mono { color: var(--ink); }
+  .cap { justify-content: flex-start; gap: 20px; margin: 13px 0; color: var(--ink); }
+  .actual { display: inline-flex; color: var(--ink); }
+  .badge { margin-left: auto; padding: 2px 7px; border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent); border-radius: 999px; background: color-mix(in srgb, var(--accent) 10%, transparent); color: var(--accent); font: 400 11px/1.5 var(--font-mono); }
+  .meaning { margin: 20px 0 34px; font-size: 13px; color: var(--muted); line-height: 1.5; }
+  .actions { display: grid; justify-items: start; gap: 10px; }
+  .detail-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 6px; color: var(--accent); font-size: 13px; font-weight: 600; text-decoration: none; }
+  .detail-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+  @media (max-width: 760px) {
+    .inspector { display: none; }
+  }
+</style>

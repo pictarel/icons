@@ -5,13 +5,15 @@
     {
       "id": "analytics-chart",
       "labels": {
-        "en": "Analytics chart",
+        "en": "Analytics",
         "fr": "Statistiques"
       },
       "meaning": {
+        "en": "Open an overview combining several indicators.",
         "fr": "Ouvrir une synthèse combinant plusieurs indicateurs."
       },
       "usage": {
+        "en": "Open an overview combining several indicators.",
         "fr": "Ouvrir une synthèse combinant plusieurs indicateurs."
       },
       "keywords": {
@@ -41,13 +43,15 @@
     {
       "id": "bell-curve",
       "labels": {
-        "en": "Bell curve",
+        "en": "Distribution curve",
         "fr": "Courbe de distribution"
       },
       "meaning": {
+        "en": "Examine the shape of a continuous distribution.",
         "fr": "Examiner la forme d’une distribution continue."
       },
       "usage": {
+        "en": "Examine the shape of a continuous distribution.",
         "fr": "Examiner la forme d’une distribution continue."
       },
       "keywords": {
@@ -81,9 +85,11 @@
         "fr": "Boîte à moustaches"
       },
       "meaning": {
+        "en": "Compare the median and spread of a series.",
         "fr": "Comparer médiane et dispersion d’une série."
       },
       "usage": {
+        "en": "Compare the median and spread of a series.",
         "fr": "Comparer médiane et dispersion d’une série."
       },
       "keywords": {
@@ -117,9 +123,11 @@
         "fr": "Graphique à bulles"
       },
       "meaning": {
+        "en": "Encode a third dimension as area.",
         "fr": "Encoder une troisième dimension par la surface."
       },
       "usage": {
+        "en": "Encode a third dimension as area.",
         "fr": "Encoder une troisième dimension par la surface."
       },
       "keywords": {
@@ -162,13 +170,15 @@
     {
       "id": "candlestick",
       "labels": {
-        "en": "Candlestick",
+        "en": "Candlestick chart",
         "fr": "Chandeliers financiers"
       },
       "meaning": {
+        "en": "Show the open, close and extremes of a price.",
         "fr": "Afficher ouverture, clôture et extrêmes du cours."
       },
       "usage": {
+        "en": "Show the open, close and extremes of a price.",
         "fr": "Afficher ouverture, clôture et extrêmes du cours."
       },
       "keywords": {
@@ -211,13 +221,15 @@
     {
       "id": "cell-comment",
       "labels": {
-        "en": "Cell comment",
+        "en": "Cell note",
         "fr": "Annotation de cellule"
       },
       "meaning": {
+        "en": "Attach an explanation to a value.",
         "fr": "Attacher une explication à une valeur."
       },
       "usage": {
+        "en": "Attach an explanation to a value.",
         "fr": "Attacher une explication à une valeur."
       },
       "keywords": {
@@ -264,9 +276,11 @@
         "fr": "Plage de cellules"
       },
       "meaning": {
+        "en": "Reference a contiguous range.",
         "fr": "Référencer une plage contiguë."
       },
       "usage": {
+        "en": "Reference a contiguous range.",
         "fr": "Référencer une plage contiguë."
       },
       "keywords": {
@@ -309,13 +323,15 @@
     {
       "id": "chart-line",
       "labels": {
-        "en": "Chart line",
+        "en": "Line chart",
         "fr": "Courbe de données"
       },
       "meaning": {
+        "en": "Visualize several successive measurements along an axis.",
         "fr": "Visualiser plusieurs mesures successives sur un axe."
       },
       "usage": {
+        "en": "Visualize several successive measurements along an axis.",
         "fr": "Visualiser plusieurs mesures successives sur un axe."
       },
       "keywords": {
@@ -345,13 +361,15 @@
     {
       "id": "chart-pie",
       "labels": {
-        "en": "Chart pie",
+        "en": "Pie chart",
         "fr": "Diagramme circulaire"
       },
       "meaning": {
+        "en": "Show the parts of a whole.",
         "fr": "Montrer les parts d’un ensemble."
       },
       "usage": {
+        "en": "Show the parts of a whole.",
         "fr": "Montrer les parts d’un ensemble."
       },
       "keywords": {
@@ -381,13 +399,15 @@
     {
       "id": "chart-range",
       "labels": {
-        "en": "Chart range",
+        "en": "Range chart",
         "fr": "Intervalle de valeurs"
       },
       "meaning": {
+        "en": "Compare the intervals of several series on the same axis.",
         "fr": "Comparer les intervalles de plusieurs séries sur un même axe."
       },
       "usage": {
+        "en": "Compare the intervals of several series on the same axis.",
         "fr": "Comparer les intervalles de plusieurs séries sur un même axe."
       },
       "keywords": {
@@ -418,13 +438,15 @@
     {
       "id": "chart-scatter",
       "labels": {
-        "en": "Chart scatter",
+        "en": "Scatter plot",
         "fr": "Nuage de points"
       },
       "meaning": {
+        "en": "Compare observations along two variables.",
         "fr": "Comparer des observations selon deux variables."
       },
       "usage": {
+        "en": "Compare observations along two variables.",
         "fr": "Comparer des observations selon deux variables."
       },
       "keywords": {
@@ -459,9 +481,11 @@
         "fr": "Engagement par clic"
       },
       "meaning": {
+        "en": "Present measured interactions as clicks.",
         "fr": "Présenter les interactions mesurées sous forme de clics."
       },
       "usage": {
+        "en": "Present measured interactions as clicks.",
         "fr": "Présenter les interactions mesurées sous forme de clics."
       },
       "keywords": {
@@ -495,9 +519,11 @@
         "fr": "Largeur de colonne"
       },
       "meaning": {
+        "en": "Adjust the width of a column.",
         "fr": "Ajuster la largeur d’une colonne."
       },
       "usage": {
+        "en": "Adjust the width of a column.",
         "fr": "Ajuster la largeur d’une colonne."
       },
       "keywords": {
@@ -540,13 +566,15 @@
     {
       "id": "conditional-format",
       "labels": {
-        "en": "Conditional format",
+        "en": "Conditional formatting",
         "fr": "Mise en forme conditionnelle"
       },
       "meaning": {
+        "en": "Color a cell according to its value.",
         "fr": "Colorer une cellule selon sa valeur."
       },
       "usage": {
+        "en": "Color a cell according to its value.",
         "fr": "Colorer une cellule selon sa valeur."
       },
       "keywords": {
@@ -593,9 +621,11 @@
         "fr": "Bande de confiance"
       },
       "meaning": {
+        "en": "Show the uncertainty around a trend.",
         "fr": "Afficher l’incertitude autour d’une tendance."
       },
       "usage": {
+        "en": "Show the uncertainty around a trend.",
         "fr": "Afficher l’incertitude autour d’une tendance."
       },
       "keywords": {
@@ -642,9 +672,11 @@
         "fr": "Carte de contrôle"
       },
       "meaning": {
+        "en": "Monitor a process between two control limits.",
         "fr": "Suivre un procédé entre deux limites de contrôle."
       },
       "usage": {
+        "en": "Monitor a process between two control limits.",
         "fr": "Suivre un procédé entre deux limites de contrôle."
       },
       "keywords": {
@@ -691,9 +723,11 @@
         "fr": "Corrélation"
       },
       "meaning": {
+        "en": "Examine the relationship between two measures.",
         "fr": "Examiner la relation entre deux mesures."
       },
       "usage": {
+        "en": "Examine the relationship between two measures.",
         "fr": "Examiner la relation entre deux mesures."
       },
       "keywords": {
@@ -736,13 +770,15 @@
     {
       "id": "data-join",
       "labels": {
-        "en": "Data join",
+        "en": "Join",
         "fr": "Jointure"
       },
       "meaning": {
+        "en": "Link two tables on a common key.",
         "fr": "Relier deux tables sur une clé commune."
       },
       "usage": {
+        "en": "Link two tables on a common key.",
         "fr": "Relier deux tables sur une clé commune."
       },
       "keywords": {
@@ -776,9 +812,11 @@
         "fr": "Lignage des données"
       },
       "meaning": {
+        "en": "Trace a derived value back to its sources.",
         "fr": "Remonter aux sources d’une donnée dérivée."
       },
       "usage": {
+        "en": "Trace a derived value back to its sources.",
         "fr": "Remonter aux sources d’une donnée dérivée."
       },
       "keywords": {
@@ -812,9 +850,11 @@
         "fr": "Matrice de points"
       },
       "meaning": {
+        "en": "Represent a whole as individual units.",
         "fr": "Représenter un ensemble par unités individuelles."
       },
       "usage": {
+        "en": "Represent a whole as individual units.",
         "fr": "Représenter un ensemble par unités individuelles."
       },
       "keywords": {
@@ -861,9 +901,11 @@
         "fr": "Barres d’erreur"
       },
       "meaning": {
+        "en": "Compare the intervals around estimates.",
         "fr": "Comparer les intervalles autour des estimations."
       },
       "usage": {
+        "en": "Compare the intervals around estimates.",
         "fr": "Comparer les intervalles autour des estimations."
       },
       "keywords": {
@@ -910,9 +952,11 @@
         "fr": "Recopier vers le bas"
       },
       "meaning": {
+        "en": "Copy the initial value down to the following rows.",
         "fr": "Propager la valeur initiale sur les lignes suivantes."
       },
       "usage": {
+        "en": "Copy the initial value down to the following rows.",
         "fr": "Propager la valeur initiale sur les lignes suivantes."
       },
       "keywords": {
@@ -955,13 +999,15 @@
     {
       "id": "flow-lifecycle",
       "labels": {
-        "en": "Flow lifecycle",
+        "en": "Lifecycle",
         "fr": "Cycle de vie"
       },
       "meaning": {
+        "en": "Present the successive transitions of a process.",
         "fr": "Présenter les transitions successives d’un processus."
       },
       "usage": {
+        "en": "Present the successive transitions of a process.",
         "fr": "Présenter les transitions successives d’un processus."
       },
       "keywords": {
@@ -995,9 +1041,11 @@
         "fr": "Barre de formule"
       },
       "meaning": {
+        "en": "Edit the calculation of the active cell.",
         "fr": "Éditer le calcul de la cellule active."
       },
       "usage": {
+        "en": "Edit the calculation of the active cell.",
         "fr": "Éditer le calcul de la cellule active."
       },
       "keywords": {
@@ -1040,13 +1088,15 @@
     {
       "id": "freeze-column",
       "labels": {
-        "en": "Freeze column",
+        "en": "Freeze identifier column",
         "fr": "Figer la colonne d’identification"
       },
       "meaning": {
+        "en": "Keep identifiers visible while scrolling horizontally.",
         "fr": "Maintenir les identifiants lors du défilement horizontal."
       },
       "usage": {
+        "en": "Keep identifiers visible while scrolling horizontally.",
         "fr": "Maintenir les identifiants lors du défilement horizontal."
       },
       "keywords": {
@@ -1088,13 +1138,15 @@
     {
       "id": "freeze-row",
       "labels": {
-        "en": "Freeze row",
+        "en": "Freeze header row",
         "fr": "Figer la ligne d’en-tête"
       },
       "meaning": {
+        "en": "Keep headers visible while scrolling vertically.",
         "fr": "Conserver les entêtes lors du défilement vertical."
       },
       "usage": {
+        "en": "Keep headers visible while scrolling vertically.",
         "fr": "Conserver les entêtes lors du défilement vertical."
       },
       "keywords": {
@@ -1137,13 +1189,15 @@
     {
       "id": "funnel-chart",
       "labels": {
-        "en": "Funnel chart",
+        "en": "Conversion funnel",
         "fr": "Entonnoir de conversion"
       },
       "meaning": {
+        "en": "Compare the volumes of several successive stages.",
         "fr": "Comparer les volumes de plusieurs étapes successives."
       },
       "usage": {
+        "en": "Compare the volumes of several successive stages.",
         "fr": "Comparer les volumes de plusieurs étapes successives."
       },
       "keywords": {
@@ -1177,9 +1231,11 @@
         "fr": "Regrouper les données"
       },
       "meaning": {
+        "en": "Group rows by a shared value.",
         "fr": "Créer des groupes de lignes par valeur commune."
       },
       "usage": {
+        "en": "Group rows by a shared value.",
         "fr": "Créer des groupes de lignes par valeur commune."
       },
       "keywords": {
@@ -1213,9 +1269,11 @@
         "fr": "Carte de chaleur"
       },
       "meaning": {
+        "en": "Visualize an intensity per cell.",
         "fr": "Visualiser une intensité par cellule."
       },
       "usage": {
+        "en": "Visualize an intensity per cell.",
         "fr": "Visualiser une intensité par cellule."
       },
       "keywords": {
@@ -1249,9 +1307,11 @@
         "fr": "Histogramme"
       },
       "meaning": {
+        "en": "Show a distribution in contiguous intervals.",
         "fr": "Afficher une distribution par intervalles contigus."
       },
       "usage": {
+        "en": "Show a distribution in contiguous intervals.",
         "fr": "Afficher une distribution par intervalles contigus."
       },
       "keywords": {
@@ -1285,9 +1345,11 @@
         "fr": "Insérer une colonne"
       },
       "meaning": {
+        "en": "Insert a new column.",
         "fr": "Intercaler une nouvelle colonne."
       },
       "usage": {
+        "en": "Insert a new column.",
         "fr": "Intercaler une nouvelle colonne."
       },
       "keywords": {
@@ -1334,9 +1396,11 @@
         "fr": "Insérer une ligne"
       },
       "meaning": {
+        "en": "Add a row between two records.",
         "fr": "Ajouter une ligne entre deux enregistrements."
       },
       "usage": {
+        "en": "Add a row between two records.",
         "fr": "Ajouter une ligne entre deux enregistrements."
       },
       "keywords": {
@@ -1379,13 +1443,15 @@
     {
       "id": "journal-history",
       "labels": {
-        "en": "Journal history",
+        "en": "History",
         "fr": "Historique"
       },
       "meaning": {
+        "en": "Review past events in chronological order.",
         "fr": "Consulter les événements passés dans leur ordre chronologique."
       },
       "usage": {
+        "en": "Review past events in chronological order.",
         "fr": "Consulter les événements passés dans leur ordre chronologique."
       },
       "keywords": {
@@ -1415,13 +1481,15 @@
     {
       "id": "limits-gauge",
       "labels": {
-        "en": "Limits gauge",
+        "en": "Capacity gauge",
         "fr": "Jauge de capacité"
       },
       "meaning": {
+        "en": "Show usage against a limit.",
         "fr": "Afficher une consommation par rapport à une limite."
       },
       "usage": {
+        "en": "Show usage against a limit.",
         "fr": "Afficher une consommation par rapport à une limite."
       },
       "keywords": {
@@ -1455,9 +1523,11 @@
         "fr": "Diagramme en sucettes"
       },
       "meaning": {
+        "en": "Compare categories with stems and dots.",
         "fr": "Comparer des catégories avec des tiges et des points."
       },
       "usage": {
+        "en": "Compare categories with stems and dots.",
         "fr": "Comparer des catégories avec des tiges et des points."
       },
       "keywords": {
@@ -1504,9 +1574,11 @@
         "fr": "Médiane"
       },
       "meaning": {
+        "en": "Identify the middle value of an ordered series.",
         "fr": "Identifier la valeur centrale d’une série ordonnée."
       },
       "usage": {
+        "en": "Identify the middle value of an ordered series.",
         "fr": "Identifier la valeur centrale d’une série ordonnée."
       },
       "keywords": {
@@ -1540,9 +1612,11 @@
         "fr": "Fusionner les cellules"
       },
       "meaning": {
+        "en": "Merge several cells into one.",
         "fr": "Réunir plusieurs cellules en une seule."
       },
       "usage": {
+        "en": "Merge several cells into one.",
         "fr": "Réunir plusieurs cellules en une seule."
       },
       "keywords": {
@@ -1589,9 +1663,11 @@
         "fr": "Moyenne mobile"
       },
       "meaning": {
+        "en": "Smooth a series to reveal its trend.",
         "fr": "Lisser une série pour faire apparaître sa tendance."
       },
       "usage": {
+        "en": "Smooth a series to reveal its trend.",
         "fr": "Lisser une série pour faire apparaître sa tendance."
       },
       "keywords": {
@@ -1638,9 +1714,11 @@
         "fr": "Plage nommée"
       },
       "meaning": {
+        "en": "Give a reusable name to a range.",
         "fr": "Associer un nom réutilisable à une plage."
       },
       "usage": {
+        "en": "Give a reusable name to a range.",
         "fr": "Associer un nom réutilisable à une plage."
       },
       "keywords": {
@@ -1687,9 +1765,11 @@
         "fr": "Valeur aberrante"
       },
       "meaning": {
+        "en": "Spot an observation far from the group.",
         "fr": "Repérer une observation éloignée du groupe."
       },
       "usage": {
+        "en": "Spot an observation far from the group.",
         "fr": "Repérer une observation éloignée du groupe."
       },
       "keywords": {
@@ -1736,9 +1816,11 @@
         "fr": "Coordonnées parallèles"
       },
       "meaning": {
+        "en": "Compare observations on parallel axes.",
         "fr": "Comparer des observations sur des axes parallèles."
       },
       "usage": {
+        "en": "Compare observations on parallel axes.",
         "fr": "Comparer des observations sur des axes parallèles."
       },
       "keywords": {
@@ -1785,9 +1867,11 @@
         "fr": "Diagramme de Pareto"
       },
       "meaning": {
+        "en": "Prioritize categories by their cumulative weight.",
         "fr": "Prioriser les catégories suivant leur poids cumulé."
       },
       "usage": {
+        "en": "Prioritize categories by their cumulative weight.",
         "fr": "Prioriser les catégories suivant leur poids cumulé."
       },
       "keywords": {
@@ -1834,9 +1918,11 @@
         "fr": "Tableau croisé"
       },
       "meaning": {
+        "en": "Cross two dimensions of data.",
         "fr": "Croiser deux dimensions de données."
       },
       "usage": {
+        "en": "Cross two dimensions of data.",
         "fr": "Croiser deux dimensions de données."
       },
       "keywords": {
@@ -1864,13 +1950,15 @@
     {
       "id": "polar-area",
       "labels": {
-        "en": "Polar area",
+        "en": "Polar area chart",
         "fr": "Aires polaires"
       },
       "meaning": {
+        "en": "Compare quantities by angular sector.",
         "fr": "Comparer des quantités par secteur angulaire."
       },
       "usage": {
+        "en": "Compare quantities by angular sector.",
         "fr": "Comparer des quantités par secteur angulaire."
       },
       "keywords": {
@@ -1917,9 +2005,11 @@
         "fr": "Pyramide des âges"
       },
       "meaning": {
+        "en": "Compare two populations by age group.",
         "fr": "Comparer deux populations par tranche d’âge."
       },
       "usage": {
+        "en": "Compare two populations by age group.",
         "fr": "Comparer deux populations par tranche d’âge."
       },
       "keywords": {
@@ -1962,13 +2052,15 @@
     {
       "id": "quantile-cut",
       "labels": {
-        "en": "Quantile cut",
+        "en": "Quantile threshold",
         "fr": "Seuil de quantile"
       },
       "meaning": {
+        "en": "Place a threshold in a distribution.",
         "fr": "Positionner un seuil dans une distribution."
       },
       "usage": {
+        "en": "Place a threshold in a distribution.",
         "fr": "Positionner un seuil dans une distribution."
       },
       "keywords": {
@@ -2015,9 +2107,11 @@
         "fr": "Diagramme radar"
       },
       "meaning": {
+        "en": "Compare a profile across several dimensions.",
         "fr": "Comparer un profil sur plusieurs dimensions."
       },
       "usage": {
+        "en": "Compare a profile across several dimensions.",
         "fr": "Comparer un profil sur plusieurs dimensions."
       },
       "keywords": {
@@ -2047,13 +2141,15 @@
     {
       "id": "ridgeline",
       "labels": {
-        "en": "Ridgeline",
+        "en": "Ridgeline plot",
         "fr": "Courbes de densité décalées"
       },
       "meaning": {
+        "en": "Compare the distributions of several groups.",
         "fr": "Comparer les distributions de plusieurs groupes."
       },
       "usage": {
+        "en": "Compare the distributions of several groups.",
         "fr": "Comparer les distributions de plusieurs groupes."
       },
       "keywords": {
@@ -2100,9 +2196,11 @@
         "fr": "Fenêtre glissante"
       },
       "meaning": {
+        "en": "Choose the moving horizon of a calculation.",
         "fr": "Choisir l’horizon mobile d’un calcul."
       },
       "usage": {
+        "en": "Choose the moving horizon of a calculation.",
         "fr": "Choisir l’horizon mobile d’un calcul."
       },
       "keywords": {
@@ -2149,9 +2247,11 @@
         "fr": "Hauteur de ligne"
       },
       "meaning": {
+        "en": "Change the height of rows.",
         "fr": "Modifier la hauteur des lignes."
       },
       "usage": {
+        "en": "Change the height of rows.",
         "fr": "Modifier la hauteur des lignes."
       },
       "keywords": {
@@ -2198,9 +2298,11 @@
         "fr": "Taille d’échantillon"
       },
       "meaning": {
+        "en": "Show the number of observations retained.",
         "fr": "Afficher le nombre d’observations retenues."
       },
       "usage": {
+        "en": "Show the number of observations retained.",
         "fr": "Afficher le nombre d’observations retenues."
       },
       "keywords": {
@@ -2243,13 +2345,15 @@
     {
       "id": "sankey",
       "labels": {
-        "en": "Sankey",
+        "en": "Sankey diagram",
         "fr": "Flux de Sankey"
       },
       "meaning": {
+        "en": "Compare how flows are distributed between destinations.",
         "fr": "Comparer la répartition de flux entre destinations."
       },
       "usage": {
+        "en": "Compare how flows are distributed between destinations.",
         "fr": "Comparer la répartition de flux entre destinations."
       },
       "keywords": {
@@ -2283,9 +2387,11 @@
         "fr": "Saisonnalité"
       },
       "meaning": {
+        "en": "Identify a recurring variation.",
         "fr": "Identifier une variation récurrente."
       },
       "usage": {
+        "en": "Identify a recurring variation.",
         "fr": "Identifier une variation récurrente."
       },
       "keywords": {
@@ -2332,9 +2438,11 @@
         "fr": "Diagramme de pente"
       },
       "meaning": {
+        "en": "Compare rank between two dates.",
         "fr": "Comparer le rang entre deux dates."
       },
       "usage": {
+        "en": "Compare rank between two dates.",
         "fr": "Comparer le rang entre deux dates."
       },
       "keywords": {
@@ -2377,13 +2485,15 @@
     {
       "id": "stacked-area",
       "labels": {
-        "en": "Stacked area",
+        "en": "Stacked area chart",
         "fr": "Aires empilées"
       },
       "meaning": {
+        "en": "Visualize cumulative contributions over time.",
         "fr": "Visualiser des contributions cumulées dans le temps."
       },
       "usage": {
+        "en": "Visualize cumulative contributions over time.",
         "fr": "Visualiser des contributions cumulées dans le temps."
       },
       "keywords": {
@@ -2413,13 +2523,15 @@
     {
       "id": "stacked-bars",
       "labels": {
-        "en": "Stacked bars",
+        "en": "Stacked bar chart",
         "fr": "Barres empilées"
       },
       "meaning": {
+        "en": "Read the composition of totals by category.",
         "fr": "Lire la composition de totaux par catégorie."
       },
       "usage": {
+        "en": "Read the composition of totals by category.",
         "fr": "Lire la composition de totaux par catégorie."
       },
       "keywords": {
@@ -2466,9 +2578,11 @@
         "fr": "Courbe en escalier"
       },
       "meaning": {
+        "en": "Show a constant level between two measurements.",
         "fr": "Montrer un niveau constant entre deux mesures."
       },
       "usage": {
+        "en": "Show a constant level between two measurements.",
         "fr": "Montrer un niveau constant entre deux mesures."
       },
       "keywords": {
@@ -2514,9 +2628,11 @@
         "fr": "Courbe de survie"
       },
       "meaning": {
+        "en": "Show the cumulative probability of survival.",
         "fr": "Afficher la probabilité cumulée de survie."
       },
       "usage": {
+        "en": "Show the cumulative probability of survival.",
         "fr": "Afficher la probabilité cumulée de survie."
       },
       "keywords": {
@@ -2559,13 +2675,15 @@
     {
       "id": "table",
       "labels": {
-        "en": "Table",
+        "en": "Data table",
         "fr": "Tableau de données"
       },
       "meaning": {
+        "en": "Present structured data in columns and rows.",
         "fr": "Présenter des données structurées en colonnes et lignes."
       },
       "usage": {
+        "en": "Present structured data in columns and rows.",
         "fr": "Présenter des données structurées en colonnes et lignes."
       },
       "keywords": {
@@ -2600,9 +2718,11 @@
         "fr": "Diagramme de sensibilité"
       },
       "meaning": {
+        "en": "Compare the impact of assumptions around a central point.",
         "fr": "Comparer l’impact des hypothèses autour d’un point central."
       },
       "usage": {
+        "en": "Compare the impact of assumptions around a central point.",
         "fr": "Comparer l’impact des hypothèses autour d’un point central."
       },
       "keywords": {
@@ -2649,9 +2769,11 @@
         "fr": "Transposer un tableau"
       },
       "meaning": {
+        "en": "Swap rows and columns.",
         "fr": "Échanger les lignes et les colonnes."
       },
       "usage": {
+        "en": "Swap rows and columns.",
         "fr": "Échanger les lignes et les colonnes."
       },
       "keywords": {
@@ -2698,9 +2820,11 @@
         "fr": "Carte proportionnelle"
       },
       "meaning": {
+        "en": "Compare hierarchical shares by area.",
         "fr": "Comparer des parts hiérarchisées par leur surface."
       },
       "usage": {
+        "en": "Compare hierarchical shares by area.",
         "fr": "Comparer des parts hiérarchisées par leur surface."
       },
       "keywords": {
@@ -2730,13 +2854,15 @@
     {
       "id": "trend-down",
       "labels": {
-        "en": "Trend down",
+        "en": "Downward trend",
         "fr": "Tendance en baisse"
       },
       "meaning": {
+        "en": "Indicate that the compared value is decreasing.",
         "fr": "Indiquer que la valeur comparée diminue."
       },
       "usage": {
+        "en": "Indicate that the compared value is decreasing.",
         "fr": "Indiquer que la valeur comparée diminue."
       },
       "keywords": {
@@ -2766,13 +2892,15 @@
     {
       "id": "trend-up",
       "labels": {
-        "en": "Trend up",
+        "en": "Upward trend",
         "fr": "Tendance en hausse"
       },
       "meaning": {
+        "en": "Indicate that the compared value is increasing.",
         "fr": "Indiquer que la valeur comparée augmente."
       },
       "usage": {
+        "en": "Indicate that the compared value is increasing.",
         "fr": "Indiquer que la valeur comparée augmente."
       },
       "keywords": {
@@ -2802,13 +2930,15 @@
     {
       "id": "unmerge-cells",
       "labels": {
-        "en": "Unmerge cells",
+        "en": "Unmerge cell",
         "fr": "Scinder une cellule"
       },
       "meaning": {
+        "en": "Restore a subdivision inside a cell.",
         "fr": "Rétablir une subdivision à l’intérieur d’une cellule."
       },
       "usage": {
+        "en": "Restore a subdivision inside a cell.",
         "fr": "Rétablir une subdivision à l’intérieur d’une cellule."
       },
       "keywords": {
@@ -2855,9 +2985,11 @@
         "fr": "Diagramme de Venn"
       },
       "meaning": {
+        "en": "Compare the intersections of three sets.",
         "fr": "Comparer les intersections de trois ensembles."
       },
       "usage": {
+        "en": "Compare the intersections of three sets.",
         "fr": "Comparer les intersections de trois ensembles."
       },
       "keywords": {
@@ -2891,9 +3023,11 @@
         "fr": "Diagramme en violon"
       },
       "meaning": {
+        "en": "Compare densities on either side of an axis.",
         "fr": "Comparer des densités de part et d’autre d’un axe."
       },
       "usage": {
+        "en": "Compare densities on either side of an axis.",
         "fr": "Comparer des densités de part et d’autre d’un axe."
       },
       "keywords": {
@@ -2940,9 +3074,11 @@
         "fr": "Graphique en cascade"
       },
       "meaning": {
+        "en": "Break down the changes to a total.",
         "fr": "Décomposer les variations d’un total."
       },
       "usage": {
+        "en": "Break down the changes to a total.",
         "fr": "Décomposer les variations d’un total."
       },
       "keywords": {

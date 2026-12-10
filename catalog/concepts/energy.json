@@ -9,9 +9,11 @@
         "fr": "Bassin d’aération"
       },
       "meaning": {
+        "en": "Locate aeration treatment in a plant.",
         "fr": "Localiser le traitement par aération en station."
       },
       "usage": {
+        "en": "Locate aeration treatment in a plant.",
         "fr": "Localiser le traitement par aération en station."
       },
       "keywords": {
@@ -60,9 +62,11 @@
         "fr": "Batterie"
       },
       "meaning": {
+        "en": "Show an electrical reserve.",
         "fr": "Afficher une réserve électrique."
       },
       "usage": {
+        "en": "Show an electrical reserve.",
         "fr": "Afficher une réserve électrique."
       },
       "keywords": {
@@ -96,9 +100,11 @@
         "fr": "Baie de batteries"
       },
       "meaning": {
+        "en": "Identify stationary electrical storage.",
         "fr": "Identifier un stockage électrique stationnaire."
       },
       "usage": {
+        "en": "Identify stationary electrical storage.",
         "fr": "Identifier un stockage électrique stationnaire."
       },
       "keywords": {
@@ -147,9 +153,11 @@
         "fr": "Digesteur de biogaz"
       },
       "meaning": {
+        "en": "Identify an anaerobic digestion unit on the map.",
         "fr": "Identifier une unité de méthanisation sur la carte."
       },
       "usage": {
+        "en": "Identify an anaerobic digestion unit on the map.",
         "fr": "Identifier une unité de méthanisation sur la carte."
       },
       "keywords": {
@@ -198,9 +206,11 @@
         "fr": "Noue végétalisée"
       },
       "meaning": {
+        "en": "Identify a landscaped infiltration area.",
         "fr": "Identifier une zone paysagère d’infiltration."
       },
       "usage": {
+        "en": "Identify a landscaped infiltration area.",
         "fr": "Identifier une zone paysagère d’infiltration."
       },
       "keywords": {
@@ -249,9 +259,11 @@
         "fr": "Chambre de tirage"
       },
       "meaning": {
+        "en": "Locate an access to underground cables.",
         "fr": "Repérer un accès aux câbles souterrains."
       },
       "usage": {
+        "en": "Locate an access to underground cables.",
         "fr": "Repérer un accès aux câbles souterrains."
       },
       "keywords": {
@@ -300,9 +312,11 @@
         "fr": "Borne de recharge"
       },
       "meaning": {
+        "en": "Locate a vehicle charging point.",
         "fr": "Repérer un point de recharge de véhicule."
       },
       "usage": {
+        "en": "Locate a vehicle charging point.",
         "fr": "Repérer un point de recharge de véhicule."
       },
       "keywords": {
@@ -336,9 +350,11 @@
         "fr": "Clapet antiretour"
       },
       "meaning": {
+        "en": "Identify a device that prevents fluid backflow.",
         "fr": "Identifier un organe empêchant le retour de fluide."
       },
       "usage": {
+        "en": "Identify a device that prevents fluid backflow.",
         "fr": "Identifier un organe empêchant le retour de fluide."
       },
       "keywords": {
@@ -383,13 +399,15 @@
     {
       "id": "clarifier",
       "labels": {
-        "en": "Clarifier",
+        "en": "Circular clarifier",
         "fr": "Décanteur circulaire"
       },
       "meaning": {
+        "en": "Identify a settling tank in a plant.",
         "fr": "Identifier un bassin de décantation en station."
       },
       "usage": {
+        "en": "Identify a settling tank in a plant.",
         "fr": "Identifier un bassin de décantation en station."
       },
       "keywords": {
@@ -438,9 +456,11 @@
         "fr": "Tour de refroidissement"
       },
       "meaning": {
+        "en": "Locate heat rejection equipment.",
         "fr": "Repérer un équipement d’évacuation de chaleur."
       },
       "usage": {
+        "en": "Locate heat rejection equipment.",
         "fr": "Repérer un équipement d’évacuation de chaleur."
       },
       "keywords": {
@@ -489,9 +509,11 @@
         "fr": "Armoire de distribution"
       },
       "meaning": {
+        "en": "Locate an electrical distribution cabinet.",
         "fr": "Localiser une armoire de départ électrique."
       },
       "usage": {
+        "en": "Locate an electrical distribution cabinet.",
         "fr": "Localiser une armoire de départ électrique."
       },
       "keywords": {
@@ -540,9 +562,11 @@
         "fr": "Réseau de chaleur"
       },
       "meaning": {
+        "en": "Show the heat supply to several buildings.",
         "fr": "Afficher la desserte en chaleur de plusieurs bâtiments."
       },
       "usage": {
+        "en": "Show the heat supply to several buildings.",
         "fr": "Afficher la desserte en chaleur de plusieurs bâtiments."
       },
       "keywords": {
@@ -587,13 +611,15 @@
     {
       "id": "fire",
       "labels": {
-        "en": "Fire",
+        "en": "Flame",
         "fr": "Flamme"
       },
       "meaning": {
+        "en": "Report a fire on an incident map.",
         "fr": "Signaler un foyer sur une carte d’incidents."
       },
       "usage": {
+        "en": "Report a fire on an incident map.",
         "fr": "Signaler un foyer sur une carte d’incidents."
       },
       "keywords": {
@@ -627,9 +653,11 @@
         "fr": "Borne incendie"
       },
       "meaning": {
+        "en": "Locate a fire hydrant on a plan.",
         "fr": "Repérer une prise d’eau incendie sur un plan."
       },
       "usage": {
+        "en": "Locate a fire hydrant on a plan.",
         "fr": "Repérer une prise d’eau incendie sur un plan."
       },
       "keywords": {
@@ -678,9 +706,11 @@
         "fr": "Brouillard"
       },
       "meaning": {
+        "en": "Check visibility conditions.",
         "fr": "Consulter les conditions de visibilité."
       },
       "usage": {
+        "en": "Check visibility conditions.",
         "fr": "Consulter les conditions de visibilité."
       },
       "keywords": {
@@ -714,9 +744,11 @@
         "fr": "Boucle géothermique"
       },
       "meaning": {
+        "en": "Locate a buried geothermal probe.",
         "fr": "Localiser une sonde géothermique enterrée."
       },
       "usage": {
+        "en": "Locate a buried geothermal probe.",
         "fr": "Localiser une sonde géothermique enterrée."
       },
       "keywords": {
@@ -765,9 +797,11 @@
         "fr": "Échangeur thermique"
       },
       "meaning": {
+        "en": "Identify a transfer between two thermal circuits.",
         "fr": "Identifier un transfert entre deux circuits thermiques."
       },
       "usage": {
+        "en": "Identify a transfer between two thermal circuits.",
         "fr": "Identifier un transfert entre deux circuits thermiques."
       },
       "keywords": {
@@ -812,13 +846,15 @@
     {
       "id": "hydropower",
       "labels": {
-        "en": "Hydropower",
+        "en": "Dam",
         "fr": "Barrage"
       },
       "meaning": {
+        "en": "Identify a hydroelectric structure.",
         "fr": "Identifier un ouvrage hydroélectrique."
       },
       "usage": {
+        "en": "Identify a hydroelectric structure.",
         "fr": "Identifier un ouvrage hydroélectrique."
       },
       "keywords": {
@@ -852,9 +888,11 @@
         "fr": "Feuille"
       },
       "meaning": {
+        "en": "Identify vegetation or a plant resource.",
         "fr": "Identifier la végétation ou une ressource végétale."
       },
       "usage": {
+        "en": "Identify vegetation or a plant resource.",
         "fr": "Identifier la végétation ou une ressource végétale."
       },
       "keywords": {
@@ -888,9 +926,11 @@
         "fr": "Isolateur de ligne"
       },
       "meaning": {
+        "en": "Identify a suspension insulator on a line.",
         "fr": "Identifier un isolateur de suspension sur une ligne."
       },
       "usage": {
+        "en": "Identify a suspension insulator on a line.",
         "fr": "Identifier un isolateur de suspension sur une ligne."
       },
       "keywords": {
@@ -937,9 +977,11 @@
         "fr": "Tampon de regard"
       },
       "meaning": {
+        "en": "Record an inspection access to the underground network.",
         "fr": "Recenser un accès d’inspection au réseau enterré."
       },
       "usage": {
+        "en": "Record an inspection access to the underground network.",
         "fr": "Recenser un accès d’inspection au réseau enterré."
       },
       "keywords": {
@@ -988,9 +1030,11 @@
         "fr": "Fuite de canalisation"
       },
       "meaning": {
+        "en": "Report a leak on a pipe section.",
         "fr": "Signaler une fuite sur un tronçon de canalisation."
       },
       "usage": {
+        "en": "Report a leak on a pipe section.",
         "fr": "Signaler une fuite sur un tronçon de canalisation."
       },
       "keywords": {
@@ -1039,9 +1083,11 @@
         "fr": "Réducteur de pression"
       },
       "meaning": {
+        "en": "Identify a pressure reduction on a pipe.",
         "fr": "Identifier une réduction de pression sur une conduite."
       },
       "usage": {
+        "en": "Identify a pressure reduction on a pipe.",
         "fr": "Identifier une réduction de pression sur une conduite."
       },
       "keywords": {
@@ -1090,9 +1136,11 @@
         "fr": "Pluie"
       },
       "meaning": {
+        "en": "Show forecast precipitation.",
         "fr": "Afficher des précipitations prévues."
       },
       "usage": {
+        "en": "Show forecast precipitation.",
         "fr": "Afficher des précipitations prévues."
       },
       "keywords": {
@@ -1126,9 +1174,11 @@
         "fr": "Citerne pluviale"
       },
       "meaning": {
+        "en": "Locate rainwater storage.",
         "fr": "Repérer un stockage d’eau de pluie."
       },
       "usage": {
+        "en": "Locate rainwater storage.",
         "fr": "Repérer un stockage d’eau de pluie."
       },
       "keywords": {
@@ -1177,9 +1227,11 @@
         "fr": "Recyclage"
       },
       "meaning": {
+        "en": "Identify a recycling stream.",
         "fr": "Identifier une filière de recyclage."
       },
       "usage": {
+        "en": "Identify a recycling stream.",
         "fr": "Identifier une filière de recyclage."
       },
       "keywords": {
@@ -1213,9 +1265,11 @@
         "fr": "Jeune pousse"
       },
       "meaning": {
+        "en": "Identify a germination stage.",
         "fr": "Identifier un stade de germination."
       },
       "usage": {
+        "en": "Identify a germination stage.",
         "fr": "Identifier un stade de germination."
       },
       "keywords": {
@@ -1249,9 +1303,11 @@
         "fr": "Fosse septique"
       },
       "meaning": {
+        "en": "Map an on-site sanitation system.",
         "fr": "Cartographier un équipement d’assainissement autonome."
       },
       "usage": {
+        "en": "Map an on-site sanitation system.",
         "fr": "Cartographier un équipement d’assainissement autonome."
       },
       "keywords": {
@@ -1296,13 +1352,15 @@
     {
       "id": "snowflake",
       "labels": {
-        "en": "Snowflake",
+        "en": "Snow",
         "fr": "Neige"
       },
       "meaning": {
+        "en": "Show snowy conditions.",
         "fr": "Afficher des conditions neigeuses."
       },
       "usage": {
+        "en": "Show snowy conditions.",
         "fr": "Afficher des conditions neigeuses."
       },
       "keywords": {
@@ -1336,9 +1394,11 @@
         "fr": "Panneau solaire"
       },
       "meaning": {
+        "en": "Monitor a solar installation.",
         "fr": "Suivre une installation solaire."
       },
       "usage": {
+        "en": "Monitor a solar installation.",
         "fr": "Suivre une installation solaire."
       },
       "keywords": {
@@ -1372,9 +1432,11 @@
         "fr": "Borne-fontaine"
       },
       "meaning": {
+        "en": "Locate a shared water collection point.",
         "fr": "Localiser un point de puisage collectif."
       },
       "usage": {
+        "en": "Locate a shared water collection point.",
         "fr": "Localiser un point de puisage collectif."
       },
       "keywords": {
@@ -1419,13 +1481,15 @@
     {
       "id": "storm-inlet",
       "labels": {
-        "en": "Storm inlet",
+        "en": "Storm drain inlet",
         "fr": "Avaloir de voirie"
       },
       "meaning": {
+        "en": "Locate a curbside stormwater inlet.",
         "fr": "Localiser un point de collecte des eaux pluviales en bordure."
       },
       "usage": {
+        "en": "Locate a curbside stormwater inlet.",
         "fr": "Localiser un point de collecte des eaux pluviales en bordure."
       },
       "keywords": {
@@ -1474,9 +1538,11 @@
         "fr": "Lever du soleil"
       },
       "meaning": {
+        "en": "Check the time of sunrise.",
         "fr": "Consulter l’heure du lever du soleil."
       },
       "usage": {
+        "en": "Check the time of sunrise.",
         "fr": "Consulter l’heure du lever du soleil."
       },
       "keywords": {
@@ -1506,13 +1572,15 @@
     {
       "id": "transmission-pylon",
       "labels": {
-        "en": "Transmission pylon",
+        "en": "Transmission tower",
         "fr": "Pylône haute tension"
       },
       "meaning": {
+        "en": "Locate a power transmission structure.",
         "fr": "Localiser une structure de transport électrique."
       },
       "usage": {
+        "en": "Locate a power transmission structure.",
         "fr": "Localiser une structure de transport électrique."
       },
       "keywords": {
@@ -1561,9 +1629,11 @@
         "fr": "Arbre"
       },
       "meaning": {
+        "en": "Record a tree in an inventory.",
         "fr": "Recenser un arbre dans un inventaire."
       },
       "usage": {
+        "en": "Record a tree in an inventory.",
         "fr": "Recenser un arbre dans un inventaire."
       },
       "keywords": {
@@ -1597,9 +1667,11 @@
         "fr": "Compteur d’eau"
       },
       "meaning": {
+        "en": "Read the meter of a water connection.",
         "fr": "Relever l’index d’un branchement d’eau."
       },
       "usage": {
+        "en": "Read the meter of a water connection.",
         "fr": "Relever l’index d’un branchement d’eau."
       },
       "keywords": {
@@ -1648,9 +1720,11 @@
         "fr": "Robinet"
       },
       "meaning": {
+        "en": "Locate a water supply point.",
         "fr": "Repérer un point de distribution d’eau."
       },
       "usage": {
+        "en": "Locate a water supply point.",
         "fr": "Repérer un point de distribution d’eau."
       },
       "keywords": {
@@ -1684,9 +1758,11 @@
         "fr": "Château d’eau"
       },
       "meaning": {
+        "en": "Locate an elevated reservoir of the network.",
         "fr": "Localiser un réservoir surélevé du réseau."
       },
       "usage": {
+        "en": "Locate an elevated reservoir of the network.",
         "fr": "Localiser un réservoir surélevé du réseau."
       },
       "keywords": {
@@ -1735,9 +1811,11 @@
         "fr": "Vagues"
       },
       "meaning": {
+        "en": "Show the conditions of the water surface.",
         "fr": "Afficher les conditions de surface de l’eau."
       },
       "usage": {
+        "en": "Show the conditions of the water surface.",
         "fr": "Afficher les conditions de surface de l’eau."
       },
       "keywords": {
@@ -1771,9 +1849,11 @@
         "fr": "Tête de forage"
       },
       "meaning": {
+        "en": "Locate an equipped borehole on the water network.",
         "fr": "Localiser un forage équipé sur le réseau d’eau."
       },
       "usage": {
+        "en": "Locate an equipped borehole on the water network.",
         "fr": "Localiser un forage équipé sur le réseau d’eau."
       },
       "keywords": {
@@ -1822,9 +1902,11 @@
         "fr": "Vent"
       },
       "meaning": {
+        "en": "Show a wind measurement.",
         "fr": "Afficher une mesure de vent."
       },
       "usage": {
+        "en": "Show a wind measurement.",
         "fr": "Afficher une mesure de vent."
       },
       "keywords": {
@@ -1858,9 +1940,11 @@
         "fr": "Éolienne"
       },
       "meaning": {
+        "en": "Monitor a wind installation.",
         "fr": "Suivre une installation éolienne."
       },
       "usage": {
+        "en": "Monitor a wind installation.",
         "fr": "Suivre une installation éolienne."
       },
       "keywords": {

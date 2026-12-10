@@ -1,0 +1,71 @@
+---
+import Base from '../../layouts/Base.astro'
+import Hero from '../../components/Hero.astro'
+import Catalog from '../../components/Catalog.astro'
+import Icon from '../../components/Icon.astro'
+import { contract, stats, svgContract } from '../../lib/data.mjs'
+import { fmt, langPaths, t } from '../../lib/i18n.mjs'
+
+export const getStaticPaths = langPaths
+const { lang } = Astro.props
+const s = t(lang)
+const n = (v: number) => fmt(v, lang)
+const dec = (v: number) => (lang === 'fr' ? String(v).replace('.', ',') : String(v))
+const facts = [
+  [s.about.grid, `${contract.grid} × ${contract.grid}`],
+  [s.about.stroke, dec(contract.width)],
+  [s.about.caps, lang === 'fr' ? `${contract.cap === 'square' ? 'carrés' : contract.cap} / ${contract.join === 'round' ? 'arrondies' : contract.join}` : `${contract.cap} / ${contract.join}`],
+  [s.about.live, svgContract.liveArea ? `${svgContract.liveArea.target.join('..')} · ${svgContract.liveArea.optical.join('..')}` : ''],
+  [s.about.masters, n(stats.masters)],
+  [s.about.mirrors, n(stats.icons - stats.masters)],
+  [s.about.accent, n(stats.accent)],
+  [s.about.bold, `${n(stats.bold)} · ${dec(contract.bold)}`],
+].filter(([, v]) => v)
+---
+<Base lang={lang} title={s.brand} path="" current="catalog" description={s.heroLead}>
+  <Hero lang={lang} />
+  <Catalog lang={lang} />
+  <section class="about wrap" aria-labelledby="about-title">
+    <hr class="rule" />
+    <div class="about-grid">
+      <div>
+        <h2 id="about-title">{s.about.title}</h2>
+        <p>{s.about.pictarel}</p>
+        <p>{s.about.registre}</p>
+      </div>
+      <div>
+        <p class="eyebrow">{s.about.facts}</p>
+        <dl class="facts">
+          {facts.map(([k, v]) => (<div><dt>{k}</dt><dd class="mono num">{v}</dd></div>))}
+        </dl>
+      </div>
+      <div class="sample" aria-hidden="true">
+        {[16, 20, 24, 32].map((size) => (
+          <div class="sample-row">
+            <span class="mono num">{size}</span>
+            <Icon name="shield-protection" size={size} />
+            <Icon name="payment" size={size} />
+            <Icon name="status-success--signal" size={size} />
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .about { margin-top: 72px; }
+  .about-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 4fr) minmax(0, 3fr); gap: 40px; padding-top: 28px; }
+  h2 { font-size: 23px; margin-bottom: 14px; }
+  .about-grid p + p { margin-top: 12px; }
+  .about-grid > div:first-child p { color: var(--muted); font-size: 15px; max-width: 58ch; }
+  .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; margin: 12px 0 0; }
+  .facts div { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--rule); font-size: 13px; }
+  .facts dt { color: var(--muted); }
+  .facts dd { margin: 0; }
+  .sample { display: grid; gap: 14px; align-content: start; padding: 18px; border: 1px solid var(--rule); border-radius: var(--radius-panel); background: var(--card); }
+  .sample-row { display: grid; grid-template-columns: 28px repeat(3, 40px); align-items: center; color: var(--ink); }
+  .sample-row span { font-size: 11px; color: var(--muted); }
+  @media (max-width: 1180px) { .about-grid { grid-template-columns: 1fr 1fr; } .sample { display: none; } }
+  @media (max-width: 760px) { .about-grid { grid-template-columns: 1fr; gap: 28px; } .facts { grid-template-columns: 1fr; } }
+</style>

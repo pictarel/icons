@@ -1,0 +1,113 @@
+#!/usr/bin/env node
+// Audits the built portal before it can be published anywhere:
+//   - only expected file types, no source maps;
+//   - no private project name of the historical source and no private resource
+//     (tools/audit/private-resources.mjs on every text file);
+//   - no third-party request: no external script, stylesheet, font, image or frame,
+//     no analytics or telemetry endpoint;
+//   - every SVG served as a master is byte-identical to the package distribution;
+//   - every internal link and asset resolves inside the build, under the base path.
+// Usage: node scripts/audit-build.mjs dist [--base /icons/]
+import { execFileSync } from 'node:child_process'
+import { createHash } from 'node:crypto'
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
+import { join, relative, resolve, sep } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const args = process.argv.slice(2)
+const dist = resolve(args.find((a) => !a.startsWith('--')) ?? 'dist')
+const baseArg = args.indexOf('--base')
+const base = baseArg >= 0 ? args[baseArg + 1] : process.env.PICTAREL_BASE ?? '/icons/'
+const REPO = resolve(fileURLToPath(new URL('../..', import.meta.url)))
+
+if (!existsSync(dist)) {
+  console.error(`audit: ${dist} does not exist; build first`)
+  process.exit(2)
+}
+
+const TEXT = new Set(['.html', '.css', '.js', '.json', '.svg', '.txt', '.xml'])
+const FONTS = new Set(['.woff2', '.woff'])
+const extOf = (f) => (f.match(/\.[a-z0-9]+$/i)?.[0] ?? '').toLowerCase()
+const walk = (dir) => readdirSync(dir).flatMap((name) => {
+  const p = join(dir, name)
+  return statSync(p).isDirectory() ? walk(p) : [p]
+})
+const files = walk(dist)
+const rel = (f) => relative(dist, f).split(sep).join('/')
+const findings = []
+const fail = (file, message) => findings.push(`${rel(file)}: ${message}`)
+
+// 1. File types.
+for (const f of files) {
+  const ext = extOf(f)
+  if (ext === '.map') fail(f, 'source map in the build')
+  else if (!TEXT.has(ext) && !FONTS.has(ext)) fail(f, `unexpected file type ${ext || '(none)'}`)
+}
+
+// 2. Private names and third-party requests in text files.
+const j = (...parts) => new RegExp(parts.join(''), 'i')
+const PRIVATE = [
+  ['private project name', j('\\b(', ['kad', 'ryza'].join(''), '|', ['tey', 'vane'].join(''), '|', ['scola', 'pay'].join(''), ')\\b')],
+  ['analytics or telemetry', j('(google-analytics|googletagmanager|gtag\\(|plausible\\.io|segment\\.(io|com)|mixpanel|posthog|hotjar|sentry\\.io|telemetry\\.astro)')],
+]
+// External loads: src/href of script, link, img, iframe, source; CSS url() and @import.
+// Canonical and alternate links name the site's own pages and load nothing.
+const NAVIGATION_LINKS = /<link\b[^>]*\brel="(?:canonical|alternate)"[^>]*>/gi
+const EXTERNAL_HTML = /<(script|link|img|iframe|source|video|audio|embed|object)\b[^>]*\s(?:src|href|srcset|data)=["']?(?:https?:)?\/\//i
+const EXTERNAL_CSS = /(?:url\(\s*["']?|@import\s+["']?)(?:https?:)?\/\//i
+const EXTERNAL_JS = /\b(?:fetch|import|sendBeacon|XMLHttpRequest)\s*\(\s*["'`](?:https?:)?\/\//i
+const textFiles = files.filter((f) => TEXT.has(extOf(f)))
+for (const f of textFiles) {
+  const text = readFileSync(f, 'utf8')
+  for (const [label, re] of PRIVATE) if (re.test(text)) fail(f, label)
+  const ext = extOf(f)
+  if (ext === '.html' && EXTERNAL_HTML.test(text.replace(NAVIGATION_LINKS, ''))) fail(f, 'loads a third-party resource')
+  if ((ext === '.css' || ext === '.html') && EXTERNAL_CSS.test(text)) fail(f, 'CSS loads a third-party resource')
+  if ((ext === '.js' || ext === '.html') && EXTERNAL_JS.test(text)) fail(f, 'script requests a third-party URL')
+}
+
+// 3. The repository scanner on every text file of the build.
+try {
+  execFileSync(process.execPath, [join(REPO, 'tools/audit/private-resources.mjs'), ...textFiles], { stdio: 'pipe', encoding: 'utf8' })
+} catch (error) {
+  for (const line of String(error.stderr ?? '').split('\n').filter(Boolean)) findings.push(`private-resources: ${line.replace(dist + sep, '')}`)
+}
+
+// 4. Masters served by the portal equal the distribution.
+const { buildDistribution, loadRegistry } = await import(join(REPO, 'packages/core/src/index.mjs'))
+const distribution = buildDistribution(loadRegistry())
+const masters = [...distribution.keys()].filter((k) => /^registre\/svg\/[^/]+\.svg$/.test(k))
+const sha = (s) => createHash('sha256').update(s).digest('hex')
+let checked = 0
+for (const key of masters) {
+  const name = key.slice('registre/svg/'.length)
+  const served = join(dist, 'svg', name)
+  if (!existsSync(served)) { findings.push(`svg/${name}: master missing from the build`); continue }
+  if (sha(readFileSync(served, 'utf8')) !== sha(distribution.get(key))) findings.push(`svg/${name}: differs from the distribution master`)
+  checked++
+}
+
+// 5. Internal links and assets resolve.
+const ATTR = /\s(?:href|src)="([^"#?]+)[^"]*"/g
+let links = 0
+const missing = new Set()
+for (const f of files.filter((x) => extOf(x) === '.html')) {
+  // Code samples are text, not links of the portal.
+  const html = readFileSync(f, 'utf8').replace(/<pre[\s\S]*?<\/pre>/g, '')
+  for (const [, url] of html.matchAll(ATTR)) {
+    if (/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(url)) continue
+    if (!url.startsWith('/')) continue
+    links++
+    if (!url.startsWith(base)) { missing.add(`${rel(f)} -> ${url} (outside base ${base})`); continue }
+    const target = join(dist, decodeURIComponent(url.slice(base.length)))
+    const ok = url.endsWith('/') ? existsSync(join(target, 'index.html')) : existsSync(target)
+    if (!ok) missing.add(`${rel(f)} -> ${url}`)
+  }
+}
+for (const m of [...missing].slice(0, 50)) findings.push(`broken link: ${m}`)
+if (missing.size > 50) findings.push(`... and ${missing.size - 50} more broken links`)
+
+for (const f of findings) console.error(f)
+const summary = `${files.length} files, ${textFiles.length} scanned, ${checked} masters identical, ${links} internal links (base ${base})`
+console.log(findings.length ? `FAILED: ${findings.length} finding(s); ${summary}` : `OK: ${summary}`)
+process.exit(findings.length ? 1 : 0)

@@ -5,13 +5,15 @@
     {
       "id": "api-version",
       "labels": {
-        "en": "Api version",
+        "en": "API version",
         "fr": "Version d’API"
       },
       "meaning": {
+        "en": "Choose the revision of a programming interface.",
         "fr": "Choisir la révision d’une interface de programmation."
       },
       "usage": {
+        "en": "Choose the revision of a programming interface.",
         "fr": "Choisir la révision d’une interface de programmation."
       },
       "keywords": {
@@ -45,9 +47,11 @@
         "fr": "Banc de performance"
       },
       "meaning": {
+        "en": "Measure the time of a reference run.",
         "fr": "Mesurer le temps d’une exécution de référence."
       },
       "usage": {
+        "en": "Measure the time of a reference run.",
         "fr": "Mesurer le temps d’une exécution de référence."
       },
       "keywords": {
@@ -94,9 +98,11 @@
         "fr": "Fichier binaire"
       },
       "meaning": {
+        "en": "Identify a binary resource in a project.",
         "fr": "Identifier une ressource binaire dans un projet."
       },
       "usage": {
+        "en": "Identify a binary resource in a project.",
         "fr": "Identifier une ressource binaire dans un projet."
       },
       "keywords": {
@@ -130,9 +136,11 @@
         "fr": "Tas binaire"
       },
       "meaning": {
+        "en": "Explore a priority queue stored as a heap.",
         "fr": "Explorer une file de priorité stockée en tas."
       },
       "usage": {
+        "en": "Explore a priority queue stored as a heap.",
         "fr": "Explorer une file de priorité stockée en tas."
       },
       "keywords": {
@@ -179,9 +187,11 @@
         "fr": "Graphe biparti"
       },
       "meaning": {
+        "en": "Show the relationships between two populations.",
         "fr": "Montrer les relations entre deux populations."
       },
       "usage": {
+        "en": "Show the relationships between two populations.",
         "fr": "Montrer les relations entre deux populations."
       },
       "keywords": {
@@ -228,9 +238,11 @@
         "fr": "Point d’arrêt"
       },
       "meaning": {
+        "en": "Mark a line where the debugger pauses.",
         "fr": "Marquer une ligne où suspendre le débogueur."
       },
       "usage": {
+        "en": "Mark a line where the debugger pauses.",
         "fr": "Marquer une ligne où suspendre le débogueur."
       },
       "keywords": {
@@ -260,13 +272,15 @@
     {
       "id": "browser-page",
       "labels": {
-        "en": "Browser page",
+        "en": "Web page",
         "fr": "Page web"
       },
       "meaning": {
+        "en": "Identify a page open in a browser.",
         "fr": "Identifier une page ouverte dans un navigateur."
       },
       "usage": {
+        "en": "Identify a page open in a browser.",
         "fr": "Identifier une page ouverte dans un navigateur."
       },
       "keywords": {
@@ -296,13 +310,15 @@
     {
       "id": "bug",
       "labels": {
-        "en": "Bug",
+        "en": "Software bug",
         "fr": "Anomalie logicielle"
       },
       "meaning": {
+        "en": "Report a reproducible defect in software.",
         "fr": "Signaler un défaut reproductible dans un logiciel."
       },
       "usage": {
+        "en": "Report a reproducible defect in software.",
         "fr": "Signaler un défaut reproductible dans un logiciel."
       },
       "keywords": {
@@ -336,9 +352,11 @@
         "fr": "Artefact de build"
       },
       "meaning": {
+        "en": "View the files produced by a build.",
         "fr": "Consulter les fichiers produits par une construction."
       },
       "usage": {
+        "en": "View the files produced by a build.",
         "fr": "Consulter les fichiers produits par une construction."
       },
       "keywords": {
@@ -385,9 +403,11 @@
         "fr": "Pile d’appels"
       },
       "meaning": {
+        "en": "Inspect the sequence of active calls.",
         "fr": "Inspecter la suite des appels actifs."
       },
       "usage": {
+        "en": "Inspect the sequence of active calls.",
         "fr": "Inspecter la suite des appels actifs."
       },
       "keywords": {
@@ -430,13 +450,15 @@
     {
       "id": "code-api",
       "labels": {
-        "en": "Code api",
+        "en": "Code and API",
         "fr": "Code et API"
       },
       "meaning": {
+        "en": "Present code or open the reference of an API.",
         "fr": "Présenter du code ou accéder à la référence d’une API."
       },
       "usage": {
+        "en": "Present code or open the reference of an API.",
         "fr": "Présenter du code ou accéder à la référence d’une API."
       },
       "keywords": {
@@ -470,9 +492,11 @@
         "fr": "Couverture de code"
       },
       "meaning": {
+        "en": "Compare covered and uncovered lines.",
         "fr": "Comparer les lignes exercées et non exercées."
       },
       "usage": {
+        "en": "Compare covered and uncovered lines.",
         "fr": "Comparer les lignes exercées et non exercées."
       },
       "keywords": {
@@ -515,13 +539,15 @@
     {
       "id": "code-file",
       "labels": {
-        "en": "Code file",
+        "en": "Source file",
         "fr": "Fichier source"
       },
       "meaning": {
+        "en": "Identify a file that contains code.",
         "fr": "Identifier un fichier qui contient du code."
       },
       "usage": {
+        "en": "Identify a file that contains code.",
         "fr": "Identifier un fichier qui contient du code."
       },
       "keywords": {
@@ -551,13 +577,15 @@
     {
       "id": "code-fold",
       "labels": {
-        "en": "Code fold",
+        "en": "Fold block",
         "fr": "Replier un bloc"
       },
       "meaning": {
+        "en": "Hide the body of a block in the editor.",
         "fr": "Masquer le corps d’un bloc dans l’éditeur."
       },
       "usage": {
+        "en": "Hide the body of a block in the editor.",
         "fr": "Masquer le corps d’un bloc dans l’éditeur."
       },
       "keywords": {
@@ -600,13 +628,15 @@
     {
       "id": "code-fork",
       "labels": {
-        "en": "Code fork",
+        "en": "Repository fork",
         "fr": "Fourche de dépôt"
       },
       "meaning": {
+        "en": "Create an independent development copy.",
         "fr": "Créer une copie de développement indépendante."
       },
       "usage": {
+        "en": "Create an independent development copy.",
         "fr": "Créer une copie de développement indépendante."
       },
       "keywords": {
@@ -636,13 +666,15 @@
     {
       "id": "code-indent",
       "labels": {
-        "en": "Code indent",
+        "en": "Indent",
         "fr": "Indenter"
       },
       "meaning": {
+        "en": "Increase the indentation of a block of code.",
         "fr": "Augmenter le retrait d’un bloc de code."
       },
       "usage": {
+        "en": "Increase the indentation of a block of code.",
         "fr": "Augmenter le retrait d’un bloc de code."
       },
       "keywords": {
@@ -672,13 +704,15 @@
     {
       "id": "code-library",
       "labels": {
-        "en": "Code library",
+        "en": "Software library",
         "fr": "Bibliothèque logicielle"
       },
       "meaning": {
+        "en": "Browse reusable libraries.",
         "fr": "Parcourir des bibliothèques réutilisables."
       },
       "usage": {
+        "en": "Browse reusable libraries.",
         "fr": "Parcourir des bibliothèques réutilisables."
       },
       "keywords": {
@@ -712,9 +746,11 @@
         "fr": "Relecture de code"
       },
       "meaning": {
+        "en": "Review a change before approval.",
         "fr": "Examiner une modification avant approbation."
       },
       "usage": {
+        "en": "Review a change before approval.",
         "fr": "Examiner une modification avant approbation."
       },
       "keywords": {
@@ -761,9 +797,11 @@
         "fr": "Compilateur"
       },
       "meaning": {
+        "en": "Turn a source unit into compiled output.",
         "fr": "Transformer une unité source en sortie compilée."
       },
       "usage": {
+        "en": "Turn a source unit into compiled output.",
         "fr": "Transformer une unité source en sortie compilée."
       },
       "keywords": {
@@ -810,9 +848,11 @@
         "fr": "Graphe de dépendances"
       },
       "meaning": {
+        "en": "Identify direct and transitive dependencies.",
         "fr": "Repérer les dépendances directes et transitives."
       },
       "usage": {
+        "en": "Identify direct and transitive dependencies.",
         "fr": "Repérer les dépendances directes et transitives."
       },
       "keywords": {
@@ -842,13 +882,15 @@
     {
       "id": "diff",
       "labels": {
-        "en": "Diff",
+        "en": "Version diff",
         "fr": "Différence de versions"
       },
       "meaning": {
+        "en": "Compare additions and deletions between two versions.",
         "fr": "Comparer ajouts et suppressions entre deux versions."
       },
       "usage": {
+        "en": "Compare additions and deletions between two versions.",
         "fr": "Comparer ajouts et suppressions entre deux versions."
       },
       "keywords": {
@@ -882,9 +924,11 @@
         "fr": "Cycle orienté"
       },
       "meaning": {
+        "en": "Show a directed circular dependency.",
         "fr": "Montrer une dépendance circulaire orientée."
       },
       "usage": {
+        "en": "Show a directed circular dependency.",
         "fr": "Montrer une dépendance circulaire orientée."
       },
       "keywords": {
@@ -931,9 +975,11 @@
         "fr": "Recherche dichotomique Git"
       },
       "meaning": {
+        "en": "Find a change by successive halving.",
         "fr": "Localiser un changement par divisions successives."
       },
       "usage": {
+        "en": "Find a change by successive halving.",
         "fr": "Localiser un changement par divisions successives."
       },
       "keywords": {
@@ -976,13 +1022,15 @@
     {
       "id": "git-blame",
       "labels": {
-        "en": "Git blame",
+        "en": "Line attribution",
         "fr": "Attribution des lignes"
       },
       "meaning": {
+        "en": "Identify the author of the last change to a line.",
         "fr": "Identifier l’auteur du dernier changement d’une ligne."
       },
       "usage": {
+        "en": "Identify the author of the last change to a line.",
         "fr": "Identifier l’auteur du dernier changement d’une ligne."
       },
       "keywords": {
@@ -1029,9 +1077,11 @@
         "fr": "Branche Git"
       },
       "meaning": {
+        "en": "Identify a development branch.",
         "fr": "Identifier une branche de développement."
       },
       "usage": {
+        "en": "Identify a development branch.",
         "fr": "Identifier une branche de développement."
       },
       "keywords": {
@@ -1061,13 +1111,15 @@
     {
       "id": "git-cherry-pick",
       "labels": {
-        "en": "Git cherry pick",
+        "en": "Cherry-pick commit",
         "fr": "Sélection de commit"
       },
       "meaning": {
+        "en": "Apply a chosen commit to another branch.",
         "fr": "Appliquer un commit choisi sur une autre branche."
       },
       "usage": {
+        "en": "Apply a chosen commit to another branch.",
         "fr": "Appliquer un commit choisi sur une autre branche."
       },
       "keywords": {
@@ -1114,9 +1166,11 @@
         "fr": "Commit Git"
       },
       "meaning": {
+        "en": "Identify a specific revision in a Git history.",
         "fr": "Identifier une révision précise dans un historique Git."
       },
       "usage": {
+        "en": "Identify a specific revision in a Git history.",
         "fr": "Identifier une révision précise dans un historique Git."
       },
       "keywords": {
@@ -1147,13 +1201,15 @@
     {
       "id": "git-conflict",
       "labels": {
-        "en": "Git conflict",
+        "en": "Merge conflict",
         "fr": "Conflit de fusion"
       },
       "meaning": {
+        "en": "Show a divergence to resolve.",
         "fr": "Afficher une divergence à résoudre."
       },
       "usage": {
+        "en": "Show a divergence to resolve.",
         "fr": "Afficher une divergence à résoudre."
       },
       "keywords": {
@@ -1196,13 +1252,15 @@
     {
       "id": "git-merge",
       "labels": {
-        "en": "Git merge",
+        "en": "Merge branches",
         "fr": "Fusionner des branches"
       },
       "meaning": {
+        "en": "Join two development branches.",
         "fr": "Réunir deux branches de développement."
       },
       "usage": {
+        "en": "Join two development branches.",
         "fr": "Réunir deux branches de développement."
       },
       "keywords": {
@@ -1233,13 +1291,15 @@
     {
       "id": "git-rebase",
       "labels": {
-        "en": "Git rebase",
+        "en": "Rebase",
         "fr": "Rebasage"
       },
       "meaning": {
+        "en": "Replay changes onto a new base.",
         "fr": "Rejouer les changements sur une nouvelle base."
       },
       "usage": {
+        "en": "Replay changes onto a new base.",
         "fr": "Rejouer les changements sur une nouvelle base."
       },
       "keywords": {
@@ -1286,9 +1346,11 @@
         "fr": "Mise en réserve Git"
       },
       "meaning": {
+        "en": "Set local work aside temporarily.",
         "fr": "Mettre temporairement de côté un travail local."
       },
       "usage": {
+        "en": "Set local work aside temporarily.",
         "fr": "Mettre temporairement de côté un travail local."
       },
       "keywords": {
@@ -1331,13 +1393,15 @@
     {
       "id": "git-tag",
       "labels": {
-        "en": "Git tag",
+        "en": "Version tag",
         "fr": "Étiquette de version"
       },
       "meaning": {
+        "en": "Attach a stable name to a commit.",
         "fr": "Rattacher un nom stable à un commit."
       },
       "usage": {
+        "en": "Attach a stable name to a commit.",
         "fr": "Rattacher un nom stable à un commit."
       },
       "keywords": {
@@ -1384,9 +1448,11 @@
         "fr": "Chemin de graphe"
       },
       "meaning": {
+        "en": "Follow a path between two vertices.",
         "fr": "Suivre un chemin entre deux sommets."
       },
       "usage": {
+        "en": "Follow a path between two vertices.",
         "fr": "Suivre un chemin entre deux sommets."
       },
       "keywords": {
@@ -1429,13 +1495,15 @@
     {
       "id": "hash-reference",
       "labels": {
-        "en": "Hash reference",
+        "en": "Identifier",
         "fr": "Identifiant"
       },
       "meaning": {
+        "en": "Prefix the readable identifier of an object.",
         "fr": "Préfixer l’identifiant lisible d’un objet."
       },
       "usage": {
+        "en": "Prefix the readable identifier of an object.",
         "fr": "Préfixer l’identifiant lisible d’un objet."
       },
       "keywords": {
@@ -1465,13 +1533,15 @@
     {
       "id": "isolated-node",
       "labels": {
-        "en": "Isolated node",
+        "en": "Isolated vertex",
         "fr": "Sommet isolé"
       },
       "meaning": {
+        "en": "Find a vertex with no edge.",
         "fr": "Trouver un sommet dépourvu de liaison."
       },
       "usage": {
+        "en": "Find a vertex with no edge.",
         "fr": "Trouver un sommet dépourvu de liaison."
       },
       "keywords": {
@@ -1514,13 +1584,15 @@
     {
       "id": "json-brackets",
       "labels": {
-        "en": "Json brackets",
+        "en": "JSON structure",
         "fr": "Structure JSON"
       },
       "meaning": {
+        "en": "Identify data or an example in JSON format.",
         "fr": "Identifier une donnée ou un exemple au format JSON."
       },
       "usage": {
+        "en": "Identify data or an example in JSON format.",
         "fr": "Identifier une donnée ou un exemple au format JSON."
       },
       "keywords": {
@@ -1550,13 +1622,15 @@
     {
       "id": "layers-stack",
       "labels": {
-        "en": "Layers stack",
+        "en": "Layers",
         "fr": "Couches"
       },
       "meaning": {
+        "en": "Show layers or architecture levels.",
         "fr": "Afficher des couches ou des niveaux d’architecture."
       },
       "usage": {
+        "en": "Show layers or architecture levels.",
         "fr": "Afficher des couches ou des niveaux d’architecture."
       },
       "keywords": {
@@ -1590,9 +1664,11 @@
         "fr": "Liste chaînée"
       },
       "meaning": {
+        "en": "Walk the ordered nodes of a list.",
         "fr": "Parcourir les maillons ordonnés d’une liste."
       },
       "usage": {
+        "en": "Walk the ordered nodes of a list.",
         "fr": "Parcourir les maillons ordonnés d’une liste."
       },
       "keywords": {
@@ -1639,9 +1715,11 @@
         "fr": "Éditeur de liens"
       },
       "meaning": {
+        "en": "Assemble object files into an executable.",
         "fr": "Assembler des objets en un exécutable."
       },
       "usage": {
+        "en": "Assemble object files into an executable.",
         "fr": "Assembler des objets en un exécutable."
       },
       "keywords": {
@@ -1684,13 +1762,15 @@
     {
       "id": "package-lock",
       "labels": {
-        "en": "Package lock",
+        "en": "Dependency lockfile",
         "fr": "Verrou de dépendances"
       },
       "meaning": {
+        "en": "View the resolved and pinned versions.",
         "fr": "Consulter les versions résolues et figées."
       },
       "usage": {
+        "en": "View the resolved and pinned versions.",
         "fr": "Consulter les versions résolues et figées."
       },
       "keywords": {
@@ -1736,9 +1816,11 @@
         "fr": "Registre de paquets"
       },
       "meaning": {
+        "en": "Browse the published versions of packages.",
         "fr": "Parcourir les versions distribuées de paquets."
       },
       "usage": {
+        "en": "Browse the published versions of packages.",
         "fr": "Parcourir les versions distribuées de paquets."
       },
       "keywords": {
@@ -1768,13 +1850,15 @@
     {
       "id": "pipeline",
       "labels": {
-        "en": "Pipeline",
+        "en": "Processing pipeline",
         "fr": "Pipeline de traitement"
       },
       "meaning": {
+        "en": "Show the runnable stages of a pipeline.",
         "fr": "Afficher les étapes exécutables d’un pipeline."
       },
       "usage": {
+        "en": "Show the runnable stages of a pipeline.",
         "fr": "Afficher les étapes exécutables d’un pipeline."
       },
       "keywords": {
@@ -1804,13 +1888,15 @@
     {
       "id": "plugin-extension",
       "labels": {
-        "en": "Plugin extension",
+        "en": "Extension",
         "fr": "Extension"
       },
       "meaning": {
+        "en": "Choose a compatible extension module.",
         "fr": "Choisir un module d’extension compatible."
       },
       "usage": {
+        "en": "Choose a compatible extension module.",
         "fr": "Choisir un module d’extension compatible."
       },
       "keywords": {
@@ -1844,9 +1930,11 @@
         "fr": "Demande de fusion"
       },
       "meaning": {
+        "en": "Open a proposal to change a branch.",
         "fr": "Ouvrir une proposition de changement de branche."
       },
       "usage": {
+        "en": "Open a proposal to change a branch.",
         "fr": "Ouvrir une proposition de changement de branche."
       },
       "keywords": {
@@ -1876,13 +1964,15 @@
     {
       "id": "regex",
       "labels": {
-        "en": "Regex",
+        "en": "Regular expression",
         "fr": "Expression régulière"
       },
       "meaning": {
+        "en": "Turn on pattern search in an editor.",
         "fr": "Activer la recherche par motif dans un éditeur."
       },
       "usage": {
+        "en": "Turn on pattern search in an editor.",
         "fr": "Activer la recherche par motif dans un éditeur."
       },
       "keywords": {
@@ -1916,9 +2006,11 @@
         "fr": "Miroir de dépôt"
       },
       "meaning": {
+        "en": "Identify a synchronized copy of a repository.",
         "fr": "Repérer une copie synchronisée d’un dépôt."
       },
       "usage": {
+        "en": "Identify a synchronized copy of a repository.",
         "fr": "Repérer une copie synchronisée d’un dépôt."
       },
       "keywords": {
@@ -1963,9 +2055,11 @@
         "fr": "Annuler un commit"
       },
       "meaning": {
+        "en": "Create a change that reverses a commit.",
         "fr": "Créer un changement qui inverse un commit."
       },
       "usage": {
+        "en": "Create a change that reverses a commit.",
         "fr": "Créer un changement qui inverse un commit."
       },
       "keywords": {
@@ -2012,9 +2106,11 @@
         "fr": "Arborescence enracinée"
       },
       "meaning": {
+        "en": "Indicate the root and descendants of a hierarchy.",
         "fr": "Indiquer la racine et les descendants d’une hiérarchie."
       },
       "usage": {
+        "en": "Indicate the root and descendants of a hierarchy.",
         "fr": "Indiquer la racine et les descendants d’une hiérarchie."
       },
       "keywords": {
@@ -2057,13 +2153,15 @@
     {
       "id": "sandbox-test",
       "labels": {
-        "en": "Sandbox test",
+        "en": "Test environment",
         "fr": "Environnement de test"
       },
       "meaning": {
+        "en": "Indicate that an operation runs in a test environment.",
         "fr": "Indiquer qu’une opération se déroule dans un environnement de test."
       },
       "usage": {
+        "en": "Indicate that an operation runs in a test environment.",
         "fr": "Indiquer qu’une opération se déroule dans un environnement de test."
       },
       "keywords": {
@@ -2093,13 +2191,15 @@
     {
       "id": "sdk-package",
       "labels": {
-        "en": "Sdk package",
+        "en": "Software package",
         "fr": "Paquet logiciel"
       },
       "meaning": {
+        "en": "Present a software package or an SDK to integrate.",
         "fr": "Présenter un paquet logiciel ou un SDK à intégrer."
       },
       "usage": {
+        "en": "Present a software package or an SDK to integrate.",
         "fr": "Présenter un paquet logiciel ou un SDK à intégrer."
       },
       "keywords": {
@@ -2133,9 +2233,11 @@
         "fr": "Version sémantique"
       },
       "meaning": {
+        "en": "Distinguish the three levels of a version.",
         "fr": "Distinguer les trois niveaux d’une version."
       },
       "usage": {
+        "en": "Distinguish the three levels of a version.",
         "fr": "Distinguer les trois niveaux d’une version."
       },
       "keywords": {
@@ -2182,9 +2284,11 @@
         "fr": "Test instantané"
       },
       "meaning": {
+        "en": "Compare a serialized output with a reference.",
         "fr": "Comparer une sortie sérialisée à une référence."
       },
       "usage": {
+        "en": "Compare a serialized output with a reference.",
         "fr": "Comparer une sortie sérialisée à une référence."
       },
       "keywords": {
@@ -2231,9 +2335,11 @@
         "fr": "Carte de sources"
       },
       "meaning": {
+        "en": "Find the original position of transformed code.",
         "fr": "Retrouver la position originale d’un code transformé."
       },
       "usage": {
+        "en": "Find the original position of transformed code.",
         "fr": "Retrouver la position originale d’un code transformé."
       },
       "keywords": {
@@ -2280,9 +2386,11 @@
         "fr": "Cadre de pile"
       },
       "meaning": {
+        "en": "Select the local context of a call.",
         "fr": "Sélectionner le contexte local d’un appel."
       },
       "usage": {
+        "en": "Select the local context of a call.",
         "fr": "Sélectionner le contexte local d’un appel."
       },
       "keywords": {
@@ -2327,9 +2435,11 @@
         "fr": "Pas à pas principal"
       },
       "meaning": {
+        "en": "Run the current line in the debugger.",
         "fr": "Exécuter la ligne courante dans le débogueur."
       },
       "usage": {
+        "en": "Run the current line in the debugger.",
         "fr": "Exécuter la ligne courante dans le débogueur."
       },
       "keywords": {
@@ -2357,13 +2467,15 @@
     {
       "id": "strong-component",
       "labels": {
-        "en": "Strong component",
+        "en": "Strongly connected component",
         "fr": "Composante fortement connexe"
       },
       "meaning": {
+        "en": "Outline a connected cycle with an exit.",
         "fr": "Délimiter un cycle connecté à une sortie."
       },
       "usage": {
+        "en": "Outline a connected cycle with an exit.",
         "fr": "Délimiter un cycle connecté à une sortie."
       },
       "keywords": {
@@ -2410,9 +2522,11 @@
         "fr": "Arbre syntaxique"
       },
       "meaning": {
+        "en": "Walk the parsed subexpressions.",
         "fr": "Parcourir les sous-expressions analysées."
       },
       "usage": {
+        "en": "Walk the parsed subexpressions.",
         "fr": "Parcourir les sous-expressions analysées."
       },
       "keywords": {
@@ -2459,9 +2573,11 @@
         "fr": "Terminal"
       },
       "meaning": {
+        "en": "Open a command console or represent a CLI instruction.",
         "fr": "Ouvrir une console de commande ou représenter une instruction CLI."
       },
       "usage": {
+        "en": "Open a command console or represent a CLI instruction.",
         "fr": "Ouvrir une console de commande ou représenter une instruction CLI."
       },
       "keywords": {
@@ -2495,9 +2611,11 @@
         "fr": "Suite de tests"
       },
       "meaning": {
+        "en": "View a group of test cases.",
         "fr": "Consulter un groupe de cas de test."
       },
       "usage": {
+        "en": "View a group of test cases.",
         "fr": "Consulter un groupe de cas de test."
       },
       "keywords": {
@@ -2540,13 +2658,15 @@
     {
       "id": "test-tube",
       "labels": {
-        "en": "Test tube",
+        "en": "Automated test",
         "fr": "Test automatisé"
       },
       "meaning": {
+        "en": "Show a test suite or its run.",
         "fr": "Afficher une suite de tests ou son exécution."
       },
       "usage": {
+        "en": "Show a test suite or its run.",
         "fr": "Afficher une suite de tests ou son exécution."
       },
       "keywords": {
@@ -2576,13 +2696,15 @@
     {
       "id": "trie",
       "labels": {
-        "en": "Trie",
+        "en": "Prefix tree",
         "fr": "Arbre préfixe"
       },
       "meaning": {
+        "en": "Share the prefixes of a dictionary.",
         "fr": "Partager les préfixes d’un dictionnaire."
       },
       "usage": {
+        "en": "Share the prefixes of a dictionary.",
         "fr": "Partager les préfixes d’un dictionnaire."
       },
       "keywords": {
@@ -2629,9 +2751,11 @@
         "fr": "Test unitaire"
       },
       "meaning": {
+        "en": "Identify a component test case.",
         "fr": "Identifier un cas de test de composant."
       },
       "usage": {
+        "en": "Identify a component test case.",
         "fr": "Identifier un cas de test de composant."
       },
       "keywords": {
@@ -2665,9 +2789,11 @@
         "fr": "Expression surveillée"
       },
       "meaning": {
+        "en": "Track the value of an expression while debugging.",
         "fr": "Suivre la valeur d’une expression pendant le débogage."
       },
       "usage": {
+        "en": "Track the value of an expression while debugging.",
         "fr": "Suivre la valeur d’une expression pendant le débogage."
       },
       "keywords": {
@@ -2714,9 +2840,11 @@
         "fr": "Webhook"
       },
       "meaning": {
+        "en": "Configure receiving or sending an HTTP event.",
         "fr": "Configurer la réception ou l’émission d’un événement HTTP."
       },
       "usage": {
+        "en": "Configure receiving or sending an HTTP event.",
         "fr": "Configurer la réception ou l’émission d’un événement HTTP."
       },
       "keywords": {
@@ -2746,13 +2874,15 @@
     {
       "id": "workflow-diamond",
       "labels": {
-        "en": "Workflow diamond",
+        "en": "Fork and join",
         "fr": "Branchement et jonction"
       },
       "meaning": {
+        "en": "Join two parallel processes.",
         "fr": "Rejoindre deux traitements parallèles."
       },
       "usage": {
+        "en": "Join two parallel processes.",
         "fr": "Rejoindre deux traitements parallèles."
       },
       "keywords": {
