@@ -61,12 +61,15 @@ prune() {
 
 receive() {
   local id="$1" sum="$2" tmp listing
+  # Global, so the exit trap still sees it after this function returns.
+  RECEIVE_TMP=""
   valid_id "$id"
   [[ "$sum" =~ ^[0-9a-f]{64}$ ]] || die "sha256 must be 64 hexadecimal characters"
   [ -e "$REL/$id" ] && { echo "received $id (already present)"; return; }
   mkdir -p "$ROOT/incoming"
   tmp="$(mktemp -d "$ROOT/incoming/$id.XXXXXX")"
-  trap 'chmod -R u+w "$tmp" 2>/dev/null; rm -rf "$tmp"' EXIT
+  RECEIVE_TMP="$tmp"
+  trap 'if [ -n "${RECEIVE_TMP:-}" ]; then chmod -R u+w "$RECEIVE_TMP" 2>/dev/null; rm -rf "$RECEIVE_TMP"; fi' EXIT
   head -c "$((MAX_BYTES + 1))" > "$tmp/release.tar.gz"
   [ "$(stat -c %s "$tmp/release.tar.gz")" -le "$MAX_BYTES" ] || die "release larger than $MAX_BYTES bytes"
   echo "$sum  $tmp/release.tar.gz" | sha256sum -c --quiet - || die "checksum mismatch"
