@@ -2,7 +2,7 @@
 
 Eight lists, kept apart on purpose: what machines guarantee, what the art review decided, what still needs a legal decision, what only the owners can set in GitHub, npm and on the production server, the manual actions, and the explicit authorizations. A public release needs every line of every list. The art validation does not settle any legal question: license, rights holder, DCO, trademark policy and npm scope stay open until their own decisions.
 
-State on 2026-12-10, release candidate **0.1.0-rc.2**. Target first public version: **0.1.0** (validated by the owners). Nothing is released: the packages are `private` and `UNLICENSED`, the portal is not deployed, the publication gates are closed. The GitHub repository itself has been public since its creation (2026-12-06), history included; visibility is not a release gate any more.
+State on 2026-12-10, release candidate **0.1.0-rc.3**. Target first public version: **0.1.0** (validated by the owners). Nothing is released: the packages are `private` and `UNLICENSED`, the portal is not deployed, the publication gates are closed. The GitHub repository itself has been public since its creation (2026-12-06), history included; visibility is not a release gate any more.
 
 ## 1. Technical guarantees met
 

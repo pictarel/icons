@@ -57,9 +57,13 @@ English text only; every French field is unchanged. Changes follow the editorial
 - Proposed French wording, for an owner decision (not applied): "Consulter la documentation" / "Lire le chapitre", "Suivre la livraison" / "Transport routier", "Rembourser le payeur", "Annuler avant paiement", "Reverser au bénéficiaire", "Biométrie iris" where an eye show/hide control is nearby.
 - Legal code vs book-docs: the art review asks to compare the two manuals; no change, kept for the next catalog review.
 
-## French wording awaiting the owners' decision
+## French wording decided by the owners (0.1.0-rc.3)
 
-Proposed after the 2026-12-10 art review. **Not applied**: every French field stays as it is until the owners decide, row by row. Identifiers, drawings and English text are not affected.
+Proposed after the 2026-12-10 art review, **decided and applied in 0.1.0-rc.3**. The owners chose, where the table offered a choice or where they adjusted it: flag-golive "Mise en service"; signature-hmac "Code d'authentification HMAC", with the exact English term "Message authentication code (HMAC)"; biometric-iris "Reconnaissance de l'iris"; redo "Rétablir"; refresh-sync-ccw: interface text "Actualiser". Every other row was approved as proposed. Labels, descriptions (`meaning`) and usage recommendations stay distinct: a usage text gives the recommendation, not the description again.
+
+The refresh-sync-ccw catalog label stays "Actualiser, sens antihoraire", like the English "Refresh, counterclockwise": a mirror never shows its source's label as its own, and the decision is carried by its usage text ("Libellé d'interface : « Actualiser »").
+
+Table as proposed (current French = before rc.3):
 
 | Identifier | Field | Current French | Proposed French | Reason |
 |---|---|---|---|---|

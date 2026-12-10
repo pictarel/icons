@@ -1,6 +1,6 @@
 {
   "name": "@pictarel/svelte",
-  "version": "0.1.0-rc.2",
+  "version": "0.1.0-rc.3",
   "private": true,
   "description": "Pictarel icons as Svelte 5 components: one component per icon, tree-shakeable, typed, SSR safe.",
   "homepage": "https://pictarel.github.io/icons/",

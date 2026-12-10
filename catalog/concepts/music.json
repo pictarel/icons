@@ -108,7 +108,7 @@
       "id": "audio-crossfade",
       "labels": {
         "en": "Audio crossfade",
-        "fr": "Fondu enchaîné"
+        "fr": "Fondu enchaîné audio"
       },
       "meaning": {
         "en": "Blend two sources with a crossfade.",
@@ -116,7 +116,7 @@
       },
       "usage": {
         "en": "Use for blending two audio sources; for a transition between video shots, use Video cross-dissolve.",
-        "fr": "Enchaîner deux sources par un fondu croisé."
+        "fr": "À utiliser pour mêler deux sources audio ; pour une transition entre deux plans vidéo, utiliser Fondu enchaîné vidéo."
       },
       "keywords": {
         "en": [

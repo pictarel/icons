@@ -521,7 +521,7 @@
       "id": "cross-dissolve",
       "labels": {
         "en": "Video cross-dissolve",
-        "fr": "Fondu enchaîné"
+        "fr": "Fondu enchaîné vidéo"
       },
       "meaning": {
         "en": "Transition between two shots with a dissolve.",
@@ -529,7 +529,7 @@
       },
       "usage": {
         "en": "Use for a transition between two video shots; for audio, use Audio crossfade.",
-        "fr": "Faire se succéder deux plans par un fondu."
+        "fr": "À utiliser pour une transition entre deux plans vidéo ; pour l’audio, utiliser Fondu enchaîné audio."
       },
       "keywords": {
         "en": [
