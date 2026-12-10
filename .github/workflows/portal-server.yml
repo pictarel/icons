@@ -1,0 +1,180 @@
+name: Portal on own server
+
+# Prepared, not active. Runs only when started by hand: there is no push or schedule
+# trigger. The default operation builds, audits and packages the portal as an artifact,
+# and touches no server. "deploy" and "rollback" act on the production server and are
+# release decisions: they run only on main, behind the portal-production environment
+# (required reviewers), and only when every repository variable and secret is set.
+# See docs/hosting.md.
+on:
+  workflow_dispatch:
+    inputs:
+      operation:
+        description: build (artifact only), deploy (build, upload, switch, verify) or rollback
+        type: choice
+        options: [build, deploy, rollback]
+        default: build
+        required: true
+      rollback_to:
+        description: For rollback, a release id (commit SHA); empty means the previous live release
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+concurrency:
+  group: portal-server
+  cancel-in-progress: false
+
+env:
+  # Origin of the portal, e.g. a subdomain of the company domain; a repository variable,
+  # never written in the repository. The build serves from the root of that host.
+  PICTAREL_SITE: ${{ vars.PORTAL_SITE }}
+  PICTAREL_BASE: /
+
+jobs:
+  build:
+    name: Build, audit and package
+    if: ${{ inputs.operation != 'rollback' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      id: ${{ steps.pack.outputs.id }}
+      sha256: ${{ steps.pack.outputs.sha256 }}
+    env:
+      ASTRO_TELEMETRY_DISABLED: '1'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+
+      - name: Site origin is configured
+        run: |
+          case "$PICTAREL_SITE" in
+            https://*) echo "origin $PICTAREL_SITE" ;;
+            *) echo "::error::set the repository variable PORTAL_SITE to the https origin of the portal"; exit 1 ;;
+          esac
+
+      # The site is built from the catalog: never from one that fails the repository check.
+      - name: Repository check and strict lot validation
+        run: |
+          node packages/core/bin/pictarel.mjs check
+          node packages/core/bin/pictarel.mjs validate --strict
+
+      - name: Install pinned build dependencies
+        working-directory: site
+        run: npm ci --no-audit --no-fund
+
+      - name: Unit tests
+        working-directory: site
+        run: npm run test:unit
+
+      - name: Build
+        working-directory: site
+        run: npm run build
+
+      - name: Audit the exact files that would be published
+        working-directory: site
+        run: node scripts/audit-build.mjs dist --base "$PICTAREL_BASE"
+
+      - name: Precompress, mark and package the release
+        id: pack
+        run: |
+          node tools/deploy/precompress.mjs site/dist
+          printf '{ "commit": "%s", "origin": "%s" }\n' "$GITHUB_SHA" "$PICTAREL_SITE" > site/dist/release.json
+          tar --sort=name --mtime=@0 --owner=0 --group=0 --numeric-owner -C site/dist -cf - . | gzip -n -9 > portal.tar.gz
+          echo "id=$GITHUB_SHA" >> "$GITHUB_OUTPUT"
+          echo "sha256=$(sha256sum portal.tar.gz | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+          sha256sum portal.tar.gz > portal.tar.gz.sha256
+          du -h portal.tar.gz
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: portal-release
+          path: |
+            portal.tar.gz
+            portal.tar.gz.sha256
+          retention-days: 30
+
+  server:
+    name: ${{ inputs.operation }} on the production server
+    if: ${{ inputs.operation != 'build' && github.ref == 'refs/heads/main' && !cancelled() && (inputs.operation == 'rollback' || needs.build.result == 'success') }}
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: portal-production
+      url: ${{ vars.PORTAL_SITE }}
+    env:
+      HOST: ${{ vars.PORTAL_DEPLOY_HOST }}
+      USER_NAME: ${{ vars.PORTAL_DEPLOY_USER }}
+    steps:
+      - name: Server access is configured
+        env:
+          KEY: ${{ secrets.PORTAL_DEPLOY_KEY }}
+          KNOWN_HOSTS: ${{ secrets.PORTAL_KNOWN_HOSTS }}
+        run: |
+          [ -n "$HOST" ] && [ -n "$USER_NAME" ] && [ -n "$KEY" ] && [ -n "$KNOWN_HOSTS" ] || {
+            echo "::error::PORTAL_DEPLOY_HOST, PORTAL_DEPLOY_USER, PORTAL_DEPLOY_KEY and PORTAL_KNOWN_HOSTS are required"; exit 1; }
+          install -d -m 700 ~/.ssh
+          printf '%s\n' "$KEY" > ~/.ssh/deploy && chmod 600 ~/.ssh/deploy
+          # Pinned host key: the connection fails rather than trust an unknown server.
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          printf 'Host portal\n  HostName %s\n  User %s\n  IdentityFile ~/.ssh/deploy\n  IdentitiesOnly yes\n  StrictHostKeyChecking yes\n  BatchMode yes\n' "$HOST" "$USER_NAME" > ~/.ssh/config
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        if: ${{ inputs.operation == 'deploy' }}
+        with:
+          name: portal-release
+
+      # The deploy key is a forced command (pictarel-release): it can only receive,
+      # activate, roll back and list releases.
+      - name: Upload and switch
+        id: switch
+        if: ${{ inputs.operation == 'deploy' }}
+        env:
+          ID: ${{ needs.build.outputs.id }}
+          SUM: ${{ needs.build.outputs.sha256 }}
+        run: |
+          sha256sum -c portal.tar.gz.sha256
+          # Remembered before anything changes: a failed deployment returns exactly here.
+          echo "before=$(ssh portal current)" >> "$GITHUB_OUTPUT"
+          ssh portal "receive $ID $SUM" < portal.tar.gz
+          ssh portal "activate $ID"
+
+      - name: Roll back
+        if: ${{ inputs.operation == 'rollback' }}
+        env:
+          TARGET: ${{ inputs.rollback_to }}
+        run: |
+          case "$TARGET" in ''|[0-9a-f]*) ;; *) echo "::error::rollback_to must be a commit SHA"; exit 1 ;; esac
+          ssh portal "rollback $TARGET"
+
+      - name: Verify the live site
+        env:
+          SITE: ${{ vars.PORTAL_SITE }}
+          EXPECT: ${{ inputs.operation == 'deploy' && needs.build.outputs.id || '' }}
+        run: |
+          live="$(ssh portal current)"
+          [ -z "$EXPECT" ] || [ "$live" = "$EXPECT" ] || { echo "::error::live release is $live, expected $EXPECT"; exit 1; }
+          curl -fsS --retry 5 --retry-delay 3 "$SITE/release.json" | grep -q "\"commit\": \"$live\"" || { echo "::error::$SITE/release.json does not serve $live"; exit 1; }
+          headers="$(curl -fsSI "$SITE/")"
+          for h in strict-transport-security content-security-policy x-content-type-options; do
+            grep -qi "^$h:" <<<"$headers" || { echo "::error::missing header $h"; exit 1; }
+          done
+          curl -fsS -H 'Accept-Encoding: br' -o /dev/null -w '%{http_code} %{size_download}\n' "$SITE/"
+          echo "live: $live"
+
+      # A deployment that does not verify is undone at once.
+      - name: Roll back a failed deployment
+        if: ${{ failure() && inputs.operation == 'deploy' && steps.switch.outputs.before != '' }}
+        env:
+          BEFORE: ${{ steps.switch.outputs.before }}
+        run: |
+          live="$(ssh portal current)"
+          if [ "$live" != "$BEFORE" ]; then ssh portal "rollback $BEFORE"; else echo "live release unchanged ($live)"; fi

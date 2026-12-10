@@ -7,7 +7,8 @@ Pictarel costs nothing to run today and should stay that way: no paid service, n
 | Work | Runs on | Why |
 |---|---|---|
 | CI on pull requests and `main` (`ci.yml`) | GitHub-hosted runners (`ubuntu-latest`) | isolated per job, no shared state with other projects, nothing to maintain |
-| Release (`release.yml`) and Pages (`pages.yml`) | GitHub-hosted runners | OIDC identity and attestations come from GitHub's runners; a self-hosted runner would widen the trust boundary of a publication |
+| Release (`release.yml`), portal deployment (`portal-server.yml`) and Pages (`pages.yml`) | GitHub-hosted runners | OIDC identity and attestations come from GitHub's runners; a self-hosted runner would widen the trust boundary of a publication |
+| The public portal | the project's own production server, separate from the CI/CD machine ([hosting.md](hosting.md)) | static files behind the existing reverse proxy; no Node.js process, no database |
 | Interactive reproduction of a CI failure, heavy local checks (portal build, browsers, consumer suite, resemblance review) | the shared development machine, through `tools/dev/heavy.sh` | the maintainers' workstation is too small for browser and framework installs |
 | Editing, `npm test`, `pictarel check` | any workstation | light, no dependency |
 

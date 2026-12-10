@@ -1,63 +1,116 @@
 # Launch checklist
 
-Four lists, kept apart on purpose: what machines verify, what needs a legal decision, what only the owners can do in GitHub and npm, and the explicit authorizations. A public release needs every line of all four.
+Eight lists, kept apart on purpose: what machines guarantee, what the art review decided, what still needs a legal decision, what only the owners can set in GitHub, npm and on the production server, the manual actions, and the explicit authorizations. A public release needs every line of every list. The art validation does not settle any legal question: license, rights holder, DCO, trademark policy and npm scope stay open until their own decisions.
 
-State on 2026-12-10, release candidate **0.1.0-rc.1**. Target first public version: **0.1.0** (validated by the owners).
+State on 2026-12-10, release candidate **0.1.0-rc.2**. Target first public version: **0.1.0** (validated by the owners). Nothing is published: the repository is private, the packages are `private` and `UNLICENSED`, the publication gates are closed.
 
-## 1. Technical controls (automated)
+## 1. Technical guarantees met
 
-| Control | Where | State |
+Each line is enforced in CI on every pull request; "passing" means green on the release candidate revision.
+
+| Guarantee | Where | State |
 |---|---|---|
-| Repository check: catalog, policy, contract, provenance, manifests, locks, package policy | `pictarel check`, CI | passing |
-| Strict validation of the 47 lots | `pictarel validate --strict`, CI | passing |
+| Catalog, policy, contract, provenance, manifests, locks, package policy consistent | `pictarel check`, CI | passing |
+| 47 lots strictly complete | `pictarel validate --strict`, CI | passing |
+| 1 250 masters, 1 240 concepts, 10 extra drawn variants, 2 generated mirrors, 1 252 distributable icons | `npm test` (repository tests) | passing |
+| Every master has one provenance entry with a matching SHA-256; replaced masters keep their history in `revisions` | `pictarel check` | passing |
+| Optical-area warnings: exactly the 41 accepted exceptions, each bound to the reviewed drawing's SHA-256; a new warning, a changed drawing or a stale entry fails | `pictarel check`, `npm test` | passing |
 | Unit, property and pipeline tests, including hostile SVG mutations and path traversal | `npm test`, CI | passing |
-| Reproducible distribution build, compared with the committed locks | CI | passing |
-| Consumer suite: packed tarballs in React, React 18, Next.js, Vue, Nuxt, Svelte, SvelteKit, four bundlers; publint, Are the Types Wrong | CI, `npm run consumers` | passing |
-| Release rehearsal: exact tarball contents, identical bytes twice, no private resource, checksums | CI `release-rehearsal`, `release.yml` | passing; publication gate closed (expected) |
-| Portal: build and audit for `/icons/` and `/` (CSP on every page, no third-party request, masters identical, links and sitemap resolve) | CI `portal-build` | passing |
+| SVG, React, Vue and Svelte distributions rebuilt identically and equal to the committed locks | CI | passing |
+| Consumer suite: packed tarballs in React, React 18, Next.js, Vue, Nuxt, Svelte, SvelteKit; four bundlers and tree-shaking; publint, Are the Types Wrong | CI `consumers` | passing |
+| Release rehearsal: exact tarball contents, identical bytes twice, no private resource, checksums; four tarballs identical across machines | CI `release-rehearsal`, independent rehearsal | passing; publication gate closed (expected) |
+| Portal built and audited at `/icons/` and `/`: CSP on every page, no third-party request, masters identical to the distribution, links and sitemap resolve | CI `portal-build` | passing |
 | Portal in Chromium, Firefox, WebKit, desktop and mobile, axe WCAG 2.2 AA | CI `portal-browsers` | passing |
-| Private-resource scan of tracked files | CI | passing |
-| DCO sign-off | CI `dco` | reports; enforced when `DCO_REQUIRED=true` |
-| Resemblance measurement against nine open icon libraries | `tools/review/resemblance.mjs` | run; cases listed for review ([review/resemblance.md](review/resemblance.md)) |
+| No private resource in tracked files | CI private-resource scan | passing |
 
-Not automated and still open: a screen reader pass (VoiceOver, NVDA) and real devices; the art review of the 44 optical-area warnings and of the resemblance cases (Astra, dossier delivered 2026-12-10). Masters stay unchanged until that review is delivered and imported. Known CI limitation: Firefox on GitHub-hosted runners (issue #5).
+Not automated and still open: a screen reader pass (VoiceOver, NVDA) and real devices. Known CI limitation: Firefox on GitHub-hosted runners is slow on the catalog page (issue #5); the `test.slow()` there is a mitigation, not a fix.
 
-## 2. Legal decisions
+## 2. Approved art decisions
 
-From [legal/rights-chain.md](legal/rights-chain.md):
+Recorded on 2026-12-10, after the pre-release art review (Astra), approved by the owners.
+
+- Eight drawings replaced: binary-heap, trie, ring-topology (optical area), mail-opened, mail-envelope, trophy (distance from common open-source drawings), book-docs, shipment (meaning). Imported through `pictarel import`; see the provenance `revisions`.
+- 41 optical-area exceptions accepted, with an individual justification each ([../collections/registre/reviews/optical-area.json](../collections/registre/reviews/optical-area.json)). A future change of one of these drawings requires a new art review.
+- 22 resemblance cases reviewed: 19 kept with a justification (including git-commit), 3 redrawn ([review/resemblance.md](review/resemblance.md)). The measurement was run again on the final catalog. This is a design review, not a legal opinion on originality.
+- Editorial wording for close pairs, homonyms, mirrors and sensitive families, applied in English; French proposals await the owners ([i18n-review.md](i18n-review.md)).
+- Portal adjustments, art direction unchanged ([portal.md](portal.md)).
+
+## 3. Remaining legal decisions
+
+From [legal/rights-chain.md](legal/rights-chain.md). None of these is settled by the art review.
 
 - [ ] Rights holder named by the owners; written chain of title from *Kadryza Icons*.
 - [ ] Generation tools listed per lot, their terms checked for open-source redistribution.
 - [ ] License confirmed by counsel: MIT for code, drawings and metadata (preferred), or MIT plus CC0 for drawings.
-- [ ] Resemblance cases cleared, or the drawings revised by Astra (masters change only through `pictarel import`).
+- [ ] Resemblance: counsel's view on the cases kept, if the owners want one.
 - [ ] Trademark search for "Pictarel"; name policy approved ([legal/TRADEMARKS.draft.md](legal/TRADEMARKS.draft.md)).
 - [ ] DCO adopted ([legal/DCO.md](legal/DCO.md)).
 - [ ] Portal font notices shipped with the site ([legal/NOTICE.draft](legal/NOTICE.draft)).
 
-## 3. Owner actions (GitHub and npm settings)
+## 4. GitHub settings
 
-Today: private repository, organization on the free plan. Branch protection and rulesets are not available on a private repository on this plan (the API answers 403); they become available when the repository is public. Do not work around this: until then, CI and review are the safeguards.
+Today: private repository, organization on the free plan. Branch protection and rulesets are not available on a private repository on this plan (the API answers 403); they become available when the repository is public. Until then, CI and review are the safeguards.
 
 At or right after the switch to public:
 
-- [ ] **Ruleset on `main`**: pull request required, 1 approval, dismiss stale approvals, require review from code owners, status checks required: `Verify (Node 22)`, `Verify (Node 24)`, `Consumers (...)`, `Release rehearsal (...)`, `Portal build and audit (...)`, `Portal in chromium`, `Portal in firefox`, `Portal in webkit`; block force pushes and deletion; linear history.
+- [ ] **Ruleset on `main`**: pull request required, 1 approval, dismiss stale approvals, require review from code owners, required checks `Verify (Node 22)`, `Verify (Node 24)`, `Consumers (...)`, `Release rehearsal (...)`, `Portal build and audit (...)`, `Portal in chromium`, `Portal in firefox`, `Portal in webkit`; block force pushes and deletion; linear history.
 - [ ] **Ruleset on tags `v*`**: only maintainers may create; no deletion, no update.
 - [ ] **Merge methods**: squash only; delete head branches automatically.
-- [ ] **Actions**: allow GitHub-owned actions only (every workflow uses `actions/*`); require actions pinned to a full SHA; default workflow token read-only (already); "Allow GitHub Actions to create and approve pull requests" off (already); fork pull request workflows require approval for first-time contributors.
+- [ ] **Actions**: GitHub-owned actions only; actions pinned to a full SHA; default token read-only (already); "Allow GitHub Actions to create and approve pull requests" off (already); approval for first-time contributors' fork workflows.
 - [ ] **Environment `npm`**: required reviewers (the maintainers), deployment branch `main` only, no secrets.
 - [ ] **Environment `github-pages`**: deployment branch `main` only.
-- [ ] **Security**: private vulnerability reporting on (Security tab), Dependabot alerts and security updates on, secret scanning and push protection on (free for public repositories).
-- [ ] **CODEOWNERS**: replace the single owner with a maintainers team before accepting external contributions.
+- [ ] **Security**: private vulnerability reporting, Dependabot alerts and security updates, secret scanning and push protection.
+- [ ] **CODEOWNERS**: a maintainers team instead of the single owner, before external contributions.
 - [ ] **Repository variable** `DCO_REQUIRED=true` once the DCO is adopted.
-- [ ] **npm**: create the organization `pictarel` (establishes the scope), require two-factor authentication for every member; first publication of each package and trusted publisher configuration as in [release.md](release.md#trusted-publishing-conditions); then disallow token publishing in each package's settings.
-- [ ] **Pages**: enable GitHub Pages with "GitHub Actions" as source. A custom domain only once bought and verified; the build supports it (`PICTAREL_SITE`, `PICTAREL_BASE=/`).
+- [ ] **Environment `portal-production`**: required reviewers, deployment branch `main` only; secrets `PORTAL_DEPLOY_KEY`, `PORTAL_KNOWN_HOSTS`; repository variables `PORTAL_SITE`, `PORTAL_DEPLOY_HOST`, `PORTAL_DEPLOY_USER` ([hosting.md](hosting.md#server-setup-owner-action-once)).
+- [ ] **Pages** (alternative only, not required): GitHub Pages with "GitHub Actions" as source, if the owners want the fallback ready.
 
-## 4. Authorizations
+## 5. Production server (portal hosting)
+
+From [hosting.md](hosting.md). Each line changes the production server: owner action, after the go-ahead. Nothing is installed today.
+
+- [ ] Host name chosen: a subdomain of the company domain at first; DNS record created.
+- [ ] System user `pictarel` and `/srv/pictarel`; `pictarel-release` installed in `/usr/local/bin`.
+- [ ] Deploy key installed with `restrict,command="/usr/local/bin/pictarel-release"`; its host key fingerprint checked before it goes into `PORTAL_KNOWN_HOSTS`.
+- [ ] Virtual host from `tools/deploy/nginx/` or `tools/deploy/caddy/`, certificate from the existing ACME client, configuration test passed, reload.
+- [ ] Log retention set (14 days proposed) and the existing monitoring probing `/release.json`, `/`, `/fr/` and the certificate expiry.
+- [ ] `portal-server.yml` dispatched with `build` (no server change): artifact inspected.
+
+## 6. npm settings
+
+- [ ] Scope decided by the owners; organization created (for `@pictarel`: the organization `pictarel`).
+- [ ] Two-factor authentication required for every member.
+- [ ] Trusted publisher configured for each package (repository `pictarel/icons`, workflow `release.yml`, environment `npm`), as in [release.md](release.md#trusted-publishing-conditions). No token in the repository or its secrets.
+- [ ] After the first publication: token publishing disallowed in each package's settings.
+
+## 7. Owner manual actions
+
+- [ ] Screen reader pass and real devices on the portal (issue to open with the results).
+- [ ] Decide the French wording proposals in [i18n-review.md](i18n-review.md) (each change goes through a pull request; French is never dropped).
+- [x] Figma workshop: the eight canonical components synchronized with the validated masters on 2026-12-10, previous geometry kept in a history section ([review/figma-sync.md](review/figma-sync.md)). GitHub stays canonical; the workshop stays private until the publication decision.
+- [ ] Portal copy: on publication, change "Review edition" and "Proposed collection" together, in both languages.
+
+## 8. Final publication authorizations
 
 Each is an explicit owner decision, recorded in the pull request or issue that acts on it:
 
 - [ ] Adopt the license (moves `docs/legal/LICENSE.draft` to `LICENSE`, sets `license`, removes `private`, in one reviewed change).
 - [ ] Make the repository public.
 - [ ] Publish 0.1.0 to npm (`release.yml` with `publish` checked).
-- [ ] Deploy the portal (`pages.yml` with `deploy` checked).
+- [ ] Deploy the portal on the production server (`portal-server.yml` with `deploy`, on `main`).
 - [ ] Make the Figma workshop public (outside this repository).
+
+## Launch procedure
+
+In this order; each step is verifiable, and none starts before the previous one is done.
+
+1. **Legal**: the decisions of list 3 are recorded (rights holder, license, trademark policy, DCO). Check: the decisions are linked from `docs/legal/`.
+2. **Version 0.1.0**: one pull request sets `0.1.0` in the five `package.json`, dates the CHANGELOG section, adopts the license (`LICENSE`, `license` field, `private` removed) and updates the portal status copy. Check: CI green on the pull request, including `release-rehearsal`; `node tools/release/rehearse.mjs --out <dir> --require-publishable` exits 0.
+3. **Merge** to `main`. Check: CI green on `main`.
+4. **Reproducibility**: the `release-candidate` artifact of the `main` run and an independent rehearsal on another machine give the same `SHA256SUMS` for the four tarballs.
+5. **Repository public**, then list 4 applied. Check: the rulesets are listed by `gh api repos/pictarel/icons/rulesets`.
+6. **npm and server**: lists 5 and 6 applied (server setup, organization, 2FA, trusted publishers).
+7. **Tag** `v0.1.0` on the merge commit.
+8. **Publish**: dispatch `release.yml` on `main` with `publish` checked; the `npm` environment approval is the last gate. Check: `npm view @pictarel/svg@0.1.0 dist.integrity` matches the rehearsal, and the provenance attestation names `pictarel/icons`.
+9. **Portal**: dispatch `portal-server.yml` on `main` with `deploy`. Check: the workflow's own verification (live commit, `/release.json`, security headers) passes, and the home page shows the published status. If anything is wrong: the same workflow with `rollback`.
+10. **Afterwards**: token publishing disallowed (list 6), Figma decision (list 8), the release announced.
