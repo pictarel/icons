@@ -36,6 +36,7 @@ No new service is introduced: the existing reverse proxy, certificate client, lo
 - **Deploy key**: an ed25519 key used only by the workflow, restricted in `~pictarel/.ssh/authorized_keys`:
   `restrict,command="/usr/local/bin/pictarel-release" ssh-ed25519 AAAA... pictarel-ci`
   `restrict` removes port, agent and X11 forwarding and the terminal; the forced command means the key can only run the five operations of the release script, whatever the client asks.
+- **Fixed scope**: called through the key, the script ignores every environment variable (`PICTAREL_ROOT` and the others) and works only under `/srv/pictarel`; release ids must be 40-character commit SHAs, so no argument can name a path.
 - **Releases** are read-only once received, never edited in place. A release is refused if its checksum differs, if it contains a link, a special file, an absolute path or `..`, if `index.html` or `404.html` is missing, or if its `release.json` names another commit.
 - **Virtual host**: its own server block, logs and certificate; other projects on the server are untouched. Only GET and HEAD are answered.
 - **CI side**: the `portal-production` environment holds the key and requires a reviewer; the job runs only on `main`; the host key is pinned (`StrictHostKeyChecking yes`).
@@ -61,6 +62,19 @@ No new service is introduced: the existing reverse proxy, certificate client, lo
 - **Error log**: separate file, level `warn`.
 - **Deploy log**: `/srv/pictarel/deploy.log`, one line per receive, activate, rollback and prune.
 - **Monitoring**, with the existing monitoring service: an HTTPS probe of `/release.json` (expects 200 and the live commit), of `/` and of `/fr/` (200, `strict-transport-security` present); certificate expiry; the 5xx rate from the access log (a static site should have none). No agent is added.
+
+## Read-only inspection before setup
+
+When SSH access to the production server works again, these checks confirm the strategy fits; each is a read, nothing is changed:
+
+- Reverse proxy and version (`nginx -v` or `caddy version`), how sites are laid out (`sites-enabled`, `conf.d` or a Caddyfile with imports), and whether `ngx_brotli` is loaded.
+- Certificate client in use (certbot, acme.sh or Caddy) and how other sites get their certificates.
+- Log rotation already applied to the proxy's logs, and the monitoring service in use.
+- Isolation of the other applications: their directories are not readable by an unrelated user (`namei -l`, `stat`), their service users and groups, so that a new `pictarel` user in no shared group can reach none of them.
+- `sshd -T` (or the configuration files): `AcceptEnv`, `PermitUserEnvironment`, `AllowUsers`/`AllowGroups`, so the deploy key's forced command and `restrict` take effect.
+- Free disk space for about ten releases (about 30 MiB each, precompressed files included).
+
+The result is recorded in this document before any change is proposed.
 
 ## Server setup (owner action, once)
 

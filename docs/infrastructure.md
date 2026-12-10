@@ -18,7 +18,7 @@ Pictarel does **not** use the self-hosted runners of the shared development mach
 
 Measured on the run that merged phase 3 (2026-12-10): Verify 2 × 45 s, Consumers 4 min, Portal 6 min 40 s, about 12 runner-minutes per full run. The current layout (portal built once, one browser engine per runner) trades about 2 extra minutes of setup for runs that do not depend on three browsers sharing four vCPUs.
 
-- **Private repository, free plan**: 2 000 minutes a month included. A full run per pull request and per merge fits about 150 runs a month.
+- **Public repository**: standard GitHub-hosted runners (Linux x64 and arm64, macOS, Windows) cost nothing. `verification.yml` uses that to rebuild the release on three independent machines.
 - **Test selection** (`changes` job): a pull request that touches only documentation outside the portal skips the consumer suite; one that does not touch the portal, catalog or packages skips the browsers. Pushes to `main` and workflow changes run everything.
 - **Caches**: npm downloads for the portal are cached by `actions/setup-node` from `site/package-lock.json`. Browsers are installed per engine (one per job), not all three.
 - **Concurrency**: a new push cancels the running CI of the same branch; releases never cancel each other.

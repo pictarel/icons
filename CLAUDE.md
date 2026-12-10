@@ -1,6 +1,6 @@
 # Pictarel: project notes
 
-Open-source icon library (historical name: Kadryza Icons). Private repository until the public release is decided.
+Open-source icon library (historical name: Kadryza Icons). The GitHub repository has been public since its creation (2026-12-06); nothing is released: packages unpublished, portal not deployed, license not adopted.
 
 ## Architecture
 
@@ -59,10 +59,10 @@ Never copy into this repository: Kadryza Pay catalog fields (`apps`, `code_refs`
 
 ## Release constraints
 
-- No npm publication, no public site, repository stays private, no paid service.
+- No npm publication, no deployed site, no paid service. Never change the repository's visibility without an owner decision. Everything pushed is public, history included: run the private-resource scan before every push.
 - License: MIT preferred for code and drawings, name and logo under a separate policy, DCO favoured; drafts in `docs/legal/`, nothing adopted. Packages stay `UNLICENSED` and `private: true` until the decision.
 - Public API (component names, props, subpaths) is pre-1.0: changes are allowed but must update docs and fixtures together.
-- Branch protection is unavailable on the current plan: CI and review discipline are the safeguards.
+- `main` has no active branch protection yet (the repository is public, so rulesets are available; enabling them is an owner action in `docs/launch-checklist.md`): until then CI and review discipline are the safeguards.
 - Heavy work (framework installs, bundler builds, browsers, consumer tests, review tooling) runs in CI or on the shared dev machine through `tools/dev/heavy.sh`, not on the local workstation. Pictarel CI stays on GitHub-hosted runners (`docs/infrastructure.md`).
 - Release candidate 0.1.0-rc.1; first public version 0.1.0 (target validated by the owners). Launch conditions: `docs/launch-checklist.md`. Publication gates stay closed (private, `UNLICENSED`) until the owners decide.
 - Known CI limitation: Firefox is slow on the catalog page on GitHub-hosted runners (issue #5); `test.slow()` there is a mitigation, never remove it or extend it without addressing the cause.

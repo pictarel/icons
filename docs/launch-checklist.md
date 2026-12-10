@@ -2,7 +2,7 @@
 
 Eight lists, kept apart on purpose: what machines guarantee, what the art review decided, what still needs a legal decision, what only the owners can set in GitHub, npm and on the production server, the manual actions, and the explicit authorizations. A public release needs every line of every list. The art validation does not settle any legal question: license, rights holder, DCO, trademark policy and npm scope stay open until their own decisions.
 
-State on 2026-12-10, release candidate **0.1.0-rc.2**. Target first public version: **0.1.0** (validated by the owners). Nothing is published: the repository is private, the packages are `private` and `UNLICENSED`, the publication gates are closed.
+State on 2026-12-10, release candidate **0.1.0-rc.2**. Target first public version: **0.1.0** (validated by the owners). Nothing is released: the packages are `private` and `UNLICENSED`, the portal is not deployed, the publication gates are closed. The GitHub repository itself has been public since its creation (2026-12-06), history included; visibility is not a release gate any more.
 
 ## 1. Technical guarantees met
 
@@ -49,9 +49,7 @@ From [legal/rights-chain.md](legal/rights-chain.md). None of these is settled by
 
 ## 4. GitHub settings
 
-Today: private repository, organization on the free plan. Branch protection and rulesets are not available on a private repository on this plan (the API answers 403); they become available when the repository is public. Until then, CI and review are the safeguards.
-
-At or right after the switch to public:
+State read on 2026-12-10: public repository; no branch protection on `main`; one ruleset (`picspx`) exists but is disabled; secret scanning, push protection and Dependabot security updates are off. All of these are available now at no cost: they can be set immediately, before any release.
 
 - [ ] **Ruleset on `main`**: pull request required, 1 approval, dismiss stale approvals, require review from code owners, required checks `Verify (Node 22)`, `Verify (Node 24)`, `Consumers (...)`, `Release rehearsal (...)`, `Portal build and audit (...)`, `Portal in chromium`, `Portal in firefox`, `Portal in webkit`; block force pushes and deletion; linear history.
 - [ ] **Ruleset on tags `v*`**: only maintainers may create; no deletion, no update.
@@ -95,7 +93,6 @@ From [hosting.md](hosting.md). Each line changes the production server: owner ac
 Each is an explicit owner decision, recorded in the pull request or issue that acts on it:
 
 - [ ] Adopt the license (moves `docs/legal/LICENSE.draft` to `LICENSE`, sets `license`, removes `private`, in one reviewed change).
-- [ ] Make the repository public.
 - [ ] Publish 0.1.0 to npm (`release.yml` with `publish` checked).
 - [ ] Deploy the portal on the production server (`portal-server.yml` with `deploy`, on `main`).
 - [ ] Make the Figma workshop public (outside this repository).
@@ -108,7 +105,7 @@ In this order; each step is verifiable, and none starts before the previous one 
 2. **Version 0.1.0**: one pull request sets `0.1.0` in the five `package.json`, dates the CHANGELOG section, adopts the license (`LICENSE`, `license` field, `private` removed) and updates the portal status copy. Check: CI green on the pull request, including `release-rehearsal`; `node tools/release/rehearse.mjs --out <dir> --require-publishable` exits 0.
 3. **Merge** to `main`. Check: CI green on `main`.
 4. **Reproducibility**: the `release-candidate` artifact of the `main` run and an independent rehearsal on another machine give the same `SHA256SUMS` for the four tarballs.
-5. **Repository public**, then list 4 applied. Check: the rulesets are listed by `gh api repos/pictarel/icons/rulesets`.
+5. **GitHub settings**: list 4 applied (can be done today). Check: `gh api repos/pictarel/icons/rulesets` lists an active ruleset on `main`.
 6. **npm and server**: lists 5 and 6 applied (server setup, organization, 2FA, trusted publishers).
 7. **Tag** `v0.1.0` on the merge commit.
 8. **Publish**: dispatch `release.yml` on `main` with `publish` checked; the `npm` environment approval is the last gate. Check: `npm view @pictarel/svg@0.1.0 dist.integrity` matches the rehearsal, and the provenance attestation names `pictarel/icons`.

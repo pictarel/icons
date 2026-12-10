@@ -1,6 +1,6 @@
 # Portal
 
-The developer and designer portal of Pictarel lives in `site/`. It is a static site: no server, no database, no account, no tracking. It is **not deployed**: the repository is private and publishing is a release decision.
+The developer and designer portal of Pictarel lives in `site/`. It is a static site: no server, no database, no account, no tracking. It is **not deployed**: publishing is a release decision.
 
 ## Review it locally
 

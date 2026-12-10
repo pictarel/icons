@@ -65,8 +65,11 @@ test('releases are received, switched atomically, rolled back and pruned', { ski
     assert.match(readFileSync(join(root, 'deploy.log'), 'utf8'), /prune a{40}/)
     assert.match(ok(['list']), new RegExp(`${ID3} live`))
     // The forced-command form reads the operation from SSH_ORIGINAL_COMMAND.
-    const r = spawnSync('bash', [script], { env: { ...process.env, PICTAREL_ROOT: root, SSH_ORIGINAL_COMMAND: 'current' } })
+    const r = spawnSync('bash', [script], { env: { ...process.env, PICTAREL_ROOT: root, PICTAREL_TEST_ALLOW_ENV: '1', SSH_ORIGINAL_COMMAND: 'current' } })
     assert.equal(r.stdout.toString().trim(), ID3)
+    // Without the test switch, a forced command ignores PICTAREL_ROOT: it never reads this fixture.
+    const forced = spawnSync('bash', [script], { env: { ...process.env, PICTAREL_ROOT: root, SSH_ORIGINAL_COMMAND: 'current' } })
+    assert.notEqual(forced.stdout.toString().trim(), ID3)
   } finally { cleanup(dir) }
 })
 

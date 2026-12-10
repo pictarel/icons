@@ -57,6 +57,29 @@ English text only; every French field is unchanged. Changes follow the editorial
 - Proposed French wording, for an owner decision (not applied): "Consulter la documentation" / "Lire le chapitre", "Suivre la livraison" / "Transport routier", "Rembourser le payeur", "Annuler avant paiement", "Reverser au bénéficiaire", "Biométrie iris" where an eye show/hide control is nearby.
 - Legal code vs book-docs: the art review asks to compare the two manuals; no change, kept for the next catalog review.
 
+## French wording awaiting the owners' decision
+
+Proposed after the 2026-12-10 art review. **Not applied**: every French field stays as it is until the owners decide, row by row. Identifiers, drawings and English text are not affected.
+
+| Identifier | Field | Current French | Proposed French | Reason |
+|---|---|---|---|---|
+| `audio-crossfade` | label | Fondu enchaîné | Fondu enchaîné audio | Same French label as `cross-dissolve`; the English already names the medium. "fondu enchaîné" stays a keyword of both. |
+| `cross-dissolve` | label | Fondu enchaîné | Fondu enchaîné vidéo | Same as above. |
+| `flag-golive` | label | Jalon | Fanion de jalon (generic) or Mise en service (if every use is a launch) | "Jalon" is too close to `milestone` ("Jalon de projet"); the choice depends on how the icon is used. |
+| `signature-hmac` | label | Signature cryptographique | Signature HMAC | "Signature cryptographique" reads as a public-key signature; HMAC is a shared-secret integrity check (English fixed in phase 4). |
+| `signature-hmac` | usage | Identifier la signature d'intégrité d'une requête ou d'un événement. | Identifier la signature HMAC d'une requête ou d'un événement : contrôle d'intégrité et d'authenticité par clé secrète partagée, distinct d'une signature numérique à clé publique. | Same reason, in the usage text. |
+| `redo` (mirror) | label | Rétablir la dernière modification | Rétablir | Short command name, as for Annuler; the long form moves to the help text. |
+| `redo` (mirror) | usage | À associer à Annuler dans les éditeurs et les barres d'historique. | À associer à Annuler dans les éditeurs et les barres d'historique. Texte d'aide : « Rétablir la modification annulée ». | Keeps the meaning, avoids "Refaire" (repeat an action). |
+| `refresh-sync-ccw` (mirror) | usage | À utiliser quand la rotation inverse a un sens, par exemple une synchronisation inverse ; sinon préférer Actualiser. | À utiliser quand la rotation inverse a un sens ; sinon préférer Actualiser. Libellé d'interface : « Actualiser » ; réserver « synchronisation inverse » aux produits qui inversent réellement le flux de données. | "Synchronisation inverse" promises a data-flow behaviour the icon does not carry. |
+| `book-docs` | usage | Ouvrir une documentation de référence ou un manuel. | Ouvrir une documentation de référence ou un manuel. À côté de Livre ouvert, libeller la commande « Consulter la documentation ». | The two drawings now differ; the commands should too. |
+| `book-open` | usage | Lire un chapitre dans la liseuse. | Lire un chapitre dans la liseuse. À côté de Documentation, libeller la commande « Lire le chapitre ». | Same pair. |
+| `shipment` | usage | Consulter l'acheminement d'une commande physique. | Suivre l'acheminement d'une commande physique. Libellé opérationnel : « Suivre la livraison » ; pour le véhicule, utiliser Camion. | The drawing is now a parcel; the vehicle is `truck`. |
+| `truck` | usage | Suivre un transport de fret routier. | Suivre un transport de fret routier. Libellé opérationnel : « Transport routier » ; garder « Camion » dans un inventaire de véhicules. | Same pair. |
+| `refund` | usage | Restituer tout ou partie d'un paiement confirmé selon les règles du produit. | Restituer tout ou partie d'un paiement confirmé selon les règles du produit. Libellé : « Rembourser le payeur » ; avant le débit, utiliser Annulation avant paiement. | States the moment and the beneficiary. |
+| `payment-cancel` | usage | Permettre au payeur de se retirer avant le débit. | Permettre au payeur de se retirer avant le débit. Libellé : « Annuler avant paiement » ; après un paiement confirmé, utiliser Remboursement. | Same. |
+| `payout-withdraw` | usage | Présenter un versement sortant vers le bénéficiaire avec un libellé explicite. | Présenter un versement sortant vers le bénéficiaire. Libellé : « Reverser au bénéficiaire » ; éviter « Retirer » seul. | "Retirer" alone is ambiguous between payer and beneficiary. |
+| `biometric-iris` | label | Iris biométrique | Biométrie iris | Names the modality; distinct from an eye drawn for show or hide on the same screen. |
+
 ## Phase 4 review
 
 Re-read on 2026-12-10. Two labels were inaccurate and are corrected above (`signature-hmac`, `hydropower`), with an open French proposal for `signature-hmac`. The other rows are deliberate conventions and stay open only for a domain reviewer:

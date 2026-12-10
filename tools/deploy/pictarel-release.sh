@@ -24,6 +24,12 @@ umask 022
 ROOT="${PICTAREL_ROOT:-/srv/pictarel}"
 KEEP="${PICTAREL_KEEP:-5}"
 MAX_BYTES="${PICTAREL_MAX_BYTES:-268435456}" # 256 MiB, far above a release (about 30 MiB)
+# Called through the deploy key (forced command), nothing from the client may move the
+# script outside Pictarel's directory: the settings are fixed, whatever the environment.
+if [ -n "${SSH_ORIGINAL_COMMAND:-}" ] && [ -z "${PICTAREL_TEST_ALLOW_ENV:-}" ]; then
+  ROOT=/srv/pictarel; KEEP=5; MAX_BYTES=268435456
+fi
+case "$ROOT" in /*) ;; *) echo "error: PICTAREL_ROOT must be absolute" >&2; exit 1 ;; esac
 REL="$ROOT/releases"
 
 die() { echo "error: $*" >&2; exit 1; }
