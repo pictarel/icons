@@ -1,0 +1,103 @@
+---
+// Documentation layout: section navigation, prose, and an "on this page" list.
+import Base from './Base.astro'
+import Icon from '../components/Icon.astro'
+import { getCollection } from 'astro:content'
+import { docId, localized, t } from '../lib/i18n.mjs'
+
+interface Props {
+  lang: string
+  title: string
+  description: string
+  path: string
+  current: 'guide' | 'docs' | 'versions' | 'contribute'
+  headings?: { depth: number; slug: string; text: string }[]
+  /** Language of the main text when it differs from the page language. */
+  contentLang?: string
+  eyebrow?: string
+}
+const { lang, title, description, path, current, headings = [], contentLang, eyebrow } = Astro.props
+const s = t(lang)
+const base = import.meta.env.BASE_URL
+const pages = (await getCollection('docs', (e) => docId(e.id).lang === lang)).sort((a, b) => a.data.order - b.data.order)
+const docHref = (id: string) => {
+  const slug = docId(id).page
+  return `${base}${localized(lang, slug === 'index' ? 'docs/' : `docs/${slug}/`)}`
+}
+const others = [
+  ['guide/', s.nav.guide, 'guide'],
+  ['changelog/', s.nav.versions, 'versions'],
+  ['contribute/', s.nav.contribute, 'contribute'],
+] as const
+const here = `${base}${localized(lang, path)}`
+const toc = headings.filter((h) => h.depth === 2 || h.depth === 3)
+---
+<Base lang={lang} title={title} description={description} path={path} current={current}>
+  <div class="doc wrap">
+    <nav class="doc-nav" aria-label={s.docsNav}>
+      <p class="eyebrow">{s.docsNav}</p>
+      <ul>
+        {pages.map((p) => {
+          const href = docHref(p.id)
+          return (
+            <li>
+              <a href={href} aria-current={href === here ? 'page' : undefined}>
+                <span>{p.data.nav ?? p.data.title}</span>
+                {p.data.status === 'planned' && <span class="pill">{s.planned}</span>}
+              </a>
+            </li>
+          )
+        })}
+      </ul>
+      <ul class="secondary">
+        {others.map(([p, label]) => {
+          const href = `${base}${localized(lang, p)}`
+          return <li><a href={href} aria-current={href === here ? 'page' : undefined}>{label}</a></li>
+        })}
+      </ul>
+    </nav>
+    <article class="doc-main">
+      {eyebrow && <p class="eyebrow">{eyebrow}</p>}
+      <slot name="before" />
+      <div class="prose" lang={contentLang && contentLang !== lang ? contentLang : undefined}>
+        <slot />
+      </div>
+    </article>
+    {toc.length > 1 && (
+      <aside class="doc-toc" aria-labelledby="toc-title">
+        <p class="eyebrow" id="toc-title">{lang === 'fr' ? 'Sur cette page' : 'On this page'}</p>
+        <ul>{toc.map((h) => <li class={h.depth === 3 ? 'sub' : undefined}><a href={`#${h.slug}`}>{h.text}</a></li>)}</ul>
+        <a class="top" href="#main"><Icon name="arrow-up" size={14} />{lang === 'fr' ? 'Haut de page' : 'Back to top'}</a>
+      </aside>
+    )}
+  </div>
+</Base>
+
+<style>
+  .doc { display: grid; grid-template-columns: 208px minmax(0, 1fr) 208px; gap: 48px; padding-top: 40px; align-items: start; }
+  .doc-nav, .doc-toc { position: sticky; top: calc(var(--header) + 24px); }
+  .doc-nav ul, .doc-toc ul { margin: 10px 0 0; padding: 0; list-style: none; display: grid; gap: 2px; }
+  .doc-nav a { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 10px; border-radius: var(--radius); color: var(--muted); font-size: 14px; text-decoration: none; }
+  .doc-nav a:hover { color: var(--ink); background: var(--chip); }
+  .doc-nav a[aria-current='page'] { background: var(--primary); color: var(--on-primary); font-weight: 600; }
+  .doc-nav .secondary { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--rule); }
+  .pill { padding: 1px 6px; border-radius: 999px; border: 1px solid var(--rule); font: 400 10px/1.5 var(--font-mono); text-transform: uppercase; letter-spacing: 0.04em; }
+  .doc > * { min-width: 0; }
+  .doc-main > .eyebrow { margin-bottom: 10px; }
+  .doc-toc a { display: block; padding: 4px 0; color: var(--muted); font-size: 13px; text-decoration: none; }
+  .doc-toc a:hover { color: var(--accent); }
+  .doc-toc .sub a { padding-left: 12px; font-size: 12px; }
+  .doc-toc .top { display: inline-flex; align-items: center; gap: 6px; margin-top: 14px; }
+
+  @media (max-width: 1180px) {
+    .doc { grid-template-columns: 200px minmax(0, 1fr); gap: 36px; }
+    .doc-toc { display: none; }
+  }
+  @media (max-width: 880px) {
+    .doc { grid-template-columns: 1fr; gap: 20px; padding-top: 24px; }
+    .doc-nav { position: static; }
+    .doc-nav ul { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; }
+    .doc-nav a { white-space: nowrap; border: 1px solid var(--rule); }
+    .doc-nav .secondary { margin-top: 8px; padding-top: 8px; }
+  }
+</style>

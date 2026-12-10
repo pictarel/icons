@@ -1,0 +1,45 @@
+---
+import Doc from '../../layouts/Doc.astro'
+import Icon from '../../components/Icon.astro'
+import { render } from 'astro:content'
+import { repoDoc } from '../../lib/repo-docs.mjs'
+import { langPaths } from '../../lib/i18n.mjs'
+
+export const getStaticPaths = langPaths
+const { lang } = Astro.props
+const fr = lang === 'fr'
+const contributing = await render(await repoDoc('CONTRIBUTING.md'))
+const guide = await render(await repoDoc('docs/icon-guide.md'))
+const Contributing = contributing.Content
+const Guide = guide.Content
+const steps = fr
+  ? [['book-open', 'Partir du concept', 'Sens, usage, voisins, dans les deux langues.'], ['edit-pencil', 'Dessiner', 'Grille 24, trait 1,75, accent fonctionnel.'], ['status-success--signal', 'Valider', 'pictarel validate sur la livraison.'], ['download-export', 'Importer', 'pictarel import écrit le maître et sa provenance.'], ['git-branch', 'Proposer', 'Une pull request avec l’épreuve à 16 px.']]
+  : [['book-open', 'Start from the concept', 'Meaning, usage, neighbors, in both languages.'], ['edit-pencil', 'Draw', '24 grid, 1.75 stroke, functional accent.'], ['status-success--signal', 'Validate', 'pictarel validate on the delivery.'], ['download-export', 'Import', 'pictarel import writes the master and its provenance.'], ['git-branch', 'Propose', 'A pull request with the 16 px proof.']]
+---
+<Doc lang={lang} title={fr ? 'Contribuer' : 'Contribute'} description={fr ? 'Proposer un concept, un dessin ou une correction à Pictarel.' : 'Propose a concept, a drawing or a fix to Pictarel.'}
+  path="contribute/" current="contribute" headings={[...contributing.headings, ...guide.headings]} contentLang="en">
+  <Fragment slot="before">
+    <h1 class="title">{fr ? 'Contribuer' : 'Contribute'}</h1>
+    <ol class="steps">
+      {steps.map(([icon, title, text]) => (
+        <li><span class="step-icon"><Icon name={icon} size={20} /></span><span><strong>{title}</strong><span class="step-text">{text}</span></span></li>
+      ))}
+    </ol>
+    {fr && <p class="notice"><Icon name="globe-language" size={18} />Les guides de contribution du dépôt sont rédigés en anglais ; ils sont reproduits tels quels.</p>}
+  </Fragment>
+  <Contributing />
+  <hr />
+  <Guide />
+</Doc>
+
+<style>
+  .title { font-size: 32px; letter-spacing: -0.02em; }
+  .steps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 28px; padding: 0; list-style: none; }
+  .steps li { display: grid; gap: 10px; align-content: start; padding: 14px; border: 1px solid var(--rule); border-radius: var(--radius-panel); background: var(--card); font-size: 13px; }
+  .step-icon { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: var(--radius); background: color-mix(in srgb, var(--accent) 10%, transparent); border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent); color: var(--accent); }
+  .steps strong { display: block; font-size: 14px; }
+  .step-text { display: block; margin-top: 4px; color: var(--muted); }
+  .notice { margin-bottom: 20px; }
+  @media (max-width: 1080px) { .steps { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .steps { grid-template-columns: 1fr; } }
+</style>

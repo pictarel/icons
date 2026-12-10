@@ -1,0 +1,182 @@
+---
+// The catalog: search, family and variant filters, a lazily painted grid and the
+// inspector. Server-rendered first: every tile is a link to its detail page and the
+// first screen of icons is painted at build time. The script enhances it in place.
+import Icon from './Icon.astro'
+import Inspector from './Inspector.astro'
+import { families, icons } from '../lib/data.mjs'
+import { kindOf, catalogOrder } from '../lib/catalog-index.mjs'
+import { fmt, localized, t } from '../lib/i18n.mjs'
+import { jsonForScript } from '../lib/svg.mjs'
+
+interface Props { lang: string }
+const { lang } = Astro.props
+const s = t(lang)
+const base = import.meta.env.BASE_URL
+const ordered = catalogOrder(icons, families.map((f) => f.id))
+const PAINTED = 40
+const familyLabel = (f: { labels: Record<string, string> }) => f.labels[lang] ?? f.labels.en
+const kinds = ['all', 'default', 'filled', 'signal', 'mirror', 'bold'] as const
+const counts = new Map(families.map((f) => [f.id, icons.filter((i) => i.family === f.id).length]))
+---
+<section class="catalog wrap" id="catalog" aria-labelledby="catalog-title" data-catalog
+  data-index={`${base}data/catalog.json`} data-geometry={`${base}data/geometry/`} data-svg={`${base}svg/`}
+  data-detail={`${base}${localized(lang, 'icon/')}`} data-total={icons.length}>
+  <div class="catalog-head">
+    <h2 id="catalog-title">{s.catalogTitle}</h2>
+    <p class="count num" data-count aria-live="polite" aria-atomic="true">{s.count(icons.length)}</p>
+  </div>
+
+  <div class="toolbar" role="search">
+    <div class="search-field">
+      <label for="catalog-search" class="visually-hidden">{s.searchLabel}</label>
+      <Icon name="search" size={19} class="search-icon" />
+      <input id="catalog-search" type="text" inputmode="search" enterkeyhint="search" autocomplete="off" spellcheck="false"
+        placeholder={s.searchPlaceholder} data-search aria-describedby="search-status" />
+      <button type="button" class="clear" data-clear hidden aria-label={s.clearSearch} title={s.clearSearch}>
+        <Icon name="close-x" size={16} />
+      </button>
+      <span id="search-status" class="visually-hidden" data-search-status></span>
+    </div>
+    <div class="listbox" data-listbox>
+      <span id="variant-label" class="visually-hidden">{s.variantLabel}</span>
+      <button type="button" class="listbox-button" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="variant-label variant-value" data-listbox-button>
+        <span id="variant-value" data-listbox-value>{s.variants.all}</span>
+        <Icon name="chevron-down" size={17} />
+      </button>
+      <ul class="listbox-options" role="listbox" aria-labelledby="variant-label" tabindex="-1" hidden data-listbox-options>
+        {kinds.map((k, i) => (
+          <li role="option" id={`variant-${k}`} data-value={k} aria-selected={i === 0 ? 'true' : 'false'}>
+            <Icon name="check" size={16} class="option-check" />
+            <span>{s.variants[k]}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+
+  <div class="layout">
+    <nav class="families" aria-label={s.familiesLabel}>
+      <ul>
+        <li><button type="button" class="family" data-family="" aria-pressed="true">{s.allFamilies}</button></li>
+        {families.map((f) => (
+          <li>
+            <button type="button" class="family" data-family={f.id} aria-pressed="false">
+              <span>{familyLabel(f)}</span>
+              <span class="family-count num" aria-hidden="true">{fmt(counts.get(f.id) ?? 0, lang)}</span>
+            </button>
+          </li>
+        ))}
+      </ul>
+    </nav>
+
+    <div class="results">
+      <ul class="tiles" data-tiles aria-label={s.catalogTitle}>
+        {ordered.map((icon, i) => (
+          <li data-name={icon.name} data-family={icon.family} data-kind={kindOf(icon)} data-bold={icon.bold ? '1' : undefined}>
+            <a class="tile" href={`${base}${localized(lang, `icon/${icon.name}/`)}`} tabindex={i === 0 ? 0 : -1} data-tile
+              aria-current={icon.name === 'git-branch' ? 'true' : undefined}>
+              <span class="tile-icon" data-painted={i < PAINTED ? '1' : undefined}>
+                {i < PAINTED && <Icon name={icon.name} size={32} />}
+              </span>
+              <span class="tile-name">{icon.name}</span>
+              {!icon.derived && <span class="visually-hidden">{icon.labels[lang]}</span>}
+            </a>
+          </li>
+        ))}
+      </ul>
+      <div class="empty" data-empty hidden>
+        <Icon name="empty-result" size={32} />
+        <p class="empty-title">{s.noResults}</p>
+        <p class="empty-hint">{s.noResultsHint}</p>
+        <button type="button" class="btn btn-quiet" data-reset>{s.resetFilters}</button>
+      </div>
+    </div>
+
+    <Inspector lang={lang} name="git-branch" />
+  </div>
+  <script type="application/json" data-strings set:html={jsonForScript({
+    one: s.count(1).replace('1', '{n}'),
+    many: s.count(2).replace('2', '{n}'),
+    of: s.countOf(11, 22).replace('11', '{n}').replace('22', '{total}'),
+    loading: s.loadingIndex,
+    variants: s.variants,
+  })} />
+</section>
+
+<script>
+  import '../scripts/catalog.mjs'
+</script>
+
+<style>
+  .catalog { padding-top: 34px; }
+  .catalog-head { display: flex; align-items: baseline; gap: 26px; margin-bottom: 20px; }
+  .catalog-head h2 { font-size: 32px; letter-spacing: -0.02em; }
+  .count { color: var(--muted); font-size: 16px; }
+
+  .toolbar { display: grid; grid-template-columns: minmax(0, 1fr) 302px; gap: 12px; margin-bottom: 20px; }
+  .search-field { position: relative; display: flex; align-items: center; height: 48px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--card); }
+  .search-field:focus-within { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+  .search-field :global(.search-icon) { position: absolute; left: 13px; color: var(--muted); }
+  .search-field input { flex: 1; height: 100%; min-width: 0; padding: 0 44px 0 47px; border: 0; background: transparent; font-size: 16px; outline: none; }
+  .search-field input::placeholder { color: var(--muted); opacity: 1; }
+  .clear { position: absolute; right: 8px; display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border: 0; border-radius: var(--radius); background: transparent; color: var(--muted); }
+  .clear:hover { background: var(--chip); color: var(--ink); }
+
+  .listbox { position: relative; }
+  .listbox-button { display: flex; align-items: center; justify-content: space-between; width: 100%; height: 48px; padding: 0 13px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--card); font-size: 15px; text-align: left; }
+  .listbox-button[aria-expanded='true'] { border-color: var(--accent); }
+  .listbox-button :global(svg) { color: var(--ink); transition: transform 150ms ease; }
+  .listbox-button[aria-expanded='true'] :global(svg) { transform: rotate(180deg); }
+  .listbox-options { position: absolute; z-index: 10; top: calc(100% + 6px); left: 0; right: 0; margin: 0; padding: 6px; list-style: none; border: 1px solid var(--rule); border-radius: var(--radius-panel); background: var(--card); box-shadow: 0 12px 32px -12px rgb(16 30 28 / 0.25); }
+  .listbox-options li { display: flex; align-items: center; gap: 10px; padding: 9px 10px; border-radius: var(--radius); font-size: 14px; cursor: pointer; }
+  .listbox-options li :global(.option-check) { visibility: hidden; color: var(--accent); }
+  .listbox-options li[aria-selected='true'] :global(.option-check) { visibility: visible; }
+  .listbox-options li[data-active='true'], .listbox-options li:hover { background: var(--chip); }
+
+  .layout { display: grid; grid-template-columns: 192px minmax(0, 1fr) 336px; gap: 14px; align-items: start; }
+
+  .families ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; position: sticky; top: calc(var(--header) + 16px); }
+  .family { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; min-height: 32px; padding: 6px 10px; border: 0; border-radius: var(--radius); background: transparent; color: var(--muted); font-size: 14px; text-align: left; line-height: 1.25; }
+  .family:hover { color: var(--ink); background: var(--chip); }
+  .family[aria-pressed='true'] { background: var(--primary); color: var(--on-primary); font-weight: 600; font-size: 12px; }
+  .family-count { font: 400 11px/1 var(--font-mono); color: var(--muted); }
+  .family:hover .family-count { color: var(--ink); }
+  .family[aria-pressed='true'] .family-count { color: inherit; }
+
+  .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
+  .tiles li[hidden] { display: none; }
+  .tile {
+    position: relative; display: flex; flex-direction: column; justify-content: space-between;
+    height: 103px; padding: 17px 9px 15px; border: 1px solid var(--rule); border-radius: var(--radius);
+    background: var(--card); text-decoration: none;
+    content-visibility: auto; contain-intrinsic-size: auto 103px;
+    transition: border-color 150ms ease, background-color 150ms ease;
+  }
+  .tile:hover { border-color: color-mix(in srgb, var(--accent) 55%, var(--rule)); }
+  .tile[aria-current='true'] { background: var(--selected); border-color: var(--accent); }
+  .tile:focus-visible { outline-offset: 1px; }
+  .tile-icon { display: flex; justify-content: center; height: 32px; color: var(--ink); }
+  .tile-name { font: 400 12px/1.2 var(--font-mono); color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+  .empty { display: grid; justify-items: start; gap: 8px; padding: 40px 24px; border: 1px dashed var(--rule); border-radius: var(--radius-panel); color: var(--muted); }
+  .empty-title { color: var(--ink); font-weight: 600; }
+  .empty .btn { margin-top: 8px; }
+
+  @media (max-width: 1180px) {
+    .layout { grid-template-columns: minmax(0, 1fr) 300px; }
+    .families { grid-column: 1 / -1; }
+    .families ul { position: static; display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; scrollbar-width: thin; }
+    .family { white-space: nowrap; width: auto; }
+    .family-count { display: none; }
+  }
+  @media (max-width: 760px) {
+    .catalog-head { gap: 14px; }
+    .catalog-head h2 { font-size: 26px; }
+    .toolbar { grid-template-columns: 1fr; }
+    .layout { grid-template-columns: minmax(0, 1fr); }
+    .tiles { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 6px; }
+    .tile { height: 92px; padding: 14px 8px 12px; }
+    .tile-name { font-size: 11px; }
+  }
+</style>

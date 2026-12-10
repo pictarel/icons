@@ -1,0 +1,29 @@
+{
+  "name": "@pictarel/site",
+  "private": true,
+  "description": "Pictarel portal: catalog, icon inspector and developer documentation, built statically from the canonical catalog and masters.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "node scripts/astro.mjs dev",
+    "build": "node scripts/astro.mjs build",
+    "test:unit": "node --test test/*.test.mjs",
+    "audit": "node scripts/audit-build.mjs dist",
+    "serve": "node scripts/serve.mjs dist",
+    "test:e2e": "playwright test --project=chromium --project=firefox --project=webkit --project=mobile-chromium --project=mobile-webkit",
+    "screens": "playwright test --project=screens",
+    "measure": "node scripts/measure.mjs"
+  },
+  "devDependencies": {
+    "@astrojs/markdown-remark": "7.3.10",
+    "@axe-core/playwright": "4.14.1",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "@fontsource/instrument-serif": "5.3.1",
+    "@fontsource/inter": "5.3.1",
+    "@playwright/test": "1.65.2",
+    "astro": "7.4.14"
+  }
+}

@@ -1,0 +1,30 @@
+---
+// GitHub Pages serves a single 404.html for the whole site: it speaks both languages.
+import Base from '../layouts/Base.astro'
+import Icon from '../components/Icon.astro'
+import { STRINGS } from '../lib/i18n.mjs'
+
+const base = import.meta.env.BASE_URL
+const { en, fr } = STRINGS
+---
+<Base lang="en" title={en.notFound.title} path="" standalone>
+  <section class="nf wrap" aria-labelledby="nf-title">
+    <Icon name="empty-result" size={64} />
+    <p class="eyebrow mono">404</p>
+    <h1 id="nf-title">{en.notFound.title}</h1>
+    <p>{en.notFound.text}</p>
+    <p lang="fr" class="fr">{fr.notFound.title}. {fr.notFound.text}</p>
+    <div class="links">
+      <a class="btn btn-primary" href={base}><Icon name="arrow-left" size={16} />{en.notFound.home}</a>
+      <a class="btn btn-quiet" href={`${base}fr/`} lang="fr">{fr.notFound.home}</a>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .nf { display: grid; justify-items: start; gap: 12px; padding-top: 80px; padding-bottom: 40px; max-width: 760px; color: var(--ink); }
+  h1 { font: 400 64px/1.05 var(--font-display); letter-spacing: -0.03em; }
+  p { color: var(--muted); }
+  .fr { font-size: 14px; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+</style>

@@ -1,0 +1,123 @@
+// Unit tests of the portal libraries, in Node without a browser:
+// node --test site/test/*.test.mjs (or npm run test:unit in site/).
+import assert from 'node:assert/strict'
+import { test } from 'node:test'
+import { fileURLToPath } from 'node:url'
+import { buildIndex, catalogOrder, normalize, prepare, search } from '../src/lib/catalog-index.mjs'
+import { contract, families, icons, layersOf, masterOf, version } from '../src/lib/data.mjs'
+import { mapRepoLink } from '../src/lib/repo-links.mjs'
+import { snippet, snippetProps } from '../src/lib/snippets.mjs'
+import { jsonForScript, safeColor, safeSize, svgString } from '../src/lib/svg.mjs'
+import { STRINGS } from '../src/lib/i18n.mjs'
+
+const index = buildIndex({ icons, families, version, contract })
+const rows = prepare(index)
+const find = (query, filters = {}) => search(rows, { query, ...filters })
+
+test('index has every icon once, no geometry, in catalog order', () => {
+  assert.equal(index.icons.length, 1252)
+  assert.equal(new Set(index.icons.map((r) => r[0])).size, 1252)
+  const json = JSON.stringify(index)
+  assert.ok(!/"M\d/.test(json), 'no path data in the search index')
+  assert.deepEqual(index.icons.map((r) => r[0]), catalogOrder(icons, families.map((f) => f.id)).map((i) => i.name))
+})
+
+test('exact matches come first', () => {
+  assert.equal(find('check')[0], 'check')
+  assert.equal(find('git-branch')[0], 'git-branch')
+  assert.equal(find('Branche Git')[0], 'git-branch')
+  assert.equal(find('Git branch')[0], 'git-branch')
+  assert.equal(find('close x')[0], 'close-x')
+})
+
+test('search covers French and English, accent-insensitive', () => {
+  assert.ok(find('branche').includes('git-branch'))
+  assert.ok(find('bifurquer').includes('git-branch'))
+  assert.ok(find('developpement').includes('git-branch'), 'French meaning without accents')
+  assert.ok(find('fork').includes('git-branch'))
+  assert.equal(normalize('Énergie Rôle-based'), 'energie role based')
+})
+
+test('search covers families and related concepts', () => {
+  const dev = find('developer tools')
+  assert.ok(dev.length > 10)
+  assert.ok(find('network topology').includes('git-branch'), 'related concept')
+})
+
+test('filters by family and variant', () => {
+  assert.ok(find('', { family: 'dev' }).every((n) => icons.find((i) => i.name === n).family === 'dev'))
+  assert.deepEqual(find('', { kind: 'mirror' }).sort(), ['redo', 'refresh-sync-ccw'])
+  assert.equal(find('', { kind: 'bold' }).length, 10)
+  assert.equal(find('', { kind: 'signal' }).length, 6)
+  assert.equal(find('', { kind: 'filled' }).length, 4)
+  assert.equal(find('', { kind: 'default' }).length, 1240)
+  assert.equal(find('').length, 1252)
+  assert.deepEqual(find('zzzzqqq'), [])
+})
+
+test('search stays fast on the whole catalog', () => {
+  const queries = ['a', 'ar', 'arr', 'arrow', 'paiement', 'git br', 'status', 'cloud upload', 'e', 'calendrier']
+  const start = performance.now()
+  for (let i = 0; i < 20; i++) for (const q of queries) find(q)
+  const perQuery = (performance.now() - start) / 200
+  assert.ok(perQuery < 16, `one query takes ${perQuery.toFixed(2)} ms`)
+})
+
+test('the renderer paints exactly the layers of every master', () => {
+  const pathsOf = (svg) => svg.match(/<path [^>]*\/>/g)
+  for (const icon of icons) {
+    const mine = svgString(layersOf(icon.name), contract, { export: true, pretty: true })
+    assert.deepEqual(pathsOf(mine), pathsOf(masterOf(icon.name)), icon.name)
+  }
+})
+
+test('customization changes only what the icon supports', () => {
+  const accentless = icons.find((i) => !i.accent && !i.bold)
+  const plain = svgString(layersOf(accentless.name), contract, { export: true })
+  assert.equal(svgString(layersOf(accentless.name), contract, { export: true, accent: '#ff0000', bold: true, boldAllowed: false }), plain)
+  const check = svgString(layersOf('check'), contract, { bold: true, boldAllowed: true, export: true })
+  assert.match(check, /stroke-width="2.25"/)
+  const tinted = svgString(layersOf('git-branch'), contract, { accent: '#0d7567', export: true })
+  assert.match(tinted, /data-kz-tone="accent" d="[^"]+" stroke="#0d7567"/)
+})
+
+test('unsafe values never reach the markup', () => {
+  for (const bad of ['red', 'url(#x)', '"><script>', '#12345', 'javascript:alert(1)', '#ggg']) assert.equal(safeColor(bad), undefined, bad)
+  assert.equal(safeColor('#ABC'), '#abc')
+  assert.equal(safeSize('9999'), 24)
+  assert.equal(safeSize('<b>'), 24)
+  assert.equal(safeSize('32'), 32)
+  const svg = svgString(layersOf('check'), contract, { color: '"><script>alert(1)</script>', label: '"><img src=x onerror=1>' })
+  assert.ok(!svg.includes('<script') && !svg.includes('<img'))
+  assert.ok(!jsonForScript({ a: '</script><script>alert(1)</script>' }).includes('</script'))
+})
+
+test('framework snippets use the real public API', () => {
+  const icon = { name: 'git-branch', component: 'GitBranchIcon' }
+  assert.deepEqual(snippetProps({ size: 24 }, { accent: true, bold: false }), [])
+  assert.deepEqual(snippetProps({ size: 32, color: '#0D7567', accent: '#fff', bold: true }, { accent: false, bold: false }), [['size', 32], ['color', '#0d7567']])
+  const props = [['size', 20], ['color', '#15803d'], ['bold', true]]
+  assert.match(snippet('react', icon, props), /import \{ GitBranchIcon \} from '@pictarel\/react'[\s\S]*<GitBranchIcon size=\{20\} color="#15803d" bold \/>/)
+  assert.match(snippet('vue', icon, props), /<GitBranchIcon :size="20" color="#15803d" bold \/>/)
+  assert.match(snippet('svelte', icon, props), /import GitBranchIcon from '@pictarel\/svelte\/registre\/git-branch'/)
+})
+
+test('repository links map to portal pages or to the repository', () => {
+  const changelog = fileURLToPath(new URL('../../CHANGELOG.md', import.meta.url))
+  const guide = fileURLToPath(new URL('../../docs/icon-guide.md', import.meta.url))
+  assert.equal(mapRepoLink('CONTRIBUTING.md', changelog, '/icons/'), '/icons/contribute/')
+  assert.equal(mapRepoLink('svg-contract.md#accent', guide, '/'), '/guide/#accent')
+  assert.equal(mapRepoLink('packages/react/README.md', changelog, '/icons/'), 'https://github.com/pictarel/icons/blob/main/packages/react/README.md')
+  assert.equal(mapRepoLink('https://example.org', changelog, '/icons/'), 'https://example.org')
+  assert.equal(mapRepoLink('#top', changelog, '/icons/'), '#top')
+})
+
+test('interface strings are complete in both languages', () => {
+  const shape = (o) => Object.entries(o).map(([k, v]) => (v && typeof v === 'object' ? [k, shape(v)] : [k, typeof v])).sort()
+  assert.deepEqual(shape(STRINGS.fr), shape(STRINGS.en))
+  const texts = (o) => Object.values(o).flatMap((v) => (typeof v === 'string' ? [v] : v && typeof v === 'object' ? texts(v) : []))
+  for (const lang of ['en', 'fr']) for (const s of texts(STRINGS[lang])) {
+    assert.ok(s.trim(), `${lang}: empty string`)
+    assert.ok(!s.includes('—'), `${lang}: em dash in "${s}"`)
+  }
+})

@@ -1,0 +1,22 @@
+---
+// A Pictarel icon rendered at build time from the canonical layers (never a
+// hand-written path). Decorative unless a label is given.
+import { byName, contract, layersOf } from '../lib/data.mjs'
+import { svgString } from '../lib/svg.mjs'
+
+interface Props {
+  name: string
+  size?: number
+  label?: string
+  class?: string
+  raw?: boolean
+  color?: string
+  accent?: string
+  bold?: boolean
+}
+const { name, size = 24, label, class: cls = '', raw = false, color, accent, bold = false } = Astro.props
+const icon = byName.get(name)
+if (!icon) throw new Error(`Icon.astro: unknown icon ${name}`)
+const markup = svgString(layersOf(name), contract, { size, label, color, accent, bold, boldAllowed: icon.bold }, { class: `pi${raw ? ' pi-raw' : ''}${cls ? ` ${cls}` : ''}`, 'data-icon': name })
+---
+<Fragment set:html={markup} />

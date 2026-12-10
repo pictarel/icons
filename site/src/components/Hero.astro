@@ -1,0 +1,65 @@
+---
+// "Accueil · Registre" band of the art direction: eyebrow, display title, figures,
+// and three Registre glyphs on the 24 px construction grid.
+import Icon from './Icon.astro'
+import { stats } from '../lib/data.mjs'
+import { t } from '../lib/i18n.mjs'
+
+interface Props { lang: string }
+const { lang } = Astro.props
+const s = t(lang)
+const glyphs = ['git-branch', 'wallet', 'fingerprint']
+---
+<section class="hero wrap" aria-labelledby="hero-title">
+  <div class="band">
+    <div class="copy">
+      <p class="hero-eyebrow">{s.eyebrow.split(' / ').map((part, i) => <>{i > 0 && <span class="sep" aria-hidden="true">/</span>}<span>{part}</span></>)}</p>
+      <h1 id="hero-title">Registre</h1>
+      <p class="stats num">{s.heroStats(stats)}</p>
+      <p class="lead">{s.heroLead}</p>
+    </div>
+    <div class="board" aria-hidden="true">
+      {glyphs.map((g) => <Icon name={g} size={84} />)}
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero { padding-top: 26px; }
+  .band {
+    display: grid; grid-template-columns: minmax(0, 740fr) minmax(0, 604fr);
+    min-height: 248px; overflow: hidden; border-radius: var(--radius-hero);
+    background: var(--hero); color: var(--hero-ink);
+  }
+  .copy { padding: 28px 32px 30px; display: flex; flex-direction: column; }
+  .hero-eyebrow { display: flex; gap: 26px; font: 400 12px/1.3 var(--font-mono); letter-spacing: 0.06em; color: var(--lime); }
+  .sep { opacity: 0.85; }
+  h1 { margin: 6px 0 0 -2px; font: 400 104px/1.05 var(--font-display); letter-spacing: -0.03em; }
+  .stats { margin-top: 4px; font-size: 18px; color: var(--hero-muted); white-space: pre-wrap; }
+  .lead { margin-top: 14px; max-width: 56ch; font-size: 14px; color: color-mix(in srgb, var(--hero-muted) 82%, var(--hero)); }
+  .board {
+    display: flex; align-items: center; justify-content: space-around; padding: 0 28px;
+    color: var(--hero-muted);
+    background-image:
+      linear-gradient(to right, var(--hero-rule) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--hero-rule) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+  .board :global(svg:nth-child(odd)) { color: var(--lime); }
+  .board :global([data-kz-tone='accent']) { color: var(--lime) !important; }
+
+  @media (max-width: 1180px) {
+    h1 { font-size: 88px; }
+  }
+  @media (max-width: 880px) {
+    .band { grid-template-columns: 1fr; }
+    .board { height: 120px; justify-content: space-evenly; }
+    .board :global(svg) { width: 56px; height: 56px; }
+  }
+  @media (max-width: 760px) {
+    .copy { padding: 22px 20px 24px; }
+    .hero-eyebrow { gap: 14px; font-size: 11px; }
+    h1 { font-size: 64px; }
+    .stats { font-size: 15px; }
+  }
+</style>
