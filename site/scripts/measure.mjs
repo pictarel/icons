@@ -2,7 +2,7 @@
 // Measures the built portal in a real Chromium: transferred bytes by type on the
 // first load, JavaScript before interaction, LCP and CLS, time to the first search
 // result, plus raw and compressed sizes of the data files. Prints JSON and a table.
-// Usage: node scripts/measure.mjs [--url http://127.0.0.1:4321/icons/] [--runs 5]
+// Usage: node scripts/measure.mjs [--url http://localhost:4321/icons/] [--runs 5]
 import { readFileSync, readdirSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 import { brotliCompressSync, gzipSync } from 'node:zlib'
@@ -10,7 +10,7 @@ import { chromium } from '@playwright/test'
 
 const args = process.argv.slice(2)
 const opt = (name, fallback) => { const i = args.indexOf(name); return i >= 0 ? args[i + 1] : fallback }
-const url = opt('--url', `http://127.0.0.1:${process.env.PORT ?? 4321}${process.env.PICTAREL_BASE ?? '/icons/'}`)
+const url = opt('--url', `http://localhost:${process.env.PORT ?? 4321}${process.env.PICTAREL_BASE ?? '/icons/'}`)
 const runs = Number(opt('--runs', 5))
 const dist = opt('--dist', 'dist')
 const median = (xs) => { const s = [...xs].sort((a, b) => a - b); return s[Math.floor(s.length / 2)] }

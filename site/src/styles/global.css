@@ -61,6 +61,13 @@
 *::before,
 *::after { box-sizing: border-box; }
 
+/* The hidden attribute always wins over component display rules. */
+[hidden] { display: none !important; }
+
+/* Theme-dependent content (icons are injected markup, outside component scopes). */
+:root[data-theme='dark'] .when-light,
+:root:not([data-theme='dark']) .when-dark { display: none !important; }
+
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: calc(var(--header) + 16px); }
 body {
   margin: 0;

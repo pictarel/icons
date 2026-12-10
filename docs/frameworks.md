@@ -144,12 +144,12 @@ Prepared next targets, by expected cost:
 
 Framework packages are collection-aware: the runtime holds a contract per active collection (`CONTRACTS`), modules live under `dist/<collection>/`, and each collection gets a `/<collection>` subpath. Registre stays the default exported at the root. When Facette or Courant becomes active, it appears as `@pictarel/react/facette` with its own contract, without breaking Registre imports; component names stay unique within a collection, and the root keeps exporting Registre only.
 
-## Conventions for the future portal
+## Portal
 
-The portal (phase 3) reads only published data:
+The portal (`site/`, see [portal.md](portal.md)) reads only generated data:
 
 - `@pictarel/svg/registre/icons.json` for search: name, concept, family, English and French labels, keywords, synonyms, related, accent, bold, fingerprint;
 - `@pictarel/svg/families.json` and `index.json` for navigation;
 - the component name is derived, never stored: `componentName(name)` from `@pictarel/core`;
 - per icon, the page shows the SVG, the import line for each package (`import { XIcon } from '@pictarel/react'`), the deep import path, accent and bold availability, and the close pairs from `catalog/policy.json`;
-- English meanings and usage notes are still missing for the 1 240 concepts (French only today); the portal must show the French text until the English text exists, never drop it.
+- meanings and usage notes are bilingual for the 1 240 concepts; the portal shows the page language first and the other language beside it, never drops one.

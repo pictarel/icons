@@ -11,16 +11,18 @@ export default defineConfig({
   fullyParallel: true,
   forbidOnly: Boolean(process.env.CI),
   retries: 0,
+  // Shared runners: the home page carries 1 252 tiles, Firefox needs headroom under load.
+  timeout: 60_000,
   workers: process.env.CI ? 2 : 3,
   reporter: [['list'], ['html', { open: 'never', outputFolder: 'playwright-report' }]],
   use: {
-    baseURL: `http://127.0.0.1:${port}${base}`,
+    baseURL: `http://localhost:${port}${base}`,
     trace: 'retain-on-failure',
     serviceWorkers: 'block',
   },
   webServer: {
     command: `node scripts/serve.mjs dist --port ${port} --base ${base}`,
-    url: `http://127.0.0.1:${port}${base}`,
+    url: `http://localhost:${port}${base}`,
     reuseExistingServer: !process.env.CI,
     stdout: 'ignore',
   },

@@ -21,6 +21,11 @@ All notable changes are documented here. The project follows [Semantic Versionin
 - Optical-area review tracking for the 44 masters awaiting an art review (drawings unchanged).
 - Draft license (MIT), name and logo policy, and DCO, not adopted.
 
+- Bilingual catalog: English meanings and usage notes for the 1 240 concepts, written US-English labels (451 replaced id-derived labels); `pictarel check` now requires both languages. French metadata unchanged. Ambiguities listed in `docs/i18n-review.md`.
+- `icons.json` exposes meaning and usage; signal variants report their bold weight.
+- Portal (`site/`, private, not deployed): catalog with instant bilingual search, family and variant filters and shareable URLs; icon pages with light and dark previews, usage sizes, a playground limited to what each drawing supports, master and customized SVG, React, Vue and Svelte snippets; developer documentation in English and French; light and dark themes. Static Astro build, no telemetry, audited output, tested in Chromium, Firefox and WebKit.
+- CI job for the portal and a manual-only GitHub Pages workflow (no deployment unless explicitly requested).
+
 ### Preserved
 
 - Concept identifiers, geometry and SHA-256 fingerprints of every earlier master. The `data-kz-tone` accent attribute keeps its name.

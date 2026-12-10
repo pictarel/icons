@@ -51,7 +51,9 @@ const PRIVATE = [
   ['analytics or telemetry', j('(google-analytics|googletagmanager|gtag\\(|plausible\\.io|segment\\.(io|com)|mixpanel|posthog|hotjar|sentry\\.io|telemetry\\.astro)')],
 ]
 // External loads: src/href of script, link, img, iframe, source; CSS url() and @import.
-const EXTERNAL_HTML = /<(script|link|img|iframe|source|video|audio|embed|object)\b[^>]*\s(?:src|href|srcset|data)=["']?(?:https?:)?\/\/(?!pictarel\.github\.io)/i
+// Canonical and alternate links name the site's own pages and load nothing.
+const NAVIGATION_LINKS = /<link\b[^>]*\brel="(?:canonical|alternate)"[^>]*>/gi
+const EXTERNAL_HTML = /<(script|link|img|iframe|source|video|audio|embed|object)\b[^>]*\s(?:src|href|srcset|data)=["']?(?:https?:)?\/\//i
 const EXTERNAL_CSS = /(?:url\(\s*["']?|@import\s+["']?)(?:https?:)?\/\//i
 const EXTERNAL_JS = /\b(?:fetch|import|sendBeacon|XMLHttpRequest)\s*\(\s*["'`](?:https?:)?\/\//i
 const textFiles = files.filter((f) => TEXT.has(extOf(f)))
@@ -59,7 +61,7 @@ for (const f of textFiles) {
   const text = readFileSync(f, 'utf8')
   for (const [label, re] of PRIVATE) if (re.test(text)) fail(f, label)
   const ext = extOf(f)
-  if (ext === '.html' && EXTERNAL_HTML.test(text)) fail(f, 'loads a third-party resource')
+  if (ext === '.html' && EXTERNAL_HTML.test(text.replace(NAVIGATION_LINKS, ''))) fail(f, 'loads a third-party resource')
   if ((ext === '.css' || ext === '.html') && EXTERNAL_CSS.test(text)) fail(f, 'CSS loads a third-party resource')
   if ((ext === '.js' || ext === '.html') && EXTERNAL_JS.test(text)) fail(f, 'script requests a third-party URL')
 }

@@ -11,6 +11,7 @@ Open-source icon library (historical name: Kadryza Icons). Private repository un
 - Shared painting and accessibility logic lives once in `targets/shared.mjs` and is embedded in runtimes via `toString`; never fork it per framework.
 - `tools/consumers/`: packs the packages and verifies them in real projects (React, React 18, Next.js, Vue, Nuxt, Svelte, SvelteKit, bundle measurements). Heavy: VPS or CI only (`npm run consumers`).
 - `tools/audit/private-resources.mjs`: CI scan of tracked files for private fields, links, credentials, addresses, binaries.
+- `site/`: the portal (Astro 7, static, own `package.json` and lockfile, not a workspace). It reads data only through `@pictarel/core` at build time (no second catalog), renders icons with `layerAttributes` (no hand-written path), serves masters byte for byte under `svg/`. English at the root, French under `fr/`. Base path and origin come from `PICTAREL_BASE` / `PICTAREL_SITE` (default `/icons/` on `https://pictarel.github.io`). Telemetry off (`scripts/astro.mjs`). See `docs/portal.md` and `site/DESIGN.md`.
 - Registre is the only active collection. Facette and Courant are reserved names: do not start them.
 
 ## Commands
@@ -22,6 +23,9 @@ npm run validate -- --strict
 npm run manifest            # after any data or generator change, then review the diff
 npm run build               # writes packages/<pkg>/dist
 npm run consumers           # VPS/CI only: npm pack + framework fixtures
+# portal, from site/ (build and browsers: dev machine or CI only)
+npm run test:unit           # light, fine locally
+npm run build && npm run audit && npm run test:e2e
 node tools/audit/private-resources.mjs
 ```
 
@@ -36,7 +40,10 @@ Root `npm test` runs `packages/*/test/*.test.mjs` only; never plain `node --test
 - Every master has exactly one provenance entry with a matching SHA-256; files are LF.
 - Generators are deterministic: no clock, no environment, sorted output.
 - The 44 optical-area warnings are tracked in `collections/registre/reviews/optical-area.json` for an art review; leave those drawings unchanged.
-- French metadata is never replaced or dropped; English is added alongside.
+- French metadata is never replaced or dropped; English is added alongside. `meaning` and `usage` are required in both languages (`pictarel check`).
+- The portal build must pass `site/scripts/audit-build.mjs`: no third-party request, no private name or resource, masters identical to the distribution, every internal link resolving.
+- Generated mirrors have no labels of their own: never show the source label as theirs; labeling them is a catalog decision.
+- `.github/workflows/pages.yml` is manual only and publishes only with `deploy: true`: never trigger a deployment without an explicit release decision.
 
 ## Private resources
 

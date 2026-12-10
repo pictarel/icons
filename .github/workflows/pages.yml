@@ -1,0 +1,82 @@
+name: Pages
+
+# Prepared, not active. Runs only when started by hand from the Actions tab: there is
+# no push or schedule trigger. Without the "deploy" input it builds and audits the
+# portal and keeps the result as an artifact; publishing is a release decision
+# (public site, Pages enabled on the repository) and needs deploy: true.
+on:
+  workflow_dispatch:
+    inputs:
+      base:
+        description: Base path (/icons/ for https://pictarel.github.io/icons/, / for a custom domain)
+        required: true
+        default: /icons/
+      site:
+        description: Site origin
+        required: true
+        default: https://pictarel.github.io
+      deploy:
+        description: Publish to GitHub Pages (release decision)
+        type: boolean
+        required: true
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build and audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: site
+    env:
+      ASTRO_TELEMETRY_DISABLED: '1'
+      PICTAREL_BASE: ${{ inputs.base }}
+      PICTAREL_SITE: ${{ inputs.site }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+
+      - name: Install pinned build dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Build
+        run: npm run build
+
+      - name: Audit the exact files that would be published
+        run: node scripts/audit-build.mjs dist --base "$PICTAREL_BASE"
+
+      - name: Keep the audited build
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: site/dist
+
+  deploy:
+    name: Deploy (only with deploy=true)
+    if: ${{ inputs.deploy }}
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

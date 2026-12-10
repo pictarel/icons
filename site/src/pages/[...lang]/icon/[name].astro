@@ -172,7 +172,7 @@ const tile = (n: string) => byName.get(n)!
             <p class="eyebrow">{loc === 'en' ? d.english : d.french}</p>
             <dl>
             <dt>{s.meaning}</dt><dd>{icon.meaning[loc]}</dd>
-            <dt>{s.usage}</dt><dd>{icon.usage[loc]}</dd>
+            {icon.usage[loc] !== icon.meaning[loc] && <><dt>{s.usage}</dt><dd>{icon.usage[loc]}</dd></>}
             <dt>{d.keywords}</dt><dd>{icon.keywords[loc].join(', ')}</dd>
             {icon.synonyms[loc].join('|') !== icon.keywords[loc].join('|') && <><dt>{d.synonyms}</dt><dd>{icon.synonyms[loc].join(', ')}</dd></>}
             </dl>

@@ -8,7 +8,7 @@ One file per family, `catalog/concepts/<family>.json`, concepts sorted by identi
 |---|---|---|
 | `id` | yes | permanent identifier |
 | `labels.en`, `labels.fr` | yes | display labels |
-| `meaning`, `usage` | yes | what the icon means and where it is used (`fr` today; `en` to be added) |
+| `meaning`, `usage` | yes | what the icon means and where it is used, in `en` and `fr` (both required by `pictarel check`) |
 | `keywords`, `synonyms` | yes | search terms, `en` and `fr` |
 | `related` | yes | at least one neighbour; a concept, or a drawn variant (`status-info--filled`) when the neighbour is visual |
 | `subcategory` | no | finer grouping inside the family |

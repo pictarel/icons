@@ -46,4 +46,4 @@ createServer((req, res) => {
   }
   if (existsSync(target)) return send(res, target)
   send(res, join(root, '404.html'), 404)
-}).listen(port, '127.0.0.1', () => console.log(`Pictarel portal: http://127.0.0.1:${port}${base}`))
+}).listen(port, 'localhost', () => console.log(`Pictarel portal: http://localhost:${port}${base}`))

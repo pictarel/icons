@@ -46,7 +46,13 @@ jobs:
               const allowed = peers[dir] ?? [];
               if (JSON.stringify(Object.keys(p.peerDependencies ?? {})) !== JSON.stringify(allowed)) fail(f + ": peerDependencies must be exactly [" + allowed + "]");
               if (dir !== "." && p.private !== true) fail(f + ": must stay private (no publishing)");
-            }'
+            }
+            const site = JSON.parse(fs.readFileSync("site/package.json", "utf8"));
+            if (site.private !== true) fail("site/package.json: must stay private");
+            for (const k of ["dependencies", "optionalDependencies", "peerDependencies"])
+              if (site[k] && Object.keys(site[k]).length) fail("site/package.json: " + k + " is not allowed (build-time devDependencies only)");
+            for (const [n, v] of Object.entries(site.devDependencies ?? {}))
+              if (!/^\d+\.\d+\.\d+$/.test(v)) fail("site/package.json: " + n + " must be pinned to an exact version");'
 
       - name: Private resources scan
         run: node tools/audit/private-resources.mjs
@@ -95,6 +101,77 @@ jobs:
       # projects outside the checkout; nothing is published and no secret is used.
       - name: npm pack, publint, attw, then install and verify every fixture
         run: node tools/consumers/run.mjs --work "$RUNNER_TEMP/consumers"
+
+      - name: Working tree unchanged
+        run: |
+          git diff --exit-code
+          test -z "$(git status --porcelain)"
+
+  portal:
+    name: Portal (build, audit, Chromium, Firefox, WebKit)
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: site
+    env:
+      ASTRO_TELEMETRY_DISABLED: '1'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+
+      # Pinned build-time packages from the public registry; nothing ships at runtime.
+      - name: Install pinned build dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Unit tests (search ranking, renderer against every master, snippets, sanitizing)
+        run: npm run test:unit
+
+      - name: Build for the project site (base /icons/) and audit the output
+        run: |
+          npm run build
+          node scripts/audit-build.mjs dist --base /icons/
+
+      - name: Browsers
+        run: npx playwright install --with-deps chromium firefox webkit
+
+      - name: User journeys and accessibility in Chromium, Firefox and WebKit (desktop and mobile)
+        run: npm run test:e2e
+
+      - name: Measurements and review screenshots
+        run: |
+          node scripts/serve.mjs dist --port 4321 --base /icons/ &
+          server=$!
+          sleep 1
+          node scripts/measure.mjs --runs 5 | tee measurements.json
+          kill "$server"
+          npm run screens
+
+      - name: Build for a custom domain at the root (base /) and audit
+        env:
+          PICTAREL_SITE: https://icons.example.org
+          PICTAREL_BASE: /
+        run: |
+          npm run build
+          node scripts/audit-build.mjs dist --base /
+
+      - name: Reports
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: portal-reports
+          path: |
+            site/playwright-report
+            site/screens
+            site/measurements.json
+          retention-days: 14
+          if-no-files-found: ignore
 
       - name: Working tree unchanged
         run: |

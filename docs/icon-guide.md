@@ -8,8 +8,8 @@ Meaning and need come before shape. Before drawing, the concept must exist in `c
 {
   "id": "share",
   "labels": { "en": "Share", "fr": "Partager" },
-  "meaning": { "fr": "Ouvrir les options de partage d'un élément." },
-  "usage": { "fr": "Ouvrir les options de partage d'un élément." },
+  "meaning": { "en": "Open the sharing options of an item.", "fr": "Ouvrir les options de partage d'un élément." },
+  "usage": { "en": "Open the sharing options of an item.", "fr": "Ouvrir les options de partage d'un élément." },
   "keywords": { "en": ["share", "distribute"], "fr": ["partager", "diffuser"] },
   "synonyms": { "en": ["share", "distribute"], "fr": ["partager", "diffuser"] },
   "related": ["send-dispatch"]
@@ -17,6 +17,7 @@ Meaning and need come before shape. Before drawing, the concept must exist in `c
 ```
 
 - The identifier is final: lowercase English words separated by hyphens.
+- Labels, meaning and usage are required in English and French; English is added alongside French, never instead of it (see [i18n-review.md](i18n-review.md)).
 - At least one related concept: the nearest neighbour the drawing will be compared with.
 - Labels must not collide with another concept in the same language, unless the homonym is recorded in `catalog/policy.json` with a reason.
 - Reserved identifiers in `catalog/policy.json` cannot be used.

@@ -45,6 +45,7 @@ packages/
   core/                     @pictarel/core: contract, loaders, validators, generators, CLI
   svg/                      @pictarel/svg: native SVG distribution (built, not committed)
   react/ vue/ svelte/       framework components, generated from the same nodes
+site/                       portal: catalog, icon pages, playground, developer docs (Astro, static)
 tools/consumers/            packed-package tests in real React, Next.js, Vue, Nuxt, Svelte, SvelteKit projects
 tools/audit/                private-resource scan
 tools/bootstrap/            reproducible one-time import of the reviewed design archive
@@ -99,6 +100,7 @@ The `data-kz-tone` attribute keeps its historical name so existing masters, fing
 - [Creating and validating icons](docs/icon-guide.md)
 - [Catalog and metadata](docs/catalog.md)
 - [Framework distributions](docs/frameworks.md): [React](packages/react/README.md), [Vue](packages/vue/README.md), [Svelte](packages/svelte/README.md), [SVG](packages/svg/README.md)
+- [Portal](docs/portal.md): build, review locally, architecture, measurements
 - [Consuming Pictarel](docs/consumers.md)
 - [Licensing recommendation](docs/licensing.md)
 - [Contributing](CONTRIBUTING.md), [Security](SECURITY.md), [Code of conduct](CODE_OF_CONDUCT.md), [Changelog](CHANGELOG.md)
