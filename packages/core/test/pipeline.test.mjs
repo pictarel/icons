@@ -57,6 +57,15 @@ test('an unregistered lot is a usage error, never an implicit acceptance', () =>
   assert.throws(() => checkDelivery(dir, loadRegistry(root), 'nope', 'demo-1'), UsageError)
 })
 
+test('security: a lot id that would escape the provenance directory is refused, even if registered', () => {
+  const reg = loadRegistry(root)
+  const collection = reg.collections.get('demo')
+  for (const lot of ['../../escape', 'demo-1/../x', 'demo-1\\x', '']) {
+    collection.lots.set(lot, { id: lot, title: { en: 'hostile' } })
+    assert.throws(() => checkDelivery(delivery(`hostile-${lot.length}`, { 'alpha.svg': ALPHA }), reg, 'demo', lot), (e) => e instanceof UsageError && /invalid lot/.test(e.message))
+  }
+})
+
 test('partial and strict delivery verdicts', () => {
   const dir = delivery('partial', { 'alpha.svg': ALPHA, 'notes.md': 'notes' })
   const partial = checkDelivery(dir, loadRegistry(root), 'demo', 'demo-1')

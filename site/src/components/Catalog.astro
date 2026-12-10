@@ -100,6 +100,7 @@ const counts = new Map(families.map((f) => [f.id, icons.filter((i) => i.family =
     many: s.count(2).replace('2', '{n}'),
     of: s.countOf(11, 22).replace('11', '{n}').replace('22', '{total}'),
     loading: s.loadingIndex,
+    loadError: s.loadError,
     variants: s.variants,
   })} />
 </section>

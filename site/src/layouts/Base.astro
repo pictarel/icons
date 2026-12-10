@@ -3,6 +3,7 @@ import '../styles/global.css'
 import Icon from '../components/Icon.astro'
 import { contract, version } from '../lib/data.mjs'
 import { localized, t } from '../lib/i18n.mjs'
+import { THEME_SCRIPT } from '../lib/csp.mjs'
 
 interface Props {
   lang: string
@@ -46,15 +47,8 @@ const pageTitle = title === s.brand ? `${s.brand}: Registre` : `${title} · ${s.
     </>}
     <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
     <meta name="generator" content={`Pictarel ${version}`} />
-    <script is:inline>
-      // Theme before first paint: stored choice, else the system preference.
-      (function () {
-        var stored = null
-        try { stored = localStorage.getItem('pictarel-theme') } catch (e) {}
-        var dark = stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches
-        document.documentElement.dataset.theme = dark ? 'dark' : 'light'
-      })()
-    </script>
+    {/* Theme before first paint: stored choice, else the system preference (hashed in the CSP). */}
+    <script is:inline set:html={THEME_SCRIPT}></script>
   </head>
   <body>
     <a class="skip-link" href="#main">{s.skip}</a>

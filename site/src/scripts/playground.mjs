@@ -8,6 +8,11 @@ const dataEl = document.querySelector('script[data-icon]')
 if (root && dataEl) init(root, JSON.parse(dataEl.textContent))
 
 function init(root, icon) {
+  // Swatch colors through the CSSOM: the CSP allows no inline style attribute.
+  for (const el of root.querySelectorAll('.swatch')) {
+    const value = safeColor(el.dataset.color ?? el.dataset.accent)
+    if (value) el.style.setProperty('--sw', value)
+  }
   const params = new URLSearchParams(location.search)
   const state = {
     size: safeSize(params.get('size')),

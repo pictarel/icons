@@ -107,7 +107,32 @@ for (const f of files.filter((x) => extOf(x) === '.html')) {
 for (const m of [...missing].slice(0, 50)) findings.push(`broken link: ${m}`)
 if (missing.size > 50) findings.push(`... and ${missing.size - 50} more broken links`)
 
+// 6. Active content: every page carries the CSP; scripts are the bundled modules, JSON
+// data blocks or the hashed theme script; no inline handler, script URL or embedding.
+const { THEME_SCRIPT } = await import('../src/lib/csp.mjs')
+const SCRIPT = /<script\b([^>]*)>([\s\S]*?)<\/script>/gi
+let pages = 0
+for (const f of files.filter((x) => extOf(x) === '.html')) {
+  const html = readFileSync(f, 'utf8').replace(/<pre[\s\S]*?<\/pre>/g, '')
+  pages++
+  const csp = html.match(/<meta http-equiv="content-security-policy" content="([^"]*)"/i)?.[1] ?? ''
+  if (!/default-src 'none'/.test(csp)) fail(f, 'no content security policy')
+  const scriptSrc = csp.match(/script-src ([^;]*)/)?.[1] ?? ''
+  for (const [, attrs, body] of html.matchAll(SCRIPT)) {
+    if (/\btype="application\/json"/.test(attrs)) continue
+    const external = new RegExp(`\\bsrc="${base}_assets/[\\w.-]+\\.js"`).test(attrs) && !body.trim()
+    // An inline script runs only if the policy carries its hash: check it here too.
+    const hashed = !/\bsrc=/.test(attrs) && scriptSrc.includes(`'sha256-${createHash('sha256').update(body).digest('base64')}'`)
+    if (!external && !hashed) fail(f, `script not allowed by the policy <script${attrs}>`)
+    if (!attrs.trim() && body !== THEME_SCRIPT) fail(f, 'classic inline script other than the theme script')
+  }
+  const tags = html.replace(SCRIPT, '')
+  if (/<[a-z][\w-]*\s[^>]*\son[a-z]+\s*=/i.test(tags)) fail(f, 'inline event handler')
+  if (/\s(?:href|src|action|formaction)\s*=\s*["']?\s*(?:javascript|vbscript|data):/i.test(tags)) fail(f, 'script-capable URL')
+  if (/<(?:iframe|object|embed|frame|form|base)\b/i.test(tags)) fail(f, 'embedding or form element')
+}
+
 for (const f of findings) console.error(f)
-const summary = `${files.length} files, ${textFiles.length} scanned, ${checked} masters identical, ${links} internal links (base ${base})`
+const summary = `${files.length} files, ${textFiles.length} scanned, ${pages} pages with CSP and no active content, ${checked} masters identical, ${links} internal links (base ${base})`
 console.log(findings.length ? `FAILED: ${findings.length} finding(s); ${summary}` : `OK: ${summary}`)
 process.exit(findings.length ? 1 : 0)

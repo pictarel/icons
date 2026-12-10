@@ -110,7 +110,7 @@ const tile = (n: string) => byName.get(n)!
           <p class="label" id="color-label">{d.color}</p>
           <div class="swatches" role="group" aria-labelledby="color-label">
             {swatches.map(([value, label]) => (
-              <button type="button" class="swatch" data-color={value} aria-pressed={value === '' ? 'true' : 'false'} title={label} aria-label={label} style={value ? `--sw:${value}` : undefined}></button>
+              <button type="button" class="swatch" data-color={value} aria-pressed={value === '' ? 'true' : 'false'} title={label} aria-label={label}></button>
             ))}
             <label class="hex">
               <span class="visually-hidden">{d.hexLabel}</span>
@@ -123,7 +123,7 @@ const tile = (n: string) => byName.get(n)!
           <p class="label" id="accent-label">{d.accent}</p>
           <div class="swatches" role="group" aria-labelledby="accent-label">
             {accentSwatches.map(([value, label]) => (
-              <button type="button" class="swatch" data-accent={value} aria-pressed={value === '' ? 'true' : 'false'} title={label} aria-label={label} style={value ? `--sw:${value}` : undefined}></button>
+              <button type="button" class="swatch" data-accent={value} aria-pressed={value === '' ? 'true' : 'false'} title={label} aria-label={label}></button>
             ))}
             <label class="hex">
               <span class="visually-hidden">{d.hexLabel}</span>

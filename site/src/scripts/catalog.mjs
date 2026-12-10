@@ -37,6 +37,11 @@ function init(root) {
       rows = prepare(data)
       rowByName = new Map(data.icons.map((r) => [r[0], r]))
       return data
+    }, (err) => {
+      // A failed request (offline, or aborted by a navigation) is not cached: the
+      // next use asks again.
+      indexPromise = null
+      throw err
     })
     return indexPromise
   }
@@ -46,7 +51,10 @@ function init(root) {
       geometry.set(family, fetch(`${root.dataset.geometry}${family}.json`).then((r) => {
         if (!r.ok) throw new Error(`geometry ${family} ${r.status}`)
         return r.json()
-      }).then((d) => d.icons))
+      }).then((d) => d.icons, (err) => {
+        geometry.delete(family)
+        throw err
+      }))
     }
     return geometry.get(family)
   }
@@ -101,7 +109,7 @@ function init(root) {
     let names
     if (state.query.trim() && !rows) {
       status.textContent = strings.loading
-      loadIndex().then(apply)
+      loadIndex().then(apply, () => { status.textContent = strings.loadError })
       return
     }
     if (rows) names = search(rows, { query: state.query, family: state.family, kind: state.kind })
@@ -138,7 +146,9 @@ function init(root) {
     clearTimeout(timer)
     timer = setTimeout(() => { state.query = input.value; apply() }, 60)
   })
-  input.addEventListener('focus', () => loadIndex(), { once: true })
+  // Warm-up requests: a failure is retried when the index is actually needed.
+  const warm = () => { loadIndex().catch(() => {}) }
+  input.addEventListener('focus', warm, { once: true })
   input.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && input.value) { e.preventDefault(); clearSearch() }
     if (e.key === 'ArrowDown' || e.key === 'Enter') {
@@ -267,7 +277,8 @@ function init(root) {
     resetRoving()
     if (!quiet) syncUrl()
     if (!inspector) return
-    const [data, layers] = await Promise.all([loadIndex(), layersOf(name)])
+    let data, layers
+    try { [data, layers] = await Promise.all([loadIndex(), layersOf(name)]) } catch { return }
     if (state.selected !== name) return
     const row = rowByName.get(name)
     const fr = lang === 'fr'
@@ -314,5 +325,5 @@ function init(root) {
   }
   // Warm the search index once the page is idle.
   const idle = window.requestIdleCallback ?? ((fn) => setTimeout(fn, 1200))
-  idle(() => loadIndex())
+  idle(warm)
 }

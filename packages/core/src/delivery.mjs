@@ -12,7 +12,7 @@ import { lstatSync, readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { IconError, masterSvg, normalize } from './contract.mjs'
 import { sha256 } from './hash.mjs'
-import { FILE_NAME } from './registry.mjs'
+import { FILE_NAME, LOT_ID } from './registry.mjs'
 import { drawingRuleErrors } from './rules.mjs'
 
 export class UsageError extends Error {}
@@ -23,6 +23,8 @@ export const COMPANIONS = new Set(['notes.md', 'preview.html', 'delivery-report.
 export function checkDelivery(dir, registry, collectionId, lot, { strict = false } = {}) {
   const collection = registry.collections.get(collectionId)
   if (!collection) throw new UsageError(`unknown collection: ${collectionId}`)
+  // The lot names the provenance file written by import: never trust its shape.
+  if (!LOT_ID.test(lot ?? '')) throw new UsageError(`invalid lot identifier: ${JSON.stringify(lot)}`)
   if (!collection.lots.has(lot)) throw new UsageError(`lot "${lot}" is not registered in collections/${collectionId}/collection.json`)
   const reserved = new Set((registry.catalog.policy.reserved ?? []).map((r) => r.id))
   const report = []
