@@ -12,7 +12,11 @@ git commit -s -m "feat(registre): add OS-45 lot"
 
 For drawings, signing off also states that the drawing is your own work (or work you have the right to contribute), that it does not trace or reproduce a third-party icon, logo or font, and that any tool used to produce it allows open-source redistribution of its output.
 
-When enforcement starts, a CI check will refuse pull requests whose commits lack a sign-off. Commits made before that date are not affected.
+## Mechanism
+
+The `dco` job in `.github/workflows/ci.yml` runs `tools/governance/dco.mjs` on every pull request: each non-merge commit must carry a `Signed-off-by` trailer whose e-mail matches the commit author's. Today it **reports** missing sign-offs without failing. Setting the repository variable `DCO_REQUIRED` to `true` makes it **refuse** them; once branch rules are available, the `DCO` check should then be required on `main`. Commits made before that date are not affected.
+
+A contributor who forgot can fix a branch with `git rebase --signoff main` and a force push of their own branch.
 
 ## Certificate
 

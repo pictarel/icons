@@ -59,7 +59,7 @@ const measures = names.map((n) => {
   const over = { left: r3(Math.max(0, lo - b.minX)), top: r3(Math.max(0, lo - b.minY)), right: r3(Math.max(0, b.maxX - hi)), bottom: r3(Math.max(0, b.maxY - hi)) }
   const sides = Object.entries(over).filter(([, v]) => v > 0).map(([k]) => k)
   const max = Math.max(...Object.values(over))
-  const arcs = layers.reduce((a, l) => a + (l.d.match(/A/g)?.length ?? 0), 0)
+  const arcs = layers.reduce((a, l) => a + (l.d.match(/[ACQST]/g)?.length ?? 0), 0)
   const segs = layers.reduce((a, l) => a + (l.d.match(/[MLHVCSQTAZ]/g)?.length ?? 0), 0)
   const round = segs ? arcs / segs : 0
   const symmetric = (over.left > 0) === (over.right > 0) && (over.top > 0) === (over.bottom > 0) &&
@@ -71,7 +71,7 @@ const measures = names.map((n) => {
         : 'symmetric, mostly straight: check against the 22 px live area of neighbours'
   const concept = collection.files.get(`${n}.svg`)?.concept ?? n
   const c = catalog.concepts.get(concept)
-  return { name: n, concept, family: c?.family, label: c?.labels, bounds: { minX: r3(b.minX), minY: r3(b.minY), maxX: r3(b.maxX), maxY: r3(b.maxY) }, overshoot: over, sides, max_overshoot: max, symmetric, arc_share: r3(round), layers: layers.length, accent_layers: layers.filter((l) => l.tone).length, reading, sha256: sha256(master(n)) }
+  return { name: n, concept, family: c?.family, label: c?.labels, bounds: { minX: r3(b.minX), minY: r3(b.minY), maxX: r3(b.maxX), maxY: r3(b.maxY) }, overshoot: over, sides, max_overshoot: max, symmetric, curve_share: r3(round), layers: layers.length, accent_layers: layers.filter((l) => l.tone).length, reading, sha256: sha256(master(n)) }
 })
 writeFileSync(join(out, 'measurements.json'), `${JSON.stringify({ optical_area: [lo, hi], live_area: [tlo, thi], stroke: contract.stroke, items: measures }, null, 2)}\n`)
 
@@ -98,9 +98,9 @@ const { chromium } = require('@playwright/test')
 const browser = await chromium.launch()
 const page = await browser.newPage({ deviceScaleFactor: 1 })
 const THEMES = { light: { bg: '#ffffff', ink: '#142e29', accent: '#0d7567', rule: '#d9e2dc' }, dark: { bg: '#142622', ink: '#edf4e8', accent: '#69e5c4', rule: '#2c4540' } }
-const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;')
 const inline = (text, size) => text.replace('<svg ', `<svg width="${size}" height="${size}" `)
-const css = (t) => `body{margin:0;padding:16px;background:${t.bg};color:${t.ink};font:12px/1.3 ui-monospace,monospace}
+const css = (t) => `body{margin:0;padding:16px;width:max-content;background:${t.bg};color:${t.ink};font:12px/1.3 ui-monospace,monospace}
   [data-kz-tone="accent"]{color:${t.accent}} .row{display:flex;gap:24px;align-items:flex-end;margin:0 0 14px} .cell{display:grid;justify-items:center;gap:6px}
   .zoom{position:relative;width:192px;height:192px;outline:1px solid ${t.rule}} .zoom canvas{width:192px;height:192px;image-rendering:pixelated}
   .g{position:absolute;border:1px dashed} .opt{inset:8px;border-color:#d0501e} .live{inset:16px;border-color:${t.rule}} h1{font-size:14px;margin:0 0 12px}`
@@ -117,17 +117,17 @@ async function shoot(html, theme, file) {
   })
   await page.locator('body').screenshot({ path: file })
 }
-const pixelCanvas = (text, ink) => `<canvas width="24" height="24" data-src="${esc(text.replace('<svg ', `<svg width="24" height="24" color="${ink}" `))}"></canvas>`
+const pixelCanvas = (text, t) => `<canvas width="24" height="24" data-src="${esc(text.replace(/<svg ([^>]*)>/, `<svg width="24" height="24" color="${t.ink}" $1><style>[data-kz-tone="accent"]{color:${t.accent}}</style>`))}"></canvas>`
 for (const m of measures) {
   const text = master(m.name)
   for (const theme of ['light', 'dark']) {
     const t = THEMES[theme]
     const sizes = [16, 20, 24, 32].map((s) => `<div class="cell">${inline(text, s)}<span>${s}</span></div>`).join('')
-    const zoom = `<div class="cell"><div class="zoom">${pixelCanvas(text, t.ink)}<div class="g opt"></div><div class="g live"></div></div><span>24 px, x8: optical ${lo}..${hi} (orange), live ${tlo}..${thi}</span></div>`
+    const zoom = `<div class="cell"><div class="zoom">${pixelCanvas(text, t)}<div class="g opt"></div><div class="g live"></div></div><span>24 px, x8: optical ${lo}..${hi} (orange), live ${tlo}..${thi}</span></div>`
     await shoot(`<h1>${esc(m.name)}: ${esc(m.label?.en ?? '')} / ${esc(m.label?.fr ?? '')}</h1><div class="row">${sizes}${zoom}</div><p>bounds ${m.bounds.minX},${m.bounds.minY} -> ${m.bounds.maxX},${m.bounds.maxY}; overshoot L${m.overshoot.left} T${m.overshoot.top} R${m.overshoot.right} B${m.overshoot.bottom}</p>`, theme, join(out, 'proofs', `${m.name}--${theme}.png`))
     const ns = neighbours(m.name)
     const row = (s) => [m.name, ...ns].map((id) => `<div class="cell">${inline(master(id), s)}<span>${id === m.name ? `<b>${esc(id)}</b>` : esc(id)}</span></div>`).join('')
-    await shoot(`<h1>${esc(m.name)} with its neighbours (${esc(m.family)})</h1><div class="row">${row(24)}</div><div class="row">${row(32)}</div><div class="row">${row(16)}</div>`, theme, join(out, 'neighbours', `${m.name}--${theme}.png`))
+    await shoot(`<h1>${esc(m.name)} with its neighbours (${esc(m.family)})</h1><div class="row">${row(16)}</div><div class="row">${row(24)}</div><div class="row">${row(32)}</div>`, theme, join(out, 'neighbours', `${m.name}--${theme}.png`))
   }
 }
 // Contact sheet of the 44 at 24 px.
@@ -185,9 +185,9 @@ await browser.close()
 
 // 9. Index for the reader.
 writeFileSync(join(out, 'measurements.md'), [
-  '| Icon | Family | Overshoot L / T / R / B | Max | Symmetric | Arc share | First reading |',
+  '| Icon | Family | Overshoot L / T / R / B | Max | Symmetric | Curve share | First reading |',
   '|---|---|---|---|---|---|---|',
-  ...measures.map((m) => `| ${m.name} | ${m.family} | ${m.overshoot.left} / ${m.overshoot.top} / ${m.overshoot.right} / ${m.overshoot.bottom} | ${m.max_overshoot} | ${m.symmetric ? 'yes' : 'no'} | ${m.arc_share} | ${m.reading} |`),
+  ...measures.map((m) => `| ${m.name} | ${m.family} | ${m.overshoot.left} / ${m.overshoot.top} / ${m.overshoot.right} / ${m.overshoot.bottom} | ${m.max_overshoot} | ${m.symmetric ? 'yes' : 'no'} | ${m.curve_share} | ${m.reading} |`),
 ].join('\n') + '\n')
 cpSync(join(ROOT, 'tools/review/DESIGN-REVIEW.md'), join(out, 'README.md'))
 console.log(`dossier written: ${out} (${measures.length} masters, ${groups.length} ambiguity groups${resemblance ? `, ${resemblance.review.length} resemblance cases` : ''})`)

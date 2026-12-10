@@ -10,7 +10,7 @@ Dossier préparé pour la direction artistique (Astra). Il réunit tout ce qu'il
 |---|---|
 | `svg/` | les 44 maîtres, octet pour octet, et `SHA256SUMS` (empreintes identiques à celles du dépôt) |
 | `contract/` | `optical-area.json` (suivi des 44 cas), le contrat SVG, le guide de dessin, le profil du Registre (`registre-contract.json` : grille 24, trait 1,75, extrémités carrées, jonctions arrondies, aire vivante 2..22, aire optique 1..23) |
-| `measurements.json`, `measurements.md` | les dépassements mesurés côté par côté, la symétrie, la part d'arcs du tracé, une première lecture |
+| `measurements.json`, `measurements.md` | les dépassements mesurés côté par côté, la symétrie, la part de courbes du tracé, une première lecture |
 | `proofs/` | une épreuve par icône et par thème : 16, 20, 24 et 32 px à l'échelle 1 (pixels réels), plus la vue 24 px agrandie x8 avec l'aire optique (orange) et l'aire vivante |
 | `neighbours/` | chaque icône avec ses concepts liés et sa famille, à 16, 24 et 32 px |
 | `overview--light.png`, `overview--dark.png` | planche des 44 à 24 px |
