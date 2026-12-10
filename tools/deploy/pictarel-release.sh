@@ -20,14 +20,19 @@
 # No daemon, no database: the web server serves files from current/.
 set -euo pipefail
 umask 022
+# The SSH server accepts LANG and LC_* from the client: fix the locale so that character
+# ranges in the checks below mean exactly ASCII, whatever the client sends.
+export LC_ALL=C
 
 ROOT="${PICTAREL_ROOT:-/srv/pictarel}"
 KEEP="${PICTAREL_KEEP:-5}"
 MAX_BYTES="${PICTAREL_MAX_BYTES:-268435456}" # 256 MiB, far above a release (about 30 MiB)
+MAX_UNPACKED="${PICTAREL_MAX_UNPACKED:-1073741824}" # 1 GiB once unpacked: no decompression bomb
+MAX_ENTRIES="${PICTAREL_MAX_ENTRIES:-50000}" # a release has about 4 000 entries
 # Called through the deploy key (forced command), nothing from the client may move the
 # script outside Pictarel's directory: the settings are fixed, whatever the environment.
 if [ -n "${SSH_ORIGINAL_COMMAND:-}" ] && [ -z "${PICTAREL_TEST_ALLOW_ENV:-}" ]; then
-  ROOT=/srv/pictarel; KEEP=5; MAX_BYTES=268435456
+  ROOT=/srv/pictarel; KEEP=5; MAX_BYTES=268435456; MAX_UNPACKED=1073741824; MAX_ENTRIES=50000
 fi
 case "$ROOT" in /*) ;; *) echo "error: PICTAREL_ROOT must be absolute" >&2; exit 1 ;; esac
 REL="$ROOT/releases"
@@ -83,12 +88,16 @@ receive() {
   listing="$(tar -tvzf "$tmp/release.tar.gz")"
   if grep -qvE '^[-d]' <<<"$listing"; then die "release contains links or special files"; fi
   if tar -tzf "$tmp/release.tar.gz" | grep -qE '(^/|(^|/)\.\.(/|$))'; then die "release contains an unsafe path"; fi
+  # Sizes are declared in the headers (third column of the verbose listing): refuse before
+  # writing anything that would unpack beyond the limits.
+  [ "$(wc -l <<<"$listing")" -le "$MAX_ENTRIES" ] || die "release has more than $MAX_ENTRIES entries"
+  [ "$(awk '{ s += $3 } END { printf "%d", s }' <<<"$listing")" -le "$MAX_UNPACKED" ] || die "release unpacks to more than $MAX_UNPACKED bytes"
   mkdir "$tmp/site"
   tar -xzf "$tmp/release.tar.gz" -C "$tmp/site" --no-same-owner --no-same-permissions
   [ -f "$tmp/site/index.html" ] || die "release has no index.html"
   [ -f "$tmp/site/404.html" ] || die "release has no 404.html"
   grep -q "\"commit\": *\"$id\"" "$tmp/site/release.json" 2>/dev/null || die "release.json does not name commit $id"
-  chmod -R a+rX,go-w "$tmp/site"
+  chmod -R a+rX,go-w,ug-s "$tmp/site"
   # Archives are reproducible (every mtime is the epoch): date the release by its reception,
   # which orders list and prune.
   touch "$tmp/site"
@@ -122,6 +131,9 @@ main() {
 }
 
 mkdir -p "$ROOT"
+# One operation at a time: a receive, a switch or a prune never interleaves with another.
+exec 9>"$ROOT/.lock"
+flock -w 120 9 || die "another operation holds the lock"
 # Called as a forced command, the operation comes from SSH_ORIGINAL_COMMAND; split on spaces only.
 if [ "$#" -eq 0 ] && [ -n "${SSH_ORIGINAL_COMMAND:-}" ]; then
   read -r -a args <<<"$SSH_ORIGINAL_COMMAND"

@@ -35,3 +35,12 @@ Observed on 2026-12-10: four cores, 23 GB of memory, eight ephemeral self-hosted
 Timeouts are not the fix for saturation. The portal's browser tests run with Playwright's default timeouts; the earlier global raise to 60 s was removed when the jobs were split by engine.
 
 One measured exception: Firefox on GitHub-hosted runners spends 15 to 20 s on the catalog page (1,252 tiles) before answering, on every run since phase 3 and also when it has the runner to itself. The same build loads in 0.5 to 1.2 s in Firefox on the shared development machine, and Chromium and WebKit are fast on the same runners. The tests that open the catalog are marked slow for Firefox on CI only. The cause is not identified; it is tracked in issue #5, and the longer budget is a mitigation, not a resolution.
+
+## Production server: observations to follow
+
+Recorded during the read-only inspection of 2026-12-10 ([hosting.md](hosting.md#result-of-the-inspection-2026-12-10-read-only)). They concern the server and its other applications, not Pictarel; nothing was changed, and any change is the owners' decision.
+
+- **Load**: load average 24 on 8 CPU at inspection time (2 days of uptime), from other services. Pictarel's share once live is a static site served by nginx; worth watching before the launch, with the server's existing dashboards.
+- **Permissions of other applications**: several static roots and service directories are world-readable (`755`), one is root-only (`750`). Any local account with a shell could read the world-readable ones. Pictarel adds no such account (its key has no shell), but tightening those modes is a matter for each application's owners.
+- **Brotli**: nginx has no `ngx_brotli`; adding it would serve the `.br` files Pictarel already ships. Optional.
+- **Log retention**: the shared nginx rule keeps 52 days of logs for every site; Pictarel's addresses are truncated, the other sites' may not be.

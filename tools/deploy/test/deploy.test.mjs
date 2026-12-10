@@ -3,7 +3,7 @@
 import assert from 'node:assert/strict'
 import { execFileSync, spawnSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
-import { existsSync, lstatSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, readlinkSync, rmSync, symlinkSync, writeFileSync } from 'node:fs'
+import { existsSync, linkSync, lstatSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, readlinkSync, rmSync, symlinkSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { test } from 'node:test'
@@ -90,6 +90,42 @@ test('a release is refused on checksum, unsafe content, missing pages, foreign c
     assert.match(run(root, ['rollback']).err, /no previous release/)
     assert.match(run(root, ['rm', '-rf', '/']).err, /unknown operation/)
     assert.ok(!existsSync(join(root, 'releases', ID1)), 'nothing refused is kept')
+  } finally { cleanup(dir) }
+})
+
+test('nothing from the client reaches outside the release: paths, links, archive size, arguments', { skip: !linux }, () => {
+  const dir = mkdtempSync(join(tmpdir(), 'pictarel-release-'))
+  const root = join(dir, 'srv')
+  const outside = join(dir, 'outside')
+  try {
+    // A hard link to a file outside the archive.
+    const hard = tarball(dir, site(ID1), [(src) => { writeFileSync(join(src, 'a.txt'), 'a'); linkSync(join(src, 'a.txt'), join(src, 'b.txt')) }])
+    assert.match(run(root, ['receive', ID1, sha(hard)], hard).err, /links or special files/)
+    // A parent-directory entry, written by tar itself from a crafted name.
+    const src = join(dir, 'dotdot'); mkdirSync(join(src, 'x'), { recursive: true })
+    for (const [n, b] of Object.entries(site(ID1))) writeFileSync(join(src, n), b)
+    writeFileSync(join(dir, 'escape'), 'x')
+    const dotdot = join(dir, 'dotdot.tar.gz')
+    execFileSync('tar', ['-P', '-czf', dotdot, '-C', src, '.', '-C', join(src, 'x'), '../../escape']) // -P keeps the name as given
+    const dd = readFileSync(dotdot)
+    assert.match(run(root, ['receive', ID1, sha(dd)], dd).err, /unsafe path/)
+    // Declared sizes beyond the unpack limit are refused before extraction.
+    const big = tarball(dir, { ...site(ID1), 'zeros.bin': Buffer.alloc(4096) })
+    const small = spawnSync('bash', [script, 'receive', ID1, sha(big)], { input: big, env: { ...process.env, PICTAREL_ROOT: root, PICTAREL_MAX_UNPACKED: '1024' } })
+    assert.match(small.stderr.toString(), /unpacks to more than 1024 bytes/)
+    // Arguments through the forced command: extra words, paths, shell syntax and globs are refused.
+    const forced = (cmd) => spawnSync('bash', [script], { env: { ...process.env, PICTAREL_ROOT: root, PICTAREL_TEST_ALLOW_ENV: '1', SSH_ORIGINAL_COMMAND: cmd } }).stderr.toString()
+    assert.match(forced(`activate ${ID1} ${outside}`), /usage: activate/)
+    assert.match(forced('rollback ../../etc'), /40-character commit SHA/)
+    assert.match(forced('rollback $(touch ' + outside + ')'), /usage: rollback|40-character commit SHA/)
+    assert.match(forced('activate *'), /40-character commit SHA/)
+    assert.match(forced(`receive ${ID1.toUpperCase()} ${'f'.repeat(64)}`), /40-character commit SHA/)
+    assert.ok(!existsSync(outside), 'no argument executes or writes anything')
+    // A locale sent by the client does not widen the accepted characters.
+    const lc = spawnSync('bash', [script], { env: { ...process.env, LC_ALL: 'en_US.UTF-8', PICTAREL_ROOT: root, PICTAREL_TEST_ALLOW_ENV: '1', SSH_ORIGINAL_COMMAND: `activate ${'A'.repeat(40)}` } })
+    assert.match(lc.stderr.toString(), /40-character commit SHA/)
+    assert.ok(!existsSync(join(root, 'releases', ID1)), 'nothing refused is kept')
+    assert.deepEqual(readdirSync(join(root, 'incoming')), [], 'no partial reception left behind')
   } finally { cleanup(dir) }
 })
 
