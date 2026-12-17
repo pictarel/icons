@@ -74,7 +74,7 @@ conflicts() {
     [ -e "$f" ] || continue
     case "$(basename "$f")" in pictarel.conf | pictarel-http.conf) [ "$(dirname "$f")" = "$ENABLED" ] && continue ;; esac
     if grep -qE "^[^#]*server_name[^;]*[[:space:]]$HOST_RE([[:space:];]|$)" "$f"; then echo "$f answers for $HOST"; fi
-    if grep -qE '^[^#]*(log_format[[:space:]]+pictarel[[:space:]]|\$pictarel_client)' "$f"; then echo "$f defines log_format pictarel or \$pictarel_client"; fi
+    if grep -qE '^[^#]*(log_format[[:space:]]+pictarel[[:space:]]|\$pictarel_client|zone=pictarel_conn)' "$f"; then echo "$f defines log_format pictarel or \$pictarel_client"; fi
   done
 }
 
