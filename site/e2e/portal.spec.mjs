@@ -264,3 +264,27 @@ plain('unknown pages return the 404 page', async ({ page }) => {
   expect(response.status()).toBe(404)
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Page not found')
 })
+
+test.describe('notices', () => {
+  test('the fonts served are listed with their full license, in both languages', async ({ page }) => {
+    await page.goto('./notices/')
+    await expect(page.getByRole('heading', { level: 1, name: 'Third-party notices' })).toBeVisible()
+    for (const family of ['Inter', 'Instrument Serif', 'IBM Plex Mono']) await expect(page.getByRole('heading', { level: 2, name: family })).toBeVisible()
+    await expect(page.locator('pre.license')).toHaveCount(3)
+    for (const text of await page.locator('pre.license').allTextContents()) {
+      expect(text).toContain('SIL OPEN FONT LICENSE Version 1.1')
+      expect(text).toMatch(/Copyright \d{4}/)
+    }
+    await page.goto('./fr/notices/')
+    await expect(page.getByRole('heading', { level: 1, name: 'Mentions de tiers' })).toBeVisible()
+    await expect(page.locator('pre.license')).toHaveCount(3)
+  })
+
+  test('every page links to the notices from its footer', async ({ page }) => {
+    await page.goto('./guide/')
+    await page.locator('footer').getByRole('link', { name: 'Third-party notices' }).click()
+    await expect(page).toHaveURL(/\/notices\/$/)
+    const results = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']).analyze()
+    expect(results.violations).toEqual([])
+  })
+})

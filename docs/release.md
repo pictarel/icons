@@ -67,15 +67,21 @@ npm versions are immutable and unpublishing is restricted; a bad release is repl
 2. `npm deprecate @pictarel/<pkg>@<bad> "<reason>, use <good>"`;
 3. publish the fix as the next patch version.
 
-These two commands need an npm maintainer session (two-factor). The portal is rolled back by running the Pages workflow on the previous release tag.
+These two commands need an npm maintainer session (two-factor). The portal is rolled back with **Portal on own server**, operation `rollback` ([hosting.md](hosting.md#rolling-back)). The full launch, bootstrap included, is in [launch.md](launch.md).
 
 ## npm scope `@pictarel`
 
-Checked on 2026-12-06 and again on 2026-12-10, without an npm account: `registry.npmjs.org` answers 404 for `@pictarel/svg`, `react`, `vue`, `svelte` and for `pictarel`. The absence of packages does not prove the scope is free: only creating the npm organization `pictarel` establishes it. If the scope is taken, the package names keep their form under another scope; the generators do not hard-code the scope outside `package.json` files and `packages.mjs`.
+The owners created the npm organization `pictarel` on the free plan for public packages (stated on 2026-12-17), so the scope `@pictarel` is theirs. On 2026-12-17 the registry still answers 404 for `@pictarel/svg`, `react`, `vue` and `svelte`: nothing is published. The organization is administered from the owners' own npm account, with two-factor authentication; no account and no token is created on their behalf.
 
 ## Trusted publishing: conditions
 
-- npm 11.5.1 or later in the publishing job (Node 24 ships npm 11; the job checks the version).
-- Each package configured on npmjs.com with this repository, `release.yml` and the environment `npm` as trusted publisher.
-- npm currently requires a package to exist before a trusted publisher can be attached to it; the very first version of each package may therefore need one manual publication by an owner from a trusted machine, with two-factor authentication, followed by enabling trusted publishing and disallowing token publishing in the package settings. Check the npm documentation at that time: this constraint may have changed.
-- No `NODE_AUTH_TOKEN` or `.npmrc` token in the workflow: a stale token would override the OIDC exchange.
+From the npm documentation as read on 2026-12-17 ([trusted publishers](https://docs.npmjs.com/trusted-publishers), [`npm trust`](https://docs.npmjs.com/cli/v11/commands/npm-trust)):
+
+- **Toolchain**: npm 11.5.1 or later and Node 22.14.0 or later in the publishing job; `release.yml` uses Node 24 and checks both. `npm trust` (configuring publishers from the command line) needs npm 11.15.0 or later on the owner's machine.
+- **Runner**: GitHub-hosted runners only; npm does not support self-hosted runners for trusted publishing. The job needs `id-token: write`.
+- **Publisher configuration**, per package, exact and case-sensitive: organization `pictarel`, repository `icons`, workflow file `release.yml` (file name only), environment `npm`. npm checks nothing when it is saved: a mistake shows only at publication.
+- **The package must exist** before a trusted publisher can be attached to it. The first version of each package is therefore published once by an owner ([launch.md](launch.md#3-bootstrap-the-four-packages)); every later version goes through `release.yml`.
+- **Two days**: a new trusted publisher configuration expires if no publication succeeds through it within two days. Configure the four packages on the day `release.yml` will publish, not before.
+- **Provenance** is generated automatically by a trusted publication from a public repository for a public package (no `--provenance` flag). It requires `repository.url` in each `package.json` to designate this repository; ours is `git+https://github.com/pictarel/icons.git` with the package's `directory`. `release.yml` refuses to finish if a published version has no provenance attestation.
+- **No token anywhere**: no `NODE_AUTH_TOKEN`, no `.npmrc` token, no `registry-url` on `setup-node` (it would inject a placeholder token that overrides the OIDC exchange). After the first trusted publication, each package's Settings, Publishing access, is set to "Require two-factor authentication and disallow tokens"; trusted publishing keeps working.
+- **Resumable**: a run interrupted after some packages can be dispatched again; versions already on the registry with the same bytes are skipped, and different bytes stop the run.
