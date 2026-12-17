@@ -35,7 +35,7 @@ Owner, in any order. Each item is a line of [launch-checklist.md](launch-checkli
    - environment `portal-production`: required reviewer the owner, deployment branches `main` only;
    - secret scanning and push protection on; tag ruleset on `v*` (creation by maintainers only, no update, no deletion);
    - with a single maintainer, leave "Prevent self-review" off on both environments, or nobody can approve.
-4. **Portal host name**: the subdomain chosen; its DNS record pointing at the production server.
+4. **Portal host name**: decided on 2026-12-17 (a subdomain of the company domain, kept in `PORTAL_SITE`); its DNS record as in [hosting.md](hosting.md#host-name-dns-and-domain-changes): `A`, DNS only.
 
 Check: `gh api repos/pictarel/icons/environments --jq '.environments[].name'` lists `npm` and `portal-production`.
 

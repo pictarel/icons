@@ -152,6 +152,25 @@ function Wait-Integrity([string]$spec, [string]$want) {
   throw "$spec`: the registry does not serve the expected integrity after two minutes"
 }
 
+function Assert-DistTag([string]$name) {
+  # After each publication: the dist-tag names this version. npm does not document what the
+  # registry does with latest on a package's very first version published under another tag:
+  # it is reported, and the 0.1.0 publication through the workflow moves it.
+  for ($i = 0; $i -lt 24; $i++) {
+    $tags = Get-NpmText view $name dist-tags --json
+    if ($tags) {
+      $t = $tags | ConvertFrom-Json
+      if ($t.PSObject.Properties[$Tag] -and $t.$Tag -eq $Version) {
+        $latest = if ($t.PSObject.Properties['latest']) { $t.latest } else { '(none)' }
+        Write-Host "  $name dist-tags: $Tag = $($t.$Tag), latest = $latest"
+        return
+      }
+    }
+    Start-Sleep -Seconds 5
+  }
+  throw "$name`: dist-tag $Tag does not name $Version after two minutes"
+}
+
 function Step-Publish {
   if ($Version -notmatch '-') { throw "$Version is not a pre-release: 0.1.0 and later go through the Release workflow with provenance" }
   if ($Tag -eq 'latest') { throw 'the bootstrap never publishes under latest' }
@@ -165,12 +184,13 @@ function Step-Publish {
     $want = Get-Integrity $file
     $have = Get-NpmText view $spec dist.integrity
     if ($have) {
-      if ($have -eq $want) { Write-Host "$spec is already on the registry with the same bytes: skipped"; continue }
+      if ($have -eq $want) { Write-Host "$spec is already on the registry with the same bytes: skipped"; Assert-DistTag "@pictarel/$pkg"; continue }
       throw "$spec is already on the registry with other bytes ($have): stop, nothing more is published"
     }
     Invoke-Npm publish $file --access public --tag $Tag
     Wait-Integrity $spec $want
-    Write-Host "$spec published, integrity verified on the registry" -ForegroundColor Green
+    Assert-DistTag "@pictarel/$pkg"
+    Write-Host "$spec published, integrity and dist-tag verified on the registry" -ForegroundColor Green
   }
   Write-Host 'publish: OK. Next: .\bootstrap.ps1 status' -ForegroundColor Green
 }

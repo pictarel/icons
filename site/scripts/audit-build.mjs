@@ -64,6 +64,9 @@ for (const f of textFiles) {
   if (ext === '.html' && EXTERNAL_HTML.test(text.replace(NAVIGATION_LINKS, ''))) fail(f, 'loads a third-party resource')
   if ((ext === '.css' || ext === '.html') && EXTERNAL_CSS.test(text)) fail(f, 'CSS loads a third-party resource')
   if ((ext === '.js' || ext === '.html') && EXTERNAL_JS.test(text)) fail(f, 'script requests a third-party URL')
+  // The portal may share a parent domain with other applications: it never reads or writes cookies
+  // (a cookie set for the parent domain would reach them), and keeps no state beyond its own origin.
+  if ((ext === '.js' || ext === '.html') && /\bdocument\.cookie\b|\bcookieStore\b|\bdocument\.domain\b|serviceWorker\.register/.test(text)) fail(f, 'cookie, document.domain or service worker use')
 }
 
 // 3. The repository scanner on every text file of the build.
