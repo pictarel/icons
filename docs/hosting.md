@@ -59,6 +59,8 @@ Decision (owners, 2026-12-17): the portal's official address is, for now, a subd
 - No `AAAA` until the server's IPv6 is confirmed to answer on 80 and 443 (the nginx file already listens on IPv6).
 - No CAA record exists, so Let's Encrypt may issue; if one is added later for the zone, it must allow `letsencrypt.org`.
 
+**Before the virtual host exists.** The owners created the record on 2026-12-17 (checked from two public resolvers: `A` to the server, not proxied, no `AAAA`, `CNAME` or CAA). Until `setup-server.sh http`, `cert` and `https` have run, nginx answers the name with its default site, which belongs to another application: HTTP redirects to HTTPS, and HTTPS presents that application's certificate, so browsers stop with a certificate error. Nothing of Pictarel is exposed, but the name is not isolated until the setup runs; the setup steps follow the record without delay once authorized. Whether the server's default site should refuse unknown names (`return 444` and a self-signed certificate for `default_server`) is the owners' decision about the other applications, outside Pictarel's files.
+
 **Changing the domain later** touches only deployment settings: a new DNS record, `setup-server.sh http|cert|https <new host>` (then `remove <old host>`, after a redirect period if wanted), and `PORTAL_SITE`. Nothing else depends on the host:
 
 - the npm packages carry no portal address: `homepage` points at the package's page in the GitHub repository, and `pictarel check` refuses anything else, because published metadata is immutable;
