@@ -140,9 +140,11 @@ H=<host>                                          # the confirmed subdomain
 tools/deploy/setup-server.sh preflight "$H"       # read only: nginx, certbot, sshd, space, conflicts, DNS
 tools/deploy/setup-server.sh user "$H" pictarel-ci.pub   # public half of a key generated off the server
 tools/deploy/setup-server.sh http "$H"            # port 80 alone: ACME webroot and redirect
-tools/deploy/setup-server.sh cert "$H"            # certbot certonly --webroot, like the other sites
+tools/deploy/setup-server.sh cert "$H" [account] # certbot certonly --webroot, like the other sites; the ACME account id when the server has several
 tools/deploy/setup-server.sh https "$H"           # full virtual host in place of the port 80 one
 ```
+
+Done on 2026-12-17 up to `https` ([hosting.md](hosting.md#setup-record)); `user` waits for the environment below.
 
 Then:
 
