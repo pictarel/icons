@@ -163,7 +163,20 @@ Nothing below has been done; each step changes the production server and needs t
 | Other sites | SHA-256 of `nginx.conf`, every file in `sites-enabled`, `snippets` and `conf.d` taken before and after: the only differences are Pictarel's two new files |
 | From outside | certificate for the name, security headers present, no cookie, `POST` refused (405), HTTP redirected to HTTPS; 404 until a first release is deployed; the apex unchanged |
 
-Not done yet: the `user` step (system user, `/srv/pictarel`, release script, deploy key). It waits for the GitHub environment `portal-production`, so that the private half of the deploy key goes straight into its secret and is kept nowhere else.
+Then, the same day, once the owners had created the GitHub environments (`portal-production`: the owner as required reviewer, `main` only):
+
+| Step | Result |
+|---|---|
+| Deploy key | ed25519 key dedicated to Pictarel, generated off the server in a temporary directory; the private half went straight into the `PORTAL_DEPLOY_KEY` secret of `portal-production`, then the local file was overwritten and removed. It exists nowhere else: not in the repository, a log, an artifact or a report |
+| `user` | system user `pictarel`, own group only, password locked, no sudo; home, `.ssh` and `authorized_keys` owned by root at every level (`namei -l`); `restrict,command="/usr/local/bin/pictarel-release"`; `/srv/pictarel` the only place it can write (43 sensitive locations and every site root checked); TLS private keys and `/etc/shadow` unreadable |
+| Forced command, tested with the key from outside | `list` and `current` answer; any other command, an interactive shell (no terminal), sftp, a path or a short id as release id are refused; a forwarded port carries nothing; an environment variable sent by the client changes nothing |
+| `verify` | OK: key location, restricted key, release script identical to the repository, virtual host enabled, security headers served |
+| GitHub | repository variable `PORTAL_SITE`; environment variables `PORTAL_DEPLOY_HOST`, `PORTAL_DEPLOY_USER`; environment secrets `PORTAL_DEPLOY_KEY`, `PORTAL_KNOWN_HOSTS` (the server's ed25519 host key, read from the server's own file and compared with what the network presents) |
+| Build only | `portal-server.yml` with `build`: the site builds and passes its audit for the configured origin (after the audit fix that came with this record); nothing sent to the server |
+
+Observed, outside Pictarel's scope (owners' decision, not changed): the payment application is served under a different registrable domain, so its cookies can never reach the portal's host; the one company-domain host it uses redirects to the apex and sets no cookie. Some environment files of that application's dashboard are world-readable (`664`) on the server: the deployment user cannot read them in practice, because its key runs only the release script, but their mode should be `600` or `640` on that application's side.
+
+The first deployment of the portal (`portal-server.yml` with `deploy`) waits for the owners' authorization.
 
 ## Deploying
 
