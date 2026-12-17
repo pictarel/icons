@@ -15,6 +15,7 @@ export const GET: APIRoute = async ({ site }) => {
     'guide/',
     'changelog/',
     'contribute/',
+    'notices/',
     ...docs.map((page) => (page === 'index' ? 'docs/' : `docs/${page}/`)),
     ...icons.map((i) => `icon/${i.name}/`),
   ]

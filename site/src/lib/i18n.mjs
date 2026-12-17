@@ -101,6 +101,7 @@ const en = {
     contribute: 'Contribute',
     contributeText: 'Propose a usage, a neighbor and a proof at 16 px.',
     legal: 'Local review prototype · Redistribution license to be decided.',
+    notices: 'Third-party notices',
   },
   about: {
     title: 'Pictarel and Registre',
@@ -223,6 +224,7 @@ const fr = {
     contribute: 'Contribuer',
     contributeText: 'Proposer un usage, un voisin et une épreuve à 16 px.',
     legal: 'Prototype local de revue · Licence de redistribution à déterminer.',
+    notices: 'Mentions de tiers',
   },
   about: {
     title: 'Pictarel et Registre',

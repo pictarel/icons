@@ -10,7 +10,7 @@ interface Props {
   title: string
   description: string
   path: string
-  current: 'guide' | 'docs' | 'versions' | 'contribute'
+  current?: 'guide' | 'docs' | 'versions' | 'contribute'
   headings?: { depth: number; slug: string; text: string }[]
   /** Language of the main text when it differs from the page language. */
   contentLang?: string
@@ -28,6 +28,7 @@ const others = [
   ['guide/', s.nav.guide, 'guide'],
   ['changelog/', s.nav.versions, 'versions'],
   ['contribute/', s.nav.contribute, 'contribute'],
+  ['notices/', s.footer.notices, 'notices'],
 ] as const
 const here = `${base}${localized(lang, path)}`
 const toc = headings.filter((h) => h.depth === 2 || h.depth === 3)
