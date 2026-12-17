@@ -6,8 +6,9 @@ All notable changes are documented here. The project follows [Semantic Versionin
 
 ### Changed
 
-- **License adopted**: MIT for code, drawings and metadata ([LICENSE](LICENSE)); the name and logo follow [TRADEMARKS.md](TRADEMARKS.md); contributions carry a DCO sign-off. `@pictarel/svg`, `react`, `vue` and `svelte` are public packages under MIT, each shipping the license; `@pictarel/core` stays private.
-- The repository check accepts two states only, the same for every distribution package: private and `UNLICENSED`, or public, MIT and shipping a `LICENSE` identical to the repository's. The publication gate also refuses a `LICENSE` that does not name its holder.
+- **License adopted**: MIT for code, drawings and metadata ([LICENSE](LICENSE), notice `Copyright (c) 2026 Pictarel`, the project's name); the name and logo follow [TRADEMARKS.md](TRADEMARKS.md); contributions carry a DCO sign-off. `@pictarel/svg`, `react`, `vue` and `svelte` are public packages under MIT, each shipping the license; `@pictarel/core` stays private.
+- The repository check accepts two states only, the same for every distribution package: private and `UNLICENSED`, or public, MIT and shipping a `LICENSE` identical to the repository's. The publication gate stays closed until the owners date every legal condition of `docs/legal/status.json` (rights to license, generation tools, MIT scope and notice, name policy, DCO).
+- Provenance record from Kadryza Icons to Pictarel: sources, human, AI-assisted and third-party contributions, and what the repository does not contain ([docs/legal/provenance.md](docs/legal/provenance.md)).
 
 ## [0.1.0-rc.3] - release candidate, not published
 

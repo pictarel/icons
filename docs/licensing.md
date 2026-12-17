@@ -35,13 +35,13 @@ Consequences for Pictarel:
 
 The project owners stated a preference for **MIT for code and drawings**, a **separate policy for the name and logo**, and the **DCO** for contributions. The corresponding documents are in place, waiting for the holder's name and the owners' formal adoption:
 
-- [LICENSE](../LICENSE) (and a copy in each published package): MIT text, holder line `[copyright holder to be confirmed]` until the owners name the holder;
-- [TRADEMARKS.md](../TRADEMARKS.md): name and logo policy, holder and date to fill;
+- [LICENSE](../LICENSE) (and a copy in each published package): MIT text with the notice `Copyright (c) 2026 Pictarel`: the project's name, not a legal entity, chosen by the owners on 2026-12-17 so that no civil identity appears in the repository or the packages;
+- [TRADEMARKS.md](../TRADEMARKS.md): name and logo policy, date and contact to fill;
 - [legal/DCO.md](legal/DCO.md): sign-off rule and the DCO 1.1 text.
 
 ## Rights chain
 
-What is verified from the repository, what the owners must state and what counsel must confirm is recorded in [legal/rights-chain.md](legal/rights-chain.md); third-party material shipped with the portal is listed in [NOTICE](../NOTICE); the resemblance measurement against open icon libraries is in [review/resemblance.md](review/resemblance.md). No copyright holder is written anywhere until the owners name one: Pictarel and Kadryza are names, not legal entities, until stated otherwise.
+What is verified from the repository, what the owners must state and what counsel must confirm is recorded in [legal/rights-chain.md](legal/rights-chain.md); third-party material shipped with the portal is listed in [NOTICE](../NOTICE); the resemblance measurement against open icon libraries is in [review/resemblance.md](review/resemblance.md). Where each part comes from, and which contributions are human, AI-assisted or third-party, is recorded in [legal/provenance.md](legal/provenance.md). Pictarel and Kadryza are names, not legal entities; the notice names the project and transfers no right.
 
 ## Reservations on redistribution rights
 

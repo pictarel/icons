@@ -1,12 +1,12 @@
 # Rights chain and redistribution: what is verified, what must be decided
 
-Status: **preparation for the license decision, nothing adopted.** The repository and its packages stay `UNLICENSED` and private. This is an engineering record, not legal advice. It separates three kinds of statements:
+Status: **preparation for the license decision, nothing adopted.** Publication stays closed until the owners validate the conditions of [status.json](status.json). The factual provenance record is [provenance.md](provenance.md). This is an engineering record, not legal advice. It separates three kinds of statements:
 
 - **Verified**: checked from the repository by a reproducible command.
 - **Owner**: facts only the project owners know; to be stated in writing by them.
 - **Counsel**: questions that need a legal opinion.
 
-Nothing below names a copyright holder. The holder line of the [LICENSE](../../LICENSE) stays a placeholder (the publication gate refuses it) until the owners state who holds the rights. No legal entity is assumed: "Kadryza" and "Pictarel" are product names in this repository, not registered companies as far as the repository shows.
+The [LICENSE](../../LICENSE) notice is `Copyright (c) 2026 Pictarel`: the project's name, chosen by the owners on 2026-12-17, not a legal entity and not a civil identity. No legal entity is assumed: "Kadryza" and "Pictarel" are product names in this repository, not registered companies as far as the repository shows.
 
 ## 1. Origin of the drawings
 
@@ -35,7 +35,7 @@ The facts and sources are in [../licensing.md](../licensing.md). Consequences fo
 |---|---|---|
 | Packages (`@pictarel/svg`, `react`, `vue`, `svelte`) contain only generated files from the masters and the catalog, plus `package.json` and `README.md` | Verified | release rehearsal: exact tarball contents, private-resource and product-name scan (`tools/release/rehearse.mjs`) |
 | No third-party code is bundled in the packages (zero runtime dependency) | Verified | `pictarel check` package policy, CI dependency policy |
-| The portal ships three font families from Fontsource: Inter, Instrument Serif, IBM Plex Mono, all under the SIL Open Font License 1.1 | Verified (package metadata) | listed in [NOTICE.draft](NOTICE.draft); the OFL requires its text to accompany the fonts |
+| The portal ships three font families from Fontsource: Inter, Instrument Serif, IBM Plex Mono, all under the SIL Open Font License 1.1 | Verified (package metadata) | listed in [NOTICE](../../NOTICE); the license text of each font is served at `/notices/` |
 | Resemblance with major open icon sets | Verified by method, judged by people | [../review/resemblance.md](../review/resemblance.md): measured similarities, cases for art and legal review |
 | Brand-like glyphs (payment schemes, social networks, operators) | Counsel | listed in the resemblance review when they occur |
 
@@ -54,9 +54,9 @@ The facts and sources are in [../licensing.md](../licensing.md). Consequences fo
 
 ## 6. Decisions needed before the license is applied
 
-1. **Owner**: state the rights holder, and provide the chain of title from *Kadryza Icons* (section 1).
+1. **Owner**: confirm that the project holds the rights needed to license what it distributes, including what comes from *Kadryza Icons* (section 1, [provenance.md](provenance.md) section 5).
 2. **Owner**: list the tools used per lot and confirm their terms (sections 1 and 2).
 3. **Counsel**: confirm MIT for code, drawings and metadata, or MIT for code and CC0 for drawings.
 4. **Owner**: approve the name policy; **Counsel**: trademark search.
 5. **Owner**: adopt the DCO and set `DCO_REQUIRED=true`.
-6. Then, in one reviewed change: `LICENSE` from the draft, `NOTICE` for the portal, `license` in every package, `private` removed; the publication gate of the release workflow opens only then.
+6. Then each condition of [status.json](status.json) is dated by the owners in a reviewed change; the publication gate of the release workflow opens only when all are.

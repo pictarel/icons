@@ -1,0 +1,31 @@
+{
+  "schema": "pictarel.legal-status/1",
+  "note": "Legal conditions of the publication gate. The owners validate a condition by writing the date (YYYY-MM-DD) in a reviewed pull request. While one is null, tools/release/rehearse.mjs reports a blocker and nothing can be published. See docs/legal/provenance.md.",
+  "conditions": [
+    {
+      "id": "rights-to-license",
+      "condition": "The owners confirm that the project holds the rights needed to license under MIT the code, the drawings and the metadata it distributes, including those that come from Kadryza Icons (docs/legal/provenance.md, section 5).",
+      "validated": null
+    },
+    {
+      "id": "generation-tools",
+      "condition": "The tools used to produce or assist the drawings, the code and the metadata are listed, and their terms allow redistribution of the output under an open-source license.",
+      "validated": null
+    },
+    {
+      "id": "license-scope",
+      "condition": "MIT for code, drawings and metadata is confirmed (with counsel if the owners want one), and the copyright notice 'Copyright (c) 2026 Pictarel' is accepted as the project's notice.",
+      "validated": null
+    },
+    {
+      "id": "name-policy",
+      "condition": "The name and logo policy (TRADEMARKS.md) is adopted with its official contact.",
+      "validated": null
+    },
+    {
+      "id": "dco",
+      "condition": "The DCO is adopted and the repository variable DCO_REQUIRED is set to true.",
+      "validated": null
+    }
+  ]
+}

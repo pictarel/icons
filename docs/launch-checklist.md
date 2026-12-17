@@ -42,7 +42,8 @@ Recorded on 2026-12-10, after the pre-release art review (Astra), approved by th
 
 From [legal/rights-chain.md](legal/rights-chain.md). None of these is settled by the art review.
 
-- [ ] Rights holder named by the owners; written chain of title from *Kadryza Icons*.
+- [x] Copyright notice chosen by the owners: `Copyright (c) 2026 Pictarel` (the project's name, not a legal entity; no civil identity in the repository or the packages).
+- [ ] Rights to license confirmed by the owners, including what comes from *Kadryza Icons* ([legal/provenance.md](legal/provenance.md)); validated in [legal/status.json](legal/status.json).
 - [ ] Generation tools listed per lot, their terms checked for open-source redistribution.
 - [ ] License confirmed by counsel: MIT for code, drawings and metadata (preferred), or MIT plus CC0 for drawings.
 - [ ] Resemblance: counsel's view on the cases kept, if the owners want one.
@@ -98,7 +99,7 @@ From [hosting.md](hosting.md). Each line changes the production server: owner ac
 
 Each is an explicit owner decision, recorded in the pull request or issue that acts on it:
 
-- [ ] Adopt the license: the prepared change ([pull request 11](https://github.com/pictarel/icons/pull/11): MIT, DCO, name policy, packages public, 0.1.0-rc.4) is completed with the holder's name and merged; the publication gate refuses a LICENSE without its holder.
+- [ ] Adopt the license: the prepared change ([pull request 11](https://github.com/pictarel/icons/pull/11): MIT, DCO, name policy, packages public, 0.1.0-rc.4) is completed with the owners' validation dates and merged; the publication gate stays closed while a condition of `docs/legal/status.json` has no date.
 - [ ] Publish 0.1.0 to npm (`release.yml` with `publish` checked).
 - [ ] Deploy the portal on the production server (`portal-server.yml` with `deploy`, on `main`).
 - [ ] Make the Figma workshop public (outside this repository).

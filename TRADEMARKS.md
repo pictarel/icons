@@ -1,6 +1,10 @@
 # Pictarel name and logo policy
 
-Status: **adopted on [date of the owners' decision]**, holder **[holder of the name and logo rights]**. Not legal advice; no trademark search or registration has been made for the name "Pictarel".
+Status: **adopted on [date of the owners' decision]**. Not legal advice.
+
+"Pictarel" is the name of an independent open-source project. It is not a registered legal entity and not a registered trademark: no trademark search or registration has been made. This policy states how the project asks others to use its name and logo; it claims no right beyond those the law gives to the people who run the project ([docs/legal/provenance.md](docs/legal/provenance.md)).
+
+Permission requests: [official contact to be provided by the owners].
 
 ## Principle
 
@@ -25,6 +29,5 @@ The logo is not part of the icon set and is not distributed under the icon licen
 
 ## Decisions to make before adoption
 
-1. Holder of the name and logo rights (same entity as the copyright holder, or not).
+1. Contact address for permission requests.
 2. Whether to search and register the name in the relevant classes and jurisdictions (cost: not authorized at this stage).
-3. Contact address for permission requests.
