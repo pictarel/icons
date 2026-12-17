@@ -48,7 +48,7 @@ From [legal/rights-chain.md](legal/rights-chain.md). None of these is settled by
 - [ ] Resemblance: counsel's view on the cases kept, if the owners want one.
 - [ ] Trademark search for "Pictarel"; name policy approved ([legal/TRADEMARKS.draft.md](legal/TRADEMARKS.draft.md)).
 - [ ] DCO adopted ([legal/DCO.md](legal/DCO.md)).
-- [ ] Portal font notices shipped with the site ([legal/NOTICE.draft](legal/NOTICE.draft)).
+- [x] Portal font notices shipped with the site: `/notices/` and `/fr/notices/`, the SIL Open Font License 1.1 text of each served font read from its installed package at build time, linked from every page footer.
 
 ## 4. GitHub settings
 

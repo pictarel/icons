@@ -9,6 +9,10 @@ import { mapRepoLink } from '../src/lib/repo-links.mjs'
 import { snippet, snippetProps } from '../src/lib/snippets.mjs'
 import { jsonForScript, safeColor, safeSize, svgString } from '../src/lib/svg.mjs'
 import { STRINGS } from '../src/lib/i18n.mjs'
+import { fontNotices } from '../src/lib/notices.mjs'
+import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
 
 const index = buildIndex({ icons, families, version, contract })
 const rows = prepare(index)
@@ -152,4 +156,24 @@ test('security: the CSP hash matches the inline theme script', async () => {
   assert.equal(THEME_SCRIPT_HASH, `sha256-${createHash('sha256').update(THEME_SCRIPT).digest('base64')}`)
   assert.ok(!/[\n<]/.test(THEME_SCRIPT))
   assert.ok(CSP_DIRECTIVES.includes("default-src 'none'"))
+})
+
+test('font notices come from the installed packages and must be the OFL 1.1', () => {
+  const root = mkdtempSync(join(tmpdir(), 'pictarel-notices-'))
+  const pkgs = ['@fontsource/inter', '@fontsource/instrument-serif', '@fontsource/ibm-plex-mono']
+  const put = (pkg, license) => {
+    mkdirSync(join(root, 'node_modules', pkg), { recursive: true })
+    writeFileSync(join(root, 'node_modules', pkg, 'package.json'), JSON.stringify({ version: '5.3.1' }))
+    if (license !== null) writeFileSync(join(root, 'node_modules', pkg, 'LICENSE'), license)
+  }
+  const ofl = 'Copyright 2016 Someone\r\n\r\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\r\n'
+  for (const pkg of pkgs) put(pkg, ofl)
+  const notices = fontNotices(root)
+  assert.deepEqual(notices.map((n) => n.family), ['Inter', 'Instrument Serif', 'IBM Plex Mono'])
+  assert.equal(notices[0].version, '5.3.1')
+  assert.ok(!notices[0].text.includes('\r'), 'line endings normalized')
+  put(pkgs[1], 'MIT License')
+  assert.throws(() => fontNotices(root), /not the SIL Open Font License/)
+  const bare = mkdtempSync(join(tmpdir(), 'pictarel-notices-'))
+  assert.throws(() => fontNotices(bare), /LICENSE not found/)
 })

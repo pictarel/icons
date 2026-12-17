@@ -110,7 +110,7 @@ const pageTitle = title === s.brand ? `${s.brand}: Registre` : `${title} · ${s.
             <p>{s.footer.contributeText}</p>
           </section>
         </div>
-        <p class="legal mono">{s.footer.legal}</p>
+        <p class="legal mono">{s.footer.legal} · <a href={href(localized(lang, 'notices/'))}>{s.footer.notices}</a></p>
       </div>
     </footer>
     <script>

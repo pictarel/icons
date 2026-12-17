@@ -1,0 +1,36 @@
+---
+import Doc from '../../layouts/Doc.astro'
+import { fontNotices } from '../../lib/notices.mjs'
+import { langPaths } from '../../lib/i18n.mjs'
+
+export const getStaticPaths = langPaths
+const { lang } = Astro.props
+const fr = lang === 'fr'
+const fonts = fontNotices()
+const slug = (family: string) => family.toLowerCase().replace(/[^a-z0-9]+/g, '-')
+const headings = fonts.map((f) => ({ depth: 2, slug: slug(f.family), text: f.family }))
+---
+<Doc lang={lang} title={fr ? 'Mentions de tiers' : 'Third-party notices'}
+  description={fr ? 'Polices servies par le portail Pictarel et leurs licences.' : 'Fonts served by the Pictarel portal and their licenses.'}
+  path="notices/" headings={headings}>
+  <Fragment slot="before">
+    <h1 class="title">{fr ? 'Mentions de tiers' : 'Third-party notices'}</h1>
+  </Fragment>
+  {fr ? (
+    <p>Ce portail sert trois familles de polices, distribuées par Fontsource sous la licence SIL Open Font License 1.1. Chaque mention ci-dessous reproduit le fichier de licence de la version servie, tel qu’il est publié. Les paquets npm <code>@pictarel/svg</code>, <code>@pictarel/react</code>, <code>@pictarel/vue</code> et <code>@pictarel/svelte</code> ne contiennent aucune ressource de tiers.</p>
+  ) : (
+    <p>This portal serves three font families, distributed by Fontsource under the SIL Open Font License 1.1. Each notice below reproduces the license file of the version served, as published. The npm packages <code>@pictarel/svg</code>, <code>@pictarel/react</code>, <code>@pictarel/vue</code> and <code>@pictarel/svelte</code> contain no third-party material.</p>
+  )}
+  {fonts.map((f) => (
+    <section>
+      <h2 id={slug(f.family)}>{f.family}</h2>
+      <p>{fr ? 'Usage' : 'Used for'}: {f.use[fr ? 'fr' : 'en']}. {fr ? 'Paquet' : 'Package'}: <code>{f.pkg}@{f.version}</code>.</p>
+      <pre class="license" lang="en"><code>{f.text}</code></pre>
+    </section>
+  ))}
+</Doc>
+
+<style>
+  .title { font-size: 32px; letter-spacing: -0.02em; margin-bottom: 18px; }
+  .license { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 13px; }
+</style>
