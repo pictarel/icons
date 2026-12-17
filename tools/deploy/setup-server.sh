@@ -9,7 +9,8 @@
 #                                /srv/pictarel, the release script, the deploy key
 #                                restricted to it, its location owned by root
 #   http <host>                  port 80 virtual host alone: ACME webroot and redirect
-#   cert <host>                  certificate through certbot's webroot, like the other sites
+#   cert <host> [account]        certificate through certbot's webroot, like the other sites;
+#                                with several ACME accounts on the server, the account id to use
 #   https <host>                 full virtual host, in place of the port 80 one
 #   verify <host>                read only: key location, nginx files, headers served
 #   remove <host>                takes Pictarel's virtual host out of nginx; keeps the user,
@@ -224,7 +225,18 @@ step_cert() {
   local root
   root="$(webroot)"
   [ -n "$root" ] || die "no webroot found in $ACME_SNIPPET"
-  certbot certonly --webroot -w "$root" -d "$HOST" --non-interactive --keep-until-expiring
+  # certbot cannot choose between several ACME accounts without asking: the account is
+  # given, and must be one of those on the server.
+  local accounts account="${3:-}" extra=()
+  accounts="$(ls -1 "$P/etc/letsencrypt/accounts"/*/directory 2>/dev/null | grep -E '^[0-9a-f]{32}$' | sort -u || true)"
+  if [ -n "$account" ]; then
+    [[ "$account" =~ ^[0-9a-f]{32}$ ]] || die "invalid ACME account id: $account"
+    grep -qx "$account" <<< "$accounts" || die "no ACME account $account on this server"
+    extra=(--account "$account")
+  elif [ "$(grep -c . <<< "$accounts")" -gt 1 ]; then
+    die "several ACME accounts on this server: give one (cert <host> <account>); the ones used by the existing renewals: $(grep -h '^account' "$P/etc/letsencrypt/renewal/"*.conf 2>/dev/null | awk '{ print $3 }' | sort | uniq -c | sort -rn | awk '{ printf "%s (%s certificates) ", $2, $1 }')"
+  fi
+  certbot certonly --webroot -w "$root" -d "$HOST" --non-interactive --keep-until-expiring "${extra[@]}"
   [ -s "$LIVE/$HOST/fullchain.pem" ] || die "certbot did not write $LIVE/$HOST/fullchain.pem"
   echo "cert: OK ($HOST, renewed by the existing certbot.timer)"
 }
@@ -275,7 +287,7 @@ case "$STEP" in
   preflight) step_preflight ;;
   user) step_user "$@" ;;
   http) step_http ;;
-  cert) step_cert ;;
+  cert) step_cert "$@" ;;
   https) step_https ;;
   verify) step_verify ;;
   remove) step_remove ;;

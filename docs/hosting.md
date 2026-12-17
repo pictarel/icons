@@ -150,6 +150,21 @@ Nothing below has been done; each step changes the production server and needs t
 6. GitHub: environment `portal-production` (required reviewers, branch `main` only) with secrets `PORTAL_DEPLOY_KEY` (private key) and `PORTAL_KNOWN_HOSTS` (the server's `ssh-keyscan` line, checked against the server's fingerprint); repository variables `PORTAL_SITE` (`https://<host>`), `PORTAL_DEPLOY_HOST`, `PORTAL_DEPLOY_USER` (`pictarel`).
 7. Dry run: dispatch `portal-server.yml` with `build` and inspect the artifact. Then a first `deploy` once publication is authorized.
 
+## Setup record
+
+2026-12-17, authorized by the owners, from a checkout of `main` on the server, as root through `sudo`:
+
+| Step | Result |
+|---|---|
+| `preflight` | OK: nginx 1.30.9 and `nginx -t` passing, ACME snippet and webroot, shared TLS options, certbot and its timer, `PermitUserEnvironment no`, free space, no other site answering for the name, DNS pointing at the server |
+| `http` | port 80 virtual host enabled, `nginx -t`, reload |
+| `cert` | two ACME accounts exist on the server; the certificate was requested with the account used by most existing renewals (`cert <host> <account>`, the step now refuses to guess). Let's Encrypt certificate for the name only, renewal in webroot mode, `certbot renew --dry-run` passed |
+| `https` | full virtual host in place of the port 80 one, headers snippet, `nginx -t`, reload |
+| Other sites | SHA-256 of `nginx.conf`, every file in `sites-enabled`, `snippets` and `conf.d` taken before and after: the only differences are Pictarel's two new files |
+| From outside | certificate for the name, security headers present, no cookie, `POST` refused (405), HTTP redirected to HTTPS; 404 until a first release is deployed; the apex unchanged |
+
+Not done yet: the `user` step (system user, `/srv/pictarel`, release script, deploy key). It waits for the GitHub environment `portal-production`, so that the private half of the deploy key goes straight into its secret and is kept nowhere else.
+
 ## Deploying
 
 Dispatch **Portal on own server** on `main` with `deploy`. The workflow builds and audits, uploads the tarball, the server verifies and unpacks it beside the live release, then switches the `current` symlink in one `rename`. The workflow then checks that the server reports the new commit, that `https://<host>/release.json` serves it, and that the security headers are present. If any check fails, it switches back to the release that was live before.
