@@ -46,9 +46,9 @@ From [legal/rights-chain.md](legal/rights-chain.md). None of these is settled by
 - [ ] Generation tools listed per lot, their terms checked for open-source redistribution.
 - [ ] License confirmed by counsel: MIT for code, drawings and metadata (preferred), or MIT plus CC0 for drawings.
 - [ ] Resemblance: counsel's view on the cases kept, if the owners want one.
-- [ ] Trademark search for "Pictarel"; name policy approved ([legal/TRADEMARKS.draft.md](legal/TRADEMARKS.draft.md)).
+- [ ] Trademark search for "Pictarel"; name policy approved ([../TRADEMARKS.md](../TRADEMARKS.md)).
 - [ ] DCO adopted ([legal/DCO.md](legal/DCO.md)).
-- [ ] Portal font notices shipped with the site ([legal/NOTICE.draft](legal/NOTICE.draft)).
+- [ ] Portal font notices shipped with the site ([../NOTICE](../NOTICE)).
 
 ## 4. GitHub settings
 
@@ -97,7 +97,7 @@ From [hosting.md](hosting.md). Each line changes the production server: owner ac
 
 Each is an explicit owner decision, recorded in the pull request or issue that acts on it:
 
-- [ ] Adopt the license (moves `docs/legal/LICENSE.draft` to `LICENSE`, sets `license`, removes `private`, in one reviewed change).
+- [ ] Adopt the license: the prepared change (root and package `LICENSE`, `NOTICE`, `TRADEMARKS.md`, `license: "MIT"`, `private` removed, 0.1.0-rc.4) is completed with the holder's name and merged. The publication gate stays closed while a `LICENSE` holds the placeholder.
 - [ ] Publish 0.1.0 to npm (`release.yml` with `publish` checked).
 - [ ] Deploy the portal on the production server (`portal-server.yml` with `deploy`, on `main`).
 - [ ] Make the Figma workshop public (outside this repository).

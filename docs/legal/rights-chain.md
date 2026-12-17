@@ -6,7 +6,7 @@ Status: **preparation for the license decision, nothing adopted.** The repositor
 - **Owner**: facts only the project owners know; to be stated in writing by them.
 - **Counsel**: questions that need a legal opinion.
 
-Nothing below names a copyright holder. The holder line of [LICENSE.draft](LICENSE.draft) stays a placeholder until the owners state who holds the rights. No legal entity is assumed: "Kadryza" and "Pictarel" are product names in this repository, not registered companies as far as the repository shows.
+Nothing below names a copyright holder. The holder line of the [LICENSE](../../LICENSE) stays a placeholder (the publication gate refuses it) until the owners state who holds the rights. No legal entity is assumed: "Kadryza" and "Pictarel" are product names in this repository, not registered companies as far as the repository shows.
 
 ## 1. Origin of the drawings
 
@@ -44,7 +44,7 @@ The facts and sources are in [../licensing.md](../licensing.md). Consequences fo
 - No official logo exists in the authorized resources. The portal uses the wordmark "Pictarel" set in type and a catalog glyph as favicon; neither is presented as a logo. **Verified** (portal sources).
 - No trademark search was made for "Pictarel". **Counsel**, before any public use of the name as a brand.
 - The domain `pictarel.com` is not assumed to belong to the project; the portal works on the GitHub Pages address and on any future custom domain. **Verified** (build audited for both).
-- Policy draft: [TRADEMARKS.draft.md](TRADEMARKS.draft.md). **Owner** decision.
+- Policy draft: [TRADEMARKS.md](../../TRADEMARKS.md). **Owner** decision.
 
 ## 5. Contributions
 

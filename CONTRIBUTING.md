@@ -2,7 +2,7 @@
 
 Thank you for helping. Pictarel values meaning and consistency over volume: a new icon must answer a real need, fit the collection and stay distinct from its neighbours.
 
-> The repository is public, but the license is not yet adopted. External contributions open with the release.
+> Pictarel is MIT licensed ([LICENSE](LICENSE)); the name and logo follow [TRADEMARKS.md](TRADEMARKS.md). Every commit carries a DCO sign-off (`git commit -s`).
 
 ## Ways to contribute
 
@@ -49,7 +49,7 @@ Conventional style: `feat(registre): add OS-45 lot`, `fix(core): ...`, `docs: ..
 
 ## Sign-off (proposed)
 
-External contributions will require a Developer Certificate of Origin sign-off (`git commit -s`), including for drawings. See [docs/legal/DCO.md](docs/legal/DCO.md). CI already reports missing sign-offs; it refuses them once the DCO is adopted.
+Every contribution requires a Developer Certificate of Origin sign-off (`git commit -s`), including for drawings. See [docs/legal/DCO.md](docs/legal/DCO.md). CI refuses commits without one.
 
 ## Distribution packages
 

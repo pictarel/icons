@@ -61,7 +61,7 @@ Never copy into this repository: Kadryza Pay catalog fields (`apps`, `code_refs`
 ## Release constraints
 
 - No npm publication, no deployed site, no paid service. Never change the repository's visibility without an owner decision. Everything pushed is public, history included: run the private-resource scan before every push.
-- License: MIT preferred for code and drawings, name and logo under a separate policy, DCO favoured; drafts in `docs/legal/`, nothing adopted. Packages stay `UNLICENSED` and `private: true` until the decision.
+- License: MIT for code, drawings and metadata (`LICENSE`, copied identically into each published package), name and logo under `TRADEMARKS.md`, DCO for contributions (`docs/legal/DCO.md`). `pictarel check` accepts only all-private-UNLICENSED or all-public-MIT distribution packages; `@pictarel/core` stays private. The publication gate refuses a `LICENSE` without its holder.
 - Public API (component names, props, subpaths) is pre-1.0: changes are allowed but must update docs and fixtures together.
 - `main` has no active branch protection yet (the repository is public, so rulesets are available; enabling them is an owner action in `docs/launch-checklist.md`): until then CI and review discipline are the safeguards.
 - Heavy work (framework installs, bundler builds, browsers, consumer tests, review tooling) runs in CI or on the shared dev machine through `tools/dev/heavy.sh`, not on the local workstation. Pictarel CI stays on GitHub-hosted runners (`docs/infrastructure.md`).

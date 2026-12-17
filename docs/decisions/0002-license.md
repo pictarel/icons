@@ -1,3 +1,3 @@
 # 0002. License
 
-Status: **proposed**. See [licensing.md](../licensing.md). No license is granted until this record is accepted.
+Status: **accepted on [date of the owners' decision]**: MIT for code, drawings and metadata ([LICENSE](../../LICENSE)), holder **[copyright holder]**; name and logo under [TRADEMARKS.md](../../TRADEMARKS.md); contributions under the DCO ([legal/DCO.md](../legal/DCO.md)). See [licensing.md](../licensing.md).

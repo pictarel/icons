@@ -42,7 +42,7 @@ test('runtime dependencies, install scripts and a public publish config are refu
   assert.match(verify(good('react', { dependencies: { clsx: '1' } })).join(), /dependencies is not allowed/)
   assert.match(verify(good('react', { scripts: { postinstall: 'node x' } })).join(), /lifecycle scripts/)
   assert.match(verify(good('react', { publishConfig: { access: 'public' } })).join(), /publishConfig/)
-  assert.match(verify(good('react', { private: false })).join(), /private/)
+  assert.match(verify(good('react', { private: false })).join(), /licensed MIT/)
   assert.match(verify(good('react', { license: 'MIT' })).join(), /UNLICENSED/)
 })
 
@@ -60,4 +60,25 @@ test('packages must share one version', () => {
     writeFileSync(join(root, 'packages', pkg, 'package.json'), JSON.stringify(good(pkg, { version, peerDependencies: pkg === 'svg' ? undefined : { react: '^19' } })))
   }
   assert.match(verifyPackages(root, new Map([['react', outputs], ['svg', outputs]])).join(), /share one version/)
+})
+
+test('after the license decision: public, MIT and the repository LICENSE in every package, never a mix', () => {
+  const MIT = 'MIT License\n\nCopyright (c) 2026 Holder\n'
+  const tree = (pkgs, { top = MIT, own = MIT } = {}) => {
+    const root = mkdtempSync(join(tmpdir(), 'pictarel-pkg-'))
+    if (top !== null) writeFileSync(join(root, 'LICENSE'), top)
+    for (const [pkg, meta] of pkgs) {
+      mkdirSync(join(root, 'packages', pkg), { recursive: true })
+      writeFileSync(join(root, 'packages', pkg, 'package.json'), JSON.stringify(meta))
+      if (own !== null && meta.private !== true) writeFileSync(join(root, 'packages', pkg, 'LICENSE'), own)
+    }
+    return verifyPackages(root, new Map(pkgs.map(([pkg]) => [pkg, outputs])))
+  }
+  const pub = (pkg, extra = {}) => good(pkg, { private: undefined, license: 'MIT', peerDependencies: pkg === 'svg' ? undefined : { react: '^19.0.0' }, ...extra })
+  assert.deepEqual(tree([['react', pub('react')], ['svg', pub('svg')]]), [])
+  assert.match(tree([['react', pub('react')]], { own: null }).join(), /ships the license/)
+  assert.match(tree([['react', pub('react')]], { own: 'MIT License\n\nCopyright (c) 2026 Someone else\n' }).join(), /identical to the repository LICENSE/)
+  assert.match(tree([['react', pub('react', { license: 'ISC' })]]).join(), /licensed MIT/)
+  assert.deepEqual(tree([['react', pub('react', { publishConfig: { access: 'public' } })]]), [])
+  assert.match(tree([['react', pub('react')], ['svg', good('svg', { peerDependencies: undefined })]]).join(), /released together/)
 })

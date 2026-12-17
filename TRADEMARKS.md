@@ -1,6 +1,6 @@
-# Pictarel name and logo policy (draft)
+# Pictarel name and logo policy
 
-Status: **draft, not adopted**. This is an engineering draft prepared for review by counsel; it is not legal advice and creates no rights until adopted. No trademark search or registration has been made for the name "Pictarel".
+Status: **adopted on [date of the owners' decision]**, holder **[holder of the name and logo rights]**. Not legal advice; no trademark search or registration has been made for the name "Pictarel".
 
 ## Principle
 

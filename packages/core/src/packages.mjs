@@ -31,6 +31,7 @@ function resolves(target, outputs) {
 export function verifyPackages(root, built) {
   const errors = []
   const versions = new Map()
+  const states = new Set()
   for (const [pkg, outputs] of built) {
     const file = join(root, 'packages', pkg, 'package.json')
     if (!existsSync(file)) {
@@ -41,8 +42,16 @@ export function verifyPackages(root, built) {
     const where = `packages/${pkg}/package.json`
     versions.set(pkg, meta.version)
     if (meta.name !== `@pictarel/${pkg}`) errors.push(`${where}: name must be @pictarel/${pkg}`)
-    if (meta.private !== true) errors.push(`${where}: must stay private until the release decision`)
-    if (meta.license !== 'UNLICENSED') errors.push(`${where}: license must stay UNLICENSED until the license decision`)
+    // Two states only, the same for every distribution package: private and UNLICENSED before
+    // the license decision; public, MIT and shipping the repository's LICENSE after it.
+    const released = meta.private !== true
+    states.add(released ? 'public' : 'private')
+    if (released) {
+      if (meta.license !== 'MIT') errors.push(`${where}: a public package is licensed MIT (decision 0002)`)
+      const own = join(root, 'packages', pkg, 'LICENSE'), top = join(root, 'LICENSE')
+      if (!existsSync(own)) errors.push(`packages/${pkg}/LICENSE: a public package ships the license`)
+      else if (!existsSync(top) || readFileSync(own, 'utf8') !== readFileSync(top, 'utf8')) errors.push(`packages/${pkg}/LICENSE: must be identical to the repository LICENSE`)
+    } else if (meta.license !== 'UNLICENSED') errors.push(`${where}: license must stay UNLICENSED while the package is private`)
     if (meta.type !== 'module') errors.push(`${where}: type must be module`)
     if (!/^\d+\.\d+\.\d+(-[0-9A-Za-z.-]+)?$/.test(meta.version ?? '')) errors.push(`${where}: version must be a semantic version`)
     // Provenance ties a tarball to this repository and directory: both must be declared.
@@ -59,8 +68,9 @@ export function verifyPackages(root, built) {
     const targets = exportTargets(meta.exports)
     if (!targets.length) errors.push(`${where}: exports map is missing`)
     for (const { key, target } of targets) if (!resolves(target, outputs)) errors.push(`${where}: export "${key}" -> ${target} resolves to no generated file`)
-    if (meta.publishConfig && meta.publishConfig.access === 'public') errors.push(`${where}: publishConfig.access public is not allowed before the release decision`)
+    if (meta.publishConfig && meta.publishConfig.access === 'public' && !released) errors.push(`${where}: publishConfig.access public is not allowed before the release decision`)
   }
+  if (states.size > 1) errors.push('distribution packages are released together: all private, or all public')
   if (new Set(versions.values()).size > 1) errors.push(`distribution packages must share one version: ${[...versions].map(([p, v]) => `${p}@${v}`).join(', ')}`)
   return errors
 }

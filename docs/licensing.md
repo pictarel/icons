@@ -33,15 +33,15 @@ Consequences for Pictarel:
 
 ## Direction given (December 2026)
 
-The project owners stated a preference for **MIT for code and drawings**, a **separate policy for the name and logo**, and the **DCO** for contributions. The corresponding documents are prepared as drafts, none adopted:
+The project owners stated a preference for **MIT for code and drawings**, a **separate policy for the name and logo**, and the **DCO** for contributions. The corresponding documents are in place, waiting for the holder's name and the owners' formal adoption:
 
-- [legal/LICENSE.draft](legal/LICENSE.draft): MIT text, copyright holder to confirm;
-- [legal/TRADEMARKS.draft.md](legal/TRADEMARKS.draft.md): name and logo policy;
+- [LICENSE](../LICENSE) (and a copy in each published package): MIT text, holder line `[copyright holder to be confirmed]` until the owners name the holder;
+- [TRADEMARKS.md](../TRADEMARKS.md): name and logo policy, holder and date to fill;
 - [legal/DCO.md](legal/DCO.md): sign-off rule and the DCO 1.1 text.
 
 ## Rights chain
 
-What is verified from the repository, what the owners must state and what counsel must confirm is recorded in [legal/rights-chain.md](legal/rights-chain.md); third-party material shipped with the portal is listed in [legal/NOTICE.draft](legal/NOTICE.draft); the resemblance measurement against open icon libraries is in [review/resemblance.md](review/resemblance.md). No copyright holder is written anywhere until the owners name one: Pictarel and Kadryza are names, not legal entities, until stated otherwise.
+What is verified from the repository, what the owners must state and what counsel must confirm is recorded in [legal/rights-chain.md](legal/rights-chain.md); third-party material shipped with the portal is listed in [NOTICE](../NOTICE); the resemblance measurement against open icon libraries is in [review/resemblance.md](review/resemblance.md). No copyright holder is written anywhere until the owners name one: Pictarel and Kadryza are names, not legal entities, until stated otherwise.
 
 ## Reservations on redistribution rights
 
@@ -58,10 +58,10 @@ These points must be cleared before any license is applied; the license can only
 ## Decision needed
 
 1. Adopt MIT for code, drawings and metadata (preferred), or MIT for code plus CC0 for drawings.
-2. Confirm the copyright holder line in `legal/LICENSE.draft` and the chain of title (reservation 1).
+2. Name the copyright holder (one line in `LICENSE`, copied to the four packages) and confirm the chain of title (reservation 1).
 3. Approve the trademark policy and the DCO, and decide when the DCO check is enforced.
 
-Once decided: move the draft to `LICENSE`, set `license` in every `package.json` (the repository check refuses anything but `UNLICENSED` until then, so the change is deliberate), adopt `TRADEMARKS.md`, and record the decision in `docs/decisions/0002-license.md`.
+Once decided: replace the placeholder in `LICENSE` and the four package copies (the repository check requires them identical; the publication gate refuses a placeholder), fill `TRADEMARKS.md`, date `docs/decisions/0002-license.md`, and set the repository variable `DCO_REQUIRED` to `true`. Packages are already MIT and public in that change: the check accepts only all-private-UNLICENSED or all-public-MIT.
 
 ## Sources
 

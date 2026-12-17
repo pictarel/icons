@@ -78,6 +78,7 @@ for (const pkg of PACKAGES) {
   if (m.private === true) blockers.push(`@pictarel/${pkg}: private (release decision pending)`)
   if (m.license === 'UNLICENSED' || !m.license) blockers.push(`@pictarel/${pkg}: license UNLICENSED (license decision pending)`)
   if (!existsSync(join(REPO_ROOT, 'packages', pkg, 'LICENSE'))) blockers.push(`@pictarel/${pkg}: no LICENSE file`)
+  else if (/\[[^\]]*(holder|confirm)[^\]]*\]/i.test(readFileSync(join(REPO_ROOT, 'packages', pkg, 'LICENSE'), 'utf8'))) blockers.push(`@pictarel/${pkg}: LICENSE does not name the copyright holder yet`)
 }
 if (requirePublishable && blockers.length) problems.push('publication gate closed (see blockers)')
 
