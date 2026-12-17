@@ -80,16 +80,17 @@ From [hosting.md](hosting.md). Each line changes the production server: owner ac
 
 ## 6. npm settings
 
-- [ ] Owners’ existing npm account usable (multi-factor authentication being restored by the owners on 2026-12-10). No new account is created on their behalf.
-- [ ] Scope decided by the owners; organization created from that account (for `@pictarel`: the organization `pictarel`).
-- [ ] Two-factor authentication required for every member.
-- [ ] Trusted publisher configured for each package (repository `pictarel/icons`, workflow `release.yml`, environment `npm`), as in [release.md](release.md#trusted-publishing-conditions). No token in the repository or its secrets.
-- [ ] After the first publication: token publishing disallowed in each package's settings.
+- [x] npm account of the owners and organization `pictarel` (free plan, public packages) created by the owners; scope `@pictarel` theirs (stated on 2026-12-17). No account or token is created on their behalf.
+- [ ] Two-factor authentication on that account (security key or passkey preferred), and required for every member of the organization.
+- [ ] npm 11.15.0 or later on the machine used for the bootstrap ([launch.md](launch.md#3-bootstrap-the-four-packages)).
+- [ ] Bootstrap: the first version of each package (0.1.0-rc.4, dist-tag `next`) published once by an owner from the CI-built, checksum-verified tarballs; npm attaches trusted publishers only to existing packages.
+- [ ] Trusted publisher for each package (organization `pictarel`, repository `icons`, workflow `release.yml`, environment `npm`), configured the day 0.1.0 is published: a configuration expires if unused for two days ([release.md](release.md#trusted-publishing-conditions)). No token in the repository or its secrets.
+- [ ] After 0.1.0 is published through trusted publishing: "Require two-factor authentication and disallow tokens" in each package's Publishing access.
 
 ## 7. Owner manual actions
 
 - [ ] Screen reader pass and real devices on the portal (issue to open with the results).
-- [ ] Decide the French wording proposals in [i18n-review.md](i18n-review.md) (each change goes through a pull request; French is never dropped).
+- [x] French wording decided by the owners and applied in 0.1.0-rc.3 ([i18n-review.md](i18n-review.md)).
 - [x] Figma workshop: the eight canonical components synchronized with the validated masters on 2026-12-10, previous geometry kept in a history section ([review/figma-sync.md](review/figma-sync.md)). GitHub stays canonical; the workshop stays private until the publication decision.
 - [ ] Portal copy: on publication, change "Review edition" and "Proposed collection" together, in both languages.
 
@@ -104,15 +105,4 @@ Each is an explicit owner decision, recorded in the pull request or issue that a
 
 ## Launch procedure
 
-In this order; each step is verifiable, and none starts before the previous one is done.
-
-1. **Legal**: the decisions of list 3 are recorded (rights holder, license, trademark policy, DCO). Check: the decisions are linked from `docs/legal/`.
-2. **Version 0.1.0**: one pull request sets `0.1.0` in the five `package.json`, dates the CHANGELOG section, adopts the license (`LICENSE`, `license` field, `private` removed) and updates the portal status copy. Check: CI green on the pull request, including `release-rehearsal`; `node tools/release/rehearse.mjs --out <dir> --require-publishable` exits 0.
-3. **Merge** to `main`. Check: CI green on `main`.
-4. **Reproducibility**: the `release-candidate` artifact of the `main` run and an independent rehearsal on another machine give the same `SHA256SUMS` for the four tarballs.
-5. **GitHub settings**: list 4 applied (can be done today). Check: `gh api repos/pictarel/icons/rulesets` lists an active ruleset on `main`.
-6. **npm and server**: lists 5 and 6 applied (server setup, organization, 2FA, trusted publishers).
-7. **Tag** `v0.1.0` on the merge commit.
-8. **Publish**: dispatch `release.yml` on `main` with `publish` checked; the `npm` environment approval is the last gate. Check: `npm view @pictarel/svg@0.1.0 dist.integrity` matches the rehearsal, and the provenance attestation names `pictarel/icons`.
-9. **Portal**: dispatch `portal-server.yml` on `main` with `deploy`. Check: the workflow's own verification (live commit, `/release.json`, security headers) passes, and the home page shows the published status. If anything is wrong: the same workflow with `rollback`.
-10. **Afterwards**: token publishing disallowed (list 6), Figma decision (list 8), the release announced.
+The ordered, verifiable procedure (who acts, commands, checks, rollback) is [launch.md](launch.md): decisions and settings, license adoption and the 0.1.0-rc.4 bootstrap candidate, rehearsal on `main`, bootstrap of the four packages by an owner, trusted publishers and 0.1.0 through `release.yml` with provenance, the portal on the production server, checks after the launch.

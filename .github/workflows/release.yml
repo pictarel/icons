@@ -7,7 +7,9 @@ name: Release
 #   - the "npm" environment (required reviewers once the repository is public);
 #   - the publication gate open: license adopted, packages no longer private
 #     (tools/release/rehearse.mjs --require-publishable);
-#   - npm trusted publishing configured for each package (OIDC, no npm token stored).
+#   - npm trusted publishing configured for each package (OIDC, no npm token stored);
+#     npm attaches a trusted publisher only to a package that exists, so the very first
+#     version of each package is published once by an owner (docs/launch.md, bootstrap).
 # Pull requests never run this workflow and never receive these permissions.
 on:
   workflow_dispatch:
@@ -123,15 +125,44 @@ jobs:
           # The tarballs to publish are the ones rebuilt here, byte for byte.
           (cd "$RUNNER_TEMP/gate" && sha256sum -c "$GITHUB_WORKSPACE/release/SHA256SUMS")
 
-      - name: npm version (trusted publishing needs 11.5.1 or later)
+      - name: Toolchain (trusted publishing needs npm 11.5.1+ and Node 22.14+)
         run: |
-          npm --version
-          node -e 'const [a,b,c]=process.argv[1].split(".").map(Number); process.exit(a>11||(a===11&&(b>5||(b===5&&c>=1)))?0:1)' "$(npm --version)"
+          node --version; npm --version
+          at_least() { node -e 'const v=process.argv[1].split(".").map(Number), m=process.argv[2].split(".").map(Number); for (let i=0;i<3;i++){ if (v[i]>m[i]) process.exit(0); if (v[i]<m[i]) process.exit(1) } process.exit(0)' "$1" "$2"; }
+          at_least "$(npm --version)" 11.5.1 || { echo "::error::npm 11.5.1 or later is required"; exit 1; }
+          at_least "$(node --version | tr -d v)" 22.14.0 || { echo "::error::Node 22.14.0 or later is required"; exit 1; }
 
+      # Resumable: a version already on the registry with the same bytes is skipped, one with
+      # other bytes stops the run. npm never accepts the same version twice, so a run cut short
+      # after svg can be dispatched again without touching what is already published.
       - name: Publish (svg first, then the framework packages)
         env:
+          VERSION: ${{ needs.candidate.outputs.version }}
           DIST_TAG: ${{ needs.candidate.outputs.dist_tag }}
         run: |
           for pkg in svg react vue svelte; do
-            npm publish release/tarballs/pictarel-$pkg-*.tgz --tag "$DIST_TAG" --access public
+            tgz="release/tarballs/pictarel-$pkg-$VERSION.tgz"
+            want="sha512-$(openssl dgst -sha512 -binary "$tgz" | base64 -w0)"
+            have="$(npm view "@pictarel/$pkg@$VERSION" dist.integrity 2>/dev/null || true)"
+            if [ -n "$have" ]; then
+              if [ "$have" = "$want" ]; then echo "@pictarel/$pkg@$VERSION already published with these bytes: skipped"; continue; fi
+              echo "::error::@pictarel/$pkg@$VERSION is on the registry with other bytes"; exit 1
+            fi
+            npm publish "$tgz" --tag "$DIST_TAG" --access public
+          done
+
+      # What users install: same bytes as the candidate, provenance attached, dist-tag set.
+      - name: Verify on the registry
+        env:
+          VERSION: ${{ needs.candidate.outputs.version }}
+          DIST_TAG: ${{ needs.candidate.outputs.dist_tag }}
+        run: |
+          for pkg in svg react vue svelte; do
+            name="@pictarel/$pkg"
+            want="sha512-$(openssl dgst -sha512 -binary "release/tarballs/pictarel-$pkg-$VERSION.tgz" | base64 -w0)"
+            for i in $(seq 1 30); do have="$(npm view "$name@$VERSION" dist.integrity 2>/dev/null || true)"; [ -n "$have" ] && break; sleep 10; done
+            [ "$have" = "$want" ] || { echo "::error::$name@$VERSION: registry integrity differs from the candidate"; exit 1; }
+            npm view "$name@$VERSION" dist.attestations.provenance --json | grep -q predicateType || { echo "::error::$name@$VERSION has no provenance attestation"; exit 1; }
+            [ "$(npm view "$name" "dist-tags.$DIST_TAG")" = "$VERSION" ] || { echo "::error::$name: dist-tag $DIST_TAG does not point at $VERSION"; exit 1; }
+            echo "$name@$VERSION: integrity, provenance and dist-tag $DIST_TAG verified"
           done
