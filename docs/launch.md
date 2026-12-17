@@ -75,7 +75,7 @@ What this version lacks: a provenance attestation (published from a laptop, not 
 
 Same day, or within two days: a new trusted publisher expires if no publication succeeds through it within two days.
 
-1. Maintainer: pull request for **0.1.0**: the five versions, `npm run manifest`, CHANGELOG `## [0.1.0]`, README and portal texts that still say "not on npm" or "pre-release" (`README.md`, `site/src/content/docs/*/index.md`, the framework pages, `site/src/lib/i18n.mjs` `unpublished`), launch checklist. Green CI and independent verification, merge.
+1. Maintainer: pull request for **0.1.0**: the five versions, `npm run manifest`, CHANGELOG `## [0.1.0]`, README and portal texts that still say "not on npm", "pre-release" or "license to be decided" (`README.md`, package READMEs, `site/src/content/docs/*/index.md`, the framework pages, `site/src/lib/i18n.mjs` `unpublished` and `legal`, "Review edition" and "Proposed collection" together in both languages), the font notices of [NOTICE](../NOTICE) with the SIL Open Font License text reachable from the portal, launch checklist. Green CI and independent verification, merge.
 2. Owner, still logged in (or `npm login` again):
 
    ```sh

@@ -98,7 +98,7 @@ From [hosting.md](hosting.md). Each line changes the production server: owner ac
 
 Each is an explicit owner decision, recorded in the pull request or issue that acts on it:
 
-- [ ] Adopt the license (moves `docs/legal/LICENSE.draft` to `LICENSE`, sets `license`, removes `private`, in one reviewed change).
+- [ ] Adopt the license: the prepared change ([pull request 11](https://github.com/pictarel/icons/pull/11): MIT, DCO, name policy, packages public, 0.1.0-rc.4) is completed with the holder's name and merged; the publication gate refuses a LICENSE without its holder.
 - [ ] Publish 0.1.0 to npm (`release.yml` with `publish` checked).
 - [ ] Deploy the portal on the production server (`portal-server.yml` with `deploy`, on `main`).
 - [ ] Make the Figma workshop public (outside this repository).
