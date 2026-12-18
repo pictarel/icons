@@ -41,6 +41,6 @@ One measured exception: Firefox on GitHub-hosted runners spends 15 to 20 s on th
 Recorded during the read-only inspection of 2026-12-10 ([hosting.md](hosting.md#result-of-the-inspection-2026-12-10-read-only)). They concern the server and its other applications, not Pictarel; nothing was changed, and any change is the owners' decision.
 
 - **Load**: load average 24 on 8 CPU at inspection time. The owners confirmed it comes from usual temporary jobs and returns to its normal level: not a capacity matter, nothing to do.
-- **Other applications**: observations on their files and settings are kept by the maintainers for those applications' owners, not in this repository. Pictarel never relies on them: its account has no shell and no group of another service.
+- **Other applications**: observations on their files and settings are kept by the maintainers for those applications' owners, not in this repository. Pictarel's account has no shell through its key and no group of another service; this limits what the deploy key can do, but anything readable by every user on the server stays readable by that account, so those applications' own file modes still matter.
 - **Brotli**: nginx has no `ngx_brotli`; adding it would serve the `.br` files Pictarel already ships. Optional.
 - **Log retention**: the shared nginx rule keeps 52 days of logs for every site; Pictarel's addresses are truncated, the other sites' may not be.
