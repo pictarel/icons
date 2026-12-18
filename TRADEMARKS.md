@@ -1,10 +1,14 @@
-# Pictarel name and logo policy (draft)
+# Pictarel name and logo policy
 
-Status: **draft, not adopted**. This is an engineering draft prepared for review by counsel; it is not legal advice and creates no rights until adopted. No trademark search or registration has been made for the name "Pictarel".
+Status: **adopted on 2026-12-18** (owners' decision: a policy for the name and logo, separate from the MIT license). Not legal advice.
+
+"Pictarel" is the name of an independent open-source project. It is not a registered legal entity and not a registered trademark: no trademark search or registration has been made. This policy states how the project asks others to use its name and logo; it claims no right beyond those the law gives to the people who run the project.
+
+Permission requests and questions about rights: [open an issue](https://github.com/pictarel/icons/issues/new?template=name-or-license.md) on the repository. Issues are public: keep personal data and confidential documents out of them. A dedicated address may replace this contact later.
 
 ## Principle
 
-The code and the icons are meant to be open source (MIT proposed). The **name** "Pictarel" and the **Pictarel logo** are not covered by that license: they identify the official project and its packages, and stay with the project so users can trust what carries them.
+The code and the icons are open source under the MIT license. The **name** "Pictarel" and the **Pictarel logo** are not covered by that license: they identify the official project and its packages, and stay with the project so users can trust what carries them.
 
 ## What you can do without asking
 
@@ -22,9 +26,3 @@ The code and the icons are meant to be open source (MIT proposed). The **name** 
 ## Logo
 
 The logo is not part of the icon set and is not distributed under the icon license. Use the official files only, unmodified, with clear space; do not recolor, distort or combine it with other marks.
-
-## Decisions to make before adoption
-
-1. Holder of the name and logo rights (same entity as the copyright holder, or not).
-2. Whether to search and register the name in the relevant classes and jurisdictions (cost: not authorized at this stage).
-3. Contact address for permission requests.

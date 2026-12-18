@@ -77,7 +77,8 @@ jobs:
                 if (p[k] && Object.keys(p[k]).length) fail(f + ": " + k + " is not allowed (zero dependency)");
               const allowed = peers[dir] ?? [];
               if (JSON.stringify(Object.keys(p.peerDependencies ?? {})) !== JSON.stringify(allowed)) fail(f + ": peerDependencies must be exactly [" + allowed + "]");
-              if (dir !== "." && p.private !== true) fail(f + ": must stay private (no publishing)");
+              // The repository root and the core stay private; distribution packages follow pictarel check (all private and UNLICENSED, or all public and MIT).
+              if ((dir === "." || dir === "packages/core") && p.private !== true) fail(f + ": must stay private (never published)");
             }
             const site = JSON.parse(fs.readFileSync("site/package.json", "utf8"));
             if (site.private !== true) fail("site/package.json: must stay private");

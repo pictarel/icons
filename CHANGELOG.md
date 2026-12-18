@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The project follows [Semantic Versioning](https://semver.org/) for its public surface (identifiers, node format, distribution paths, metadata schemas).
 
+## [0.1.0-rc.4] - release candidate, bootstrap of the npm packages
+
+### Changed
+
+- **License adopted**: MIT for code, drawings and metadata ([LICENSE](LICENSE), notice `Copyright (c) 2026 Pictarel`, the project's name); the name and logo follow [TRADEMARKS.md](TRADEMARKS.md); contributions carry a DCO sign-off. `@pictarel/svg`, `react`, `vue` and `svelte` are public packages under MIT, each shipping the license; `@pictarel/core` stays private.
+- The repository check accepts two states only, the same for every distribution package: private and `UNLICENSED`, or public, MIT and shipping a `LICENSE` identical to the repository's. The publication gate stays closed until the owners date every legal condition of `docs/legal/status.json` (rights to license, generation tools, MIT scope and notice, name policy, DCO).
+- Provenance page completed: sources of the 1 250 masters, the method every drawing goes through, third-party material ([docs/provenance.md](docs/provenance.md)); licensing page rewritten for the adopted license ([docs/licensing.md](docs/licensing.md)).
+
 ## [0.1.0-rc.3] - release candidate, not published
 
 ### Changed

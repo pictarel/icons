@@ -2,7 +2,7 @@
 
 Pictarel icons as React components. One ES module per icon, generated from the canonical masters: no geometry is maintained by hand.
 
-> Pre-release. Not published to npm yet; the API below may still change before 1.0.
+> Pre-release (npm dist-tag `next`); the API below may still change before 1.0. MIT license.
 
 ## Install
 

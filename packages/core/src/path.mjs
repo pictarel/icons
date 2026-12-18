@@ -1,6 +1,6 @@
 // Path geometry for 24 x 24 icon masters: parsing, absolute coordinates,
 // mirroring, deterministic serialization and bounds. No dependencies.
-// Ported from the Kadryza Icons normalizer, where it was proven on the first
+// Ported from the earlier library's normalizer, where it was proven on the first
 // 146 Registre masters.
 
 export const GRID = 24

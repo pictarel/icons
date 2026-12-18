@@ -1,10 +1,10 @@
-# Developer Certificate of Origin (proposed)
+# Developer Certificate of Origin
 
-Status: **proposed, not enforced**. Pictarel intends to require a sign-off on every external contribution once the repository opens. The certificate below is the standard text published at <https://developercertificate.org/>, reproduced verbatim as its terms allow.
+Status: **adopted on 2026-12-18** (owners' decision, for outside contributions; the check applies to every commit, the maintainer's included). Every contribution carries a sign-off from that date; CI refuses commits without one once the repository variable `DCO_REQUIRED` is `true`. The certificate below is the standard text published at <https://developercertificate.org/>, reproduced verbatim as its terms allow.
 
 ## How to sign off
 
-Add a `Signed-off-by` trailer with your real name and e-mail to each commit:
+Add a `Signed-off-by` trailer with the name you are known by in the project and the e-mail of your commits to each commit:
 
 ```sh
 git commit -s -m "feat(registre): add OS-45 lot"

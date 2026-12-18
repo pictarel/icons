@@ -20,6 +20,7 @@ import { join, resolve } from 'node:path'
 import { PACKAGES } from '../../packages/core/src/build.mjs'
 import { REPO_ROOT } from '../../packages/core/src/registry.mjs'
 import { npm, packAll } from './pack.mjs'
+import { readLegalBlockers } from './legal-status.mjs'
 
 const args = process.argv.slice(2)
 const opt = (name) => { const i = args.indexOf(name); return i >= 0 ? args[i + 1] : undefined }
@@ -78,7 +79,10 @@ for (const pkg of PACKAGES) {
   if (m.private === true) blockers.push(`@pictarel/${pkg}: private (release decision pending)`)
   if (m.license === 'UNLICENSED' || !m.license) blockers.push(`@pictarel/${pkg}: license UNLICENSED (license decision pending)`)
   if (!existsSync(join(REPO_ROOT, 'packages', pkg, 'LICENSE'))) blockers.push(`@pictarel/${pkg}: no LICENSE file`)
+  else if (/\[[^\]]*(holder|confirm)[^\]]*\]/i.test(readFileSync(join(REPO_ROOT, 'packages', pkg, 'LICENSE'), 'utf8'))) blockers.push(`@pictarel/${pkg}: LICENSE does not name the copyright holder yet`)
 }
+// Legal conditions validated by the owners, one date each (docs/legal/status.json).
+blockers.push(...readLegalBlockers(REPO_ROOT))
 if (requirePublishable && blockers.length) problems.push('publication gate closed (see blockers)')
 
 // 4. Release candidate.

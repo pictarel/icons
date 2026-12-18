@@ -1,0 +1,36 @@
+{
+  "schema": "pictarel.legal-status/1",
+  "note": "Legal conditions of the publication gate. The owners validate a condition by writing the date (YYYY-MM-DD) in a reviewed pull request; the supporting evidence is kept in the maintainers' records. While one is null, tools/release/rehearse.mjs reports a blocker and nothing can be published.",
+  "conditions": [
+    {
+      "id": "rights-to-license",
+      "condition": "The owners confirm that the project holds the rights needed to license under MIT the code, the drawings and the metadata it distributes, the earlier masters and the catalog included.",
+      "validated": "2026-12-18",
+      "evidence": "Owners' written statement of 2026-12-18, kept in the maintainers' records."
+    },
+    {
+      "id": "generation-tools",
+      "condition": "The tools used to produce or assist the drawings, the code and the metadata are listed, and their terms allow redistribution of the output under an open-source license.",
+      "validated": "2026-12-18",
+      "evidence": "Inventory established from the delivery archives and the providers' published terms, confirmed by the owners on 2026-12-18 (maintainers' records)."
+    },
+    {
+      "id": "license-scope",
+      "condition": "MIT for code, drawings and metadata is confirmed (with counsel if the owners want one), and the copyright notice 'Copyright (c) 2026 Pictarel' is accepted as the project's notice.",
+      "validated": "2026-12-18",
+      "evidence": "Owners' decision of 2026-12-18."
+    },
+    {
+      "id": "name-policy",
+      "condition": "The name and logo policy (TRADEMARKS.md) is adopted with its official contact.",
+      "validated": "2026-12-18",
+      "evidence": "Owners' decision of 2026-12-18: policy adopted, GitHub issues as the provisional contact."
+    },
+    {
+      "id": "dco",
+      "condition": "The DCO is adopted and the repository variable DCO_REQUIRED is set to true, at the latest when the change that dates this condition is merged.",
+      "validated": "2026-12-18",
+      "evidence": "Owners' decision of 2026-12-18; DCO_REQUIRED is set just before this change is merged."
+    }
+  ]
+}

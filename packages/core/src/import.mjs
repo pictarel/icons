@@ -5,7 +5,7 @@
 // are then written to temporary names and renamed into place; the provenance record
 // is renamed last. The repository is under version control: an interrupted import
 // shows up as a working-tree diff and fails `pictarel check` until it is completed or
-// reverted, so no lock or journal is kept here (the Kadryza Icons importer needed one
+// reverted, so no lock or journal is kept here (the earlier library's importer needed one
 // for concurrent multi-application deployments, which do not exist in this repository).
 //
 // Provenance is per file: an unchanged drawing keeps its entry; a replaced drawing takes

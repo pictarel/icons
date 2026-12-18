@@ -2,7 +2,7 @@
 
 Pictarel is an open-source icon library built around a semantic catalog and precise, carefully reviewed drawings. Every icon starts from a named concept with labels, usage notes, keywords and neighbours, then receives a master drawing that passes a strict, machine-checked SVG contract.
 
-> Status: **release candidate 0.1.0-rc.3, not published**. The repository is public, but nothing is released: packages are not published yet and the license is not yet adopted (see [docs/licensing.md](docs/licensing.md)).
+> Status: **release candidate 0.1.0-rc.4**, MIT licensed ([LICENSE](LICENSE); name and logo: [TRADEMARKS.md](TRADEMARKS.md)). First public version: 0.1.0.
 
 ## Registre, the first collection
 
@@ -102,9 +102,9 @@ The `data-kz-tone` attribute keeps its historical name so existing masters, fing
 - [Framework distributions](docs/frameworks.md): [React](packages/react/README.md), [Vue](packages/vue/README.md), [Svelte](packages/svelte/README.md), [SVG](packages/svg/README.md)
 - [Portal](docs/portal.md): build, review locally, architecture, measurements
 - [Consuming Pictarel](docs/consumers.md)
-- [Licensing recommendation](docs/licensing.md)
+- [Licensing](docs/licensing.md), [provenance](docs/provenance.md)
 - [Contributing](CONTRIBUTING.md), [Security](SECURITY.md), [Code of conduct](CODE_OF_CONDUCT.md), [Changelog](CHANGELOG.md)
 
-## History
+## Provenance
 
-Pictarel continues the library first developed internally as *Kadryza Icons*. Concept identifiers, geometry and fingerprints of the earlier masters are preserved unchanged; their provenance records keep the historical name.
+Every master carries a provenance record, its SHA-256 checked on every pull request; the earliest masters keep their original records and revision history unchanged. See [docs/provenance.md](docs/provenance.md).

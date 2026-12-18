@@ -16,8 +16,8 @@ What each side does, in order. **Owner** lines need the owners' identity, two-fa
 
 | # | Owner | Maintainer |
 |---|---|---|
-| 0 | Rights holder, chain of title, name and logo policy details; subdomain; npm two-factor (account and organization); npm 11.15+ locally; GitHub environments `npm` and `portal-production`, secret scanning, tag ruleset | Keeps the license pull request (#11) and the gates up to date |
-| 1 | Answers in the license pull request; GO to merge; `DCO_REQUIRED=true` | Completes #11 (holder, dates), CI and independent verification, merges |
+| 0 | Legal conditions of `docs/legal/status.json` (rights to license, tools, MIT scope and notice, name policy contact, DCO); subdomain; npm two-factor (account and organization); npm 11.15+ locally; GitHub environments `npm` and `portal-production`, secret scanning, tag ruleset | Keeps the license pull request (#11) and the gates up to date |
+| 1 | Answers in the license pull request; GO to merge; `DCO_REQUIRED=true` | Records the dates in #11, CI and independent verification, merges |
 | 2 | | Release rehearsal on `main`; reports version, gate, sums |
 | 3 | `bootstrap.ps1 check`, `verify`, `npm login`, `publish` (two-factor), `status`, `logout` | Gives the run id and the sums to compare |
 | 4 | GO for 0.1.0; `npm login`, `bootstrap.ps1 trust -SameDay`, `logout`; approves the `npm` environment; disallows tokens per package | 0.1.0 pull request, merge; dispatches Release with `publish`; registry checks; tag and GitHub release |
@@ -28,12 +28,12 @@ What each side does, in order. **Owner** lines need the owners' identity, two-fa
 
 Owner, in any order. Each item is a line of [launch-checklist.md](launch-checklist.md).
 
-1. **Rights**: name the rights holder; confirm the chain of title from *Kadryza Icons* ([legal/rights-chain.md](legal/rights-chain.md)); adopt MIT for code and drawings, the DCO, and the name and logo policy. The adoption pull request is prepared and waits for these answers (see step 1).
+1. **Rights**: validate the conditions of [legal/status.json](legal/status.json), based on the maintainers' records (rights to license the earlier masters and the catalog, generation tools and their terms, MIT scope and the notice `Copyright (c) 2026 Pictarel`, name policy contact, DCO); adopt MIT for code and drawings, the DCO, and the name and logo policy. The adoption pull request is prepared and waits for these answers (see step 1).
 2. **npm account**: two-factor authentication on the account that owns the organization `pictarel`, preferably a security key or passkey; in the organization settings, require two-factor authentication for every member. Local npm 11.15.0 or later on the machine used for step 3 (`npm --version`).
 3. **GitHub, repository settings**:
    - environment `npm`: required reviewer the owner, deployment branches `main` only, no secret;
    - environment `portal-production`: required reviewer the owner, deployment branches `main` only;
-   - secret scanning and push protection on; tag ruleset on `v*` (creation by maintainers only, no update, no deletion);
+   - secret scanning and push protection on; tag ruleset on `v*` (no update, no deletion); all in place since 2026-12-18;
    - with a single maintainer, leave "Prevent self-review" off on both environments, or nobody can approve.
 4. **Portal host name**: decided on 2026-12-17 (a subdomain of the company domain, kept in `PORTAL_SITE`); its DNS record as in [hosting.md](hosting.md#host-name-dns-and-domain-changes): `A`, DNS only.
 
@@ -43,9 +43,9 @@ Check: `gh api repos/pictarel/icons/environments --jq '.environments[].name'` li
 
 Maintainer, after the decisions of step 0.1.
 
-1. Complete the prepared adoption pull request with the rights holder's name: `LICENSE` at the root and in each published package, `NOTICE`, `TRADEMARKS.md`, `license: "MIT"`, `private` removed from the four published packages (`@pictarel/core` stays private), package READMEs without "not published", version **0.1.0-rc.4**, CHANGELOG.
+1. Complete the prepared adoption pull request with the owners' validation date for each condition of `docs/legal/status.json`, the adoption dates and the name policy contact: `LICENSE` (notice `Copyright (c) 2026 Pictarel`) at the root and in each published package, `NOTICE`, `TRADEMARKS.md`, `license: "MIT"`, `private` removed from the four published packages (`@pictarel/core` stays private), package READMEs without "not published", version **0.1.0-rc.4**, CHANGELOG.
 2. Green CI and independent verification (four tarballs identical on three machines), merge.
-3. Owner: set the repository variable `DCO_REQUIRED` to `true`.
+3. Order for the DCO: the commits of this pull request predate the rule, so `DCO_REQUIRED` is set to `true` once its checks are green and just before the merge, never earlier. Every later pull request needs signed-off commits (`git commit -s`).
 
 Check: `node tools/release/rehearse.mjs --out <dir> --require-publishable` passes on `main` (the publication gate is open).
 
