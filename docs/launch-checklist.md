@@ -2,7 +2,29 @@
 
 Eight lists, kept apart on purpose: what machines guarantee, what the art review decided, what still needs a legal decision, what only the owners can set in GitHub, npm and on the production server, the manual actions, and the explicit authorizations. A public release needs every line of every list. The art validation does not settle any legal question: license, rights holder, DCO, trademark policy and npm scope stay open until their own decisions.
 
-State on 2026-12-10, release candidate **0.1.0-rc.3**. Target first public version: **0.1.0** (validated by the owners). Nothing is released: the packages are `private` and `UNLICENSED`, the portal is not deployed, the publication gates are closed. The GitHub repository itself has been public since its creation (2026-12-06), history included; visibility is not a release gate any more.
+State on 2026-12-18, release candidate **0.1.0-rc.3** on `main`, 0.1.0-rc.4 prepared in [pull request 11](https://github.com/pictarel/icons/pull/11). Target first public version: **0.1.0**. Nothing is released: no version on npm, portal not deployed, publication gate closed. The repository has been public since its creation (2026-12-06), history included.
+
+## Where the launch stands
+
+A box is ticked only when the state was read from the service or the repository. "Not readable" means that only the account owner can see it.
+
+| Condition | State on 2026-12-18 | Who acts |
+|---|---|---|
+| Technical guarantees (section 1) | met | |
+| Art decisions (section 2) | met | |
+| Production server, certificate, deploy account (section 5) | met | |
+| `main` ruleset, `portal-production` environment (section 4) | met | |
+| MIT scope and copyright notice | decided; merged with pull request 11 | |
+| Rights to license the earlier masters and the catalog | **open** | owner: written statement |
+| Generation tools per lot, plans used | **open** | owner: statement |
+| Name policy contact | **open** | owner: create and verify the address |
+| DCO enforced | **open**: `DCO_REQUIRED` is not set | owner, when pull request 11 is merged |
+| Required reviewer on the `npm` environment | **open**: none set | owner |
+| Ruleset on tags `v*` | **open**: none exists | owner |
+| Secret scanning and push protection | **open**: both off | owner |
+| npm two-factor authentication, account and organization | **not readable**: to confirm | owner |
+| npm 11.15.0 or later on the bootstrap machine | **open**: 11.11.0 installed | owner |
+| Authorizations to publish and to deploy (section 8) | not given | owner |
 
 ## 1. Technical guarantees met
 
@@ -52,23 +74,30 @@ From [legal/rights-chain.md](legal/rights-chain.md). None of these is settled by
 
 ## 4. GitHub settings
 
-State read on 2026-12-10: public repository; no branch protection on `main`; one ruleset (`picspx`) exists but is disabled; secret scanning, push protection and Dependabot security updates are off. All of these are available now at no cost: they can be set immediately, before any release.
+State read on 2026-12-18 through the GitHub API with an administrator account. "Required" lines block the launch; the others are recommended.
 
-- [ ] **Ruleset on `main`** (the existing `picspx` can be completed: it already restricts deletion and blocks force pushes, but targets no branch and is disabled): target the default branch, enforcement Active; pull request required, 0 approvals and no code-owner review while there is a single maintainer (GitHub does not let authors approve their own pull request), raised to 1 with code-owner review when a second maintainer joins; required checks `Verify (Node 22)`, `Verify (Node 24)`, `Consumers (...)`, `Release rehearsal (...)`, `Portal build and audit (...)` (not the `Portal in <engine>` matrix jobs: when the portal is untouched they are skipped under an unexpanded name and a required check would never report; they run after the portal build and must be green before merging by discipline); block force pushes and deletion; linear history.
-- [ ] **Ruleset on tags `v*`**: only maintainers may create; no deletion, no update.
-- [ ] **Merge methods**: squash only; delete head branches automatically.
-- [ ] **Actions**: GitHub-owned actions only; actions pinned to a full SHA; default token read-only (already); "Allow GitHub Actions to create and approve pull requests" off (already); approval for first-time contributors' fork workflows.
-- [ ] **Environment `npm`**: required reviewers (the maintainers), deployment branch `main` only, no secrets.
-- [ ] **Environment `github-pages`**: deployment branch `main` only.
-- [ ] **Security**: private vulnerability reporting, Dependabot alerts and security updates, secret scanning and push protection.
+Required:
+
+- [x] **Ruleset on `main`** (`picspx`): active on the default branch, no bypass; pull request required, five required checks, no force push, no deletion. Approvals stay at 0 while there is a single maintainer; raise to 1 with code-owner review when a second one joins.
+- [x] **Environment `portal-production`**: required reviewer, deployment branch `main` only, no administrator bypass; secrets `PORTAL_DEPLOY_KEY`, `PORTAL_KNOWN_HOSTS`; repository variable `PORTAL_SITE`, environment variables `PORTAL_DEPLOY_HOST`, `PORTAL_DEPLOY_USER` ([hosting.md](hosting.md#server-setup-owner-action-once)).
+- [ ] **Environment `npm`**: exists, deployment branch `main` only, no secret. **Missing: a required reviewer**; administrator bypass is also allowed there, unlike on `portal-production`.
+- [ ] **Ruleset on tags `v*`**: none exists. Only maintainers may create; no deletion, no update.
+- [ ] **Secret scanning and push protection**: both off.
+- [ ] **Repository variable** `DCO_REQUIRED=true`: not set; the check reports without refusing.
+
+Recommended:
+
+- [x] **Actions**: every action used is GitHub-owned and pinned to a full SHA; default token read-only; Actions cannot approve pull requests; approval required for first-time contributors' workflows.
+- [x] **Two-factor authentication**: no member of the GitHub organization without it. The organization does not require it yet of future members.
+- [ ] **Merge methods**: squash only, head branches deleted automatically. Today the three methods are allowed and branches are kept.
+- [ ] **Environment `github-pages`** (alternative only): does not exist; deployment branch `main` only if it is ever created.
+- [ ] **Security**: private vulnerability reporting, Dependabot alerts and security updates: all off.
 - [ ] **CODEOWNERS**: a maintainers team instead of the single owner, before external contributions.
-- [ ] **Repository variable** `DCO_REQUIRED=true` once the DCO is adopted.
-- [x] **Environment `portal-production`** (owners, 2026-12-17): required reviewer, deployment branch `main` only; secrets `PORTAL_DEPLOY_KEY`, `PORTAL_KNOWN_HOSTS`; repository variable `PORTAL_SITE`, environment variables `PORTAL_DEPLOY_HOST`, `PORTAL_DEPLOY_USER` ([hosting.md](hosting.md#server-setup-owner-action-once)).
 - [ ] **Pages** (alternative only, not required): GitHub Pages with "GitHub Actions" as source, if the owners want the fallback ready.
 
 ## 5. Production server (portal hosting)
 
-From [hosting.md](hosting.md). Each line changes the production server: owner action, after the go-ahead. Nothing is installed today.
+From [hosting.md](hosting.md). Set up on 2026-12-17 with the owners' authorization; no release of the portal is deployed, so its address answers 404.
 
 - [x] Read-only inspection of the server (2026-12-10): nginx, certbot, logrotate, SSH daemon and isolation checked; configuration adjusted to it ([hosting.md](hosting.md#result-of-the-inspection-2026-12-10-read-only)). Nothing changed on the server.
 - [x] Host name chosen by the owners (a subdomain of the company domain, in `PORTAL_SITE`); DNS record created by them (`A`, DNS only), checked on 2026-12-17.
@@ -80,10 +109,10 @@ From [hosting.md](hosting.md). Each line changes the production server: owner ac
 
 ## 6. npm settings
 
-- [x] npm account of the owners and organization `pictarel` (free plan, public packages) created by the owners; scope `@pictarel` theirs (stated on 2026-12-17). No account or token is created on their behalf.
-- [ ] Two-factor authentication on that account (security key or passkey preferred), and required for every member of the organization.
-- [ ] npm 11.15.0 or later on the machine used for the bootstrap ([launch.md](launch.md#3-bootstrap-the-four-packages)).
-- [ ] Bootstrap: the first version of each package (0.1.0-rc.4, dist-tag `next`) published once by an owner from the CI-built, checksum-verified tarballs; npm attaches trusted publishers only to existing packages.
+- [x] npm account of the owners and organization `pictarel` (free plan, public packages) created by the owners; scope `@pictarel` theirs (stated by them on 2026-12-17; not readable without their session). No account or token is created on their behalf.
+- [ ] Two-factor authentication on that account (security key or passkey preferred), and required for every member of the organization. Not readable from outside: to be confirmed by the owners.
+- [ ] npm 11.15.0 or later on the machine used for the bootstrap: 11.11.0 found on 2026-12-18 ([launch.md](launch.md#3-bootstrap-the-four-packages)).
+- [ ] Bootstrap: the first version of each package (0.1.0-rc.4, dist-tag `next`) published once by an owner (no version of the four packages is on the registry) from the CI-built, checksum-verified tarballs; npm attaches trusted publishers only to existing packages.
 - [ ] Trusted publisher for each package (organization `pictarel`, repository `icons`, workflow `release.yml`, environment `npm`), configured the day 0.1.0 is published: a configuration expires if unused for two days ([release.md](release.md#trusted-publishing-conditions)). No token in the repository or its secrets.
 - [ ] After 0.1.0 is published through trusted publishing: "Require two-factor authentication and disallow tokens" in each package's Publishing access.
 
