@@ -42,6 +42,9 @@ param(
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version 3.0
 
+# .NET resolves a relative path against the process directory, not PowerShell's location.
+$Dir = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($Dir)
+
 $Packages = @('svg', 'react', 'vue', 'svelte')
 $Repository = 'pictarel/icons'
 $Workflow = 'release.yml'
