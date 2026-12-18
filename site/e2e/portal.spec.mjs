@@ -232,9 +232,9 @@ test.describe('site', () => {
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Git branch')
   })
 
-  test('documentation marks planned frameworks and unpublished packages', async ({ page }) => {
+  test('documentation marks planned frameworks and the 0.x packages', async ({ page }) => {
     await page.goto('docs/react/')
-    await expect(page.getByText('Pre-release, not on npm.')).toBeVisible()
+    await expect(page.getByText('Version 0.x.')).toBeVisible()
     await page.goto('docs/roadmap/')
     await expect(page.getByRole('main')).toContainText('None of the integrations below exists today')
     await page.goto('changelog/')

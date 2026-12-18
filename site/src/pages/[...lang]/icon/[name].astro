@@ -156,7 +156,7 @@ const tile = (n: string) => byName.get(n)!
             ))}
           </div>
           <div class="code-panel" id="code-panel" role="tabpanel" aria-labelledby="tab-svg" tabindex="0">
-            <p class="code-note" data-code-note data-note-custom={d.customNote} data-note-master={d.masterNote} data-note-package={d.unpublished}>{d.customNote}</p>
+            <p class="code-note" data-code-note data-note-custom={d.customNote} data-note-master={d.masterNote} data-note-package={d.packageNote}>{d.customNote}</p>
             <pre tabindex="0" aria-label={d.code}><code data-code>{svgString(payload.layers, contract, { export: true, pretty: true })}</code></pre>
           </div>
           <div class="code-actions">

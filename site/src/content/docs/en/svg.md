@@ -6,10 +6,9 @@ order: 1
 
 `@pictarel/svg` is the native distribution: the canonical masters byte for byte, a sprite, and the metadata the framework packages and this portal are generated from.
 
-> **Pre-release, not on npm.** Download single files from the catalog ("Download master") or build the package from the repository with `npm run build`.
+> **Version 0.x.** On npm, under the MIT license. The API may still change before 1.0; every break is listed in the [changelog](../../changelog/).
 
 ```sh
-# future command, not available yet
 npm install @pictarel/svg
 ```
 

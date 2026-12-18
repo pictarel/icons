@@ -2,7 +2,7 @@
 
 Pictarel icons as Svelte 5 components, generated from the canonical masters. Shipped as `.svelte` sources, as Svelte packages are: your compiler builds them with your settings.
 
-> Pre-release (npm dist-tag `next`); the API below may still change before 1.0. MIT license.
+> Version 0.x, MIT license. The API below may still change before 1.0; every break is listed in the changelog.
 
 ## Install
 

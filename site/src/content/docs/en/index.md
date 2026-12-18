@@ -7,7 +7,7 @@ nav: Overview
 
 Pictarel ships one drawing per icon and several ways to use it. Every package is generated from the same normalized masters, so an icon renders identically in plain HTML, React, Vue and Svelte.
 
-> **Pre-release.** The packages are private and not published to npm yet. The install commands on these pages show the future names; until the release decision, use the packages from the repository or the SVG files of this portal.
+> **Version 0.x.** On npm, under the MIT license. The API may still change before 1.0; every break is listed in the [changelog](../changelog/).
 
 ## Pick a distribution
 

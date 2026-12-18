@@ -7,7 +7,7 @@ nav: Vue d’ensemble
 
 Pictarel livre un dessin par icône et plusieurs façons de l’utiliser. Chaque paquet est généré à partir des mêmes maîtres normalisés : une icône s’affiche à l’identique en HTML, React, Vue et Svelte.
 
-> **Préversion.** Les paquets sont privés et ne sont pas encore publiés sur npm. Les commandes d’installation de ces pages montrent les noms futurs ; d’ici la décision de publication, utilisez les paquets du dépôt ou les fichiers SVG de ce portail.
+> **Version 0.x.** Sur npm, sous licence MIT. L’API peut encore évoluer avant la version 1.0 ; chaque rupture figure dans le [journal des versions](../changelog/).
 
 ## Choisir une distribution
 
