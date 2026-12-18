@@ -98,7 +98,7 @@ jobs:
     needs: candidate
     if: inputs.publish && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
     environment: npm
     permissions:
       contents: read
@@ -160,7 +160,7 @@ jobs:
           for pkg in svg react vue svelte; do
             name="@pictarel/$pkg"
             want="sha512-$(openssl dgst -sha512 -binary "release/tarballs/pictarel-$pkg-$VERSION.tgz" | base64 -w0)"
-            for i in $(seq 1 30); do have="$(npm view "$name@$VERSION" dist.integrity 2>/dev/null || true)"; [ -n "$have" ] && break; sleep 10; done
+            for i in $(seq 1 60); do have="$(npm view "$name@$VERSION" dist.integrity 2>/dev/null || true)"; [ -n "$have" ] && break; sleep 10; done
             [ "$have" = "$want" ] || { echo "::error::$name@$VERSION: registry integrity differs from the candidate"; exit 1; }
             npm view "$name@$VERSION" dist.attestations.provenance --json | grep -q predicateType || { echo "::error::$name@$VERSION has no provenance attestation"; exit 1; }
             [ "$(npm view "$name" "dist-tags.$DIST_TAG")" = "$VERSION" ] || { echo "::error::$name: dist-tag $DIST_TAG does not point at $VERSION"; exit 1; }

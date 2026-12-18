@@ -42,6 +42,9 @@ param(
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version 3.0
 
+# .NET resolves a relative path against the process directory, not PowerShell's location.
+$Dir = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($Dir)
+
 $Packages = @('svg', 'react', 'vue', 'svelte')
 $Repository = 'pictarel/icons'
 $Workflow = 'release.yml'
@@ -144,12 +147,16 @@ function Step-Verify {
 }
 
 function Wait-Integrity([string]$spec, [string]$want) {
-  for ($i = 0; $i -lt 24; $i++) {
+  # npm processes a new package before serving it: 1 min 37 s and 2 min 37 s on 2026-12-18.
+  Write-Host "  waiting for the registry to serve $spec (up to ten minutes)"
+  $deadline = (Get-Date).AddMinutes(10)
+  do {
     $have = Get-NpmText view $spec dist.integrity
     if ($have -eq $want) { return }
+    if ($have) { throw "$spec`: the registry serves other bytes ($have): stop, nothing more is published" }
     Start-Sleep -Seconds 5
-  }
-  throw "$spec`: the registry does not serve the expected integrity after two minutes"
+  } while ((Get-Date) -lt $deadline)
+  throw "$spec`: npm accepted it but does not serve it after ten minutes. Run status; once it is served, run publish again: it resumes with the next package"
 }
 
 function Assert-DistTag([string]$name) {

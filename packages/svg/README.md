@@ -2,7 +2,7 @@
 
 The native distribution of Pictarel: one SVG file per icon, a symbol sprite, the search metadata and the node representation every framework package is generated from. Works with plain HTML and CSS, any bundler that imports SVG files, and any template language.
 
-> Pre-release (npm dist-tag `next`). MIT license.
+> Version 0.x, MIT license. Paths and metadata may still change before 1.0; every break is listed in the changelog.
 
 ## Content
 

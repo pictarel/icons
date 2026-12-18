@@ -2,7 +2,7 @@
 
 Pictarel icons as Vue 3 components. One ES module per icon, generated from the canonical masters; render functions, so no SFC compilation is needed.
 
-> Pre-release (npm dist-tag `next`); the API below may still change before 1.0. MIT license.
+> Version 0.x, MIT license. The API below may still change before 1.0; every break is listed in the changelog.
 
 ## Install
 

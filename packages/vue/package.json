@@ -1,6 +1,6 @@
 {
   "name": "@pictarel/vue",
-  "version": "0.1.0-rc.4",
+  "version": "0.1.0",
   "description": "Pictarel icons as Vue 3 components: one module per icon, tree-shakeable, typed, SSR safe.",
   "homepage": "https://github.com/pictarel/icons/tree/main/packages/vue#readme",
   "repository": {

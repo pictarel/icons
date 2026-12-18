@@ -38,4 +38,4 @@ Everything a pull request brings is untrusted until validated: SVG files, catalo
 
 ## Supported versions
 
-Pre-release: only `main` and the latest release candidate are supported. See [docs/policies.md](docs/policies.md).
+The latest release on npm and `main` are supported. See [docs/policies.md](docs/policies.md).

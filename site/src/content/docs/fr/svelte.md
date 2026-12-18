@@ -4,7 +4,7 @@ description: Les icônes Pictarel en composants Svelte 5, prérendus par SvelteK
 order: 4
 ---
 
-> **Préversion, pas sur npm.** Le paquet reste privé jusqu’à la décision de publication ; la ligne d’installation montre la commande future.
+> **Version 0.x.** Sur npm, sous licence MIT. L’API peut encore évoluer avant la version 1.0 ; chaque rupture figure dans le [journal des versions](../../changelog/).
 
 ```sh
 npm install @pictarel/svelte

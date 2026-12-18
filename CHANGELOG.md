@@ -2,6 +2,18 @@
 
 All notable changes are documented here. The project follows [Semantic Versioning](https://semver.org/) for its public surface (identifiers, node format, distribution paths, metadata schemas).
 
+## [0.1.0] - first public version
+
+Registre, the first collection: 1 250 masters for 1 240 concepts and 2 generated mirrors, with labels, usage notes and keywords in English and French. Four packages under MIT: `@pictarel/svg`, `@pictarel/react` (React 18.2+ and 19), `@pictarel/vue` (Vue 3.3+) and `@pictarel/svelte` (Svelte 5). The public API may still change before 1.0 ([docs/policies.md](docs/policies.md)).
+
+### Changed
+
+- The icons, components and metadata are those of 0.1.0-rc.4; package READMEs, the repository README and the portal describe a published version.
+
+### Fixed
+
+- Release tooling: the bootstrap script accepts a relative `-Dir`, and waits up to ten minutes for npm to serve a new package; the publish job has more time for the same reason.
+
 ## [0.1.0-rc.4] - release candidate, bootstrap of the npm packages
 
 ### Changed

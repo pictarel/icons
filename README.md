@@ -2,7 +2,7 @@
 
 Pictarel is an open-source icon library built around a semantic catalog and precise, carefully reviewed drawings. Every icon starts from a named concept with labels, usage notes, keywords and neighbours, then receives a master drawing that passes a strict, machine-checked SVG contract.
 
-> Status: **release candidate 0.1.0-rc.4**, MIT licensed ([LICENSE](LICENSE); name and logo: [TRADEMARKS.md](TRADEMARKS.md)). First public version: 0.1.0.
+> Status: **0.1.0**, first public version, MIT licensed ([LICENSE](LICENSE); name and logo: [TRADEMARKS.md](TRADEMARKS.md)). The public API may still change before 1.0 ([docs/policies.md](docs/policies.md)).
 
 ## Registre, the first collection
 
@@ -72,7 +72,7 @@ import { ShareIcon } from '@pictarel/react'      // or '@pictarel/vue', '@pictar
 <ShareIcon title="Share" accent="#e11d48" size={20} />
 ```
 
-Packages are not published yet. See [docs/frameworks.md](docs/frameworks.md) for the API, accessibility rules, supported versions and measured bundle sizes.
+Install with `npm install @pictarel/react` (or `@pictarel/vue`, `@pictarel/svelte`, `@pictarel/svg`). See [docs/frameworks.md](docs/frameworks.md) for the API, accessibility rules, supported versions and measured bundle sizes.
 
 The CLI is `node packages/core/bin/pictarel.mjs <command>`; run it with `--help` for every command.
 

@@ -1,6 +1,6 @@
 # Launch procedure: Pictarel 0.1.0
 
-The complete, ordered path from the validated release candidate (0.1.0-rc.3) to the four packages on npm and the portal on the production server. Every step names who acts and how its result is checked. Nothing here has been run: publishing and deploying need the owners' explicit authorization, step by step.
+The complete, ordered path from the validated release candidate (0.1.0-rc.4) to the four packages on npm and the portal on the production server. Every step names who acts and how its result is checked. Progress is recorded in [launch-checklist.md](launch-checklist.md). Publishing and deploying need the owners' explicit authorization, step by step.
 
 Who acts:
 
@@ -63,7 +63,7 @@ Check:
 
 npm attaches a trusted publisher only to a package that exists, so each package's first version is published once by an owner. The bootstrap version is the pre-release **0.1.0-rc.4** under the dist-tag `next`; 0.1.0 then goes out through trusted publishing with provenance.
 
-`next` keeps the pre-release away from a plain `npm install`. npm does not document what the registry does with `latest` on a package's very first version published under another tag: if it sets `latest` to 0.1.0-rc.4, that lasts until step 4, whose publication moves `latest` to 0.1.0 (the workflow checks it). Step 4 follows the same day.
+npm sets `latest` as well on a package's very first version, even published under `next` (observed on 2026-12-18): a plain `npm install` gets 0.1.0-rc.4 until step 4, whose publication moves `latest` to 0.1.0 (the workflow checks it).
 
 Owner, on a trusted Windows machine, in PowerShell (Windows PowerShell 5.1 or PowerShell 7), in one sitting. [`tools/release/bootstrap.ps1`](../tools/release/bootstrap.ps1) runs the checks; only `publish` and `trust` change anything, and only after `npm login`.
 
@@ -102,7 +102,7 @@ npm access get status @pictarel/svg                  # public
 npm access list collaborators @pictarel/svg
 ```
 
-`publish` refuses a version without a pre-release suffix and the tag `latest`; if interrupted, run it again: a version already on the registry with the same bytes is skipped, with other bytes it stops.
+`publish` refuses a version without a pre-release suffix and the tag `latest`; npm may take a few minutes to serve a new package, and the script waits up to ten; if interrupted, run it again: a version already on the registry with the same bytes is skipped, with other bytes it stops.
 
 Do not configure trusted publishers yet if step 4 cannot follow within two days.
 
@@ -144,7 +144,7 @@ tools/deploy/setup-server.sh cert "$H" [account] # certbot certonly --webroot, l
 tools/deploy/setup-server.sh https "$H"           # full virtual host in place of the port 80 one
 ```
 
-Done on 2026-12-17 up to `https` ([hosting.md](hosting.md#setup-record)); `user` waits for the environment below.
+Done on 2026-12-17, `user` included ([hosting.md](hosting.md#setup-record)).
 
 Then:
 
