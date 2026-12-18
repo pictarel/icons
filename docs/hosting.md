@@ -69,7 +69,7 @@ Decision (owners, 2026-12-17): the portal's official address is, for now, a subd
 
 ## Isolation from the other applications of the parent domain
 
-The portal shares a parent domain and a server with other applications, including a payment application. It must not be able to read, change or weaken anything of theirs, even while it uses their parent domain. What holds this, and how it is checked:
+The portal shares a parent domain and a server with other applications. It must not be able to read, change or weaken anything of theirs, even while it uses their parent domain. What holds this, and how it is checked:
 
 | Area | What holds it | Check |
 |---|---|---|
@@ -82,7 +82,7 @@ The portal shares a parent domain and a server with other applications, includin
 | Server resources | Static files only: no process, no database, no port of its own. Connections per client limited in its virtual host; releases limited in size and number; logs under the existing rotation. | `pictarel.conf`, `pictarel-release.sh` |
 | nginx | One file of its own; every change checked with `nginx -t` before the reload, Pictarel's files restored if the check fails; no other site's file is read for writing. | `setup-server.sh`, its tests |
 
-Recommended on the other applications' side, outside this repository and only by their owners: session cookies host-only (no `Domain` attribute, ideally the `__Host-` prefix), so that no subdomain receives or can overwrite them; secret files not world-readable. The public headers of the apex, read on 2026-12-17, set no cookie and no HSTS.
+Observations on the other applications of the server and the domain are not recorded here: they belong to those applications, and the maintainers keep them in their own records for their owners.
 
 ## HTTPS, compression, cache, headers
 
@@ -132,7 +132,7 @@ Nothing was changed on the server. Host names and addresses of the other service
 | Monitoring | monitoring and error-tracking dashboards are served as sites of the same nginx; no host agent runs as a systemd service | An external availability check on `/release.json` is enough; nothing to install for Pictarel |
 | Worker user | nginx workers run as `www-data` | Releases are made world-readable by the release script (`a+rX`); nothing to add |
 | SSH daemon | password login off, root by key only, `AcceptEnv LANG LC_*`, `PermitUserEnvironment` not enabled, no `AllowUsers`/`AllowGroups` | The deploy key's `restrict` and forced command take effect; the script ignores the environment anyway |
-| Other applications | several static roots and service directories are world-readable (`755`), one is root-only (`750`); `/srv/pictarel` does not exist yet | A `pictarel` user could read world-readable files of other sites with a shell. Isolation therefore rests on the deploy key having no shell (`restrict,command=...`), and on that user being in no group of another service (`useradd --system`, no supplementary group). Tightening the other applications' modes is outside Pictarel's scope |
+| Other applications | `/srv/pictarel` does not exist yet | Isolation rests on the deploy key having no shell (`restrict,command=...`), and on the `pictarel` user being in no group of another service (`useradd --system`, no supplementary group); it never relies on the other applications' file modes |
 | Resources | 8 CPU, 24 GB RAM, 120 GB free on `/`; load average 24 at inspection time | The owners confirmed that this load comes from usual temporary jobs and returns to normal: not a capacity matter. A release is about 30 MiB and serving static files costs little |
 
 
@@ -174,7 +174,7 @@ Then, the same day, once the owners had created the GitHub environments (`portal
 | GitHub | repository variable `PORTAL_SITE`; environment variables `PORTAL_DEPLOY_HOST`, `PORTAL_DEPLOY_USER`; environment secrets `PORTAL_DEPLOY_KEY`, `PORTAL_KNOWN_HOSTS` (the server's ed25519 host key, read from the server's own file and compared with what the network presents) |
 | Build only | `portal-server.yml` with `build`: the site builds and passes its audit for the configured origin (after the audit fix that came with this record); nothing sent to the server |
 
-Observed, outside Pictarel's scope (owners' decision, not changed): the payment application is served under a different registrable domain, so its cookies can never reach the portal's host; the one company-domain host it uses redirects to the apex and sets no cookie. Some environment files of that application's dashboard are world-readable (`664`) on the server: the deployment user cannot read them in practice, because its key runs only the release script, but their mode should be `600` or `640` on that application's side.
+Cookies of the other applications of the domain were checked on 2026-12-17: none can reach the portal's host. The details stay with those applications' owners.
 
 The first deployment of the portal (`portal-server.yml` with `deploy`) waits for the owners' authorization.
 
