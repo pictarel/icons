@@ -1,10 +1,10 @@
 # Pictarel name and logo policy
 
-Status: **adopted on [date of the owners' decision]**. Not legal advice.
+Status: **adopted on 2026-12-18** (owners' decision: a policy for the name and logo, separate from the MIT license). Not legal advice.
 
 "Pictarel" is the name of an independent open-source project. It is not a registered legal entity and not a registered trademark: no trademark search or registration has been made. This policy states how the project asks others to use its name and logo; it claims no right beyond those the law gives to the people who run the project ([docs/legal/provenance.md](docs/legal/provenance.md)).
 
-Permission requests: [official contact to be provided by the owners].
+Permission requests: [the project's contact address, being created and verified by the owners].
 
 ## Principle
 
@@ -29,5 +29,5 @@ The logo is not part of the icon set and is not distributed under the icon licen
 
 ## Decisions to make before adoption
 
-1. Contact address for permission requests.
+1. Contact address for permission requests (planned, to be created and verified).
 2. Whether to search and register the name in the relevant classes and jurisdictions (cost: not authorized at this stage).

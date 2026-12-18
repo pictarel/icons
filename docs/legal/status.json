@@ -15,7 +15,8 @@
     {
       "id": "license-scope",
       "condition": "MIT for code, drawings and metadata is confirmed (with counsel if the owners want one), and the copyright notice 'Copyright (c) 2026 Pictarel' is accepted as the project's notice.",
-      "validated": null
+      "validated": "2026-12-18",
+      "evidence": "Owners' decision of 2026-12-18: MIT for the code, drawings and metadata on which the project holds the necessary rights; notice Copyright (c) 2026 Pictarel."
     },
     {
       "id": "name-policy",
