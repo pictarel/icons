@@ -1,6 +1,6 @@
 # Licensing
 
-Status: **adopted on 2026-12-18** ([decision 0002](decisions/0002-license.md)). Publication of the packages waits for the conditions of [legal/status.json](legal/status.json). Not legal advice.
+Status: **adopted on 2026-12-18** ([decision 0002](decisions/0002-license.md)). The conditions checked before any publication are in [legal/status.json](legal/status.json). Not legal advice.
 
 | What | License |
 |---|---|

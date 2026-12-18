@@ -5,13 +5,14 @@
     {
       "id": "rights-to-license",
       "condition": "The owners confirm that the project holds the rights needed to license under MIT the code, the drawings and the metadata it distributes, the earlier masters and the catalog included.",
-      "validated": null
+      "validated": "2026-12-18",
+      "evidence": "Owners' written statement of 2026-12-18, kept in the maintainers' records."
     },
     {
       "id": "generation-tools",
       "condition": "The tools used to produce or assist the drawings, the code and the metadata are listed, and their terms allow redistribution of the output under an open-source license.",
-      "validated": null,
-      "evidence": "Tools, accounts and terms established on 2026-12-18 from the delivery archives and the providers' published terms (maintainers' records); owners' confirmation pending."
+      "validated": "2026-12-18",
+      "evidence": "Inventory established from the delivery archives and the providers' published terms, confirmed by the owners on 2026-12-18 (maintainers' records)."
     },
     {
       "id": "license-scope",
@@ -22,12 +23,14 @@
     {
       "id": "name-policy",
       "condition": "The name and logo policy (TRADEMARKS.md) is adopted with its official contact.",
-      "validated": null
+      "validated": "2026-12-18",
+      "evidence": "Owners' decision of 2026-12-18: policy adopted, GitHub issues as the provisional contact."
     },
     {
       "id": "dco",
       "condition": "The DCO is adopted and the repository variable DCO_REQUIRED is set to true, at the latest when the change that dates this condition is merged.",
-      "validated": null
+      "validated": "2026-12-18",
+      "evidence": "Owners' decision of 2026-12-18; DCO_REQUIRED is set just before this change is merged."
     }
   ]
 }

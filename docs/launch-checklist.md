@@ -2,7 +2,7 @@
 
 Eight lists, kept apart on purpose: what machines guarantee, what the art review decided, what still needs a legal decision, what only the owners can set in GitHub, npm and on the production server, the manual actions, and the explicit authorizations. A public release needs every line of every list. The art validation does not settle any legal question: license, rights holder, DCO, trademark policy and npm scope stay open until their own decisions.
 
-State on 2026-12-18, release candidate **0.1.0-rc.3** on `main`, 0.1.0-rc.4 prepared in [pull request 11](https://github.com/pictarel/icons/pull/11). Target first public version: **0.1.0**. Nothing is released: no version on npm, portal not deployed, publication gate closed. The repository has been public since its creation (2026-12-06), history included.
+State on 2026-12-18, release candidate **0.1.0-rc.4**. Target first public version: **0.1.0**. Nothing is released: no version on npm, portal not deployed. The legal conditions of the publication gate are met; publishing and deploying still need the owners' explicit authorization (section 8). The repository has been public since its creation (2026-12-06), history included.
 
 ## Where the launch stands
 
@@ -15,10 +15,10 @@ A box is ticked only when the state was read from the service or the repository.
 | Production server, certificate, deploy account (section 5) | met | |
 | `main` ruleset, `portal-production` environment (section 4) | met | |
 | MIT scope and copyright notice | met: decided on 2026-12-18 | |
-| Tools used and their terms | established from the delivery archives and the published terms; **owner's confirmation pending** | owner: one confirmation, together with the next line |
-| Rights to license the earlier masters and the catalog | **open** | owner: one statement |
-| Name policy contact | **open** | owner: create the address and confirm it receives mail |
-| DCO | adopted; `DCO_REQUIRED` is set when pull request 11 is merged, not before: its commits predate the rule | maintainer |
+| Tools used and their terms | met: confirmed by the owners on 2026-12-18 | |
+| Rights to license the earlier masters and the catalog | met: owners' statement of 2026-12-18 | |
+| Name policy contact | met: GitHub issues, provisional | |
+| DCO | met: adopted and enforced (`DCO_REQUIRED`) from the merge of pull request 11 | |
 | Required reviewer on the `npm` environment, no administrator bypass | met on 2026-12-18 | |
 | Ruleset on tags `v*` | met on 2026-12-18 | |
 | Secret scanning and push protection | met on 2026-12-18 | |
@@ -65,10 +65,10 @@ Recorded on 2026-12-10, after the pre-release art review (Astra), approved by th
 The publication gate reads [legal/status.json](legal/status.json); these five conditions are the only legal ones that block a publication. The supporting evidence is in the maintainers' records.
 
 - [x] MIT for code, drawings and metadata, notice `Copyright (c) 2026 Pictarel` (owners, 2026-12-18).
-- [ ] Rights to license what the project distributes, the earlier masters and the catalog included: statement by the owners.
-- [ ] Tools used and their terms: established; confirmation by the owners.
-- [ ] Name and logo policy ([../TRADEMARKS.md](../TRADEMARKS.md)): adopted; its contact is to be created and verified.
-- [ ] DCO ([legal/DCO.md](legal/DCO.md)): adopted; enforced with the merge of pull request 11.
+- [x] Rights to license what the project distributes, the earlier masters and the catalog included: owners' statement of 2026-12-18.
+- [x] Tools used and their terms: established and confirmed by the owners on 2026-12-18.
+- [x] Name and logo policy ([../TRADEMARKS.md](../TRADEMARKS.md)): adopted, with GitHub issues as the provisional contact.
+- [x] DCO ([legal/DCO.md](legal/DCO.md)): adopted; enforced from the merge of pull request 11.
 
 Already done: font notices on the portal (`/notices/`, `/fr/notices/`), each font's SIL Open Font License 1.1 text read from its installed package at build time.
 
@@ -85,7 +85,7 @@ Required:
 - [x] **Environment `npm`** (2026-12-18): required reviewer, deployment branch `main` only, no administrator bypass, no secret.
 - [x] **Ruleset on tags `v*`** (`release-tags`, 2026-12-18): no deletion, no update, no force push, no bypass. Creating a tag needs write access, which only the maintainer has.
 - [x] **Secret scanning and push protection** (2026-12-18): on; no open alert.
-- [ ] **Repository variable** `DCO_REQUIRED=true`: set at the merge of pull request 11, once its checks are green.
+- [x] **Repository variable** `DCO_REQUIRED=true`: set just before the merge of pull request 11.
 
 Recommended:
 
@@ -129,7 +129,7 @@ From [hosting.md](hosting.md). Set up on 2026-12-17 with the owners' authorizati
 
 Each is an explicit owner decision, recorded in the pull request or issue that acts on it:
 
-- [ ] Adopt the license: the prepared change ([pull request 11](https://github.com/pictarel/icons/pull/11): MIT, DCO, name policy, packages public, 0.1.0-rc.4) is completed with the owners' validation dates and merged; the publication gate stays closed while a condition of `docs/legal/status.json` has no date.
+- [x] Adopt the license: [pull request 11](https://github.com/pictarel/icons/pull/11) (MIT, DCO, name policy, packages public, 0.1.0-rc.4), merge authorized by the owners on 2026-12-18.
 - [ ] Publish 0.1.0 to npm (`release.yml` with `publish` checked).
 - [ ] Deploy the portal on the production server (`portal-server.yml` with `deploy`, on `main`).
 - [ ] Make the Figma workshop public (outside this repository).

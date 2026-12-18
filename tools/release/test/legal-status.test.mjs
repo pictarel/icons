@@ -1,10 +1,9 @@
 // The legal conditions of the publication gate fail closed.
 import assert from 'node:assert/strict'
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { test } from 'node:test'
-import { fileURLToPath } from 'node:url'
 import { legalBlockers, readLegalBlockers } from '../legal-status.mjs'
 
 const ok = (id, validated) => ({ id, condition: `${id} confirmed`, validated })
@@ -34,10 +33,13 @@ test('a missing or unreadable file is a blocker', () => {
   } finally { rmSync(dir, { recursive: true, force: true }) }
 })
 
-test('the repository keeps the gate closed until the owners validate every condition', () => {
-  const root = fileURLToPath(new URL('../../..', import.meta.url))
-  const blockers = readLegalBlockers(root)
-  // This test documents the current state; it changes in the pull request that records the owners' validation.
-  assert.ok(blockers.length > 0)
-  assert.ok(blockers.every((b) => b.startsWith('legal condition not validated: ')), blockers.join('\n'))
+test('the repository lists the five conditions, and any one left undated closes the gate', () => {
+  const repo = JSON.parse(readFileSync(new URL('../../../docs/legal/status.json', import.meta.url), 'utf8'))
+  assert.deepEqual(repo.conditions.map((c) => c.id).sort(), ['dco', 'generation-tools', 'license-scope', 'name-policy', 'rights-to-license'])
+  assert.deepEqual(legalBlockers(repo), [])
+  for (const c of repo.conditions) {
+    assert.ok(typeof c.evidence === 'string' && c.evidence.trim(), `${c.id}: a dated condition names its evidence`)
+    const undated = { ...repo, conditions: repo.conditions.map((o) => (o.id === c.id ? { ...o, validated: null } : o)) }
+    assert.deepEqual(legalBlockers(undated), [`legal condition not validated: ${c.id}`])
+  }
 })
