@@ -47,7 +47,7 @@ Compatibility and deprecation rules: [docs/policies.md](docs/policies.md). Relea
 
 Conventional style: `feat(registre): add OS-45 lot`, `fix(core): ...`, `docs: ...`.
 
-## Sign-off (proposed)
+## Sign-off
 
 Every contribution requires a Developer Certificate of Origin sign-off (`git commit -s`), including for drawings. See [docs/legal/DCO.md](docs/legal/DCO.md). CI refuses commits without one.
 

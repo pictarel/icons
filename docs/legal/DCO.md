@@ -4,7 +4,7 @@ Status: **adopted on 2026-12-18** (owners' decision, for outside contributions; 
 
 ## How to sign off
 
-Add a `Signed-off-by` trailer with your real name and e-mail to each commit:
+Add a `Signed-off-by` trailer with the name you are known by in the project and the e-mail of your commits to each commit:
 
 ```sh
 git commit -s -m "feat(registre): add OS-45 lot"

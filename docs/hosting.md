@@ -69,7 +69,7 @@ Decision (owners, 2026-12-17): the portal's official address is, for now, a subd
 
 ## Isolation from the other applications of the parent domain
 
-The portal shares a parent domain and a server with other applications, including a payment application. It must not be able to read, change or weaken anything of theirs, even while it uses their parent domain. What holds this, and how it is checked:
+The portal shares a parent domain and a server with other applications. It must not be able to read, change or weaken anything of theirs, even while it uses their parent domain. What holds this, and how it is checked:
 
 | Area | What holds it | Check |
 |---|---|---|
@@ -78,11 +78,11 @@ The portal shares a parent domain and a server with other applications, includin
 | HSTS | `includeSubDomains` on the portal's host covers only names under it, never its siblings or the apex. No preload. | `pictarel-headers.conf` |
 | Certificate | Its own certificate for its host only (certbot webroot), never a shared or wildcard certificate. | `setup-server.sh cert` |
 | Secrets | Only the portal's own deploy key (environment `portal-production`), used for nothing else. No secret, credential or configuration of another application enters the repository, the CI or the portal. | `tools/audit/private-resources.mjs` before every push; environment secrets listed in `docs/launch.md` |
-| Server permissions | System user `pictarel` in its own group and no other, no password, no sudo; its key runs only `pictarel-release`; its key location belongs to root. It can write only `/srv/pictarel`. It needs nothing from the other applications and has no shell to read their world-readable files. | `setup-server.sh preflight`, `verify` |
+| Server permissions | System user `pictarel` in its own group and no other, no password, no sudo; its key runs only `pictarel-release`; its key location belongs to root. No write access outside `/srv/pictarel` was found. It needs nothing from the other applications. The key restriction limits what a client can ask for; it is not a sandbox: `pictarel-release` runs with the `pictarel` user's permissions, so a flaw in that script, in the SSH daemon or in the system would give an attacker those permissions, including read access to anything on the server that is readable by every user. The confidentiality of the other applications' files therefore also depends on their own file modes. | `setup-server.sh preflight`, `verify` |
 | Server resources | Static files only: no process, no database, no port of its own. Connections per client limited in its virtual host; releases limited in size and number; logs under the existing rotation. | `pictarel.conf`, `pictarel-release.sh` |
 | nginx | One file of its own; every change checked with `nginx -t` before the reload, Pictarel's files restored if the check fails; no other site's file is read for writing. | `setup-server.sh`, its tests |
 
-Recommended on the other applications' side, outside this repository and only by their owners: session cookies host-only (no `Domain` attribute, ideally the `__Host-` prefix), so that no subdomain receives or can overwrite them; secret files not world-readable. The public headers of the apex, read on 2026-12-17, set no cookie and no HSTS.
+Observations on the other applications of the server and the domain are not recorded here: they belong to those applications, and the maintainers keep them in their own records for their owners.
 
 ## HTTPS, compression, cache, headers
 
@@ -132,7 +132,7 @@ Nothing was changed on the server. Host names and addresses of the other service
 | Monitoring | monitoring and error-tracking dashboards are served as sites of the same nginx; no host agent runs as a systemd service | An external availability check on `/release.json` is enough; nothing to install for Pictarel |
 | Worker user | nginx workers run as `www-data` | Releases are made world-readable by the release script (`a+rX`); nothing to add |
 | SSH daemon | password login off, root by key only, `AcceptEnv LANG LC_*`, `PermitUserEnvironment` not enabled, no `AllowUsers`/`AllowGroups` | The deploy key's `restrict` and forced command take effect; the script ignores the environment anyway |
-| Other applications | several static roots and service directories are world-readable (`755`), one is root-only (`750`); `/srv/pictarel` does not exist yet | A `pictarel` user could read world-readable files of other sites with a shell. Isolation therefore rests on the deploy key having no shell (`restrict,command=...`), and on that user being in no group of another service (`useradd --system`, no supplementary group). Tightening the other applications' modes is outside Pictarel's scope |
+| Other applications | `/srv/pictarel` does not exist yet | The deploy key gets no shell (`restrict,command=...`) and the `pictarel` user is in no group of another service (`useradd --system`, no supplementary group). These limit what the key can do; they do not make other applications' files unreadable to the `pictarel` user, which only those applications' own file modes do |
 | Resources | 8 CPU, 24 GB RAM, 120 GB free on `/`; load average 24 at inspection time | The owners confirmed that this load comes from usual temporary jobs and returns to normal: not a capacity matter. A release is about 30 MiB and serving static files costs little |
 
 
@@ -168,13 +168,13 @@ Then, the same day, once the owners had created the GitHub environments (`portal
 | Step | Result |
 |---|---|
 | Deploy key | ed25519 key dedicated to Pictarel, generated off the server in a temporary directory; the private half went straight into the `PORTAL_DEPLOY_KEY` secret of `portal-production`, then the local file was overwritten and removed. It exists nowhere else: not in the repository, a log, an artifact or a report |
-| `user` | system user `pictarel`, own group only, password locked, no sudo; home, `.ssh` and `authorized_keys` owned by root at every level (`namei -l`); `restrict,command="/usr/local/bin/pictarel-release"`; `/srv/pictarel` the only place it can write (43 sensitive locations and every site root checked); TLS private keys and `/etc/shadow` unreadable |
+| `user` | system user `pictarel`, own group only, password locked, no sudo; home, `.ssh` and `authorized_keys` owned by root at every level (`namei -l`); `restrict,command="/usr/local/bin/pictarel-release"`; no write access found outside `/srv/pictarel` (targeted check of 43 sensitive locations and every site root, not an exhaustive scan of the file system); TLS private keys and `/etc/shadow` unreadable |
 | Forced command, tested with the key from outside | `list` and `current` answer; any other command, an interactive shell (no terminal), sftp, a path or a short id as release id are refused; a forwarded port carries nothing; an environment variable sent by the client changes nothing |
 | `verify` | OK: key location, restricted key, release script identical to the repository, virtual host enabled, security headers served |
 | GitHub | repository variable `PORTAL_SITE`; environment variables `PORTAL_DEPLOY_HOST`, `PORTAL_DEPLOY_USER`; environment secrets `PORTAL_DEPLOY_KEY`, `PORTAL_KNOWN_HOSTS` (the server's ed25519 host key, read from the server's own file and compared with what the network presents) |
 | Build only | `portal-server.yml` with `build`: the site builds and passes its audit for the configured origin (after the audit fix that came with this record); nothing sent to the server |
 
-Observed, outside Pictarel's scope (owners' decision, not changed): the payment application is served under a different registrable domain, so its cookies can never reach the portal's host; the one company-domain host it uses redirects to the apex and sets no cookie. Some environment files of that application's dashboard are world-readable (`664`) on the server: the deployment user cannot read them in practice, because its key runs only the release script, but their mode should be `600` or `640` on that application's side.
+Cookies of the other applications of the domain were checked on 2026-12-17: none can reach the portal's host. The details stay with those applications' owners.
 
 The first deployment of the portal (`portal-server.yml` with `deploy`) waits for the owners' authorization.
 

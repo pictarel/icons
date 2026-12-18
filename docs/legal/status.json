@@ -10,7 +10,8 @@
     {
       "id": "generation-tools",
       "condition": "The tools used to produce or assist the drawings, the code and the metadata are listed, and their terms allow redistribution of the output under an open-source license.",
-      "validated": null
+      "validated": null,
+      "evidence": "Tools, accounts and terms established on 2026-12-18 from the delivery archives and the providers' published terms (maintainers' records); owners' confirmation pending."
     },
     {
       "id": "license-scope",
@@ -25,7 +26,7 @@
     },
     {
       "id": "dco",
-      "condition": "The DCO is adopted and the repository variable DCO_REQUIRED is set to true.",
+      "condition": "The DCO is adopted and the repository variable DCO_REQUIRED is set to true, at the latest when the change that dates this condition is merged.",
       "validated": null
     }
   ]

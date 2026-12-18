@@ -8,7 +8,7 @@ Permission requests: [the project's contact address, being created and verified 
 
 ## Principle
 
-The code and the icons are meant to be open source (MIT proposed). The **name** "Pictarel" and the **Pictarel logo** are not covered by that license: they identify the official project and its packages, and stay with the project so users can trust what carries them.
+The code and the icons are open source under the MIT license. The **name** "Pictarel" and the **Pictarel logo** are not covered by that license: they identify the official project and its packages, and stay with the project so users can trust what carries them.
 
 ## What you can do without asking
 
@@ -26,8 +26,3 @@ The code and the icons are meant to be open source (MIT proposed). The **name** 
 ## Logo
 
 The logo is not part of the icon set and is not distributed under the icon license. Use the official files only, unmodified, with clear space; do not recolor, distort or combine it with other marks.
-
-## Decisions to make before adoption
-
-1. Contact address for permission requests (planned, to be created and verified).
-2. Whether to search and register the name in the relevant classes and jurisdictions (cost: not authorized at this stage).

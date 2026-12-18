@@ -33,7 +33,7 @@ Owner, in any order. Each item is a line of [launch-checklist.md](launch-checkli
 3. **GitHub, repository settings**:
    - environment `npm`: required reviewer the owner, deployment branches `main` only, no secret;
    - environment `portal-production`: required reviewer the owner, deployment branches `main` only;
-   - secret scanning and push protection on; tag ruleset on `v*` (creation by maintainers only, no update, no deletion);
+   - secret scanning and push protection on; tag ruleset on `v*` (no update, no deletion); all in place since 2026-12-18;
    - with a single maintainer, leave "Prevent self-review" off on both environments, or nobody can approve.
 4. **Portal host name**: decided on 2026-12-17 (a subdomain of the company domain, kept in `PORTAL_SITE`); its DNS record as in [hosting.md](hosting.md#host-name-dns-and-domain-changes): `A`, DNS only.
 
@@ -45,7 +45,7 @@ Maintainer, after the decisions of step 0.1.
 
 1. Complete the prepared adoption pull request with the owners' validation date for each condition of `docs/legal/status.json`, the adoption dates and the name policy contact: `LICENSE` (notice `Copyright (c) 2026 Pictarel`) at the root and in each published package, `NOTICE`, `TRADEMARKS.md`, `license: "MIT"`, `private` removed from the four published packages (`@pictarel/core` stays private), package READMEs without "not published", version **0.1.0-rc.4**, CHANGELOG.
 2. Green CI and independent verification (four tarballs identical on three machines), merge.
-3. Owner: set the repository variable `DCO_REQUIRED` to `true`.
+3. Order for the DCO: the commits of this pull request predate the rule, so `DCO_REQUIRED` is set to `true` once its checks are green and just before the merge, never earlier. Every later pull request needs signed-off commits (`git commit -s`).
 
 Check: `node tools/release/rehearse.mjs --out <dir> --require-publishable` passes on `main` (the publication gate is open).
 
