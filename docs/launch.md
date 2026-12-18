@@ -35,7 +35,7 @@ Owner, in any order. Each item is a line of [launch-checklist.md](launch-checkli
    - environment `portal-production`: required reviewer the owner, deployment branches `main` only;
    - secret scanning and push protection on; tag ruleset on `v*` (creation by maintainers only, no update, no deletion);
    - with a single maintainer, leave "Prevent self-review" off on both environments, or nobody can approve.
-4. **Portal host name**: the subdomain chosen; its DNS record pointing at the production server.
+4. **Portal host name**: decided on 2026-12-17 (a subdomain of the company domain, kept in `PORTAL_SITE`); its DNS record as in [hosting.md](hosting.md#host-name-dns-and-domain-changes): `A`, DNS only.
 
 Check: `gh api repos/pictarel/icons/environments --jq '.environments[].name'` lists `npm` and `portal-production`.
 
@@ -140,9 +140,11 @@ H=<host>                                          # the confirmed subdomain
 tools/deploy/setup-server.sh preflight "$H"       # read only: nginx, certbot, sshd, space, conflicts, DNS
 tools/deploy/setup-server.sh user "$H" pictarel-ci.pub   # public half of a key generated off the server
 tools/deploy/setup-server.sh http "$H"            # port 80 alone: ACME webroot and redirect
-tools/deploy/setup-server.sh cert "$H"            # certbot certonly --webroot, like the other sites
+tools/deploy/setup-server.sh cert "$H" [account] # certbot certonly --webroot, like the other sites; the ACME account id when the server has several
 tools/deploy/setup-server.sh https "$H"           # full virtual host in place of the port 80 one
 ```
+
+Done on 2026-12-17 up to `https` ([hosting.md](hosting.md#setup-record)); `user` waits for the environment below.
 
 Then:
 

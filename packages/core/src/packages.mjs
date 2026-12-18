@@ -5,6 +5,8 @@
 import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 
+const GITHUB_REPO = 'pictarel/icons'
+
 const PEERS = { react: ['react'], vue: ['vue'], svelte: ['svelte'], svg: [] }
 
 /** Targets of an exports map, flattened over conditions. */
@@ -54,6 +56,9 @@ export function verifyPackages(root, built) {
     } else if (meta.license !== 'UNLICENSED') errors.push(`${where}: license must stay UNLICENSED while the package is private`)
     if (meta.type !== 'module') errors.push(`${where}: type must be module`)
     if (!/^\d+\.\d+\.\d+(-[0-9A-Za-z.-]+)?$/.test(meta.version ?? '')) errors.push(`${where}: version must be a semantic version`)
+    // Published metadata is immutable: it points at the repository, never at the portal's host,
+    // so that moving the portal to another domain changes nothing in any published version.
+    if (meta.homepage !== undefined && !(meta.homepage === `https://github.com/${GITHUB_REPO}/tree/main/packages/${pkg}#readme`)) errors.push(`${where}: homepage must be https://github.com/${GITHUB_REPO}/tree/main/packages/${pkg}#readme (never the portal's host)`)
     // Provenance ties a tarball to this repository and directory: both must be declared.
     if (meta.repository?.directory !== `packages/${pkg}` || !/^git\+https:\/\/github\.com\/[\w.-]+\/[\w.-]+\.git$/.test(meta.repository?.url ?? '')) errors.push(`${where}: repository must give the GitHub URL and directory packages/${pkg}`)
     if (meta.scripts && Object.keys(meta.scripts).length) errors.push(`${where}: scripts are not allowed in a distribution package`)

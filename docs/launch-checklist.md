@@ -64,7 +64,7 @@ State read on 2026-12-10: public repository; no branch protection on `main`; one
 - [ ] **Security**: private vulnerability reporting, Dependabot alerts and security updates, secret scanning and push protection.
 - [ ] **CODEOWNERS**: a maintainers team instead of the single owner, before external contributions.
 - [ ] **Repository variable** `DCO_REQUIRED=true` once the DCO is adopted.
-- [ ] **Environment `portal-production`**: required reviewers, deployment branch `main` only; secrets `PORTAL_DEPLOY_KEY`, `PORTAL_KNOWN_HOSTS`; repository variables `PORTAL_SITE`, `PORTAL_DEPLOY_HOST`, `PORTAL_DEPLOY_USER` ([hosting.md](hosting.md#server-setup-owner-action-once)).
+- [x] **Environment `portal-production`** (owners, 2026-12-17): required reviewer, deployment branch `main` only; secrets `PORTAL_DEPLOY_KEY`, `PORTAL_KNOWN_HOSTS`; repository variable `PORTAL_SITE`, environment variables `PORTAL_DEPLOY_HOST`, `PORTAL_DEPLOY_USER` ([hosting.md](hosting.md#server-setup-owner-action-once)).
 - [ ] **Pages** (alternative only, not required): GitHub Pages with "GitHub Actions" as source, if the owners want the fallback ready.
 
 ## 5. Production server (portal hosting)
@@ -72,12 +72,12 @@ State read on 2026-12-10: public repository; no branch protection on `main`; one
 From [hosting.md](hosting.md). Each line changes the production server: owner action, after the go-ahead. Nothing is installed today.
 
 - [x] Read-only inspection of the server (2026-12-10): nginx, certbot, logrotate, SSH daemon and isolation checked; configuration adjusted to it ([hosting.md](hosting.md#result-of-the-inspection-2026-12-10-read-only)). Nothing changed on the server.
-- [ ] Host name chosen: a subdomain of the company domain at first; DNS record created.
-- [ ] System user `pictarel` and `/srv/pictarel`; `pictarel-release` installed in `/usr/local/bin`.
-- [ ] Deploy key installed with `restrict,command="/usr/local/bin/pictarel-release"`, in a location owned by root at every level (home, `.ssh`, `authorized_keys`), checked with `namei -l`, so the deployment user cannot modify or replace it; its host key fingerprint checked before it goes into `PORTAL_KNOWN_HOSTS`.
-- [ ] Virtual host from `tools/deploy/nginx/` (the server runs nginx), certificate with certbot in webroot mode like the other sites, configuration test passed, reload.
+- [x] Host name chosen by the owners (a subdomain of the company domain, in `PORTAL_SITE`); DNS record created by them (`A`, DNS only), checked on 2026-12-17.
+- [x] System user `pictarel` and `/srv/pictarel`; `pictarel-release` installed in `/usr/local/bin` (2026-12-17, [hosting.md](hosting.md#setup-record)).
+- [x] Deploy key installed with `restrict,command="/usr/local/bin/pictarel-release"`, in a location owned by root at every level (home, `.ssh`, `authorized_keys`), checked with `namei -l`, so the deployment user cannot modify or replace it; its host key fingerprint checked before it goes into `PORTAL_KNOWN_HOSTS`.
+- [x] Virtual host from `tools/deploy/nginx/` (the server runs nginx), certificate with certbot in webroot mode like the other sites, configuration test passed, reload: `setup-server.sh preflight`, `http`, `cert`, `https` on 2026-12-17, owner authorized ([hosting.md](hosting.md#setup-record)). Renewal dry run passed; the other sites' nginx files unchanged.
 - [ ] Log retention: the existing nginx logrotate rule applies (52 days, compressed) unless the owners want shorter; the existing monitoring probing `/release.json`, `/`, `/fr/` and the certificate expiry.
-- [ ] `portal-server.yml` dispatched with `build` (no server change): artifact inspected.
+- [x] `portal-server.yml` dispatched with `build` (no server change): artifact inspected, origin and audit correct (2026-12-17).
 
 ## 6. npm settings
 

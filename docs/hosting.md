@@ -44,6 +44,46 @@ No new service is introduced: the existing reverse proxy, certificate client, lo
 - **Virtual host**: its own server block, logs and certificate; other projects on the server are untouched. Only GET and HEAD are answered.
 - **CI side**: the `portal-production` environment holds the key and requires a reviewer; the job runs only on `main`; the host key is pinned (`StrictHostKeyChecking yes`).
 
+## Host name, DNS and domain changes
+
+Decision (owners, 2026-12-17): the portal's official address is, for now, a subdomain of the company domain, until the project buys a domain of its own. The name lives only in the repository variable `PORTAL_SITE` and in the server's nginx file, never in the repository.
+
+**DNS record** (zone managed at Cloudflare, read on 2026-12-17: no wildcard record, no CAA record, apex served directly by the production server, no IPv6 published):
+
+| Type | Name | Content | Proxy status | TTL |
+|---|---|---|---|---|
+| `A` | the subdomain label | the production server's IPv4 address (the one the apex already points at) | **DNS only** | Auto |
+
+- **DNS only**, not proxied: TLS ends on the server with Pictarel's own certificate, the HSTS header and the CSP are the server's, and no intermediary sets cookies or reads traffic on the portal.
+- An `A` record rather than a `CNAME` to the apex: the portal does not follow a future move of the apex.
+- No `AAAA` until the server's IPv6 is confirmed to answer on 80 and 443 (the nginx file already listens on IPv6).
+- No CAA record exists, so Let's Encrypt may issue; if one is added later for the zone, it must allow `letsencrypt.org`.
+
+**Before the virtual host exists.** The owners created the record on 2026-12-17 (checked from two public resolvers: `A` to the server, not proxied, no `AAAA`, `CNAME` or CAA). Until `setup-server.sh http`, `cert` and `https` have run, nginx answers the name with its default site, which belongs to another application: HTTP redirects to HTTPS, and HTTPS presents that application's certificate, so browsers stop with a certificate error. Nothing of Pictarel is exposed, but the name is not isolated until the setup runs; the setup steps follow the record without delay once authorized. Whether the server's default site should refuse unknown names (`return 444` and a self-signed certificate for `default_server`) is the owners' decision about the other applications, outside Pictarel's files.
+
+**Changing the domain later** touches only deployment settings: a new DNS record, `setup-server.sh http|cert|https <new host>` (then `remove <old host>`, after a redirect period if wanted), and `PORTAL_SITE`. Nothing else depends on the host:
+
+- the npm packages carry no portal address: `homepage` points at the package's page in the GitHub repository, and `pictarel check` refuses anything else, because published metadata is immutable;
+- imports, component names, the catalog (`icons.json`, identifiers) and every public interface are independent of the host;
+- the portal's own links are relative to its base path; absolute URLs (canonical, sitemap, alternates) come from `PORTAL_SITE` at build time.
+
+## Isolation from the other applications of the parent domain
+
+The portal shares a parent domain and a server with other applications, including a payment application. It must not be able to read, change or weaken anything of theirs, even while it uses their parent domain. What holds this, and how it is checked:
+
+| Area | What holds it | Check |
+|---|---|---|
+| Cookies | The portal never reads or writes cookies, sets none in nginx, and keeps no state beyond its own origin (`localStorage` theme only, origin-scoped). Browsers still send it any cookie another application sets for the whole parent domain: the access log never records cookies or headers beyond the user agent and referrer, and no script could read them (scripts by hash only, no third party). | `audit-build.mjs` refuses `document.cookie`, `cookieStore`, `document.domain` and service workers; the CSP check; the log format in `pictarel.conf` |
+| Requests to other applications | The page policy allows connections to its own origin only (`connect-src 'self'`), no form (`form-action 'none'`), no framing (`frame-ancestors 'none'`). A portal page cannot send a request to another subdomain from script or form, which matters because subdomains of one domain are the same site for `SameSite` cookies. | `audit-build.mjs` (CSP on every page, no form element) |
+| HSTS | `includeSubDomains` on the portal's host covers only names under it, never its siblings or the apex. No preload. | `pictarel-headers.conf` |
+| Certificate | Its own certificate for its host only (certbot webroot), never a shared or wildcard certificate. | `setup-server.sh cert` |
+| Secrets | Only the portal's own deploy key (environment `portal-production`), used for nothing else. No secret, credential or configuration of another application enters the repository, the CI or the portal. | `tools/audit/private-resources.mjs` before every push; environment secrets listed in `docs/launch.md` |
+| Server permissions | System user `pictarel` in its own group and no other, no password, no sudo; its key runs only `pictarel-release`; its key location belongs to root. It can write only `/srv/pictarel`. It needs nothing from the other applications and has no shell to read their world-readable files. | `setup-server.sh preflight`, `verify` |
+| Server resources | Static files only: no process, no database, no port of its own. Connections per client limited in its virtual host; releases limited in size and number; logs under the existing rotation. | `pictarel.conf`, `pictarel-release.sh` |
+| nginx | One file of its own; every change checked with `nginx -t` before the reload, Pictarel's files restored if the check fails; no other site's file is read for writing. | `setup-server.sh`, its tests |
+
+Recommended on the other applications' side, outside this repository and only by their owners: session cookies host-only (no `Domain` attribute, ideally the `__Host-` prefix), so that no subdomain receives or can overwrite them; secret files not world-readable. The public headers of the apex, read on 2026-12-17, set no cookie and no HSTS.
+
 ## HTTPS, compression, cache, headers
 
 - **HTTPS**: certificate from the server's existing ACME client (nginx) or Caddy's automatic HTTPS. HTTP redirects to HTTPS; HSTS one year.
@@ -109,6 +149,34 @@ Nothing below has been done; each step changes the production server and needs t
 5. Web server (nginx, as on the production server): copy `pictarel-headers.conf` to `/etc/nginx/snippets/`; put `tools/deploy/nginx/pictarel.conf` in `sites-available` with `portal.example.org` replaced. The certificate does not exist yet, so the HTTPS block cannot load at first: enable the port 80 block alone (`map`, `log_format` and the first `server`), `nginx -t`, reload; run `certbot certonly --webroot -w /var/www/certbot -d <host>` like the other sites; then enable the full file, `nginx -t`, reload. `nginx -t` failing leaves the running configuration untouched: never reload without it.
 6. GitHub: environment `portal-production` (required reviewers, branch `main` only) with secrets `PORTAL_DEPLOY_KEY` (private key) and `PORTAL_KNOWN_HOSTS` (the server's `ssh-keyscan` line, checked against the server's fingerprint); repository variables `PORTAL_SITE` (`https://<host>`), `PORTAL_DEPLOY_HOST`, `PORTAL_DEPLOY_USER` (`pictarel`).
 7. Dry run: dispatch `portal-server.yml` with `build` and inspect the artifact. Then a first `deploy` once publication is authorized.
+
+## Setup record
+
+2026-12-17, authorized by the owners, from a checkout of `main` on the server, as root through `sudo`:
+
+| Step | Result |
+|---|---|
+| `preflight` | OK: nginx 1.30.9 and `nginx -t` passing, ACME snippet and webroot, shared TLS options, certbot and its timer, `PermitUserEnvironment no`, free space, no other site answering for the name, DNS pointing at the server |
+| `http` | port 80 virtual host enabled, `nginx -t`, reload |
+| `cert` | two ACME accounts exist on the server; the certificate was requested with the account used by most existing renewals (`cert <host> <account>`, the step now refuses to guess). Let's Encrypt certificate for the name only, renewal in webroot mode, `certbot renew --dry-run` passed |
+| `https` | full virtual host in place of the port 80 one, headers snippet, `nginx -t`, reload |
+| Other sites | SHA-256 of `nginx.conf`, every file in `sites-enabled`, `snippets` and `conf.d` taken before and after: the only differences are Pictarel's two new files |
+| From outside | certificate for the name, security headers present, no cookie, `POST` refused (405), HTTP redirected to HTTPS; 404 until a first release is deployed; the apex unchanged |
+
+Then, the same day, once the owners had created the GitHub environments (`portal-production`: the owner as required reviewer, `main` only):
+
+| Step | Result |
+|---|---|
+| Deploy key | ed25519 key dedicated to Pictarel, generated off the server in a temporary directory; the private half went straight into the `PORTAL_DEPLOY_KEY` secret of `portal-production`, then the local file was overwritten and removed. It exists nowhere else: not in the repository, a log, an artifact or a report |
+| `user` | system user `pictarel`, own group only, password locked, no sudo; home, `.ssh` and `authorized_keys` owned by root at every level (`namei -l`); `restrict,command="/usr/local/bin/pictarel-release"`; `/srv/pictarel` the only place it can write (43 sensitive locations and every site root checked); TLS private keys and `/etc/shadow` unreadable |
+| Forced command, tested with the key from outside | `list` and `current` answer; any other command, an interactive shell (no terminal), sftp, a path or a short id as release id are refused; a forwarded port carries nothing; an environment variable sent by the client changes nothing |
+| `verify` | OK: key location, restricted key, release script identical to the repository, virtual host enabled, security headers served |
+| GitHub | repository variable `PORTAL_SITE`; environment variables `PORTAL_DEPLOY_HOST`, `PORTAL_DEPLOY_USER`; environment secrets `PORTAL_DEPLOY_KEY`, `PORTAL_KNOWN_HOSTS` (the server's ed25519 host key, read from the server's own file and compared with what the network presents) |
+| Build only | `portal-server.yml` with `build`: the site builds and passes its audit for the configured origin (after the audit fix that came with this record); nothing sent to the server |
+
+Observed, outside Pictarel's scope (owners' decision, not changed): the payment application is served under a different registrable domain, so its cookies can never reach the portal's host; the one company-domain host it uses redirects to the apex and sets no cookie. Some environment files of that application's dashboard are world-readable (`664`) on the server: the deployment user cannot read them in practice, because its key runs only the release script, but their mode should be `600` or `640` on that application's side.
+
+The first deployment of the portal (`portal-server.yml` with `deploy`) waits for the owners' authorization.
 
 ## Deploying
 

@@ -13,6 +13,7 @@ import { createHash } from 'node:crypto'
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { join, relative, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { ownHostRemover } from './own-host.mjs'
 
 const args = process.argv.slice(2)
 const dist = resolve(args.find((a) => !a.startsWith('--')) ?? 'dist')
@@ -57,13 +58,18 @@ const EXTERNAL_HTML = /<(script|link|img|iframe|source|video|audio|embed|object)
 const EXTERNAL_CSS = /(?:url\(\s*["']?|@import\s+["']?)(?:https?:)?\/\//i
 const EXTERNAL_JS = /\b(?:fetch|import|sendBeacon|XMLHttpRequest)\s*\(\s*["'`](?:https?:)?\/\//i
 const textFiles = files.filter((f) => TEXT.has(extOf(f)))
+// The configured origin (PICTAREL_SITE) is the site's own address, allowed as such.
+const withoutOwnHost = ownHostRemover(process.env.PICTAREL_SITE)
 for (const f of textFiles) {
   const text = readFileSync(f, 'utf8')
-  for (const [label, re] of PRIVATE) if (re.test(text)) fail(f, label)
+  for (const [label, re] of PRIVATE) if (re.test(withoutOwnHost(text))) fail(f, label)
   const ext = extOf(f)
   if (ext === '.html' && EXTERNAL_HTML.test(text.replace(NAVIGATION_LINKS, ''))) fail(f, 'loads a third-party resource')
   if ((ext === '.css' || ext === '.html') && EXTERNAL_CSS.test(text)) fail(f, 'CSS loads a third-party resource')
   if ((ext === '.js' || ext === '.html') && EXTERNAL_JS.test(text)) fail(f, 'script requests a third-party URL')
+  // The portal may share a parent domain with other applications: it never reads or writes cookies
+  // (a cookie set for the parent domain would reach them), and keeps no state beyond its own origin.
+  if ((ext === '.js' || ext === '.html') && /\bdocument\.cookie\b|\bcookieStore\b|\bdocument\.domain\b|serviceWorker\.register/.test(text)) fail(f, 'cookie, document.domain or service worker use')
 }
 
 // 3. The repository scanner on every text file of the build.
