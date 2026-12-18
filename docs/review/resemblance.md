@@ -98,4 +98,4 @@ If the original delivery notes say a reference was used for any drawing, that dr
 - Each icon is compared with the 6 coarse candidates per library; a close match ranked lower by the density filter can be missed.
 - The thresholds come from this run's distribution; rerunning with other libraries changes the tail.
 
-Legal context: [legal/rights-chain.md](../legal/rights-chain.md). Art review dossier generator: `tools/review/design-review.mjs` ([its instructions](../../tools/review/DESIGN-REVIEW.md)).
+Legal context: [licensing.md](../licensing.md). Art review dossier generator: `tools/review/design-review.mjs` ([its instructions](../../tools/review/DESIGN-REVIEW.md)).

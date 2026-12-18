@@ -1,6 +1,6 @@
 # Pictarel: project notes
 
-Open-source icon library (historical name: Kadryza Icons). The GitHub repository has been public since its creation (2026-12-06); nothing is released: packages unpublished, portal not deployed, license not adopted.
+Independent open-source icon library. The GitHub repository has been public since its creation (2026-12-06); nothing is released: packages unpublished, portal not deployed, license not adopted.
 
 ## Architecture
 
@@ -56,12 +56,12 @@ Root `npm test` runs `packages/*/test/*.test.mjs` only; never plain `node --test
 
 ## Private resources
 
-Never copy into this repository: Kadryza Pay catalog fields (`apps`, `code_refs`, `legacy_symbols`, `occurrences_web`), archive review notes or screenshots, design-tool reports, internal endpoints, credentials. Consumer applications live in other repositories and are out of scope: do not modify them or start their migration from here.
+Never copy into this repository: the earlier library's product catalog fields (`apps`, `code_refs`, `legacy_symbols`, `occurrences_web`), archive review notes or screenshots, design-tool reports, internal endpoints, credentials. Consumer applications live in other repositories and are out of scope: do not modify them or start their migration from here.
 
 ## Release constraints
 
 - No npm publication, no deployed site, no paid service. Never change the repository's visibility without an owner decision. Everything pushed is public, history included: run the private-resource scan before every push.
-- License: MIT for code, drawings and metadata (`LICENSE`, copied identically into each published package), name and logo under `TRADEMARKS.md`, DCO for contributions (`docs/legal/DCO.md`). `pictarel check` accepts only all-private-UNLICENSED or all-public-MIT distribution packages; `@pictarel/core` stays private. Notice `Copyright (c) 2026 Pictarel`: the project's name, not a legal entity; the owners' civil identity never appears in the repository or the packages. The publication gate stays closed until every condition of `docs/legal/status.json` carries the owners' validation date; never date one without their decision. Provenance: `docs/legal/provenance.md` (never invent a holder, an assignment or a registration).
+- License: MIT for code, drawings and metadata (`LICENSE`, copied identically into each published package), name and logo under `TRADEMARKS.md`, DCO for contributions (`docs/legal/DCO.md`). `pictarel check` accepts only all-private-UNLICENSED or all-public-MIT distribution packages; `@pictarel/core` stays private. Notice `Copyright (c) 2026 Pictarel`: the project's name, not a legal entity; the owners' civil identity never appears in the repository or the packages. The publication gate stays closed until every condition of `docs/legal/status.json` carries the owners' validation date; never date one without their decision. Public provenance: `docs/provenance.md`; detailed provenance, tools, rights chain and the owners' legal decisions live in the private repository `pictarel/records`, never in this one (never invent a holder, an assignment or a registration).
 - Public API (component names, props, subpaths) is pre-1.0: changes are allowed but must update docs and fixtures together.
 - `main` is protected by the active ruleset `picspx`: pull request required (0 approvals while there is one maintainer), five required checks (Verify Node 22 and 24, Consumers, Release rehearsal, Portal build and audit), no force push, no deletion, no bypass.
 - Heavy work (framework installs, bundler builds, browsers, consumer tests, review tooling) runs in CI or on the shared dev machine through `tools/dev/heavy.sh`, not on the local workstation. Pictarel CI stays on GitHub-hosted runners (`docs/infrastructure.md`).

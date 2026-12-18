@@ -28,7 +28,7 @@ What each side does, in order. **Owner** lines need the owners' identity, two-fa
 
 Owner, in any order. Each item is a line of [launch-checklist.md](launch-checklist.md).
 
-1. **Rights**: validate the conditions of [legal/status.json](legal/status.json), based on [legal/provenance.md](legal/provenance.md) (rights to license what comes from *Kadryza Icons*, generation tools and their terms, MIT scope and the notice `Copyright (c) 2026 Pictarel`, name policy contact, DCO); adopt MIT for code and drawings, the DCO, and the name and logo policy. The adoption pull request is prepared and waits for these answers (see step 1).
+1. **Rights**: validate the conditions of [legal/status.json](legal/status.json), based on the maintainers' records (rights to license the earlier masters and the catalog, generation tools and their terms, MIT scope and the notice `Copyright (c) 2026 Pictarel`, name policy contact, DCO); adopt MIT for code and drawings, the DCO, and the name and logo policy. The adoption pull request is prepared and waits for these answers (see step 1).
 2. **npm account**: two-factor authentication on the account that owns the organization `pictarel`, preferably a security key or passkey; in the organization settings, require two-factor authentication for every member. Local npm 11.15.0 or later on the machine used for step 3 (`npm --version`).
 3. **GitHub, repository settings**:
    - environment `npm`: required reviewer the owner, deployment branches `main` only, no secret;

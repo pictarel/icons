@@ -40,10 +40,10 @@ Recorded on 2026-12-10, after the pre-release art review (Astra), approved by th
 
 ## 3. Remaining legal decisions
 
-From [legal/rights-chain.md](legal/rights-chain.md). None of these is settled by the art review.
+From the maintainers' records. None of these is settled by the art review.
 
 - [x] Copyright notice chosen by the owners: `Copyright (c) 2026 Pictarel` (the project's name, not a legal entity; no civil identity in the repository or the packages).
-- [ ] Rights to license confirmed by the owners, including what comes from *Kadryza Icons* ([legal/provenance.md](legal/provenance.md)); validated in [legal/status.json](legal/status.json).
+- [ ] Rights to license confirmed by the owners, including the earlier masters and the catalog; validated in [legal/status.json](legal/status.json).
 - [ ] Generation tools listed per lot, their terms checked for open-source redistribution.
 - [ ] License confirmed by counsel: MIT for code, drawings and metadata (preferred), or MIT plus CC0 for drawings.
 - [ ] Resemblance: counsel's view on the cases kept, if the owners want one.

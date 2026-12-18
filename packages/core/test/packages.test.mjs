@@ -32,7 +32,7 @@ test('a conforming package passes', () => assert.deepEqual(verify(good('react'))
 
 test('homepage points at the repository, never at the portal host', () => {
   assert.deepEqual(verify(good('react', { homepage: 'https://github.com/pictarel/icons/tree/main/packages/react#readme' })), [])
-  for (const homepage of ['https://pictarel.github.io/icons/', 'https://pictarel.kadryza.com/', 'https://github.com/pictarel/icons/tree/main/packages/vue#readme']) {
+  for (const homepage of ['https://pictarel.github.io/icons/', 'https://icons.example.org/', 'https://github.com/pictarel/icons/tree/main/packages/vue#readme']) {
     assert.match(verify(good('react', { homepage })).join('\n'), /homepage must be/, homepage)
   }
 })
