@@ -10,6 +10,7 @@ import { snippet, snippetProps } from '../src/lib/snippets.mjs'
 import { jsonForScript, safeColor, safeSize, svgString } from '../src/lib/svg.mjs'
 import { STRINGS } from '../src/lib/i18n.mjs'
 import { fontNotices } from '../src/lib/notices.mjs'
+import { ownHostRemover } from '../scripts/own-host.mjs'
 import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
@@ -176,4 +177,21 @@ test('font notices come from the installed packages and must be the OFL 1.1', ()
   assert.throws(() => fontNotices(root), /not the SIL Open Font License/)
   const bare = mkdtempSync(join(tmpdir(), 'pictarel-notices-'))
   assert.throws(() => fontNotices(bare), /LICENSE not found/)
+})
+
+test('the build audit allows the configured host as an address, and nothing else', () => {
+  const name = ['kad', 'ryza'].join('')
+  const strip = ownHostRemover(`https://pictarel.${name}.com`)
+  const privateName = new RegExp(`\\b${name}\\b`, 'i')
+  const clean = (t) => !privateName.test(strip(t))
+  assert.ok(clean(`<link rel="canonical" href="https://pictarel.${name}.com/icon/x/">`))
+  assert.ok(clean(`Sitemap: https://pictarel.${name}.com/sitemap.xml`))
+  assert.ok(clean(`<loc>https://PICTAREL.${name.toUpperCase()}.COM/fr/</loc>`))
+  assert.ok(!clean(`Made for ${name} products`), 'the bare name')
+  assert.ok(!clean(`https://pay.${name}.com/`), 'another subdomain')
+  assert.ok(!clean(`https://pictarel.${name}.com.evil.example/`), 'a longer host')
+  assert.ok(!clean(`https://xpictarel.${name}.com/`), 'a host ending the same way')
+  assert.ok(!clean(`https://${name}.com/`), 'the parent domain')
+  // Without a configured origin, or with an invalid one, nothing is allowed.
+  for (const site of [undefined, '', 'not a url']) assert.ok(!ownHostRemover(site)(`https://pictarel.${name}.com/`).match(/^$/) && privateName.test(ownHostRemover(site)(`https://pictarel.${name}.com/`)))
 })
