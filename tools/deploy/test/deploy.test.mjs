@@ -24,7 +24,7 @@ function tarball(dir, files, extra = []) {
   }
   for (const fn of extra) fn(src)
   const out = `${src}.tar.gz`
-  // Same reproducible form as the workflow: every mtime is the epoch.
+  // Same reproducible form as the workflow: one fixed date for every file.
   execFileSync('tar', ['--sort=name', '--mtime=@0', '--owner=0', '--group=0', '--numeric-owner', '-czf', out, '-C', src, '.'])
   return readFileSync(out)
 }
@@ -145,6 +145,11 @@ test('precompression writes smaller, faithful, deterministic variants of text fi
     precompress(dir)
     assert.equal(sha(readFileSync(join(dir, 'index.html.gz'))), first)
   } finally { rmSync(dir, { recursive: true, force: true }) }
+})
+
+test('portal files are dated by their commit: the ETag nginx derives from it changes with each release', () => {
+  const workflow = readFileSync(new URL('../../../.github/workflows/portal-server.yml', import.meta.url), 'utf8')
+  assert.match(workflow, /tar --sort=name --mtime="@\$\(git log -1 --format=%ct\)"/)
 })
 
 test('workflows pin actions to a full SHA; publishing workflows start only by hand', () => {

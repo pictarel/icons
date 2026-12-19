@@ -87,7 +87,9 @@ jobs:
         run: |
           node tools/deploy/precompress.mjs site/dist
           printf '{ "commit": "%s", "origin": "%s" }\n' "$GITHUB_SHA" "$PICTAREL_SITE" > site/dist/release.json
-          tar --sort=name --mtime=@0 --owner=0 --group=0 --numeric-owner -C site/dist -cf - . | gzip -n -9 > portal.tar.gz
+          # nginx builds the ETag from the date and the size: files dated by their commit stay
+          # reproducible, and a browser never keeps a page of another release of equal size.
+          tar --sort=name --mtime="@$(git log -1 --format=%ct)" --owner=0 --group=0 --numeric-owner -C site/dist -cf - . | gzip -n -9 > portal.tar.gz
           echo "id=$GITHUB_SHA" >> "$GITHUB_OUTPUT"
           echo "sha256=$(sha256sum portal.tar.gz | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
           sha256sum portal.tar.gz > portal.tar.gz.sha256
