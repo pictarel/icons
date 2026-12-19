@@ -2,7 +2,7 @@
 
 Eight lists, kept apart on purpose: what machines guarantee, what the art review decided, what still needs a legal decision, what only the owners can set in GitHub, npm and on the production server, the manual actions, and the explicit authorizations. A public release needs every line of every list. The art validation does not settle any legal question: license, rights holder, DCO, trademark policy and npm scope stay open until their own decisions.
 
-State on 2026-12-19, version **0.1.0** prepared. On npm: 0.1.0-rc.4 of `@pictarel/svg` and `@pictarel/react`, published by an owner on 2026-12-18; `@pictarel/vue` and `@pictarel/svelte` still to be published. Portal not deployed. The legal conditions of the publication gate are met; publishing 0.1.0 and deploying still need the owners' explicit authorization (section 8). The repository has been public since its creation (2026-12-06), history included.
+State on 2026-12-19: version **0.1.0** of the four packages is on npm, published by `release.yml` through trusted publishing with provenance, and tagged `v0.1.0`. The portal is not deployed: it still needs the owners' explicit authorization (section 8). The repository has been public since its creation (2026-12-06), history included.
 
 ## Where the launch stands
 
@@ -24,8 +24,9 @@ A box is ticked only when the state was read from the service or the repository.
 | Secret scanning and push protection | met on 2026-12-18 | |
 | npm two-factor authentication, account and organization | **not readable**: to confirm | owner |
 | npm 11.15.0 or later on the bootstrap machine | met: 11.21.3 | |
-| Bootstrap of the four packages (0.1.0-rc.4) | **partial**: svg and react, bytes identical to the CI candidate; vue and svelte open | owner |
-| Authorizations to publish and to deploy (section 8) | not given | owner |
+| Bootstrap (0.1.0-rc.4), then 0.1.0 on npm | met on 2026-12-19: registry tarballs identical to the CI candidates, provenance present, `latest` is 0.1.0 | |
+| Tokens disallowed on each npm package | **not readable**: to do, then confirm | owner |
+| Authorization to deploy the portal (section 8) | not given | owner |
 
 ## 1. Technical guarantees met
 
@@ -116,8 +117,8 @@ From [hosting.md](hosting.md). Set up on 2026-12-17 with the owners' authorizati
 - [x] npm account of the owners and organization `pictarel` (free plan, public packages) created by the owners; scope `@pictarel` theirs (stated by them on 2026-12-17; not readable without their session). No account or token is created on their behalf.
 - [ ] Two-factor authentication on that account (security key or passkey preferred), and required for every member of the organization. Not readable from outside: to be confirmed by the owners.
 - [x] npm 11.15.0 or later on the machine used for the bootstrap: 11.21.3 on 2026-12-18.
-- [ ] Bootstrap: the first version of each package (0.1.0-rc.4, dist-tag `next`) published once by an owner from the CI-built, checksum-verified tarballs. `svg` and `react`: done on 2026-12-18, registry tarballs identical to the candidate. `vue` and `svelte`: open.
-- [ ] Trusted publisher for each package (organization `pictarel`, repository `icons`, workflow `release.yml`, environment `npm`), configured the day 0.1.0 is published: a configuration expires if unused for two days ([release.md](release.md#trusted-publishing-conditions)). No token in the repository or its secrets.
+- [x] Bootstrap: 0.1.0-rc.4 of each package published once by an owner (2026-12-18) from the CI-built, checksum-verified tarballs; registry tarballs identical to the candidate.
+- [x] Trusted publisher for each package (organization `pictarel`, repository `icons`, workflow `release.yml`, environment `npm`): configured by an owner and used for 0.1.0 on 2026-12-19 ([release.md](release.md#trusted-publishing-conditions)). No token in the repository or its secrets.
 - [ ] After 0.1.0 is published through trusted publishing: "Require two-factor authentication and disallow tokens" in each package's Publishing access.
 
 ## 7. Owner manual actions
@@ -133,7 +134,7 @@ Each is an explicit owner decision, recorded in the pull request or issue that a
 
 - [x] Adopt the license: [pull request 11](https://github.com/pictarel/icons/pull/11) (MIT, DCO, name policy, packages public, 0.1.0-rc.4), merge authorized by the owners on 2026-12-18.
 - [x] Bootstrap 0.1.0-rc.4 on npm: decided and started by the owners on 2026-12-18.
-- [ ] Publish 0.1.0 to npm (`release.yml` with `publish` checked).
+- [x] Publish 0.1.0 to npm: authorized by the owners, published on 2026-12-19 ([run](https://github.com/pictarel/icons/actions/runs/50415534494)), tag and GitHub release `v0.1.0`.
 - [ ] Deploy the portal on the production server (`portal-server.yml` with `deploy`, on `main`).
 - [ ] Make the Figma workshop public (outside this repository).
 
