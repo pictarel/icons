@@ -167,6 +167,16 @@ jobs:
           for h in strict-transport-security content-security-policy x-content-type-options; do
             grep -qi "^$h:" <<<"$headers" || { echo "::error::missing header $h"; exit 1; }
           done
+          # A wrong type makes browsers download the page instead of showing it.
+          while read -r path type; do
+            got="$(curl -fsS -o /dev/null -w '%{content_type}' "$SITE$path")"
+            case "$got" in "$type"*) ;; *) echo "::error::$path is served as '$got', expected $type"; exit 1 ;; esac
+          done <<'TYPES'
+          / text/html
+          /fr/ text/html
+          /svg/git-branch.svg image/svg+xml
+          /release.json application/json
+          TYPES
           curl -fsS -H 'Accept-Encoding: br' -o /dev/null -w '%{http_code} %{size_download}\n' "$SITE/"
           echo "live: $live"
 
