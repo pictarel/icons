@@ -15,7 +15,7 @@ const vhost = readFileSync(new URL('../nginx/pictarel.conf', import.meta.url), '
 const headers = new URL('../nginx/pictarel-headers.conf', import.meta.url).pathname
 
 const freePort = () => new Promise((resolve) => {
-  const s = createServer().listen(0, '127.0.0.1', () => { const { port } = s.address(); s.close(() => resolve(port)) })
+  const s = createServer().listen(0, 'localhost', () => { const { port } = s.address(); s.close(() => resolve(port)) })
 })
 
 // The HTTPS server block as shipped, without what needs the production server: TLS, HTTP/2, paths.
@@ -23,7 +23,7 @@ function localConfig(dir, port) {
   const start = vhost.lastIndexOf('\nserver {')
   const block = vhost.slice(start)
     .replace(/^\s*listen \[::\].*$/m, '')
-    .replace('listen 443 ssl;', `listen 127.0.0.1:${port};`)
+    .replace('listen 443 ssl;', `listen localhost:${port};`)
     .replace(/^\s*(http2|ssl_certificate|ssl_certificate_key) .*$/gm, '')
     .replace(/^\s*include \/etc\/letsencrypt\/.*$/m, '')
     .replaceAll('/etc/nginx/snippets/pictarel-headers.conf', headers)
@@ -67,7 +67,7 @@ test('pages and files are served with their own content type', { skip: !nginx },
   server.stderr.on('data', (d) => { err += d })
   const exited = new Promise((resolve) => server.on('exit', resolve))
   try {
-    const get = (path) => fetch(`http://127.0.0.1:${port}${path}`)
+    const get = (path) => fetch(`http://localhost:${port}${path}`)
     let up = false
     for (let i = 0; i < 50 && !up && server.exitCode === null; i++) {
       up = await get('/').then(() => true, () => false)
