@@ -2,7 +2,7 @@
 
 Eight lists, kept apart on purpose: what machines guarantee, what the art review decided, what still needs a legal decision, what only the owners can set in GitHub, npm and on the production server, the manual actions, and the explicit authorizations. A public release needs every line of every list. The art validation does not settle any legal question: license, rights holder, DCO, trademark policy and npm scope stay open until their own decisions.
 
-State on 2026-12-19: version **0.1.0** of the four packages is on npm, published by `release.yml` through trusted publishing with provenance, and tagged `v0.1.0`. The portal is not deployed: it still needs the owners' explicit authorization (section 8). The repository has been public since its creation (2026-12-06), history included.
+State on 2026-12-19: version **0.1.0** of the four packages is on npm, published by `release.yml` through trusted publishing with provenance, and tagged `v0.1.0`. The portal is online since the same day. The repository has been public since its creation (2026-12-06), history included.
 
 ## Where the launch stands
 
@@ -26,7 +26,7 @@ A box is ticked only when the state was read from the service or the repository.
 | npm 11.15.0 or later on the bootstrap machine | met: 11.21.3 | |
 | Bootstrap (0.1.0-rc.4), then 0.1.0 on npm | met on 2026-12-19: registry tarballs identical to the CI candidates, provenance present, `latest` is 0.1.0 | |
 | Tokens disallowed on each npm package | **not readable**: to do, then confirm | owner |
-| Authorization to deploy the portal (section 8) | not given | owner |
+| Portal on the production server | met: deployed on 2026-12-19, content types corrected the same day (pull request 20) | |
 
 ## 1. Technical guarantees met
 
@@ -102,7 +102,7 @@ Recommended:
 
 ## 5. Production server (portal hosting)
 
-From [hosting.md](hosting.md). Set up on 2026-12-17 with the owners' authorization; no release of the portal is deployed, so its address answers 404.
+From [hosting.md](hosting.md). Set up on 2026-12-17 with the owners' authorization; first release deployed on 2026-12-19.
 
 - [x] Read-only inspection of the server (2026-12-10): nginx, certbot, logrotate, SSH daemon and isolation checked; configuration adjusted to it ([hosting.md](hosting.md#result-of-the-inspection-2026-12-10-read-only)). Nothing changed on the server.
 - [x] Host name chosen by the owners (a subdomain of the company domain, in `PORTAL_SITE`); DNS record created by them (`A`, DNS only), checked on 2026-12-17.
@@ -135,7 +135,7 @@ Each is an explicit owner decision, recorded in the pull request or issue that a
 - [x] Adopt the license: [pull request 11](https://github.com/pictarel/icons/pull/11) (MIT, DCO, name policy, packages public, 0.1.0-rc.4), merge authorized by the owners on 2026-12-18.
 - [x] Bootstrap 0.1.0-rc.4 on npm: decided and started by the owners on 2026-12-18.
 - [x] Publish 0.1.0 to npm: authorized by the owners, published on 2026-12-19 ([run](https://github.com/pictarel/icons/actions/runs/50415534494)), tag and GitHub release `v0.1.0`.
-- [ ] Deploy the portal on the production server (`portal-server.yml` with `deploy`, on `main`).
+- [x] Deploy the portal on the production server: authorized by the owners, done on 2026-12-19 ([run](https://github.com/pictarel/icons/actions/runs/50419367414)).
 - [ ] Make the Figma workshop public (outside this repository).
 
 ## Launch procedure
