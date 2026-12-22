@@ -1,7 +1,7 @@
 ---
-// The catalog: search, family and variant filters, a lazily painted grid and the
-// inspector. Server-rendered first: every tile is a link to its detail page and the
-// first screen of icons is painted at build time. The script enhances it in place.
+// The catalog: search, family and variant filters, a wall of icons painted lazily and
+// the inspector. Server-rendered first: every tile is a link to its icon page and the
+// first screens are painted at build time. The script enhances it in place.
 import Icon from './Icon.astro'
 import Inspector from './Inspector.astro'
 import { families, icons } from '../lib/data.mjs'
@@ -14,46 +14,51 @@ const { lang } = Astro.props
 const s = t(lang)
 const base = import.meta.env.BASE_URL
 const ordered = catalogOrder(icons, families.map((f) => f.id))
-// The inspector opens on the first tile of the grid, so what it shows is what the eye meets first.
-const first = ordered[0].name
-const PAINTED = 40
+// The inspector opens on a drawing that shows both inks at once, not on a plain arrow.
+const first = 'checkbox'
+const PAINTED = 120
+const painted = new Set([first, ...ordered.slice(0, PAINTED).map((i) => i.name)])
 const familyLabel = (f: { labels: Record<string, string> }) => f.labels[lang] ?? f.labels.en
 const kinds = ['all', 'default', 'filled', 'signal', 'mirror', 'bold'] as const
-const counts = new Map(families.map((f) => [f.id, icons.filter((i) => i.family === f.id).length]))
+const byFamily = families.map((f) => ({ f, list: ordered.filter((i) => i.family === f.id) })).filter(({ list }) => list.length)
 ---
-<section class="catalog wrap" id="catalog" aria-labelledby="catalog-title" data-catalog
+<section class="catalog" id="catalog" aria-labelledby="catalog-title" data-catalog data-names="off"
   data-index={`${base}data/catalog.json`} data-geometry={`${base}data/geometry/`} data-svg={`${base}svg/`}
   data-detail={`${base}${localized(lang, 'icon/')}`} data-total={icons.length}>
-  <div class="catalog-head">
-    <h2 id="catalog-title">{s.catalogTitle}</h2>
-    <p class="count num" data-count aria-live="polite" aria-atomic="true">{s.count(icons.length)}</p>
-  </div>
+  <h2 id="catalog-title" class="visually-hidden">{s.catalogTitle}</h2>
 
   <div class="toolbar" role="search">
     <div class="search-field">
       <label for="catalog-search" class="visually-hidden">{s.searchLabel}</label>
-      <Icon name="search" size={19} class="search-icon" />
+      <Icon name="search" size={24} class="search-icon" />
       <input id="catalog-search" type="text" inputmode="search" enterkeyhint="search" autocomplete="off" spellcheck="false"
         placeholder={s.searchPlaceholder} data-search aria-describedby="search-status" />
+      <kbd class="slash" aria-hidden="true">/</kbd>
       <button type="button" class="clear" data-clear hidden aria-label={s.clearSearch} title={s.clearSearch}>
-        <Icon name="close-x" size={16} />
+        <Icon name="close-x" size={18} />
       </button>
       <span id="search-status" class="visually-hidden" data-search-status></span>
     </div>
+    <p class="count num" data-count aria-live="polite" aria-atomic="true">{s.count(icons.length)}</p>
     <div class="listbox" data-listbox>
       <span id="variant-label" class="visually-hidden">{s.variantLabel}</span>
       <button type="button" class="listbox-button" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="variant-label variant-value" data-listbox-button>
         <span id="variant-value" data-listbox-value>{s.variants.all}</span>
-        <Icon name="chevron-down" size={17} />
+        <Icon name="filter" size={22} class="listbox-filter" />
+        <Icon name="chevron-down" size={18} class="listbox-chevron" />
       </button>
       <ul class="listbox-options" role="listbox" aria-labelledby="variant-label" tabindex="-1" hidden data-listbox-options>
         {kinds.map((k, i) => (
           <li role="option" id={`variant-${k}`} data-value={k} aria-selected={i === 0 ? 'true' : 'false'}>
-            <Icon name="check" size={16} class="option-check" />
+            <Icon name="check" size={18} class="option-check" />
             <span>{s.variants[k]}</span>
           </li>
         ))}
       </ul>
+    </div>
+    <div class="names">
+      <span id="names-label">{s.names}</span>
+      <button type="button" class="switch" role="switch" aria-checked="false" aria-labelledby="names-label" data-names-switch><span class="knob"></span></button>
     </div>
   </div>
 
@@ -61,39 +66,45 @@ const counts = new Map(families.map((f) => [f.id, icons.filter((i) => i.family =
 
   <div class="layout">
     <nav class="families" aria-label={s.familiesLabel}>
-      <ul>
-        <li><button type="button" class="family" data-family="" aria-pressed="true">{s.allFamilies}</button></li>
-        {families.map((f) => (
+      <ul data-families>
+        <li><button type="button" class="family" data-family="" aria-pressed="true"><span>{s.allFamilies}</span></button></li>
+        {byFamily.map(({ f, list }) => (
           <li>
             <button type="button" class="family" data-family={f.id} aria-pressed="false">
               <span>{familyLabel(f)}</span>
-              <span class="family-count num" aria-hidden="true">{fmt(counts.get(f.id) ?? 0, lang)}</span>
+              <span class="family-count num" aria-hidden="true">{fmt(list.length, lang)}</span>
             </button>
           </li>
         ))}
       </ul>
     </nav>
 
-    <div class="results">
-      <ul class="tiles" data-tiles aria-label={s.catalogTitle}>
-        {ordered.map((icon, i) => (
-          <li data-name={icon.name} data-family={icon.family} data-kind={kindOf(icon)} data-bold={icon.bold ? '1' : undefined}>
-            <a class="tile" href={`${base}${localized(lang, `icon/${icon.name}/`)}`} tabindex={i === 0 ? 0 : -1} data-tile
-              aria-current={icon.name === first ? 'true' : undefined}>
-              <span class="tile-icon" data-painted={i < PAINTED ? '1' : undefined}>
-                {i < PAINTED && <Icon name={icon.name} size={32} />}
-              </span>
-              <span class="tile-name">{icon.name}</span>
-              <span class="visually-hidden">{icon.labels[lang]}</span>
-            </a>
-          </li>
-        ))}
-      </ul>
+    <div class="wall" data-tiles>
+      <ul class="tiles" data-results aria-label={s.catalogTitle} hidden></ul>
+      {byFamily.map(({ f, list }) => (
+        <section class="group" data-group={f.id} aria-labelledby={`g-${f.id}`}>
+          <h3 id={`g-${f.id}`}>{familyLabel(f)} <span class="num" data-group-count>{fmt(list.length, lang)}</span></h3>
+          <ul class="tiles">
+            {list.map((icon) => (
+              <li data-name={icon.name} data-family={icon.family} data-kind={kindOf(icon)} data-bold={icon.bold ? '1' : undefined}>
+                <a class="tile" href={`${base}${localized(lang, `icon/${icon.name}/`)}`} tabindex={icon.name === first ? 0 : -1} data-tile
+                  aria-current={icon.name === first ? 'true' : undefined}>
+                  <span class="tile-icon" data-painted={painted.has(icon.name) ? '1' : undefined}>
+                    {painted.has(icon.name) && <Icon name={icon.name} size={32} />}
+                  </span>
+                  <span class="tile-name">{icon.name}</span>
+                  <span class="visually-hidden">{icon.labels[lang]}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
       <div class="empty" data-empty hidden>
-        <Icon name="empty-result" size={32} />
+        <Icon name="empty-result" size={72} />
         <p class="empty-title">{s.noResults}</p>
-        <p class="empty-hint">{s.noResultsHint}</p>
-        <button type="button" class="btn btn-quiet" data-reset>{s.resetFilters}</button>
+        <p>{s.noResultsHint}</p>
+        <button type="button" class="btn" data-reset>{s.resetFilters}</button>
       </div>
     </div>
 
@@ -109,85 +120,140 @@ const counts = new Map(families.map((f) => [f.id, icons.filter((i) => i.family =
 </section>
 
 <script>
+  import '../scripts/ink.mjs'
   import '../scripts/catalog.mjs'
 </script>
 
 <style>
-  .catalog { padding-top: 34px; }
-  .catalog-head { display: flex; align-items: baseline; gap: 26px; margin-bottom: 20px; }
-  .catalog-head h2 { font-size: 32px; letter-spacing: -0.02em; }
-  .count { color: var(--muted); font-size: 16px; }
+  .toolbar {
+    position: sticky; top: 0; z-index: 15; display: flex; align-items: center; gap: 24px; height: var(--bar);
+    padding: 0 var(--gutter); background: var(--paper); border-bottom: 1.5px solid var(--ink);
+  }
+  .search-field { position: relative; flex: 1; min-width: 0; display: flex; align-items: center; align-self: stretch; margin-left: calc(-1 * var(--gutter)); }
+  .search-field :global(.search-icon) { position: absolute; left: var(--gutter); pointer-events: none; }
+  .search-field input {
+    flex: 1; min-width: 0; height: 100%; padding: 0 100px 0 calc(var(--gutter) + 40px); border: 0; border-radius: 0; background: transparent;
+    font-size: 22px; letter-spacing: -0.01em; outline: none;
+  }
+  .search-field input::placeholder { color: var(--quiet); opacity: 1; }
+  .search-field::after { content: ''; position: absolute; left: 0; right: 0; bottom: -1.5px; height: 5px; background: var(--spot); transform: scaleX(0); transform-origin: left; transition: transform 380ms var(--out); }
+  .search-field:focus-within::after { transform: none; }
+  .slash { position: absolute; right: 12px; display: inline-grid; place-items: center; width: 26px; height: 26px; border: 1.5px solid var(--line); border-radius: var(--radius); color: var(--quiet); font-size: 14px; }
+  .search-field:focus-within .slash, .clear:not([hidden]) ~ .slash { visibility: hidden; }
+  .clear { position: absolute; right: 6px; z-index: 1; display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 0; border-radius: var(--radius); background: var(--paper); }
+  .clear:hover { background: var(--stock); }
+  .count { font-size: 15px; color: var(--quiet); white-space: nowrap; }
 
-  .toolbar { display: grid; grid-template-columns: minmax(0, 1fr) 302px; gap: 12px; margin-bottom: 20px; }
-  .search-field { position: relative; display: flex; align-items: center; height: 48px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--card); }
-  .search-field:focus-within { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
-  .search-field :global(.search-icon) { position: absolute; left: 13px; color: var(--muted); }
-  .search-field input { flex: 1; height: 100%; min-width: 0; padding: 0 44px 0 47px; border: 0; background: transparent; font-size: 16px; outline: none; }
-  .search-field input::placeholder { color: var(--muted); opacity: 1; }
-  .clear { position: absolute; right: 8px; display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border: 0; border-radius: var(--radius); background: transparent; color: var(--muted); }
-  .clear:hover { background: var(--chip); color: var(--ink); }
-
-  .listbox { position: relative; }
-  .listbox-button { display: flex; align-items: center; justify-content: space-between; width: 100%; height: 48px; padding: 0 13px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--card); font-size: 15px; text-align: left; }
-  .listbox-button[aria-expanded='true'] { border-color: var(--accent); }
-  .listbox-button :global(svg) { color: var(--ink); transition: transform 150ms ease; }
-  .listbox-button[aria-expanded='true'] :global(svg) { transform: rotate(180deg); }
-  .listbox-options { position: absolute; z-index: 10; top: calc(100% + 6px); left: 0; right: 0; margin: 0; padding: 6px; list-style: none; border: 1px solid var(--rule); border-radius: var(--radius-panel); background: var(--card); box-shadow: 0 12px 32px -12px rgb(16 30 28 / 0.25); }
-  .listbox-options li { display: flex; align-items: center; gap: 10px; padding: 9px 10px; border-radius: var(--radius); font-size: 14px; cursor: pointer; }
-  .listbox-options li :global(.option-check) { visibility: hidden; color: var(--accent); }
+  .listbox { position: relative; align-self: stretch; }
+  .listbox-button { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-width: 190px; height: 100%; padding: 0 12px; border: 0; background: transparent; font-size: 16px; text-align: left; }
+  .listbox-button:hover, .listbox-button[aria-expanded='true'] { background: var(--stock); }
+  .listbox-button :global(.listbox-chevron) { transition: transform 220ms var(--out); }
+  .listbox-button[aria-expanded='true'] :global(.listbox-chevron) { transform: rotate(180deg); }
+  .listbox-button :global(.listbox-filter) { display: none; }
+  .listbox-options { position: absolute; z-index: 10; top: 100%; right: 0; min-width: 100%; margin: 0; padding: 6px; list-style: none; border: 1.5px solid var(--ink); background: var(--paper); transform-origin: top; animation: drop 200ms var(--out); }
+  @keyframes drop { from { opacity: 0; clip-path: inset(0 0 100% 0); } to { opacity: 1; clip-path: inset(0); } }
+  .listbox-options:focus-visible { outline: none; }
+  .listbox-options li { display: flex; align-items: center; gap: 10px; padding: 10px 14px 10px 8px; border-radius: 2px; font-size: 16px; line-height: 1.2; white-space: nowrap; cursor: pointer; }
+  .listbox-options li :global(.option-check) { visibility: hidden; }
   .listbox-options li[aria-selected='true'] :global(.option-check) { visibility: visible; }
-  .listbox-options li[data-active='true'], .listbox-options li:hover { background: var(--chip); }
+  .listbox-options li[data-active='true'], .listbox-options li:hover { background: var(--field); color: var(--on-field); }
 
-  .layout { display: grid; grid-template-columns: 192px minmax(0, 1fr) 336px; gap: 14px; align-items: start; }
+  .names { display: flex; align-items: center; gap: 10px; font-size: 16px; }
 
-  .families ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; position: sticky; top: calc(var(--header) + 16px); }
-  .family { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; min-height: 32px; padding: 6px 10px; border: 0; border-radius: var(--radius); background: transparent; color: var(--muted); font-size: 14px; text-align: left; line-height: 1.25; }
-  .family:hover { color: var(--ink); background: var(--chip); }
-  .family[aria-pressed='true'] { background: var(--primary); color: var(--on-primary); font-weight: 600; font-size: 12px; }
-  .family-count { font: 400 11px/1 var(--font-mono); color: var(--muted); }
-  .family:hover .family-count { color: var(--ink); }
+  /* The name labels of the edge tiles never widen the page (clip keeps the sticky columns). */
+  .layout { display: grid; grid-template-columns: 236px minmax(0, 1fr) 372px; align-items: start; overflow-x: clip; }
+
+  /* The families stay beside the wall and scroll on their own. */
+  .families { position: sticky; top: var(--bar); height: calc(100vh - var(--bar)); height: calc(100dvh - var(--bar)); }
+  .families ul { height: 100%; margin: 0; padding: 20px 14px 32px calc(var(--gutter) - 12px); list-style: none; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+  .family {
+    display: flex; align-items: baseline; justify-content: space-between; gap: 10px; width: 100%; padding: 7px 12px; border: 0; border-radius: var(--radius);
+    background: transparent; font-size: 16px; line-height: 1.2; text-align: left; transition: background-color 140ms ease;
+  }
+  .family:hover { background: var(--stock); }
+  /* Ring: the family in view while scrolling. Field: the family filtering the wall. */
+  .family[data-near='true'] { box-shadow: inset 0 0 0 2px var(--ink); }
+  .family[aria-pressed='true'] { background: var(--field); color: var(--on-field); font-weight: 600; }
+  .family-count { color: var(--quiet); font-size: 14px; }
   .family[aria-pressed='true'] .family-count { color: inherit; }
 
-  .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
+  .wall { min-width: 0; padding: 0 12px 48px; }
+  /* Families away from the screen are neither laid out nor painted: a third of the work on a
+     phone. The size is the usual family of 25 icons, then the browser remembers the real one.
+     The last families are always laid out, so a link to the section below lands on it. */
+  .group { padding-top: 22px; content-visibility: auto; contain-intrinsic-size: auto 256px; }
+  .group:nth-last-of-type(-n+6) { content-visibility: visible; }
+  .group h3 { display: flex; align-items: baseline; gap: 10px; padding: 0 0 8px 18px; font-size: 18px; letter-spacing: -0.01em; }
+  .group h3 span { color: var(--quiet); font-size: 14px; font-weight: 400; letter-spacing: 0; }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(68px, 1fr)); margin: 0; padding: 0; list-style: none; }
+  .tiles[data-results] { padding-top: 22px; }
   .tiles li[hidden] { display: none; }
-  .tile {
-    position: relative; display: flex; flex-direction: column; justify-content: space-between;
-    height: 103px; padding: 17px 9px 15px; border: 1px solid var(--rule); border-radius: var(--radius);
-    background: var(--card); text-decoration: none;
-    content-visibility: auto; contain-intrinsic-size: auto 103px;
-    transition: border-color 150ms ease, background-color 150ms ease;
+  .tile { position: relative; display: grid; place-items: center; height: 68px; border-radius: var(--radius); text-decoration: none; }
+  .tile-icon { display: grid; place-items: center; width: 32px; height: 32px; }
+  .tile :global([data-kz-tone='accent']) { transition: color 320ms ease; }
+  /* The new ink crosses the wall from the strips: later columns first. */
+  .tiles li:nth-child(7n + 1) :global([data-kz-tone='accent']) { transition-delay: 420ms; }
+  .tiles li:nth-child(7n + 2) :global([data-kz-tone='accent']) { transition-delay: 350ms; }
+  .tiles li:nth-child(7n + 3) :global([data-kz-tone='accent']) { transition-delay: 280ms; }
+  .tiles li:nth-child(7n + 4) :global([data-kz-tone='accent']) { transition-delay: 210ms; }
+  .tiles li:nth-child(7n + 5) :global([data-kz-tone='accent']) { transition-delay: 140ms; }
+  .tiles li:nth-child(7n + 6) :global([data-kz-tone='accent']) { transition-delay: 70ms; }
+  .tile[aria-current='true'] { box-shadow: inset 0 0 0 2px var(--ink); }
+  .tile:focus-visible { z-index: 3; outline-offset: -2px; outline-width: 3px; }
+
+  /* Without names, the name of the tile under the pointer or the focus shows on a label. */
+  .tile-name { font: 400 12.5px/1.25 var(--mono); }
+  [data-names='off'] .tile-name {
+    position: absolute; z-index: 4; top: calc(100% - 5px); left: 50%; padding: 6px 8px; border-radius: 3px; background: var(--ink); color: var(--paper); white-space: nowrap;
+    transform: translate(-50%, -3px); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity 120ms ease, transform 200ms var(--out), visibility 0s 120ms;
   }
-  .tile:hover { border-color: color-mix(in srgb, var(--accent) 55%, var(--rule)); }
-  .tile[aria-current='true'] { background: var(--selected); border-color: var(--accent); }
-  .tile:focus-visible { outline-offset: 1px; }
-  .tile-icon { display: flex; justify-content: center; height: 32px; color: var(--ink); }
-  .tile-name { font: 400 12px/1.2 var(--font-mono); color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  [data-names='off'] .tile:focus-visible .tile-name { transform: translate(-50%, 0); opacity: 1; visibility: visible; transition-delay: 0s; }
+  @media (hover: hover) {
+    .tile:hover { z-index: 3; background: var(--field); color: var(--on-field); }
+    .tile:hover :global([data-kz-tone='accent']) { color: var(--knock); transition-duration: 0s; transition-delay: 0s; }
+    [data-names='off'] .tile:hover .tile-name { transform: translate(-50%, 0); opacity: 1; visibility: visible; transition-delay: 0s; }
+  }
+  [data-names='on'] .tiles { grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); }
+  [data-names='on'] .tile { grid-template-rows: 32px auto; align-content: start; gap: 10px; height: 104px; padding: 16px 6px 8px; }
+  [data-names='on'] .tile-name { display: -webkit-box; max-width: 100%; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow-wrap: anywhere; font-size: 12px; text-align: center; }
 
-  .load-error { margin: 0 0 16px; padding: 12px 16px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--card); color: var(--ink); font-size: 14px; }
-  .empty { display: grid; justify-items: start; gap: 8px; padding: 40px 24px; border: 1px dashed var(--rule); border-radius: var(--radius-panel); color: var(--muted); }
-  .empty-title { color: var(--ink); font-weight: 600; }
-  .empty .btn { margin-top: 8px; }
+  .load-error { margin: 16px var(--gutter) 0; padding: 14px 16px; border: 1.5px solid var(--danger); border-radius: var(--radius); }
+  .empty { display: grid; justify-items: start; gap: 6px; padding: 56px 18px; }
+  .empty-title { margin-top: 12px; font-size: 28px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+  .empty .btn { margin-top: 16px; }
 
+  @media (min-width: 1500px) {
+    .tiles { grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); }
+    .tile { height: 76px; }
+  }
   @media (max-width: 1180px) {
-    .layout { grid-template-columns: minmax(0, 1fr) 300px; }
-    .families { grid-column: 1 / -1; }
-    .families ul {
-      position: static; display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; scrollbar-width: thin;
-      overscroll-behavior-x: contain; scroll-padding-inline: 24px;
-      /* The row scrolls: fade its trailing edge so more families read as reachable. */
-      mask-image: linear-gradient(to right, black calc(100% - 32px), transparent);
-      padding-right: 32px;
-    }
-    .family { white-space: nowrap; width: auto; }
+    .count { display: none; }
+    .layout { grid-template-columns: minmax(0, 1fr) 320px; }
+    .families { position: static; grid-column: 1 / -1; height: auto; min-width: 0; border-bottom: 1px solid var(--line); }
+    .families ul { display: flex; gap: 4px; height: auto; padding: 10px calc(var(--gutter) - 12px); overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; mask-image: linear-gradient(to right, black calc(100% - 48px), transparent); }
+    .family { width: auto; min-height: 40px; align-items: center; white-space: nowrap; }
     .family-count { display: none; }
   }
   @media (max-width: 760px) {
-    .catalog-head { gap: 14px; }
-    .catalog-head h2 { font-size: 26px; }
-    .toolbar { grid-template-columns: 1fr; }
+    .toolbar { gap: 0; padding-right: 6px; }
+    .search-field input { padding-right: 46px; font-size: 17px; text-overflow: ellipsis; }
+    .search-field input:placeholder-shown { padding-right: 0; }
+    .search-field input { padding-left: calc(var(--gutter) + 32px); }
+    .search-field :global(.search-icon) { width: 22px; height: 22px; }
+    .slash, .names { display: none; }
+    /* The picker is one icon; the field says that a variant is chosen. */
+    .listbox { display: grid; align-items: center; }
+    .listbox-button { justify-content: center; min-width: 0; width: 44px; height: 44px; padding: 0; border-radius: var(--radius); }
+    .listbox-button span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    .listbox-button :global(.listbox-chevron) { display: none; }
+    .listbox-button :global(.listbox-filter) { display: block; }
+    .listbox[data-kind]:not([data-kind='all']) .listbox-button { background: var(--field); color: var(--on-field); --spot: var(--knock); }
     .layout { grid-template-columns: minmax(0, 1fr); }
-    .tiles { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 6px; }
-    .tile { height: 92px; padding: 14px 8px 12px; }
-    .tile-name { font-size: 11px; }
+    .family { min-height: 44px; }
+    .wall { padding: 0 6px 40px; }
+    .group { contain-intrinsic-size: auto 372px; }
+    .group h3 { padding-left: 12px; }
+    .tiles { grid-template-columns: repeat(auto-fill, minmax(62px, 1fr)); }
+    .tile { height: 64px; }
   }
 </style>

@@ -20,9 +20,8 @@
   "devDependencies": {
     "@astrojs/markdown-remark": "7.3.10",
     "@axe-core/playwright": "4.14.1",
-    "@fontsource/ibm-plex-mono": "5.3.2",
-    "@fontsource/instrument-serif": "5.3.1",
-    "@fontsource/inter": "5.3.1",
+    "@fontsource-variable/special-gothic": "5.3.1",
+    "@fontsource/fragment-mono": "5.3.1",
     "@playwright/test": "1.65.2",
     "astro": "7.4.14"
   }

@@ -31,3 +31,17 @@ export function snippet(framework, { name, component }, props) {
       throw new Error(`unknown framework ${framework}`)
   }
 }
+
+/** Two lines to paste from the catalog: the import and the element. */
+export function shortSnippet(framework, { name, component }, props) {
+  switch (framework) {
+    case 'react':
+      return `import { ${component} } from '@pictarel/react'\n\n<${component}${jsx(props)} />\n`
+    case 'vue':
+      return `import { ${component} } from '@pictarel/vue'\n\n<${component}${vue(props)} />\n`
+    case 'svelte':
+      return `import ${component} from '@pictarel/svelte/registre/${name}'\n\n<${component}${jsx(props)} />\n`
+    default:
+      throw new Error(`unknown framework ${framework}`)
+  }
+}

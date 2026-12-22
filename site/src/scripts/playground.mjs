@@ -2,6 +2,8 @@
 // supports them. State is shareable through the URL (?size=&color=&accent=&bold=).
 import { safeColor, safeSize, svgElement, svgString } from '../lib/svg.mjs'
 import { snippet, snippetProps } from '../lib/snippets.mjs'
+import { INKS, inkHex } from '../lib/inks.mjs'
+import { currentInk, setInk } from './ink.mjs'
 
 const root = document.querySelector('[data-playground]')
 const dataEl = document.querySelector('script[data-icon]')
@@ -14,10 +16,14 @@ function init(root, icon) {
     if (value) el.style.setProperty('--sw', value)
   }
   const params = new URLSearchParams(location.search)
+  // Without ?accent= the drawing starts in the ink of the portal. ?accent=none is one ink.
+  const asked = params.get('accent')
+  const startAccent = asked === 'none' ? '' : safeColor(asked) ?? inkHex(currentInk())
+  let accentChosen = asked === 'none' || Boolean(safeColor(asked))
   const state = {
     size: safeSize(params.get('size')),
     color: safeColor(params.get('color')) ?? '',
-    accent: icon.accent ? safeColor(params.get('accent')) ?? '' : '',
+    accent: icon.accent ? startAccent : '',
     bold: icon.bold && params.get('bold') === '1',
     tab: 'svg',
   }
@@ -30,7 +36,7 @@ function init(root, icon) {
 
   const render = () => {
     for (const el of root.querySelectorAll('[data-preview]')) {
-      el.replaceChildren(svgElement(icon.layers, icon.contract, options(144), { class: 'pi pi-raw' }))
+      el.replaceChildren(svgElement(icon.layers, icon.contract, options(240), { class: 'pi pi-raw' }))
     }
     for (const el of root.querySelectorAll('[data-preview-size]')) {
       el.replaceChildren(svgElement(icon.layers, icon.contract, options(Number(el.dataset.previewSize)), { class: 'pi pi-raw' }))
@@ -63,7 +69,8 @@ function init(root, icon) {
     const set = (k, v) => (v ? p.set(k, v) : p.delete(k))
     set('size', state.size !== 24 ? String(state.size) : '')
     set('color', state.color)
-    set('accent', state.accent)
+    // Written only once chosen, so a shared link shows the same colors to everyone.
+    set('accent', icon.accent && accentChosen ? state.accent || 'none' : '')
     set('bold', state.bold ? '1' : '')
     const qs = p.toString()
     history.replaceState(history.state, '', `${location.pathname}${qs ? `?${qs}` : ''}${location.hash}`)
@@ -71,7 +78,14 @@ function init(root, icon) {
 
   for (const b of root.querySelectorAll('[data-size]')) b.addEventListener('click', () => { state.size = Number(b.dataset.size); render() })
   for (const b of root.querySelectorAll('[data-color]')) b.addEventListener('click', () => { state.color = b.dataset.color; clearHex('color'); render() })
-  for (const b of root.querySelectorAll('[data-accent]')) b.addEventListener('click', () => { state.accent = b.dataset.accent; clearHex('accent'); render() })
+  for (const b of root.querySelectorAll('[data-accent]')) b.addEventListener('click', () => {
+    state.accent = b.dataset.accent
+    accentChosen = true
+    clearHex('accent')
+    // The swatches are the inks of the portal: the page is printed in the chosen one.
+    setInk(INKS.find((i) => i.hex === state.accent).id)
+    render()
+  })
   root.querySelector('[data-bold]')?.addEventListener('click', () => { state.bold = !state.bold; render() })
   // Phone layout: one preview at a time; the choice is presentational and is not kept in the URL.
   const stages = root.querySelector('[data-stage-shown]')
@@ -93,6 +107,7 @@ function init(root, icon) {
       el.removeAttribute('aria-invalid')
       updateError()
       state[key] = value
+      if (key === 'accent') accentChosen = true
       render()
     })
   }

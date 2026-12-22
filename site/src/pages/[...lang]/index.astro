@@ -1,73 +1,122 @@
 ---
 import Base from '../../layouts/Base.astro'
-import Hero from '../../components/Hero.astro'
+import Fan from '../../components/Fan.astro'
 import Catalog from '../../components/Catalog.astro'
 import Icon from '../../components/Icon.astro'
-import { contract, stats, svgContract } from '../../lib/data.mjs'
-import { fmt, langPaths, t } from '../../lib/i18n.mjs'
+import { byName, contract, stats, svgContract } from '../../lib/data.mjs'
+import { fmt, langPaths, localized, t } from '../../lib/i18n.mjs'
 
 export const getStaticPaths = langPaths
 const { lang } = Astro.props
 const s = t(lang)
+const base = import.meta.env.BASE_URL
 const n = (v: number) => fmt(v, lang)
 const dec = (v: number) => (lang === 'fr' ? String(v).replace('.', ',') : String(v))
 const facts = [
   [s.about.grid, `${contract.grid} × ${contract.grid}`],
   [s.about.stroke, dec(contract.width)],
   [s.about.caps, lang === 'fr' ? `${contract.cap === 'square' ? 'carrés' : contract.cap} / ${contract.join === 'round' ? 'arrondies' : contract.join}` : `${contract.cap} / ${contract.join}`],
-  [s.about.live, svgContract.liveArea ? `${svgContract.liveArea.target.join('..')} · ${svgContract.liveArea.optical.join('..')}` : ''],
-  [s.about.masters, n(stats.masters)],
-  [s.about.mirrors, n(stats.icons - stats.masters)],
+  [s.about.live, svgContract.liveArea ? `${svgContract.liveArea.target.join('..')}` : ''],
   [s.about.available, n(stats.icons)],
   [s.about.accent, n(stats.accent)],
-  [s.about.bold, `${n(stats.bold)} · ${dec(contract.bold)}`],
 ].filter(([, v]) => v)
+const plates = [['ink', s.about.plateInk], ['spot', s.about.plateSpot], ['print', s.about.platePrint]]
+const entry = byName.get('git-branch')!
+const locales = lang === 'fr' ? ['fr', 'en'] : ['en', 'fr']
 ---
-<Base lang={lang} title={s.brand} path="" current="catalog" description={s.heroLead}>
-  <Hero lang={lang} />
+<Base lang={lang} title={s.brand} path="" current="catalog" description={s.description}>
+  <Fan lang={lang} />
   <Catalog lang={lang} />
-  <section class="about wrap" aria-labelledby="about-title">
-    <hr class="rule" />
-    <div class="about-grid">
-      <div>
-        <h2 id="about-title">{s.about.title}</h2>
-        <p>{s.about.pictarel}</p>
-        <p>{s.about.registre}</p>
-        <p>{s.about.counts(stats)}</p>
+
+  <section class="plates" id="two-inks" aria-labelledby="plates-title">
+    <div class="wrap">
+      <div class="intro">
+        <h2 id="plates-title">{s.about.title}</h2>
+        <p>{s.about.plates}</p>
       </div>
-      <div>
-        <p class="eyebrow">{s.about.facts}</p>
-        <dl class="facts">
-          {facts.map(([k, v]) => (<div><dt>{k}</dt><dd class="mono num">{v}</dd></div>))}
-        </dl>
-      </div>
-      <div class="sample" aria-hidden="true">
-        {[16, 20, 24, 32].map((size) => (
-          <div class="sample-row">
-            <span class="mono num">{size}</span>
-            <Icon name="shield-protection" size={size} />
-            <Icon name="payment" size={size} />
-            <Icon name="status-success--signal" size={size} />
-          </div>
+      <div class="press">
+        {plates.map(([id, label]) => (
+          <figure class={`plate ${id}`}>
+            <div class="sheet"><Icon name="git-branch" size={240} /></div>
+            <figcaption>{label}</figcaption>
+          </figure>
         ))}
       </div>
+    </div>
+  </section>
+
+  <section class="wrap about">
+    <div class="meaning">
+      <h2>{s.about.meaningTitle}</h2>
+      <p>{s.about.pictarel}</p>
+      <a class="entry" href={`${base}${localized(lang, 'icon/git-branch/')}`}>
+        <Icon name="git-branch" size={48} />
+        {locales.map((l) => (
+          <span class="tongue" lang={l}><strong>{entry.labels[l]}</strong><span>{entry.meaning[l]}</span></span>
+        ))}
+      </a>
+    </div>
+    <div class="contract">
+      <h2>{s.about.contractTitle}</h2>
+      <p>{s.about.registre}</p>
+      <dl class="facts">
+        {facts.map(([k, v]) => (<div><dt>{k}</dt><dd class="num">{v}</dd></div>))}
+      </dl>
+      <p class="counts">{s.about.counts(stats)}</p>
     </div>
   </section>
 </Base>
 
 <style>
-  .about { margin-top: 72px; }
-  .about-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 4fr) minmax(0, 3fr); gap: 40px; padding-top: 28px; }
-  h2 { font-size: 23px; margin-bottom: 14px; }
-  .about-grid p + p { margin-top: 12px; }
-  .about-grid > div:first-child p { color: var(--muted); font-size: 15px; max-width: 58ch; }
-  .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; margin: 12px 0 0; }
-  .facts div { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--rule); font-size: 13px; }
-  .facts dt { color: var(--muted); }
-  .facts dd { margin: 0; }
-  .sample { display: grid; gap: 14px; align-content: start; padding: 18px; border: 1px solid var(--rule); border-radius: var(--radius-panel); background: var(--card); }
-  .sample-row { display: grid; grid-template-columns: 28px repeat(3, 40px); align-items: center; color: var(--ink); }
-  .sample-row span { font-size: 11px; color: var(--muted); }
-  @media (max-width: 1180px) { .about-grid { grid-template-columns: 1fr 1fr; } .sample { display: none; } }
-  @media (max-width: 760px) { .about-grid { grid-template-columns: 1fr; gap: 28px; } .facts { grid-template-columns: 1fr; } }
+  .plates { border-top: 1.5px solid var(--ink); }
+  .plates .wrap { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); max-width: 1800px; gap: 56px; align-items: center; padding-top: 72px; padding-bottom: 72px; }
+  h2 { font-size: clamp(30px, 3.4vw, 50px); letter-spacing: -0.03em; line-height: 0.98; }
+  .intro p, .about p { margin-top: 18px; max-width: 36em; font-size: 18px; line-height: 1.5; }
+  .press { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .plate { margin: 0; }
+  .sheet { display: grid; place-items: center; aspect-ratio: 1; border-radius: var(--radius); background: var(--stock); overflow: hidden; }
+  .sheet :global(svg) { width: 62%; height: auto; }
+  .print .sheet { background: var(--field); color: var(--on-field); }
+  .print :global(.pi [data-kz-tone='accent']) { color: var(--knock) !important; }
+  .ink :global([data-kz-tone='accent']), .spot :global(path:not([data-kz-tone])) { visibility: hidden; }
+  figcaption { margin-top: 10px; font-size: 16px; font-weight: 600; }
+
+  /* The two plates of the print come into register as the section enters the screen. */
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      /* Longhands only: the CSS minifier folds a timeline into the shorthand, which browsers reject. */
+      .press { view-timeline-name: --press; }
+      .press :global(:is(svg, [data-kz-tone='accent'])) { animation-timing-function: linear; animation-fill-mode: both; }
+      .ink :global(svg) { animation-name: from-left; animation-timeline: --press; animation-range: entry 20% cover 45%; }
+      .spot :global(svg) { animation-name: from-right; animation-timeline: --press; animation-range: entry 20% cover 45%; }
+      .print :global([data-kz-tone='accent']) { animation-name: into-register; animation-timeline: --press; animation-range: entry 40% cover 52%; }
+    }
+  }
+  @keyframes from-left { from { transform: translateX(-22%) rotate(-5deg); } }
+  @keyframes from-right { from { transform: translateX(22%) rotate(5deg); } }
+  @keyframes into-register { from { transform: translate(3.4px, -2.4px); } }
+
+  .about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); max-width: 1800px; gap: 56px; padding-top: 24px; }
+  .entry { display: grid; grid-template-columns: 48px 1fr 1fr; gap: 22px; align-items: start; margin-top: 28px; padding: 22px; border-radius: var(--radius); background: var(--stock); text-decoration: none; transition: background-color 180ms ease, color 180ms ease; }
+  .entry:hover { background: var(--field); color: var(--on-field); }
+  .entry:hover :global(.pi [data-kz-tone='accent']) { color: var(--knock); }
+  .tongue { display: grid; gap: 4px; line-height: 1.35; }
+  .tongue strong { font-size: 22px; letter-spacing: -0.02em; line-height: 1.1; }
+  .facts { margin: 28px 0 0; border-top: 1.5px solid var(--ink); columns: 2; column-gap: 32px; }
+  .facts div { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); break-inside: avoid; }
+  .facts dd { margin: 0; font-weight: 600; }
+  .about .counts { font-size: 15px; color: var(--quiet); }
+
+  @media (max-width: 1080px) {
+    .plates .wrap, .about { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+    .plates .wrap { padding-top: 52px; padding-bottom: 52px; }
+  }
+  @media (max-width: 620px) {
+    .press { gap: 8px; }
+    figcaption { font-size: 14px; }
+    .entry { grid-template-columns: 40px 1fr; padding: 16px; }
+    .entry :global(svg) { width: 40px; height: 40px; grid-row: 1 / 3; }
+    .facts { columns: 1; }
+    .intro p, .about p { font-size: 17px; }
+  }
 </style>

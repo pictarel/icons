@@ -18,12 +18,68 @@ test.describe('catalog', () => {
   test('home shows the art direction and the whole catalog', async ({ page }) => {
     await page.goto('./')
     await expect(page).toHaveTitle(/Pictarel/)
-    await expect(page.getByRole('heading', { level: 1, name: 'Registre' })).toBeVisible()
+    await expect(page.getByRole('heading', { level: 1, name: 'Icons drawn in two inks.' })).toBeVisible()
     await expect(page.locator('html')).toHaveAttribute('lang', 'en')
     expect(await countOf(page)).toBe(1252)
     await expect(page.locator('[data-tile]')).toHaveCount(1252)
     // The first screen of icons is painted at build time.
     await expect(page.locator('[data-tile] svg').first()).toBeVisible()
+    // The way to the source and to the packages is on the page.
+    const header = page.getByRole('banner')
+    await expect(header.getByRole('link', { name: 'GitHub' })).toHaveAttribute('href', 'https://github.com/pictarel/icons')
+    await expect(header.getByRole('link', { name: 'npm' })).toHaveAttribute('href', /npmjs\.com\/org\/pictarel$/)
+    await expect(page.getByText('npm install @pictarel/react')).toBeVisible()
+  })
+
+  test('the second ink colors the page, the accents and the copied code, and is remembered', async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' })
+    await page.addInitScript(() => Object.defineProperty(navigator, 'clipboard', { value: { writeText: async (t) => { window.copied = t } } }))
+    await page.goto('./')
+    const accent = () => page.locator('[data-tiles] li[data-name="checkbox"] [data-kz-tone="accent"]').first().evaluate((el) => getComputedStyle(el).color)
+    await expect(page.locator('html')).toHaveAttribute('data-ink', 'emerald')
+    expect(await accent()).toBe('rgb(0, 160, 106)')
+    const inks = page.getByRole('group', { name: 'Second ink' })
+    await inks.getByRole('button', { name: 'Raspberry' }).click()
+    await expect(inks.getByRole('button', { name: 'Raspberry' })).toHaveAttribute('aria-pressed', 'true')
+    await expect.poll(accent).toBe('rgb(238, 67, 119)')
+    const inspector = page.locator('[data-inspector]')
+    await expect(inspector.locator('[data-i="code"]')).toContainText('stroke="#ee4377"')
+    await inspector.getByRole('button', { name: 'React', exact: true }).click()
+    await inspector.getByRole('button', { name: 'Copy React' }).click()
+    await expect.poll(() => page.evaluate(() => window.copied)).toBe("import { CheckboxIcon } from '@pictarel/react'\n\n<CheckboxIcon accent=\"#ee4377\" />\n")
+    await page.goto('docs/')
+    await expect(page.locator('html')).toHaveAttribute('data-ink', 'raspberry')
+    await page.goto('./')
+    await inks.getByRole('button', { name: 'One ink' }).click()
+    await expect(inspector.locator('[data-i="code"]')).not.toContainText('#')
+    // Only the listed inks are read back from the browser storage.
+    await page.evaluate(() => localStorage.setItem('pictarel-ink', '"><b>'))
+    await page.reload()
+    await expect(page.locator('html')).toHaveAttribute('data-ink', 'emerald')
+  })
+
+  test('families and inspector stay in view while the wall scrolls', async ({ page }) => {
+    await page.goto('./')
+    await page.evaluate(() => window.scrollTo(0, 3000))
+    await expect(page.locator('.families [data-family]').first()).toBeInViewport()
+    await expect(page.locator('[data-inspector] [data-i="copy"]')).toBeInViewport()
+    await expect(page.locator('.families [data-near="true"]')).toHaveCount(1)
+    // Filtering from there brings the first results back under the toolbar.
+    await page.getByRole('textbox', { name: 'Search icons' }).fill('wallet')
+    await expect(page.locator('[data-tiles] li:not([hidden])').first()).toBeInViewport()
+  })
+
+  test('names can be shown, and show by themselves on a short list of results', async ({ page }) => {
+    await page.goto('./')
+    const catalog = page.locator('[data-catalog]')
+    await expect(catalog).toHaveAttribute('data-names', 'off')
+    const search = page.getByRole('textbox', { name: 'Search icons' })
+    await search.fill('wallet')
+    await expect(catalog).toHaveAttribute('data-names', 'on')
+    await search.fill('')
+    await expect(catalog).toHaveAttribute('data-names', 'off')
+    await page.getByRole('switch', { name: 'Names' }).click()
+    await expect(catalog).toHaveAttribute('data-names', 'on')
   })
 
   test('search ranks exact matches first and keeps the URL shareable', async ({ page }) => {
@@ -86,11 +142,13 @@ test.describe('catalog', () => {
     expect(focused).not.toBe(await tiles.nth(1).evaluate((t) => t.closest('li').dataset.name))
   })
 
-  test('the inspector opens on the first tile of the grid', async ({ page }) => {
+  test('the inspector opens on a two-ink icon of the first screen, marked in the wall', async ({ page }) => {
     await page.goto('./')
-    const first = await page.locator('[data-tiles] li').first().getAttribute('data-name')
-    await expect(page.locator('[data-inspector] [data-i="name"]')).toHaveText(first)
-    await expect(page.locator('[data-tiles] li').first().locator('[data-tile]')).toHaveAttribute('aria-current', 'true')
+    const current = page.locator('[data-tile][aria-current="true"]')
+    await expect(current).toHaveCount(1)
+    await expect(current).toBeInViewport()
+    await expect(page.locator('[data-inspector] [data-i="name"]')).toHaveText(await current.evaluate((t) => t.closest('li').dataset.name))
+    await expect(page.locator('[data-inspector] [data-i="specimen"] [data-kz-tone="accent"]').first()).toBeAttached()
   })
 
   test('selecting a tile updates the inspector and the URL', async ({ page }) => {
@@ -101,7 +159,7 @@ test.describe('catalog', () => {
     await expect(inspector.getByRole('heading', { level: 2 })).toHaveText('Wallet')
     await expect(inspector.locator('[data-i="name"]')).toHaveText('wallet')
     await expect(page).toHaveURL(/icon=wallet/)
-    await expect(inspector.getByRole('link', { name: 'Download master' })).toHaveAttribute('href', /\/svg\/wallet\.svg$/)
+    await expect(inspector.getByRole('link', { name: 'Download SVG' })).toHaveAttribute('href', /\/svg\/wallet\.svg$/)
   })
 
   test('geometry is loaded lazily, per family', async ({ page }) => {
@@ -158,6 +216,19 @@ test.describe('icon page', () => {
     await expect(page.locator('[data-code]')).toHaveText(master('git-branch'))
   })
 
+  test('the accent starts in the ink of the portal, and a chosen one is in the link', async ({ page }) => {
+    await page.goto('icon/git-branch/')
+    const accent = page.locator('[data-preview="light"] [data-kz-tone="accent"]').first()
+    await expect(accent).toHaveAttribute('stroke', '#00a06a')
+    await expect(page).not.toHaveURL(/accent=/)
+    await page.getByRole('group', { name: 'Accent color' }).getByRole('button', { name: /^Cobalt/ }).click()
+    await expect(accent).toHaveAttribute('stroke', '#3f7ef7')
+    await expect(page.locator('html')).toHaveAttribute('data-ink', 'cobalt')
+    await expect(page).toHaveURL(/accent=%233f7ef7/)
+    await page.goto('icon/git-branch/?accent=none')
+    await expect(accent).toHaveAttribute('stroke', 'currentColor')
+  })
+
   test('invalid colors are refused', async ({ page }) => {
     await page.goto('icon/wallet/?color=javascript:alert(1)')
     await expect(page.locator('[data-preview="light"] svg')).not.toHaveAttribute('color', /./)
@@ -201,7 +272,7 @@ test.describe('icon page', () => {
     await expect(page.locator('[data-i="download"]')).toHaveText('Download generated SVG')
     await expect(page.getByText(/1,250 drawn masters and 2 generated mirrors \(redo, refresh-sync-ccw\): 1,252 icons/)).toBeVisible()
     await page.goto('./?icon=undo')
-    await expect(page.locator('[data-i="download"]')).toHaveText('Download master')
+    await expect(page.locator('[data-i="download"]')).toHaveText('Download SVG')
   })
 })
 
@@ -230,6 +301,15 @@ test.describe('site', () => {
     await page.getByRole('link', { name: 'Read in English' }).or(page.locator('a[hreflang="en"].lang-switch')).first().click()
     await expect(page).toHaveURL(/\/icon\/git-branch\/$/)
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Git branch')
+  })
+
+  test('code blocks of the documentation can be copied', async ({ page }) => {
+    await page.addInitScript(() => Object.defineProperty(navigator, 'clipboard', { value: { writeText: async (t) => { window.copied = t } } }))
+    await page.goto('docs/react/')
+    await page.locator('.code-block').first().hover()
+    await page.locator('.code-copy').first().click()
+    await expect(page.locator('.code-copy').first()).toHaveText('Copied')
+    expect(await page.evaluate(() => window.copied)).toBe('npm install @pictarel/react')
   })
 
   test('documentation marks planned frameworks and the 0.x packages', async ({ page }) => {
@@ -269,15 +349,15 @@ test.describe('notices', () => {
   test('the fonts served are listed with their full license, in both languages', async ({ page }) => {
     await page.goto('./notices/')
     await expect(page.getByRole('heading', { level: 1, name: 'Third-party notices' })).toBeVisible()
-    for (const family of ['Inter', 'Instrument Serif', 'IBM Plex Mono']) await expect(page.getByRole('heading', { level: 2, name: family })).toBeVisible()
-    await expect(page.locator('pre.license')).toHaveCount(3)
+    for (const family of ['Special Gothic', 'Fragment Mono']) await expect(page.getByRole('heading', { level: 2, name: family })).toBeVisible()
+    await expect(page.locator('pre.license')).toHaveCount(2)
     for (const text of await page.locator('pre.license').allTextContents()) {
       expect(text).toContain('SIL OPEN FONT LICENSE Version 1.1')
       expect(text).toMatch(/Copyright \d{4}/)
     }
     await page.goto('./fr/notices/')
     await expect(page.getByRole('heading', { level: 1, name: 'Mentions de tiers' })).toBeVisible()
-    await expect(page.locator('pre.license')).toHaveCount(3)
+    await expect(page.locator('pre.license')).toHaveCount(2)
   })
 
   test('every page links to the notices from its footer', async ({ page }) => {

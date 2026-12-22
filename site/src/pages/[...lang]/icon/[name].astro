@@ -1,9 +1,11 @@
 ---
 import Base from '../../../layouts/Base.astro'
+import Band from '../../../components/Band.astro'
 import Icon from '../../../components/Icon.astro'
 import { byName, closeTo, contract, familyById, icons, layersOf, masterOf, variantsOf } from '../../../lib/data.mjs'
 import { jsonForScript, svgString } from '../../../lib/svg.mjs'
-import { kindOf } from '../../../lib/catalog-index.mjs'
+import { catalogOrder, kindOf } from '../../../lib/catalog-index.mjs'
+import { DEFAULT_INK, INKS, inkHex } from '../../../lib/inks.mjs'
 import { LOCALES, DEFAULT_LOCALE, localized, t } from '../../../lib/i18n.mjs'
 import { componentName } from '../../../../../packages/core/src/targets/shared.mjs'
 
@@ -42,40 +44,42 @@ const payload = {
   strings: { copied: s.copied, failed: s.copyFailed, copy: d.copyCode, hexInvalid: d.hexInvalid },
 }
 const sizes = [16, 20, 24, 32, 48]
-const swatches = [
-  ['', d.inherit],
-  ['#142e29', 'Ink #142e29'],
-  ['#0d7567', 'Teal #0d7567'],
-  ['#2f5bd3', 'Blue #2f5bd3'],
-  ['#b42318', 'Red #b42318'],
-  ['#b54708', 'Amber #b54708'],
-]
-const accentSwatches = [
-  ['', d.inherit],
-  ['#0d7567', 'Teal #0d7567'],
-  ['#69e5c4', 'Mint #69e5c4'],
-  ['#dcf694', 'Lime #dcf694'],
-  ['#b42318', 'Red #b42318'],
-]
+const inks = INKS.filter((i) => i.hex)
+const swatches = [['', d.inherit], ...inks.map((i) => [i.hex, `${i.labels[lang]} ${i.hex}`])]
+// Accents start with the ink of the portal: the code says what the page shows.
+const accentSwatches = [...inks.map((i) => [i.hex, `${i.labels[lang]} ${i.hex}`]), ['', s.noAccent]]
+const startAccent = icon.accent ? inkHex(DEFAULT_INK) : undefined
 const tabs = [['svg', 'SVG'], ['react', 'React'], ['vue', 'Vue'], ['svelte', 'Svelte'], ['master', d.master]]
 const tile = (n: string) => byName.get(n)!
+// Neighbors of the same shelf: the icons around this one in the family order.
+const shelf = catalogOrder(icons, [icon.family]).filter((i) => i.family === icon.family)
+const at = shelf.findIndex((i) => i.name === name)
+const from = Math.max(0, Math.min(at - 8, shelf.length - 17))
+const siblings = shelf.slice(from, from + 17).filter((i) => i.name !== name)
+const rows = [
+  [s.meaning, (l: string) => icon.meaning[l], true],
+  [s.usage, (l: string) => icon.usage[l], LOCALES.some((l) => icon.usage[l] !== icon.meaning[l])],
+  [d.keywords, (l: string) => icon.keywords[l].join(', '), true],
+  [d.synonyms, (l: string) => icon.synonyms[l].join(', '), LOCALES.some((l) => icon.synonyms[l].length && icon.synonyms[l].join('|') !== icon.keywords[l].join('|'))],
+].filter(([, , show]) => show) as [string, (l: string) => string, boolean][]
 ---
 <Base lang={lang} title={`${icon.labels[lang]} (${name})`} path={`icon/${name}/`} current="catalog" description={icon.meaning[lang]}>
-  <article class="detail wrap" aria-labelledby="icon-title">
-    <a class="back" href={`${href('')}?icon=${name}#catalog`}><Icon name="arrow-left" size={16} />{d.back}</a>
+  <article aria-labelledby="icon-title">
+    <Band title={heading} titleId="icon-title" twin={icon.labels[other] === heading ? undefined : icon.labels[other]} twinLang={other} icon={name} whole>
+      <a slot="above" class="back" href={`${href('')}?icon=${name}#catalog`}><Icon name="arrow-left" size={18} />{d.back}</a>
+      <Fragment slot="below">
+        <p class="mono ident">{name}</p>
+        <ul class="facts">
+          <li><a href={`${href('')}?family=${icon.family}#catalog`}>{family.labels[lang]}</a></li>
+          <li>{d.variantNames[kind]}</li>
+          <li>{icon.accent ? s.accentLayer : s.noAccent}</li>
+          {icon.bold && <li>{s.boldAvailable}</li>}
+          {icon.derived && <li><a href={href(`icon/${icon.derived.from}/`)}>{d.mirrorOf(icon.derived.from)}</a></li>}
+        </ul>
+      </Fragment>
+    </Band>
 
-    <header class="head">
-      <p class="eyebrow"><a href={`${href('')}?family=${icon.family}#catalog`}>{family.labels[lang]}</a></p>
-      <h1 id="icon-title">{heading}</h1>
-      <p class="mono ident">{name}</p>
-      <ul class="tags">
-        <li>{d.variantNames[kind]}</li>
-        <li>{icon.accent ? s.accentLayer : s.noAccent}</li>
-        {icon.bold && <li>{s.boldAvailable}</li>}
-        {icon.derived && <li><a href={href(`icon/${icon.derived.from}/`)}>{d.mirrorOf(icon.derived.from)}</a></li>}
-      </ul>
-    </header>
-
+    <div class="wrap">
     <div class="workbench" data-playground>
       <section class="previews" aria-label={d.preview}>
         <div class="segmented stage-switch" role="group" aria-label={d.preview}>
@@ -84,11 +88,11 @@ const tile = (n: string) => byName.get(n)!
         </div>
         <div class="stage-pair" data-stage-shown="light">
           <figure class="stage light">
-            <div class="stage-art" data-preview="light"><Icon name={name} size={144} raw /></div>
+            <div class="grid24" data-preview="light"><Icon name={name} size={240} accent={startAccent} raw /></div>
             <figcaption>{d.onLight}</figcaption>
           </figure>
           <figure class="stage dark">
-            <div class="stage-art" data-preview="dark"><Icon name={name} size={144} raw /></div>
+            <div class="grid24" data-preview="dark"><Icon name={name} size={240} accent={startAccent} raw /></div>
             <figcaption>{d.onDark}</figcaption>
           </figure>
         </div>
@@ -96,9 +100,17 @@ const tile = (n: string) => byName.get(n)!
           <p class="label">{d.sizes}</p>
           <ul>
             {sizes.map((size) => (
-              <li><span class="size-art" data-preview-size={size}><Icon name={name} size={size} raw /></span><span class="mono num">{size}</span></li>
+              <li><span class="size-art" data-preview-size={size}><Icon name={name} size={size} accent={startAccent} raw /></span><span class="mono num">{size}</span></li>
             ))}
           </ul>
+        </div>
+        <div class="sizes in-use" aria-hidden="true">
+          <p class="label">{d.inUse}</p>
+          <div class="samples">
+            <span class="btn btn-primary"><span class="size-art" data-preview-size="20"><Icon name={name} size={20} accent={startAccent} raw /></span>{heading}</span>
+            <span class="btn"><span class="size-art" data-preview-size="20"><Icon name={name} size={20} accent={startAccent} raw /></span>{heading}</span>
+            <span class="btn square"><span class="size-art" data-preview-size="24"><Icon name={name} size={24} accent={startAccent} raw /></span></span>
+          </div>
         </div>
       </section>
 
@@ -129,7 +141,7 @@ const tile = (n: string) => byName.get(n)!
           <p class="label" id="accent-label">{d.accent}</p>
           <div class="swatches" role="group" aria-labelledby="accent-label">
             {accentSwatches.map(([value, label]) => (
-              <button type="button" class="swatch" data-accent={value} aria-pressed={value === '' ? 'true' : 'false'} title={label} aria-label={label}></button>
+              <button type="button" class="swatch" data-accent={value} aria-pressed={value === startAccent ? 'true' : 'false'} title={label} aria-label={label}></button>
             ))}
             <label class="hex">
               <span class="visually-hidden">{d.hexLabel}</span>
@@ -150,51 +162,41 @@ const tile = (n: string) => byName.get(n)!
         <p class="hint error" data-hex-error hidden>{d.hexInvalid}</p>
 
         <div class="code">
-          <div class="tablist" role="tablist" aria-label={d.code}>
+          <div class="tabs" role="tablist" aria-label={d.code}>
             {tabs.map(([id, label], i) => (
               <button type="button" role="tab" id={`tab-${id}`} aria-controls="code-panel" aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1} data-tab={id}>{label}</button>
             ))}
           </div>
           <div class="code-panel" id="code-panel" role="tabpanel" aria-labelledby="tab-svg" tabindex="0">
+            <pre tabindex="0" aria-label={d.code}><code data-code>{svgString(payload.layers, contract, { accent: startAccent, export: true, pretty: true })}</code></pre>
             <p class="code-note" data-code-note data-note-custom={d.customNote} data-note-master={d.masterNote} data-note-package={d.packageNote}>{d.customNote}</p>
-            <pre tabindex="0" aria-label={d.code}><code data-code>{svgString(payload.layers, contract, { export: true, pretty: true })}</code></pre>
           </div>
           <div class="code-actions">
-            <button type="button" class="btn btn-primary" data-copy><Icon name="copy" size={16} /><span data-copy-text>{d.copyCode}</span></button>
-            <a class="btn btn-quiet" href={`${base}svg/${name}.svg`} download={`${name}.svg`}><Icon name="download-export" size={16} />{icon.derived ? s.downloadGenerated : s.downloadMaster}</a>
-            {icon.derived && <a class="btn btn-quiet" href={`${base}svg/${icon.derived.from}.svg`} download={`${icon.derived.from}.svg`}><Icon name="download-export" size={16} />{d.downloadSource(icon.derived.from)}</a>}
-            <button type="button" class="btn btn-quiet" data-download-custom><Icon name="download-export" size={16} />{d.downloadCustom}</button>
+            <button type="button" class="btn btn-primary" data-copy><Icon name="copy" size={18} /><span data-copy-text>{d.copyCode}</span></button>
+            <a class="btn" href={`${base}svg/${name}.svg`} download={`${name}.svg`}><Icon name="download-export" size={18} />{icon.derived ? s.downloadGenerated : s.downloadMaster}</a>
+            {icon.derived && <a class="btn" href={`${base}svg/${icon.derived.from}.svg`} download={`${icon.derived.from}.svg`}><Icon name="download-export" size={18} />{d.downloadSource(icon.derived.from)}</a>}
+            <button type="button" class="btn" data-download-custom><Icon name="download-export" size={18} />{d.downloadCustom}</button>
             <span class="visually-hidden" aria-live="polite" data-copy-status></span>
           </div>
-          <p class="fingerprint mono"><span>{d.fingerprint}</span> <span class="sha">{icon.sha256}</span></p>
         </div>
       </section>
     </div>
 
     <section class="semantics" aria-labelledby="sem-title">
       <h2 id="sem-title">{d.semantics}</h2>
-      <div class="sem-grid">
-        {[lang, other].map((loc) => (
-          <section class="sem-col" lang={loc} aria-label={loc === 'en' ? d.english : d.french}>
-            <p class="eyebrow">{loc === 'en' ? d.english : d.french}</p>
-            <dl>
-            <dt>{s.meaning}</dt><dd>{icon.meaning[loc]}</dd>
-            {icon.usage[loc] !== icon.meaning[loc] && <><dt>{s.usage}</dt><dd>{icon.usage[loc]}</dd></>}
-            <dt>{d.keywords}</dt><dd>{icon.keywords[loc].join(', ')}</dd>
-            {icon.synonyms[loc].join('|') !== icon.keywords[loc].join('|') && <><dt>{d.synonyms}</dt><dd>{icon.synonyms[loc].join(', ')}</dd></>}
-            </dl>
-          </section>
-        ))}
-        <section class="sem-col" aria-label={d.concept}>
-          <p class="eyebrow">{d.concept}</p>
-          <dl>
-          <dt>{d.concept}</dt><dd class="mono">{concept}</dd>
-          <dt>{d.family}</dt><dd><a href={`${href('')}?family=${icon.family}#catalog`}>{family.labels[lang]}</a></dd>
-          <dt>{d.variant}</dt><dd>{d.variantNames[kind]}</dd>
-          <dt>{lang === 'fr' ? 'Composant' : 'Component'}</dt><dd class="mono">{payload.component}</dd>
-          </dl>
-        </section>
-      </div>
+      <table>
+        <thead><tr><td></td>{[lang, other].map((loc) => <th scope="col">{loc === 'en' ? d.english : d.french}</th>)}</tr></thead>
+        <tbody>
+          {rows.map(([label, value]) => (
+            <tr><th scope="row">{label}</th>{[lang, other].map((loc) => <td lang={loc}>{value(loc)}</td>)}</tr>
+          ))}
+        </tbody>
+      </table>
+      <dl class="ids">
+        <div><dt>{d.concept}</dt><dd class="mono">{concept}</dd></div>
+        <div><dt>{lang === 'fr' ? 'Composant' : 'Component'}</dt><dd class="mono">{payload.component}</dd></div>
+        <div><dt>{d.fingerprint}</dt><dd class="mono sha">{icon.sha256}</dd></div>
+      </dl>
     </section>
 
     {[[d.variantsOf, variants.map((v) => v.name)], [d.related, related], [d.close, [...close.map((c) => c.id), ...lookalikes]]].filter(([, list]) => list.length).map(([title, list]) => (
@@ -204,7 +206,7 @@ const tile = (n: string) => byName.get(n)!
           {(list as string[]).map((n) => (
             <li>
               <a class="ntile" href={href(`icon/${n}/`)}>
-                <Icon name={n} size={28} />
+                <Icon name={n} size={32} />
                 <span class="ntile-label">{tile(n).labels[lang]}</span>
                 <span class="mono">{n}</span>
               </a>
@@ -214,6 +216,14 @@ const tile = (n: string) => byName.get(n)!
         {title === d.close && close.map((c) => <p class="hint" lang="en">{c.guidance}</p>)}
       </section>
     ))}
+
+    <section class="siblings" aria-labelledby="shelf-title">
+      <h2 id="shelf-title">{d.sameFamily(family.labels[lang])}</h2>
+      <ul>
+        {siblings.map((i) => <li><a href={href(`icon/${i.name}/`)} title={i.name}><Icon name={i.name} size={40} /><span class="visually-hidden">{i.labels[lang]}</span></a></li>)}
+      </ul>
+    </section>
+    </div>
   </article>
   <script type="application/json" data-icon set:html={jsonForScript(payload)} />
 </Base>
@@ -223,99 +233,113 @@ const tile = (n: string) => byName.get(n)!
 </script>
 
 <style>
-  .detail { padding-top: 26px; }
-  .back { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); font-size: 13px; text-decoration: none; }
-  .back:hover { color: var(--ink); }
-  .head { margin: 22px 0 26px; }
-  .head .eyebrow a { text-decoration: none; }
-  h1 { margin-top: 10px; font-size: 40px; letter-spacing: -0.025em; }
-  .ident { margin-top: 8px; color: var(--muted); font-size: 14px; }
-  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; padding: 0; list-style: none; }
-  .tags a { color: inherit; text-underline-offset: 2px; }
-  .tags li { padding: 3px 9px; border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent); border-radius: 999px; background: color-mix(in srgb, var(--accent) 9%, transparent); color: var(--accent); font: 400 12px/1.5 var(--font-mono); }
+  .back { display: inline-flex; align-items: center; gap: 7px; margin-bottom: 18px; font-size: 16px; text-decoration: none; }
+  .back:hover { text-decoration: underline 2px; text-underline-offset: 4px; }
+  .back :global(svg) { transition: transform 220ms var(--out); }
+  .back:hover :global(svg) { transform: translateX(-3px); }
+  .ident { margin-top: 16px; font-size: 16px; }
+  .facts { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 8px 0 0; padding: 0; list-style: none; font-size: 16px; }
+  .facts a { text-underline-offset: 4px; }
 
-  .workbench { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 20px; align-items: start; }
+  .workbench { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); max-width: 1720px; gap: 48px; align-items: start; padding-top: 40px; }
   .workbench > * { min-width: 0; }
-  .stage-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-  .stage { margin: 0; border: 1px solid var(--rule); border-radius: var(--radius-panel); overflow: hidden; }
-  .stage-art {
-    display: flex; align-items: center; justify-content: center; aspect-ratio: 4 / 3;
-    background-image: linear-gradient(to right, var(--grid) 1px, transparent 1px), linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
-    background-size: 24px 24px; background-position: -1px -1px;
-  }
-  .stage.light .stage-art { --grid: #d3dbce; background-color: #f8f9f3; color: #142e29; }
-  .stage.dark .stage-art { --grid: #2d4640; background-color: #101e1c; color: #edf4e8; }
-  .stage figcaption { padding: 9px 12px; border-top: 1px solid var(--rule); background: var(--card); color: var(--muted); font-size: 12px; }
-  .sizes { margin-top: 12px; padding: 16px 18px; border: 1px solid var(--rule); border-radius: var(--radius-panel); background: var(--card); }
-  .sizes ul { display: flex; align-items: flex-end; gap: 36px; margin: 14px 0 0; padding: 0; list-style: none; }
+  .stage-pair { display: grid; grid-template-columns: 1fr 1fr; }
+  .stage { margin: 0; padding: 32px 32px 14px; }
+  /* Fixed papers: the two stages show the drawing on both, whatever the theme. */
+  .stage.light { --rule: #e3e6e1; background: #f2f4f1; color: #141514; border-radius: var(--radius) 0 0 var(--radius); }
+  .stage.dark { --rule: #333735; background: #1f2120; color: #f1f3ef; border-radius: 0 var(--radius) var(--radius) 0; }
+  .stage .grid24 { --rule: inherit; width: 100%; max-width: 384px; margin: 0 auto; }
+  .stage figcaption { margin-top: 14px; font-size: 15px; }
+  .sizes { display: flex; align-items: center; justify-content: space-between; gap: 32px; padding: 24px 0; border-bottom: 1px solid var(--line); }
+  .sizes ul { display: flex; align-items: flex-end; gap: 40px; margin: 0; padding: 0; list-style: none; }
   .sizes li { display: grid; justify-items: center; gap: 8px; }
-  .sizes .mono { font-size: 11px; color: var(--muted); }
-  .size-art { display: inline-flex; color: var(--ink); }
-  .label { font-size: 13px; color: var(--muted); }
+  .sizes .mono { font-size: 13px; color: var(--quiet); }
+  .size-art { display: inline-flex; }
+  .samples { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px; min-width: 0; }
+  .samples .btn { max-width: 260px; overflow: hidden; pointer-events: none; }
+  .samples .btn :global(.pi) { width: auto; height: auto; }
+  .samples .square { width: 44px; padding: 0; }
+  .label { font-size: 16px; }
 
-  .controls { padding: 18px; border: 1px solid var(--rule); border-radius: var(--radius-panel); background: var(--card); }
-  .controls h2 { font-size: 19px; margin-bottom: 16px; }
-  .control { margin-bottom: 16px; }
-  .control .label { margin-bottom: 8px; }
-  .segmented { display: inline-flex; padding: 3px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--surface); }
-  .segmented button { min-width: 44px; height: 30px; border: 0; border-radius: 3px; background: transparent; font: 400 13px/1 var(--font-mono); color: var(--muted); }
-  .segmented button[aria-pressed='true'] { background: var(--primary); color: var(--on-primary); }
+  .controls h2, .semantics h2, .neighbors h2, .siblings h2 { font-size: 28px; letter-spacing: -0.03em; }
+  .controls h2 { margin-bottom: 18px; }
+  .control { margin-bottom: 18px; }
+  .control .label { margin-bottom: 8px; font-weight: 600; }
+  .segmented { display: inline-flex; border: 1.5px solid var(--ink); border-radius: var(--radius); overflow: hidden; }
+  .segmented button { min-width: 52px; height: 38px; padding: 0 12px; border: 0; background: transparent; font-size: 16px; font-variant-numeric: tabular-nums; }
+  .segmented button + button { border-left: 1px solid var(--line); }
+  .segmented button:hover { background: var(--stock); }
+  .segmented button[aria-pressed='true'] { background: var(--ink); color: var(--paper); }
+  .segmented :focus-visible { outline-offset: -4px; }
+  .segmented [aria-pressed='true']:focus-visible { outline-color: var(--paper); }
   .stage-switch { display: none; }
-  .swatches { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-  .swatch { width: 30px; height: 30px; border: 1px solid var(--rule); border-radius: 50%; background: var(--sw, conic-gradient(var(--ink) 0 50%, var(--card) 0)); }
-  .swatch[aria-pressed='true'] { outline: 2px solid var(--accent); outline-offset: 2px; }
-  .hex input { width: 104px; height: 30px; padding: 0 8px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--surface); font: 400 13px/1 var(--font-mono); }
+  .swatches { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .swatch { width: 38px; height: 38px; padding: 0; border: 0; border-radius: var(--radius); background: var(--sw, var(--ink)); transition: transform 180ms var(--out); }
+  .swatch:hover { transform: translateY(-3px); }
+  .swatch[aria-pressed='true'] { box-shadow: 0 0 0 2px var(--paper), 0 0 0 4px var(--ink); }
+  .swatch:focus-visible { outline-offset: 5px; }
+  .hex input { width: 116px; height: 38px; margin-left: 6px; padding: 0 10px; border: 1.5px solid var(--quiet); border-radius: var(--radius); background: transparent; font: 400 14px/1 var(--mono); }
+  .hex input::placeholder { color: var(--quiet); opacity: 1; }
   .hex input[aria-invalid='true'] { border-color: var(--danger); }
-  .hint { margin-top: 6px; font-size: 12px; color: var(--muted); line-height: 1.45; }
+  .hint { margin-top: 8px; font-size: 15px; line-height: 1.4; color: var(--quiet); }
   .hint.error { color: var(--danger); }
-  .switch-row { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 4px 12px; font-size: 14px; }
-  .switch-row .hint { grid-column: 1 / -1; margin: 0; }
-  .switch { position: relative; width: 40px; height: 24px; border: 1px solid var(--rule); border-radius: 999px; background: var(--chip); transition: background-color 150ms ease; }
-  .switch .knob { position: absolute; top: 2px; left: 2px; width: 18px; height: 18px; border-radius: 50%; background: var(--card); box-shadow: 0 1px 2px rgb(0 0 0 / 0.25); transition: transform 150ms ease; }
-  .switch[aria-checked='true'] { background: var(--accent); border-color: var(--accent); }
-  .switch[aria-checked='true'] .knob { transform: translateX(16px); }
+  .switch-row { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 4px 12px; font-weight: 600; }
+  .switch-row .hint { grid-column: 1 / -1; margin: 0; font-weight: 400; }
 
-  .code { margin-top: 20px; }
-  .tablist { display: flex; flex-wrap: wrap; gap: 2px; border-bottom: 1px solid var(--rule); }
-  .tablist button { height: 34px; padding: 0 12px; border: 0; border-bottom: 2px solid transparent; background: transparent; color: var(--muted); font-size: 13px; }
-  .tablist button[aria-selected='true'] { color: var(--ink); border-bottom-color: var(--accent); font-weight: 600; }
-  .code-panel { margin-top: 10px; }
-  .code-note { font-size: 12px; color: var(--muted); margin-bottom: 8px; }
-  .code-panel pre { margin: 0; max-height: 300px; overflow: auto; padding: 12px 14px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--surface); font-size: 12px; line-height: 1.6; white-space: pre; }
-  .code-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-  .fingerprint { margin-top: 14px; font-size: 11px; color: var(--muted); overflow-wrap: anywhere; }
+  .code { margin-top: 26px; }
+  .code .tabs { overflow-x: auto; scrollbar-width: none; }
+  .code-panel:focus-visible { outline-offset: 4px; }
+  .code-panel pre { height: 168px; margin: 0; padding: 14px 16px; overflow: auto; background: var(--stock); font-size: 13px; line-height: 1.6; scrollbar-width: thin; scrollbar-color: var(--quiet) transparent; }
+  .code-note { margin-top: 10px; font-size: 15px; line-height: 1.4; color: var(--quiet); }
+  .code-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
 
-  .semantics { margin-top: 48px; }
-  .semantics h2, .neighbors h2 { font-size: 23px; margin-bottom: 16px; }
-  .sem-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-  .sem-col { padding: 16px 18px; border: 1px solid var(--rule); border-radius: var(--radius-panel); background: var(--card); }
-  .sem-col dl { margin: 0; }
-  .sem-col dt { margin-top: 12px; font-size: 12px; color: var(--muted); }
-  .sem-col dd { margin: 2px 0 0; font-size: 14px; }
-  .sem-col a { color: var(--accent); }
+  .semantics, .neighbors, .siblings { margin-top: 72px; }
+  table { width: 100%; max-width: 1720px; margin-top: 18px; border-collapse: collapse; table-layout: fixed; font-size: 18px; line-height: 1.45; }
+  thead td, tbody th { width: 160px; }
+  th, td { padding: 14px 32px 14px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; overflow-wrap: break-word; }
+  thead th, thead td { padding: 0 0 8px; border-bottom: 1.5px solid var(--ink); font-size: 16px; font-weight: 700; }
+  tbody th { font-size: 16px; font-weight: 400; color: var(--quiet); }
+  .ids { display: flex; flex-wrap: wrap; gap: 14px 48px; margin: 22px 0 0; }
+  .ids dt { font-size: 15px; color: var(--quiet); }
+  .ids dd { margin: 2px 0 0; font-size: 14px; }
+  .sha { overflow-wrap: anywhere; }
 
-  .neighbors { margin-top: 40px; }
-  .neighbors ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
-  .ntile { display: grid; grid-template-columns: 28px 1fr; grid-template-rows: auto auto; gap: 2px 12px; align-items: center; padding: 12px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--card); text-decoration: none; }
-  .ntile:hover { border-color: var(--accent); }
+  .neighbors ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 4px; margin: 14px 0 0 -14px; padding: 0; list-style: none; }
+  .ntile { display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 2px 18px; align-items: center; padding: 14px; border-radius: var(--radius); text-decoration: none; }
   .ntile :global(svg) { grid-row: 1 / 3; }
-  .ntile-label { font-size: 14px; font-weight: 600; }
-  .ntile .mono { font-size: 11px; color: var(--muted); }
+  .ntile-label { font-size: 18px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.2; }
+  .ntile .mono { font-size: 13px; overflow-wrap: anywhere; }
+  .siblings ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(80px, 1fr)); margin: 14px 0 0; padding: 0; list-style: none; }
+  .siblings a { display: grid; place-items: center; height: 84px; border-radius: var(--radius); }
+  .ntile:hover, .siblings a:hover { background: var(--field); color: var(--on-field); }
+  .ntile:hover :global(.pi [data-kz-tone='accent']), .siblings a:hover :global(.pi [data-kz-tone='accent']) { color: var(--knock); }
 
-  @media (max-width: 1080px) {
-    .workbench { grid-template-columns: 1fr; }
-    .sem-grid { grid-template-columns: 1fr 1fr; }
-  }
+  @media (max-width: 1080px) { .workbench { grid-template-columns: minmax(0, 1fr); } }
   @media (max-width: 760px) {
-    h1 { font-size: 30px; }
-    .stage-pair { grid-template-columns: 1fr; }
+    .back { display: flex; width: fit-content; height: 88px; align-items: flex-start; margin-bottom: 0; line-height: 1.2; }
+    .workbench { gap: 28px; padding-top: 18px; }
     /* Phones: one large preview, switched between light and dark, so the sizes band stays close. */
-    .stage-switch { display: inline-flex; margin-bottom: 10px; }
-    .stage-switch button { font-family: var(--font-sans); padding: 0 12px; }
+    .stage-switch { display: inline-flex; margin-bottom: 12px; }
+    .stage-switch button { height: 44px; }
+    .stage-pair { grid-template-columns: 1fr; }
+    .stage.light, .stage.dark { padding: 22px; border-radius: var(--radius); }
+    .stage .grid24 { max-width: 264px; }
+    .stage figcaption { display: none; }
     .stage-pair[data-stage-shown='light'] .stage.dark,
     .stage-pair[data-stage-shown='dark'] .stage.light { display: none; }
-    .stage-art { aspect-ratio: 16 / 9; }
-    .sizes ul { gap: 20px; flex-wrap: wrap; }
-    .sem-grid { grid-template-columns: 1fr; }
+    .sizes { display: block; }
+    .sizes ul { justify-content: space-between; gap: 12px; margin-top: 14px; }
+    .samples { justify-content: flex-start; margin-top: 14px; }
+    .segmented button { min-width: 50px; height: 44px; }
+    .swatch { width: 40px; height: 40px; }
+    .code-actions .btn { flex: 1 1 100%; }
+    .semantics, .neighbors, .siblings { margin-top: 52px; }
+    table { font-size: 16px; line-height: 1.4; }
+    thead tr, tbody tr { display: grid; grid-template-columns: 1fr 1fr; column-gap: 18px; border-bottom: 1px solid var(--line); }
+    thead tr { border-bottom: 1.5px solid var(--ink); }
+    thead td { display: none; }
+    th, td, thead th { width: auto; border: 0; padding: 4px 0 12px; }
+    tbody th { grid-column: 1 / -1; padding: 10px 0 0; }
+    .siblings ul { grid-template-columns: repeat(4, 1fr); }
   }
 </style>
