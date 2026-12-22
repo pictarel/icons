@@ -30,6 +30,8 @@ export default defineConfig({
   vite: {
     // The site reads the catalog and masters through @pictarel/core, one level up.
     server: { fs: { allow: [fileURLToPath(new URL('..', import.meta.url))] } },
-    build: { sourcemap: false },
+    // One stylesheet for every page: the next page finds it in cache, so the browser accepts
+    // the transition between pages (a stylesheet still loading makes Chromium refuse it).
+    build: { sourcemap: false, cssCodeSplit: false },
   },
 })

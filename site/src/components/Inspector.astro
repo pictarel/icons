@@ -1,9 +1,12 @@
 ---
-// Inspector of the selected icon (Figma "Inspecteur · sélection"). Rendered for a
-// default icon at build time; the catalog script updates it on selection.
+// Inspector of the selected icon: a swatch chip, the name in both languages, the proofs
+// at real sizes and the code to paste. Rendered for a default icon at build time; the
+// catalog script updates it on selection.
 import Icon from './Icon.astro'
-import { byName, familyById } from '../lib/data.mjs'
+import { byName, contract, familyById, layersOf } from '../lib/data.mjs'
+import { DEFAULT_INK, inkHex } from '../lib/inks.mjs'
 import { localized, t } from '../lib/i18n.mjs'
+import { svgString } from '../lib/svg.mjs'
 
 interface Props { lang: string; name: string }
 const { lang, name } = Astro.props
@@ -11,69 +14,62 @@ const s = t(lang)
 const base = import.meta.env.BASE_URL
 const icon = byName.get(name)!
 const family = familyById.get(icon.family)!
+const other = lang === 'en' ? 'fr' : 'en'
+const sizes = [16, 20, 24, 32, 48]
+const formats = [['svg', 'SVG'], ['react', 'React'], ['vue', 'Vue'], ['svelte', 'Svelte']]
 ---
 <aside class="inspector" aria-labelledby="inspector-title" data-inspector
-  data-l-accent={s.accentLayer} data-l-mono={s.noAccent} data-l-bold={s.boldAvailable} data-l-master={s.downloadMaster} data-l-generated={s.downloadGenerated}
-  data-l-copied={s.copied} data-l-failed={s.copyFailed} data-l-copy={s.copySvg}>
-  <p class="eyebrow" data-i="family">{family.labels[lang]}</p>
-  <h2 id="inspector-title" class="title" data-i="label">{icon.labels[lang]}</h2>
-  <p class="mono name" data-i="name">{icon.name}</p>
-  <div class="specimen" data-i="specimen">
-    <Icon name={icon.name} size={72} />
-  </div>
-  <div class="row">
-    <span>{s.realSize}</span>
-    <span class="mono num">24 px</span>
-  </div>
-  <hr class="rule" />
-  <div class="row cap">
-    <span class="actual" data-i="actual"><Icon name={icon.name} size={24} /></span>
-    <span data-i="accent">{icon.accent ? s.accentLayer : s.noAccent}</span>
-    <span class="badge" data-i="bold" hidden={!icon.bold}>{s.boldAvailable}</span>
-  </div>
-  <hr class="rule" />
-  <p class="meaning" data-i="meaning">{icon.meaning[lang]}</p>
-  <div class="actions">
-    <a class="btn btn-primary" data-i="download" href={`${base}svg/${icon.name}.svg`} download={`${icon.name}.svg`}>
-      <Icon name="download-export" size={16} /><span data-download-text>{icon.derived ? s.downloadGenerated : s.downloadMaster}</span>
-    </a>
-    <button type="button" class="btn btn-quiet" data-i="copy">
-      <Icon name="copy" size={16} /><span data-copy-text>{s.copySvg}</span>
-    </button>
-    <a class="detail-link" data-i="detail" href={`${base}${localized(lang, `icon/${icon.name}/`)}`}>
-      {s.openDetail}<Icon name="arrow-right" size={16} />
-    </a>
+  data-l-accent={s.accentLayer} data-l-mono={s.noAccent} data-l-master={s.downloadSvg} data-l-generated={s.downloadGenerated}
+  data-l-copied={s.copied} data-l-failed={s.copyFailed} data-l-note={s.copyNote} data-l-note-mono={s.copyNoteMono}>
+  <a class="chip on-field" data-i="chip" href={`${base}${localized(lang, `icon/${icon.name}/`)}`} tabindex="-1" aria-hidden="true">
+    <span class="art registers vt-specimen" data-i="specimen"><Icon name={icon.name} size={144} /></span>
+  </a>
+  <div class="body">
+    <h2 id="inspector-title" data-i="label">{icon.labels[lang]}</h2>
+    <p class="twin" lang={other} data-i="twin">{icon.labels[other]}</p>
+    <p class="mono id"><span data-i="name">{icon.name}</span></p>
+    <div class="tabs formats" role="group" aria-label={s.copyAs}>
+      {formats.map(([id, label], i) => <button type="button" data-format={id} data-copy-label={s.copyFormat[id]} aria-pressed={i === 0 ? 'true' : 'false'}>{label}</button>)}
+    </div>
+    <div class="actions" data-i="actions" data-stack={icon.derived ? '1' : undefined}>
+      <button type="button" class="btn btn-primary" data-i="copy"><Icon name="copy" size={18} /><span data-copy-text>{s.copyFormat.svg}</span></button>
+      <a class="btn" data-i="download" href={`${base}svg/${icon.name}.svg`} download={`${icon.name}.svg`}><Icon name="download-export" size={18} /><span data-download-text>{icon.derived ? s.downloadGenerated : s.downloadSvg}</span></a>
+    </div>
+    <pre class="code" tabindex="0" role="region" aria-label={s.copyAs}><code data-i="code">{svgString(layersOf(icon.name), contract, { accent: icon.accent ? inkHex(DEFAULT_INK) : undefined, export: true, pretty: true })}</code></pre>
+    <p class="note" data-i="note">{icon.accent ? s.copyNote : s.copyNoteMono}</p>
+    <p class="meaning" data-i="meaning">{icon.meaning[lang]}</p>
+    <ul class="proofs" data-i="proofs" aria-hidden="true">
+      {sizes.map((size) => <li data-proof={size}><Icon name={icon.name} size={size} /></li>)}
+    </ul>
+    <p class="facts"><span data-i="family">{family.labels[lang]}</span>, <span data-i="accent">{(icon.accent ? s.accentLayer : s.noAccent).toLowerCase()}</span><span data-i="bold" hidden={!icon.bold}>, {s.boldAvailable.toLowerCase()}</span></p>
+    <a class="link detail" data-i="detail" href={`${base}${localized(lang, `icon/${icon.name}/`)}`}>{s.openDetail}</a>
   </div>
   <p class="visually-hidden" aria-live="polite" data-copy-status></p>
 </aside>
 
 <style>
   .inspector {
-    position: sticky; top: calc(var(--header) + 16px);
-    padding: 16px 17px 22px; border: 1px solid var(--rule); border-radius: var(--radius-panel); background: var(--card);
+    position: sticky; top: var(--bar); height: calc(100vh - var(--bar)); height: calc(100dvh - var(--bar));
+    overflow-y: auto; overscroll-behavior: contain; border-left: 1px solid var(--line); scrollbar-width: thin; scrollbar-color: var(--line) transparent;
   }
-  .title { margin-top: 10px; font-size: 25px; letter-spacing: -0.02em; }
-  .name { margin-top: 9px; font-size: 13px; color: var(--muted); }
-  .specimen {
-    display: flex; align-items: center; justify-content: center;
-    height: 118px; margin-top: 10px; border: 1px solid var(--rule); border-radius: 3px; color: var(--ink);
-    background-color: var(--specimen);
-    background-image:
-      linear-gradient(to right, var(--rule) 1px, transparent 1px),
-      linear-gradient(to bottom, var(--rule) 1px, transparent 1px);
-    background-size: 16px 16px; background-position: -1px -1px;
-  }
-  .row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 22px 0 12px; font-size: 14px; color: var(--muted); }
-  .row .mono { color: var(--ink); }
-  .cap { justify-content: flex-start; gap: 20px; margin: 13px 0; color: var(--ink); }
-  .actual { display: inline-flex; color: var(--ink); }
-  .badge { margin-left: auto; padding: 2px 7px; border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent); border-radius: 999px; background: color-mix(in srgb, var(--accent) 10%, transparent); color: var(--accent); font: 400 11px/1.5 var(--font-mono); }
-  .meaning { margin: 20px 0 34px; font-size: 13px; color: var(--muted); line-height: 1.5; }
-  .actions { display: grid; justify-items: start; gap: 10px; }
-  .detail-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 6px; color: var(--accent); font-size: 13px; font-weight: 600; text-decoration: none; }
-  .detail-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .chip { display: grid; place-items: center; height: clamp(140px, 20vh, 220px); }
+  .art { display: block; }
+  .body { padding: 18px 24px 28px; }
+  h2 { font-size: 28px; letter-spacing: -0.03em; line-height: 1.02; }
+  .twin { margin-top: 2px; font-size: 20px; line-height: 1.15; letter-spacing: -0.015em; color: var(--quiet); }
+  .id { margin-top: 10px; font-size: 14px; overflow-wrap: anywhere; }
+  .meaning { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 16px; line-height: 1.4; }
+  .proofs { display: flex; align-items: flex-end; gap: 18px; height: 48px; margin: 12px 0 0; padding: 0; list-style: none; }
+  .facts { margin-top: 12px; font-size: 14px; color: var(--quiet); }
 
-  @media (max-width: 760px) {
-    .inspector { display: none; }
-  }
+  .formats { margin-top: 14px; }
+  .code { height: 102px; margin: 12px 0 0; padding: 0; overflow: auto; font-size: 13px; line-height: 1.55; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+  .note { margin-top: 8px; font-size: 14px; line-height: 1.35; color: var(--quiet); }
+  .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+  .actions .btn { gap: 8px; padding: 0 6px; }
+  .actions[data-stack] { grid-template-columns: 1fr; }
+  .detail { display: inline-block; margin-top: 16px; }
+
+  @media (max-width: 1180px) { .body { padding-inline: 18px; } .actions { grid-template-columns: 1fr; } }
+  @media (max-width: 760px) { .inspector { display: none; } }
 </style>

@@ -26,46 +26,41 @@ const rules = [
   [fr ? 'Graisse forte' : 'Bold weight', dec(contract.bold), fr ? `Réservée aux ${stats.bold} icônes dessinées pour elle (signaux compacts).` : `Reserved to the ${stats.bold} icons drawn for it (compact signals).`],
 ]
 ---
-<Doc lang={lang} title={title} description={fr ? 'Grille, trait, accent et contrat SVG de Registre.' : 'Grid, stroke, accent and SVG contract of Registre.'} path="guide/" current="guide" headings={headings} contentLang="en">
+<Doc lang={lang} title={title} description={fr ? 'Grille, trait, accent et contrat SVG de Registre.' : 'Grid, stroke, accent and SVG contract of Registre.'} path="guide/" current="guide" headings={headings} contentLang="en" icon="drawing-compass">
   <Fragment slot="before">
-    <h1 class="title">{title}</h1>
     <p class="lead">{fr ? 'Registre dessine chaque concept sur une grille de 24 avec un trait unique. Les valeurs ci-dessous sont lues dans le contrat de la collection, celui qui valide chaque maître.' : 'Registre draws every concept on a 24 grid with a single stroke. The values below are read from the collection contract, the one that validates every master.'}</p>
     <div class="specimens" aria-hidden="true">
-      {['git-branch', 'status-success--signal', 'calendar-date'].map((n) => (
-        <div class="specimen"><Icon name={n} size={96} /><span class="mono">{n}</span></div>
+      {['git-branch', 'wallet', 'calendar-date'].map((n) => (
+        <figure><div class="grid24"><Icon name={n} size={240} /></div><figcaption class="mono">{n}</figcaption></figure>
       ))}
     </div>
     <dl class="rules">
-      {rules.map(([k, v, note]) => <div><dt>{k}</dt><dd><span class="mono num">{v}</span><span class="note">{note}</span></dd></div>)}
+      {rules.map(([k, v, note]) => <div><dt>{k}</dt><dd class="value num">{v}</dd><dd class="note">{note}</dd></div>)}
     </dl>
-    <p class="ref-title eyebrow">{fr ? 'Document de référence' : 'Reference document'}</p>
-    {fr && <p class="notice"><Icon name="globe-language" size={18} />Le document de référence du dépôt est rédigé en anglais ; il est reproduit tel quel.</p>}
+    <h2 class="ref">{fr ? 'Document de référence' : 'Reference document'}</h2>
+    {fr && <p class="notice"><Icon name="globe-language" size={20} />Le document de référence du dépôt est rédigé en anglais ; il est reproduit tel quel.</p>}
   </Fragment>
   <Content />
 </Doc>
 
 <style>
-  .title { font-size: 32px; letter-spacing: -0.02em; }
-  .lead { margin-top: 12px; max-width: 64ch; color: var(--muted); }
-  .specimens { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 24px; }
-  .specimen {
-    display: grid; justify-items: center; gap: 10px; padding: 22px 12px 14px; border: 1px solid var(--rule); border-radius: var(--radius-panel);
-    background-color: var(--card);
-    background-image: linear-gradient(to right, var(--rule) 1px, transparent 1px), linear-gradient(to bottom, var(--rule) 1px, transparent 1px);
-    background-size: 16px 16px; background-position: -1px -1px;
-  }
-  .specimen span { font-size: 11px; color: var(--muted); background: var(--card); padding: 0 4px; }
-  .rules { margin: 28px 0 0; border-top: 1px solid var(--rule); }
-  .rules div { display: grid; grid-template-columns: 180px 1fr; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--rule); }
-  .rules dt { color: var(--muted); font-size: 14px; }
-  .rules dd { margin: 0; display: grid; gap: 2px; }
-  .rules .mono { font-size: 14px; }
-  .rules .note { font-size: 13px; color: var(--muted); }
-  .ref-title { margin: 48px 0 4px; }
-  .notice { margin-bottom: 20px; }
+  .lead { max-width: 36em; font-size: 20px; line-height: 1.45; }
+  .specimens { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 32px; }
+  .specimens figure { margin: 0; }
+  .specimens .grid24 { width: 100%; }
+  .specimens figcaption { margin-top: 10px; font-size: 14px; }
+  .rules { margin: 36px 0 0; border-top: 1.5px solid var(--ink); }
+  .rules div { display: grid; grid-template-columns: 160px 200px minmax(0, 1fr); gap: 20px; align-items: baseline; padding: 13px 0; border-bottom: 1px solid var(--line); }
+  .rules dd { margin: 0; }
+  .rules .value { font-weight: 700; overflow-wrap: anywhere; }
+  .rules .note { color: var(--quiet); }
+  .ref { margin: 64px 0 16px; font-size: 34px; letter-spacing: -0.03em; }
+  .notice { margin-bottom: 24px; }
   @media (max-width: 760px) {
-    .specimens { grid-template-columns: 1fr 1fr; }
-    .specimens .specimen:last-child { display: none; }
-    .rules div { grid-template-columns: 1fr; gap: 4px; }
+    .lead { font-size: 17px; }
+    .specimens { grid-template-columns: 1fr 1fr; gap: 14px; }
+    .specimens figure:last-child { display: none; }
+    .rules div { grid-template-columns: 1fr auto; gap: 2px 16px; }
+    .rules .note { grid-column: 1 / -1; }
   }
 </style>

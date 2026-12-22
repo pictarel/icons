@@ -33,6 +33,12 @@ test('no horizontal overflow', async ({ page }) => {
   }
 })
 
+test('a link past the wall lands on its section, although far families are not laid out', async ({ page }) => {
+  await page.goto('./')
+  await page.getByRole('link', { name: 'How the two inks work' }).click()
+  await expect.poll(() => page.evaluate(() => Math.abs(Math.round(document.querySelector('#two-inks').getBoundingClientRect().top)))).toBeLessThanOrEqual(2)
+})
+
 test('the icon page shows one large preview and switches between light and dark', async ({ page }) => {
   await page.goto('icon/wallet/')
   const light = page.locator('.stage.light')

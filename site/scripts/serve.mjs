@@ -26,7 +26,9 @@ const TYPES = {
 function send(res, file, status = 200) {
   res.writeHead(status, {
     'Content-Type': TYPES[extname(file)] ?? 'application/octet-stream',
-    'Cache-Control': 'no-cache',
+    // Hashed assets are cached for good, as in production (docs/hosting.md): transitions
+    // between pages depend on the stylesheet being at hand.
+    'Cache-Control': file.includes(`${sep}_assets${sep}`) ? 'public, max-age=31536000, immutable' : 'no-cache',
     'X-Content-Type-Options': 'nosniff',
   })
   createReadStream(file).pipe(res)

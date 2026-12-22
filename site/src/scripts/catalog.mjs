@@ -1,7 +1,11 @@
 // Catalog enhancement: search, filters, shareable URL state, lazy geometry and the
 // inspector. The server-rendered grid works without this script (tiles are links).
 import { prepare, search } from '../lib/catalog-index.mjs'
-import { svgElement } from '../lib/svg.mjs'
+import { svgElement, svgString } from '../lib/svg.mjs'
+import { shortSnippet, snippetProps } from '../lib/snippets.mjs'
+import { DEFAULT_INK, inkHex } from '../lib/inks.mjs'
+import { currentInk } from './ink.mjs'
+import { componentName } from '../../../packages/core/src/targets/shared.mjs'
 
 const root = document.querySelector('[data-catalog]')
 if (root) init(root)
@@ -12,7 +16,13 @@ function init(root) {
   const nf = new Intl.NumberFormat(lang === 'fr' ? 'fr-FR' : 'en-US')
   const total = Number(root.dataset.total)
   const list = root.querySelector('[data-tiles]')
-  const items = [...list.children]
+  // One list per family, plus a flat one for ranked results: a search moves its tiles there.
+  const results = list.querySelector('[data-results]')
+  const groups = [...list.querySelectorAll('[data-group]')].map((el) => {
+    const ul = el.querySelector('ul')
+    return { el, ul, items: [...ul.children], count: el.querySelector('[data-group-count]') }
+  })
+  const items = groups.flatMap((g) => g.items)
   const byName = new Map(items.map((li) => [li.dataset.name, li]))
   const input = root.querySelector('[data-search]')
   const clear = root.querySelector('[data-clear]')
@@ -76,7 +86,7 @@ function init(root) {
   const observer = 'IntersectionObserver' in window
     ? new IntersectionObserver((entries) => {
       for (const e of entries) if (e.isIntersecting) { observer.unobserve(e.target); paint(e.target) }
-    }, { rootMargin: '600px 0px' })
+    }, { rootMargin: '320px 0px' })
     : null
   for (const li of items) {
     if (li.querySelector('.tile-icon').dataset.painted) continue
@@ -105,7 +115,9 @@ function init(root) {
   }
 
   // ---------- filtering ----------
-  let lastOrder = null
+  let wasRanked = false
+  let namesOn = false
+  const showNames = () => { root.dataset.names = namesOn || root.dataset.short === 'true' ? 'on' : 'off' }
   const apply = () => {
     let names
     if (state.query.trim() && !rows) {
@@ -120,14 +132,19 @@ function init(root) {
     }
     const visible = new Set(names)
     for (const li of items) li.hidden = !visible.has(li.dataset.name)
-    // Reorder only for ranked searches; otherwise restore the catalog order.
-    const order = state.query.trim() ? names : null
-    if (order || lastOrder) {
-      const frag = document.createDocumentFragment()
-      for (const name of order ?? items.map((li) => li.dataset.name)) frag.appendChild(byName.get(name))
-      if (order) for (const li of items) if (!visible.has(li.dataset.name)) frag.appendChild(li)
-      list.appendChild(frag)
-      lastOrder = order
+    // Ranked results share one flat list; without a query every tile is back in its family.
+    const ranked = Boolean(state.query.trim())
+    if (wasRanked) for (const g of groups) g.ul.append(...g.items)
+    if (ranked) results.append(...names.map((name) => byName.get(name)))
+    wasRanked = ranked
+    results.hidden = !ranked
+    // A short list of results reads better with its names.
+    root.dataset.short = String(ranked && names.length <= 24)
+    showNames()
+    for (const g of groups) {
+      const shown = ranked ? 0 : g.items.filter((li) => !li.hidden).length
+      g.el.hidden = shown === 0
+      if (shown) g.count.textContent = nf.format(shown)
     }
     const n = names.length
     countEl.textContent = n === total ? (n === 1 ? strings.one : strings.many).replace('{n}', nf.format(n))
@@ -135,10 +152,38 @@ function init(root) {
     status.textContent = ''
     loadError.hidden = true
     empty.hidden = n > 0
-    list.hidden = n === 0
     clear.hidden = !state.query
     resetRoving(names[0])
     syncUrl()
+    toWall()
+  }
+
+  // The rail rings the family under the toolbar while the whole wall is shown.
+  const rail = new Map([...root.querySelectorAll('[data-families] [data-family]')].map((b) => [b.dataset.family, b]))
+  let near = null
+  const ring = (id) => {
+    if (near === id) return
+    if (near) delete rail.get(near)?.dataset.near
+    near = id
+    const b = id && rail.get(id)
+    if (!b) return
+    b.dataset.near = 'true'
+    const box = b.closest('ul')
+    if (box.scrollHeight > box.clientHeight && (b.offsetTop < box.scrollTop + 40 || b.offsetTop + b.offsetHeight > box.scrollTop + box.clientHeight - 40)) {
+      box.scrollTo({ top: b.offsetTop - box.clientHeight / 3, behavior: 'smooth' })
+    }
+  }
+  const inView = new Set()
+  const spy = new IntersectionObserver((entries) => {
+    for (const e of entries) e.isIntersecting ? inView.add(e.target.dataset.group) : inView.delete(e.target.dataset.group)
+    ring(state.family ? null : groups.map((g) => g.el.dataset.group).find((id) => inView.has(id)) ?? null)
+  }, { rootMargin: '-90px 0px -70% 0px' })
+  for (const g of groups) spy.observe(g.el)
+
+  // Filtering from deep in the wall brings its first results back under the toolbar.
+  let started = false
+  const toWall = () => {
+    if (started && root.getBoundingClientRect().top < -1) root.scrollIntoView({ block: 'start', behavior: 'instant' })
   }
 
   // ---------- search field ----------
@@ -200,6 +245,7 @@ function init(root) {
     state.kind = kind
     for (const o of options) o.setAttribute('aria-selected', String(o.dataset.value === kind))
     lbValue.textContent = strings.variants[kind]
+    lb.dataset.kind = kind
   }
   const highlight = (i) => {
     active = (i + options.length) % options.length
@@ -244,25 +290,33 @@ function init(root) {
     if (current && current !== target) current.tabIndex = -1
     if (target) target.tabIndex = 0
   }
-  const columns = () => {
-    const tiles = visibleTiles()
-    if (tiles.length < 2) return 1
-    const top = tiles[0].getBoundingClientRect().top
-    const i = tiles.findIndex((t) => t.getBoundingClientRect().top > top + 2)
-    return i === -1 ? tiles.length : i
+  // Rows differ from one family to the next: look for the nearest tile of the next row.
+  const vertical = (tiles, i, dir) => {
+    const from = tiles[i].getBoundingClientRect()
+    let best = i
+    let row = null
+    for (let k = i + dir; tiles[k]; k += dir) {
+      const r = tiles[k].getBoundingClientRect()
+      if (Math.abs(r.top - from.top) < 3) continue
+      row ??= { top: r.top, gap: Infinity }
+      if (Math.abs(r.top - row.top) > 3) break
+      const gap = Math.abs(r.left - from.left)
+      if (gap < row.gap) { row.gap = gap; best = k }
+    }
+    return best
   }
   list.addEventListener('keydown', (e) => {
     const tile = e.target.closest('[data-tile]')
     if (!tile) return
     const tiles = visibleTiles()
     const i = tiles.indexOf(tile)
-    const step = { ArrowRight: 1, ArrowLeft: -1, ArrowDown: columns(), ArrowUp: -columns(), Home: -i, End: tiles.length - 1 - i }[e.key]
-    if (step === undefined) {
+    const to = { ArrowRight: () => i + 1, ArrowLeft: () => i - 1, ArrowDown: () => vertical(tiles, i, 1), ArrowUp: () => vertical(tiles, i, -1), Home: () => 0, End: () => tiles.length - 1 }[e.key]
+    if (!to) {
       if (e.key === ' ') { e.preventDefault(); tile.click() }
       return
     }
     e.preventDefault()
-    const next = tiles[Math.min(tiles.length - 1, Math.max(0, i + step))]
+    const next = tiles[Math.min(tiles.length - 1, Math.max(0, to()))]
     tile.tabIndex = -1
     next.tabIndex = 0
     next.focus()
@@ -271,12 +325,21 @@ function init(root) {
   // ---------- selection and inspector ----------
   list.addEventListener('click', (e) => {
     const tile = e.target.closest('[data-tile]')
-    if (!tile || mobile.matches || !inspector || e.metaKey || e.ctrlKey || e.shiftKey || e.button > 0) return
+    if (!tile || e.metaKey || e.ctrlKey || e.shiftKey || e.button > 0) return
+    if (mobile.matches || !inspector) {
+      // Phones follow the link: the drawing of the tile becomes the one of the icon page.
+      tile.querySelector('.tile-icon').style.viewTransitionName = 'specimen'
+      return
+    }
     e.preventDefault()
     select(tile.closest('li').dataset.name)
   })
 
   const I = (k) => inspector?.querySelector(`[data-i="${k}"]`)
+  const formats = inspector ? [...inspector.querySelectorAll('[data-format]')] : []
+  let format = 'svg'
+  let shown = null // { name, layers, contract, flags, component }
+
   async function select(name, { quiet = false } = {}) {
     state.selected = name
     for (const t of list.querySelectorAll('[data-tile][aria-current]')) t.removeAttribute('aria-current')
@@ -291,36 +354,73 @@ function init(root) {
     const row = rowByName.get(name)
     const fr = lang === 'fr'
     const fam = data.families[row[1]]
+    shown = { name, layers, contract: data.contract, flags: row[3], component: componentName(name) }
     I('family').textContent = fr ? fam[2] : fam[1]
     I('label').textContent = fr ? row[5] : row[4]
+    I('twin').textContent = fr ? row[4] : row[5]
     I('name').textContent = name
     I('meaning').textContent = fr ? row[7] : row[6]
-    I('specimen').replaceChildren(svgElement(layers, data.contract, { size: 72 }, { class: 'pi' }))
-    I('actual').replaceChildren(svgElement(layers, data.contract, { size: 24 }, { class: 'pi' }))
-    I('accent').textContent = row[3] & 2 ? inspector.dataset.lAccent : inspector.dataset.lMono
+    // A new node each time: its second plate slides into register again.
+    I('specimen').replaceChildren(svgElement(layers, data.contract, { size: 144 }, { class: 'pi' }))
+    for (const li of I('proofs').children) li.replaceChildren(svgElement(layers, data.contract, { size: Number(li.dataset.proof) }, { class: 'pi' }))
+    I('accent').textContent = (row[3] & 2 ? inspector.dataset.lAccent : inspector.dataset.lMono).toLowerCase()
     I('bold').hidden = !(row[3] & 1)
     const download = I('download')
     download.href = `${root.dataset.svg}${name}.svg`
     download.setAttribute('download', `${name}.svg`)
     download.querySelector('[data-download-text]').textContent = byName.get(name)?.dataset.kind === 'mirror' ? inspector.dataset.lGenerated : inspector.dataset.lMaster
-    I('detail').href = `${root.dataset.detail}${name}/`
+    I('actions').toggleAttribute('data-stack', byName.get(name)?.dataset.kind === 'mirror')
+    I('detail').href = I('chip').href = `${root.dataset.detail}${name}/`
+    renderCode()
   }
 
-  // Copy the exact file served for download (the master, or the generated mirror).
+  // ---------- code to paste ----------
+  // What is copied is what is shown: the accent layers carry the ink of the page.
+  const codeText = () => {
+    const allowed = { accent: Boolean(shown.flags & 2), bold: false }
+    const accent = allowed.accent ? inkHex(currentInk()) : ''
+    if (format === 'svg') return svgString(shown.layers, shown.contract, { accent, export: true, pretty: true })
+    return shortSnippet(format, shown, snippetProps({ accent }, allowed))
+  }
+  const copyLabel = () => formats.find((b) => b.dataset.format === format).dataset.copyLabel
+  const renderCode = () => {
+    I('note').textContent = shown.flags & 2 ? inspector.dataset.lNote : inspector.dataset.lNoteMono
+    I('code').textContent = codeText()
+    I('code').parentElement.scrollTo(0, 0)
+  }
+  const refresh = () => (shown ? renderCode() : select(state.selected, { quiet: true }))
+  for (const b of formats) b.addEventListener('click', () => {
+    format = b.dataset.format
+    for (const o of formats) o.setAttribute('aria-pressed', String(o === b))
+    I('copy').querySelector('[data-copy-text]').textContent = copyLabel()
+    refresh()
+  })
+  if (inspector) document.addEventListener('pictarel:ink', refresh)
+
   const copyButton = I('copy')
+  let copyTimer = 0
   copyButton?.addEventListener('click', async () => {
     const label = copyButton.querySelector('[data-copy-text]')
     const live = inspector.querySelector('[data-copy-status]')
     try {
-      const text = await (await fetch(`${root.dataset.svg}${state.selected}.svg`)).text()
-      await navigator.clipboard.writeText(text)
+      if (!shown) await select(state.selected, { quiet: true })
+      await navigator.clipboard.writeText(codeText())
       label.textContent = inspector.dataset.lCopied
       copyButton.dataset.state = 'done'
     } catch {
       label.textContent = inspector.dataset.lFailed
     }
     live.textContent = label.textContent
-    setTimeout(() => { label.textContent = inspector.dataset.lCopy; delete copyButton.dataset.state }, 1600)
+    clearTimeout(copyTimer)
+    copyTimer = setTimeout(() => { label.textContent = copyLabel(); live.textContent = ''; delete copyButton.dataset.state }, 1600)
+  })
+
+  // ---------- names ----------
+  const namesSwitch = root.querySelector('[data-names-switch]')
+  namesSwitch.addEventListener('click', () => {
+    namesOn = !namesOn
+    namesSwitch.setAttribute('aria-checked', String(namesOn))
+    showNames()
   })
 
   // ---------- start ----------
@@ -329,8 +429,12 @@ function init(root) {
   if (state.query || state.family || state.kind !== 'all') apply()
   if (params.get('icon')) {
     select(state.selected, { quiet: true })
-    byName.get(state.selected)?.scrollIntoView({ block: 'nearest' })
+    byName.get(state.selected)?.scrollIntoView({ block: 'center' })
+  } else if (inspector && currentInk() !== DEFAULT_INK && !mobile.matches) {
+    // The page was rendered with the default ink: bring the code to the stored one.
+    select(state.selected, { quiet: true })
   }
+  started = true
   // Warm the search index once the page is idle.
   const idle = window.requestIdleCallback ?? ((fn) => setTimeout(fn, 1200))
   idle(warm)

@@ -1,9 +1,11 @@
 ---
+import gothic from '@fontsource-variable/special-gothic/files/special-gothic-latin-wght-normal.woff2?url'
 import '../styles/global.css'
 import Icon from '../components/Icon.astro'
-import { contract, version } from '../lib/data.mjs'
+import { version } from '../lib/data.mjs'
 import { localized, t } from '../lib/i18n.mjs'
 import { THEME_SCRIPT } from '../lib/csp.mjs'
+import { REPOSITORY } from '../lib/repo-links.mjs'
 
 interface Props {
   lang: string
@@ -22,13 +24,14 @@ const href = (p: string) => `${base}${p}`
 const other = href(localized(s.other, path))
 const siteUrl = (p: string) => new URL(href(p), Astro.site).href
 const nav = [
-  ['catalog', `${localized(lang)}#catalog`],
-  ['guide', localized(lang, 'guide/')],
+  ['catalog', localized(lang)],
   ['docs', localized(lang, 'docs/')],
+  ['guide', localized(lang, 'guide/')],
   ['versions', localized(lang, 'changelog/')],
   ['contribute', localized(lang, 'contribute/')],
 ] as const
-const pageTitle = title === s.brand ? `${s.brand}: Registre` : `${title} · ${s.brand}`
+const npm = (name: string) => `https://www.npmjs.com/package/@pictarel/${name}`
+const pageTitle = title === s.brand ? `${s.brand}: ${s.tagline}` : `${title} · ${s.brand}`
 ---
 <!doctype html>
 <html lang={s.htmlLang} data-base={base} data-lang={lang}>
@@ -54,12 +57,13 @@ const pageTitle = title === s.brand ? `${s.brand}: Registre` : `${title} · ${s.
       <link rel="alternate" hreflang="fr" href={siteUrl(localized('fr', path))} />
       <link rel="alternate" hreflang="x-default" href={siteUrl(localized('en', path))} />
     </>}
+    <link rel="preload" as="font" type="font/woff2" href={gothic} crossorigin />
     <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
     <meta name="generator" content={`Pictarel ${version}`} />
-    {/* Theme before first paint: stored choice, else the system preference (hashed in the CSP). */}
+    {/* Theme and ink before first paint: stored choices, else the system theme (hashed in the CSP). */}
     <script is:inline set:html={THEME_SCRIPT}></script>
   </head>
-  <body>
+  <body data-copy-label={s.copyBlock} data-copied-label={s.copied} data-failed-label={s.copyFailed}>
     <a class="skip-link" href="#main">{s.skip}</a>
     <header class="site-header">
       <div class="wrap header-row">
@@ -69,21 +73,24 @@ const pageTitle = title === s.brand ? `${s.brand}: Registre` : `${title} · ${s.
             {nav.map(([key, p]) => (
               <li><a href={href(p)} aria-current={current === key ? 'page' : undefined}>{s.nav[key]}</a></li>
             ))}
+            <li class="nav-out"><a href={REPOSITORY}>GitHub<Icon name="arrow-external" size={18} /></a></li>
+            <li class="nav-out"><a href="https://www.npmjs.com/org/pictarel">npm<Icon name="arrow-external" size={18} /></a></li>
           </ul>
         </nav>
         <div class="header-tools">
-          <a class="lang-switch" href={other} hreflang={s.other} lang={s.other} title={s.switchTo}>
-            <Icon name="globe-language" size={16} />
-            <span>{s.other.toUpperCase()}</span>
+          <a class="tool out" href={REPOSITORY}>GitHub<Icon name="arrow-external" size={14} /></a>
+          <a class="tool out" href="https://www.npmjs.com/org/pictarel">npm<Icon name="arrow-external" size={14} /></a>
+          <a class="tool lang-switch" href={other} hreflang={s.other} lang={s.other} title={s.switchTo}>
+            <span aria-hidden="true">{s.other.toUpperCase()}</span>
             <span class="visually-hidden">{s.switchTo}</span>
           </a>
-          <button class="btn btn-quiet theme-toggle" type="button" data-theme-toggle title={s.themeLabel}>
-            <Icon name="theme-moon" size={16} class="when-light" />
-            <Icon name="theme-sun" size={16} class="when-dark" />
-            <span class="theme-text when-light">{s.themeDark}</span>
-            <span class="theme-text when-dark">{s.themeLight}</span>
+          <button class="tool square" type="button" data-theme-toggle title={s.themeLabel}>
+            <Icon name="theme-moon" size={20} class="when-light" />
+            <Icon name="theme-sun" size={20} class="when-dark" />
+            <span class="visually-hidden when-light">{s.themeDark}</span>
+            <span class="visually-hidden when-dark">{s.themeLight}</span>
           </button>
-          <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" data-menu-toggle data-open-label={s.menu} data-close-label={s.closeMenu}>
+          <button class="tool square menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" data-menu-toggle data-open-label={s.menu} data-close-label={s.closeMenu}>
             <Icon name="menu-list" size={22} />
             <span class="visually-hidden" data-menu-label>{s.menu}</span>
           </button>
@@ -93,24 +100,38 @@ const pageTitle = title === s.brand ? `${s.brand}: Registre` : `${title} · ${s.
     <main id="main" tabindex="-1">
       <slot />
     </main>
-    <footer class="site-footer">
-      <div class="wrap">
-        <hr class="rule" />
-        <div class="footer-cols">
-          <section>
-            <h2><a href={href(localized(lang, 'guide/'))}>{s.footer.guide}</a></h2>
-            <p>{s.footer.guideText(contract)}</p>
-          </section>
-          <section>
-            <h2><a href={href(localized(lang, 'changelog/'))}>{s.footer.versions}</a></h2>
-            <p>{s.footer.versionsText(version)}</p>
-          </section>
-          <section>
-            <h2><a href={href(localized(lang, 'contribute/'))}>{s.footer.contribute}</a></h2>
-            <p>{s.footer.contributeText}</p>
-          </section>
+    <footer class="site-footer on-field">
+      <div class="wrap footer-grid">
+        <div class="footer-lead">
+          <p class="line">{s.footer.line}</p>
+          <p>{s.footer.independent}</p>
         </div>
-        <p class="legal mono">{s.footer.legal} · <a href={href(localized(lang, 'notices/'))}>{s.footer.notices}</a></p>
+        <section aria-labelledby="f-library">
+          <h2 id="f-library">{s.footer.library}</h2>
+          <ul>
+            <li><a href={href(localized(lang))}>{s.nav.catalog}</a></li>
+            <li><a href={href(localized(lang, 'docs/'))}>{s.nav.docs}</a></li>
+            <li><a href={href(localized(lang, 'guide/'))}>{s.nav.guide}</a></li>
+            <li><a class="num" href={href(localized(lang, 'changelog/'))}>{s.footer.current(version)}</a></li>
+          </ul>
+        </section>
+        <section aria-labelledby="f-packages">
+          <h2 id="f-packages">{s.footer.packages}</h2>
+          <ul>
+            {['svg', 'react', 'vue', 'svelte'].map((p) => <li><a class="mono" href={npm(p)}>@pictarel/{p}</a></li>)}
+          </ul>
+        </section>
+        <section aria-labelledby="f-project">
+          <h2 id="f-project">{s.footer.project}</h2>
+          <ul>
+            <li><a href={REPOSITORY}>{s.footer.source}</a></li>
+            <li><a href={`${REPOSITORY}/issues`}>{s.footer.issues}</a></li>
+            <li><a href={href(localized(lang, 'contribute/'))}>{s.nav.contribute}</a></li>
+            <li><a href={`${REPOSITORY}/blob/main/SECURITY.md`}>{s.footer.security}</a></li>
+            <li><a href={`${REPOSITORY}/blob/main/LICENSE`}>{s.footer.license}</a></li>
+            <li><a href={href(localized(lang, 'notices/'))}>{s.footer.notices}</a></li>
+          </ul>
+        </section>
       </div>
     </footer>
     <script>
@@ -120,51 +141,48 @@ const pageTitle = title === s.brand ? `${s.brand}: Registre` : `${title} · ${s.
 </html>
 
 <style>
-  .site-header {
-    position: sticky; top: 0; z-index: 20;
-    background: color-mix(in srgb, var(--surface) 94%, transparent);
-    backdrop-filter: saturate(140%) blur(8px);
-    border-bottom: 1px solid var(--rule);
+  .site-header { position: relative; z-index: 20; background: var(--paper); }
+  .header-row { display: flex; align-items: center; height: var(--header); gap: 40px; }
+  .brand { font: 700 24px/1 var(--font); letter-spacing: -0.03em; text-decoration: none; }
+  .site-nav ul { display: flex; gap: 4px; margin: 0; padding: 0; list-style: none; }
+  .site-nav a, .tool {
+    display: inline-flex; align-items: center; gap: 5px; height: 36px; padding: 0 12px; border: 0; border-radius: var(--radius);
+    background: transparent; color: var(--ink); font-size: 16px; line-height: 1; text-decoration: none;
+    transition: background-color 160ms ease, color 160ms ease;
   }
-  .header-row { position: relative; display: flex; align-items: center; height: var(--header); gap: 24px; }
-  .brand { font: 600 24px/1 var(--font-sans); letter-spacing: -0.02em; text-decoration: none; margin-right: auto; }
-  .site-nav { position: absolute; left: calc(50% - 427px); }
-  .site-nav ul { display: flex; gap: 44px; margin: 0; padding: 0; list-style: none; }
-  .site-nav a { font-size: 14px; color: var(--muted); text-decoration: none; padding: 6px 0; border-bottom: 1px solid transparent; }
-  .site-nav a:hover { color: var(--ink); }
-  .site-nav a[aria-current='page'] { color: var(--ink); border-bottom-color: var(--accent); }
-  .header-tools { display: flex; align-items: center; gap: 10px; }
-  .lang-switch { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 8px; border-radius: var(--radius); color: var(--muted); font: 600 12px/1 var(--font-sans); text-decoration: none; }
-  .lang-switch:hover { color: var(--ink); background: var(--chip); }
-  .theme-toggle { min-width: 110px; }
-  .menu-toggle { display: none; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--card); }
+  .site-nav a:hover, .tool:hover { background: var(--stock); }
+  .site-nav a[aria-current='page'] { font-weight: 700; text-decoration: underline 3px var(--spot); text-underline-offset: 7px; }
+  .header-tools { display: flex; align-items: center; gap: 2px; margin-left: auto; margin-right: -9px; }
+  .out :global(.pi) { transition: transform 200ms var(--out); }
+  .out:hover :global(.pi) { transform: translate(2px, -2px); }
+  .tool.square { width: 40px; height: 40px; padding: 0; justify-content: center; }
+  .menu-toggle, .nav-out { display: none; }
 
   main { display: block; outline: none; }
 
-  .site-footer { margin-top: 72px; padding-bottom: 56px; }
-  .footer-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; padding-top: 28px; }
-  .footer-cols h2 { font-size: 23px; margin-bottom: 14px; }
-  .footer-cols h2 a { text-decoration: none; }
-  .footer-cols h2 a:hover { color: var(--accent); }
-  .footer-cols p { font-size: 14px; color: var(--muted); }
-  .legal { margin-top: 112px; font-size: 13px; color: var(--muted); }
+  .site-footer { margin-top: 112px; }
+  .footer-grid { display: grid; grid-template-columns: minmax(0, 5fr) repeat(3, minmax(0, 2fr)); gap: 40px; padding-top: 56px; padding-bottom: 64px; }
+  .line { max-width: 10em; margin-bottom: 20px; font-size: clamp(32px, 3.6vw, 52px); font-weight: 700; letter-spacing: -0.03em; line-height: 1; text-wrap: balance; }
+  .site-footer h2 { margin-bottom: 14px; font-size: 16px; letter-spacing: 0; }
+  .site-footer ul { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; }
+  .site-footer li a { display: inline-block; padding: 4px 0; text-decoration: underline 1.5px transparent; text-underline-offset: 4px; transition: text-decoration-color 160ms ease; }
+  .site-footer li a:hover { text-decoration-color: currentColor; }
+  .site-footer .mono { font-size: 14px; line-height: 24px; }
 
-  @media (max-width: 1180px) {
-    .site-nav { position: static; margin-right: auto; }
-    .brand { margin-right: 8px; }
-    .site-nav ul { gap: 24px; }
-  }
+  @media (max-width: 1080px) { .header-row { gap: 14px; } .site-nav a, .tool { padding: 0 9px; } .footer-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .footer-lead { grid-column: 1 / -1; } }
   @media (max-width: 880px) {
     .menu-toggle { display: inline-flex; }
-    .theme-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-    .theme-toggle { min-width: 0; width: 40px; height: 40px; justify-content: center; padding: 0; }
-    .brand { margin-right: auto; }
-    .site-nav { position: absolute; top: var(--header); left: 0; right: 0; background: var(--surface); border-bottom: 1px solid var(--rule); display: none; }
+    .nav-out { display: list-item; }
+    .out { display: none; }
+    .site-nav { position: absolute; top: var(--header); left: 0; right: 0; display: none; background: var(--paper); border-bottom: 1.5px solid var(--ink); }
     .site-nav[data-open='true'] { display: block; }
-    .site-nav ul { flex-direction: column; gap: 0; padding: 8px var(--gutter) 16px; }
-    .site-nav a { display: block; padding: 12px 0; font-size: 16px; border-bottom: 1px solid var(--rule); }
-    .site-nav a[aria-current='page'] { border-bottom-color: var(--rule); color: var(--accent); }
-    .footer-cols { grid-template-columns: 1fr; gap: 24px; }
-    .legal { margin-top: 48px; }
+    .site-nav ul { flex-direction: column; gap: 0; padding: 4px var(--gutter) 14px; }
+    .site-nav a { display: flex; height: 50px; padding: 0; font-size: 20px; }
+    .tool.square, .lang-switch { min-width: 44px; height: 44px; justify-content: center; }
+  }
+  @media (max-width: 620px) {
+    .site-footer { margin-top: 80px; }
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px 20px; padding-top: 40px; }
+    .site-footer li a { padding: 7px 0; }
   }
 </style>

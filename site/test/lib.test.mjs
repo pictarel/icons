@@ -6,12 +6,13 @@ import { fileURLToPath } from 'node:url'
 import { buildIndex, catalogOrder, normalize, prepare, search } from '../src/lib/catalog-index.mjs'
 import { contract, families, icons, layersOf, masterOf, version } from '../src/lib/data.mjs'
 import { mapRepoLink } from '../src/lib/repo-links.mjs'
-import { snippet, snippetProps } from '../src/lib/snippets.mjs'
+import { shortSnippet, snippet, snippetProps } from '../src/lib/snippets.mjs'
+import { DEFAULT_INK, INKS, inkHex } from '../src/lib/inks.mjs'
 import { jsonForScript, safeColor, safeSize, svgString } from '../src/lib/svg.mjs'
 import { STRINGS } from '../src/lib/i18n.mjs'
 import { fontNotices } from '../src/lib/notices.mjs'
 import { ownHostRemover } from '../scripts/own-host.mjs'
-import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs'
+import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 
@@ -107,6 +108,33 @@ test('framework snippets use the real public API', () => {
   assert.match(snippet('svelte', icon, props), /import GitBranchIcon from '@pictarel\/svelte\/registre\/git-branch'/)
 })
 
+test('the catalog snippet is the import and the element, nothing else', () => {
+  const icon = { name: 'git-branch', component: 'GitBranchIcon' }
+  assert.equal(shortSnippet('react', icon, [['accent', '#00a06a']]), "import { GitBranchIcon } from '@pictarel/react'\n\n<GitBranchIcon accent=\"#00a06a\" />\n")
+  assert.equal(shortSnippet('vue', icon, []), "import { GitBranchIcon } from '@pictarel/vue'\n\n<GitBranchIcon />\n")
+  assert.equal(shortSnippet('svelte', icon, []), "import GitBranchIcon from '@pictarel/svelte/registre/git-branch'\n\n<GitBranchIcon />\n")
+  assert.throws(() => shortSnippet('angular', icon, []), /unknown framework/)
+})
+
+test('inks carry text and accents with enough contrast, and match the stylesheet', () => {
+  const css = readFileSync(new URL('../src/styles/global.css', import.meta.url), 'utf8')
+  const channel = (v) => (v / 255 <= 0.04045 ? v / 255 / 12.92 : ((v / 255 + 0.055) / 1.055) ** 2.4)
+  const luminance = (hex) => [1, 3, 5].reduce((sum, i, k) => sum + channel(parseInt(hex.slice(i, i + 2), 16)) * [0.2126, 0.7152, 0.0722][k], 0)
+  const ratio = (a, b) => { const [x, y] = [luminance(a), luminance(b)].sort((m, n) => n - m); return (x + 0.05) / (y + 0.05) }
+  const ink = '#141514'
+  const papers = [...css.matchAll(/--(?:paper|stock): (#[0-9a-f]{6});/g)].map((m) => m[1])
+  assert.ok(css.includes(`--on-field: ${ink};`))
+  assert.deepEqual(papers, ['#ffffff', '#f2f4f1', '#141514', '#1f2120'], 'papers of both themes')
+  assert.equal(new Set(INKS.map((i) => i.id)).size, INKS.length)
+  assert.equal(inkHex('unknown'), inkHex(DEFAULT_INK))
+  for (const { id, hex } of INKS.filter((i) => i.hex)) {
+    assert.ok(ratio(ink, hex) >= 4.5, `${id}: text on its field ${ratio(ink, hex).toFixed(2)}`)
+    for (const under of papers) assert.ok(ratio(under, hex) >= 3, `${id}: accent on ${under} ${ratio(under, hex).toFixed(2)}`)
+    assert.ok(css.includes(`[data-ink-choice='${id}'] { --spot: ${hex}; }`), `${id}: same color in global.css`)
+  }
+  assert.ok(css.includes(`:root {\n  color-scheme: light;`) && css.includes(`--spot: ${inkHex(DEFAULT_INK)};\n  --field: var(--spot);`), 'the default ink is the one of :root')
+})
+
 test('repository links map to portal pages or to the repository', () => {
   const changelog = fileURLToPath(new URL('../../CHANGELOG.md', import.meta.url))
   const guide = fileURLToPath(new URL('../../docs/icon-guide.md', import.meta.url))
@@ -159,9 +187,17 @@ test('security: the CSP hash matches the inline theme script', async () => {
   assert.ok(CSP_DIRECTIVES.includes("default-src 'none'"))
 })
 
+test('the repository NOTICE names exactly the font packages of the portal, at their version', () => {
+  const read = (path) => readFileSync(new URL(path, import.meta.url), 'utf8')
+  const { dependencies = {}, devDependencies = {} } = JSON.parse(read('../package.json'))
+  const installed = Object.entries({ ...dependencies, ...devDependencies }).filter(([name]) => name.startsWith('@fontsource')).map(([name, version]) => `${name} ${version}`)
+  assert.ok(installed.length > 0)
+  assert.deepEqual([...read('../../NOTICE').matchAll(/\((@fontsource[^)]*)\)/g)].map((m) => m[1]).sort(), installed.sort())
+})
+
 test('font notices come from the installed packages and must be the OFL 1.1', () => {
   const root = mkdtempSync(join(tmpdir(), 'pictarel-notices-'))
-  const pkgs = ['@fontsource/inter', '@fontsource/instrument-serif', '@fontsource/ibm-plex-mono']
+  const pkgs = ['@fontsource-variable/special-gothic', '@fontsource/fragment-mono']
   const put = (pkg, license) => {
     mkdirSync(join(root, 'node_modules', pkg), { recursive: true })
     writeFileSync(join(root, 'node_modules', pkg, 'package.json'), JSON.stringify({ version: '5.3.1' }))
@@ -170,7 +206,7 @@ test('font notices come from the installed packages and must be the OFL 1.1', ()
   const ofl = 'Copyright 2016 Someone\r\n\r\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\r\n'
   for (const pkg of pkgs) put(pkg, ofl)
   const notices = fontNotices(root)
-  assert.deepEqual(notices.map((n) => n.family), ['Inter', 'Instrument Serif', 'IBM Plex Mono'])
+  assert.deepEqual(notices.map((n) => n.family), ['Special Gothic', 'Fragment Mono'])
   assert.equal(notices[0].version, '5.3.1')
   assert.ok(!notices[0].text.includes('\r'), 'line endings normalized')
   put(pkgs[1], 'MIT License')

@@ -1,5 +1,5 @@
-// Site chrome: theme toggle and mobile navigation. No storage other than the
-// theme choice, kept in this browser only.
+// Site chrome: theme toggle, mobile navigation, copy buttons. No storage other than the
+// theme and ink choices, kept in this browser only.
 const root = document.documentElement
 
 for (const button of document.querySelectorAll('[data-theme-toggle]')) {
@@ -32,4 +32,27 @@ if (toggle && nav) {
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && nav.dataset.open === 'true') { set(false); toggle.focus() }
   })
+}
+
+// Code blocks of the documentation: a copy button, added here because it needs scripts.
+const labels = document.body.dataset
+for (const pre of document.querySelectorAll('.prose pre:not(.license)')) {
+  const box = document.createElement('div')
+  box.className = 'code-block'
+  pre.replaceWith(box)
+  const button = document.createElement('button')
+  button.type = 'button'
+  button.className = 'code-copy'
+  button.textContent = labels.copyLabel
+  button.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(pre.textContent.replace(/\n$/, ''))
+      button.textContent = labels.copiedLabel
+      button.dataset.state = 'done'
+    } catch {
+      button.textContent = labels.failedLabel
+    }
+    setTimeout(() => { button.textContent = labels.copyLabel; delete button.dataset.state }, 1600)
+  })
+  box.append(pre, button)
 }

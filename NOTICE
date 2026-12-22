@@ -5,14 +5,12 @@ contain no third-party resource.
 
 The static portal (site/) includes the following fonts, served from the portal itself:
 
-- Inter: Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter).
-  Distributed by Fontsource (@fontsource/inter 5.3.1).
-  SIL Open Font License, Version 1.1.
-- Instrument Serif: Copyright 2022 The Instrument Serif Project Authors
-  (https://github.com/Instrument/instrument-serif). Distributed by Fontsource (@fontsource/instrument-serif 5.3.1).
-  SIL Open Font License, Version 1.1.
-- IBM Plex Mono: Copyright 2017 IBM Corp. Distributed by Fontsource (@fontsource/ibm-plex-mono 5.3.2).
-  SIL Open Font License, Version 1.1.
+- Special Gothic: Copyright 2023 The Special Gothic Project Authors
+  (https://github.com/AlistairMcCready/Special-Gothic/). Distributed by Fontsource
+  (@fontsource-variable/special-gothic 5.3.1). SIL Open Font License, Version 1.1.
+- Fragment Mono: Copyright 2022 The Fragment-Mono Project Authors
+  (https://github.com/weiweihuanghuang/fragment-mono). Distributed by Fontsource
+  (@fontsource/fragment-mono 5.3.1). SIL Open Font License, Version 1.1.
 
 The portal serves the full SIL Open Font License 1.1 text of each font, read from its
 installed Fontsource package at build time, at /notices/ (English) and /fr/notices/

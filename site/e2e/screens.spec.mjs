@@ -3,7 +3,7 @@
 import { test } from '@playwright/test'
 
 const VIEWPORTS = [[1440, 900], [1280, 633], [390, 844]]
-const PAGES = [['home', './'], ['icon', 'icon/git-branch/?accent=%230d7567'], ['docs', 'docs/react/'], ['home-fr', 'fr/'], ['guide', 'guide/']]
+const PAGES = [['home', './'], ['icon', 'icon/git-branch/'], ['docs', 'docs/react/'], ['home-fr', 'fr/'], ['guide', 'guide/']]
 
 for (const [width, height] of VIEWPORTS) {
   for (const scheme of ['light', 'dark']) {

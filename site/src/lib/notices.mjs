@@ -5,9 +5,8 @@ import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 
 const FONTS = [
-  { family: 'Inter', pkg: '@fontsource/inter', use: { en: 'interface text', fr: 'texte de l’interface' } },
-  { family: 'Instrument Serif', pkg: '@fontsource/instrument-serif', use: { en: 'display headings', fr: 'grands titres' } },
-  { family: 'IBM Plex Mono', pkg: '@fontsource/ibm-plex-mono', use: { en: 'code and figures', fr: 'code et chiffres' } },
+  { family: 'Special Gothic', pkg: '@fontsource-variable/special-gothic', use: { en: 'headings and interface text', fr: 'titres et texte de l’interface' } },
+  { family: 'Fragment Mono', pkg: '@fontsource/fragment-mono', use: { en: 'identifiers, code and figures', fr: 'identifiants, code et chiffres' } },
 ]
 
 export function fontNotices(siteRoot = process.cwd()) {

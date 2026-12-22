@@ -1,0 +1,54 @@
+---
+// Opening of every page after the catalog: a field in the second ink carrying the title
+// and one icon. The icon page shows its drawing whole; the others let it bleed.
+import Icon from './Icon.astro'
+
+interface Props {
+  title: string
+  icon: string
+  titleId?: string
+  /** The same name in the other language, at the same rank. */
+  twin?: string
+  twinLang?: string
+  lead?: string
+  whole?: boolean
+}
+const { title, icon, titleId, twin, twinLang, lead, whole = false } = Astro.props
+---
+<header class:list={['band', 'on-field', { whole }]} data-field>
+  <div class="wrap row">
+    <div class="copy">
+      <slot name="above" />
+      <h1 id={titleId}>{title}</h1>
+      {twin && <p class="twin" lang={twinLang}>{twin}</p>}
+      {lead && <p class="lead">{lead}</p>}
+      <slot name="below" />
+    </div>
+    <div class:list={['emblem', 'registers', { 'vt-specimen': whole }]} aria-hidden="true"><Icon name={icon} size={240} /></div>
+  </div>
+</header>
+
+<style>
+  .band { position: relative; overflow: hidden; isolation: isolate; }
+  .band :global(.flood) { position: absolute; inset: 0; z-index: -1; }
+  .row { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 40px; align-items: center; min-height: 236px; padding-top: 32px; padding-bottom: 32px; }
+  h1 { font-size: clamp(44px, 5.2vw, 88px); letter-spacing: -0.036em; line-height: 0.94; overflow-wrap: break-word; }
+  .twin { margin-top: 8px; font-size: clamp(22px, 2.2vw, 34px); letter-spacing: -0.02em; line-height: 1.05; }
+  .lead { max-width: 36em; margin-top: 16px; font-size: 18px; line-height: 1.4; }
+  .emblem { justify-self: end; align-self: start; margin: -6px -20px -120px 0; }
+  .emblem :global(svg) { width: 320px; height: 320px; }
+  .whole .emblem { align-self: center; margin: 0; }
+  .whole .emblem :global(svg) { width: 240px; height: 240px; }
+
+  @media (max-width: 760px) {
+    .row { grid-template-columns: minmax(0, 1fr) 72px; gap: 12px; min-height: 0; padding-top: 24px; padding-bottom: 24px; align-items: start; }
+    h1 { font-size: clamp(36px, 10.4vw, 48px); hyphens: auto; }
+    .lead { font-size: 16px; }
+    .emblem { margin: -4px 0 -60px; }
+    .emblem :global(svg) { width: 104px; height: 104px; }
+    /* The drawing sits beside the way back; the names get the full width below it. */
+    .whole .row { position: relative; grid-template-columns: minmax(0, 1fr); }
+    .whole .emblem { position: absolute; top: 14px; right: var(--gutter); }
+    .whole .emblem :global(svg) { width: 104px; height: 104px; }
+  }
+</style>
