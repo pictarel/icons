@@ -55,15 +55,14 @@ const svg = (w, h, body) => `<svg xmlns="http://www.w3.org/2000/svg" width="${w}
 const rect = (x, y, w, h, fill, attrs = '') => `<rect x="${round(x)}" y="${round(y)}" width="${round(w)}" height="${round(h)}" fill="${fill}"${attrs}/>`
 const title = (x, y, size, leading, ink) => lettering.lines.map((l, i) => `<path fill="${ink}" transform="translate(${round(x)} ${round(y + i * size * leading)}) scale(${size / 1000})" d="${l.d}"/>`)
 
-// One entrance, under a second and a half, then still: the inks are dealt out and the
-// second plate slides into register. Without animation the image is the final state.
+// One entrance, under a second and a half, then still: the deck of inks spreads out and the
+// second plate slides into register. Nothing starts hidden, so any frame is a valid image,
+// and without animation the image is the final state.
 const motion = (from) => `<style>
-.s{animation:deal .7s cubic-bezier(.16,1,.3,1) backwards}
-${[1, 2, 3, 4].map((i) => `.s${i}{animation-delay:${i * 60}ms}`).join('')}
-.a{animation:register .62s cubic-bezier(.16,1,.3,1) .42s backwards}
-@keyframes deal{from{transform:${from}}}
-@keyframes register{from{transform:translate(2.2px,-1.6px);opacity:0}}
-@media (prefers-reduced-motion:reduce){.s,.a{animation:none}}
+${from.map((shift, i) => `.s${i}{animation:deal${i} .8s cubic-bezier(.16,1,.3,1) .2s backwards}@keyframes deal${i}{from{transform:${shift}}}`).join('\n')}
+.a{animation:register .8s cubic-bezier(.16,1,.3,1) .45s backwards}
+@keyframes register{from{transform:translate(1.6px,-1.2px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>`
 
 function cover(icon, narrow) {
@@ -77,10 +76,10 @@ function cover(icon, narrow) {
     const x = narrow ? i * each : w - band * (strips.length - i)
     const y = narrow ? h - band : 0
     const [ink, accent] = s.hex ? [INK, KNOCK] : [KNOCK, KNOCK]
-    return `<g class="s s${i}">${rect(x, y, each + 0.5, narrow ? band : h, s.hex || INK)}${icon(s.glyph, x + (each - small) / 2, narrow ? y + (band - small) / 2 : h - small - 26, small, ink, accent)}</g>`
+    return `<g class="s${i}">${rect(x, y, each + 0.5, narrow ? band : h, s.hex || INK)}${icon(s.glyph, x + (each - small) / 2, narrow ? y + (band - small) / 2 : h - small - 26, small, ink, accent)}</g>`
   })
   return svg(w, h, [
-    motion(narrow ? `translateY(${band}px)` : `translateX(${band * strips.length}px)`),
+    motion(strips.map((_, i) => (narrow ? `translateY(${(i + 1) * 14}px)` : `translateX(${(strips.length - 1 - i) * 30}px)`))),
     rect(0, 0, w, h, field),
     narrow ? icon('fingerprint', 330, 236, 400, INK, KNOCK, 'class="a"') : icon('fingerprint', 570, 28, 404, INK, KNOCK, 'class="a"'),
     ...(narrow ? title(36, 128, 118, 0.92, INK) : title(44, 218, 104, 0.92, INK)),

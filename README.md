@@ -1,7 +1,9 @@
+<p>
 <picture>
   <source media="(max-width: 600px)" srcset="docs/art/cover-narrow.svg">
   <img src="docs/art/cover.svg" width="100%" alt="Icons drawn in two inks. A fingerprint printed in black and white on an emerald field, next to strips of cobalt, violet, raspberry, vermilion and black.">
 </picture>
+</p>
 
 # Pictarel
 
@@ -9,16 +11,14 @@
 
 [Install](#install) &nbsp;·&nbsp; [Two inks](#two-inks-one-prop) &nbsp;·&nbsp; [Find an icon](#find-an-icon) &nbsp;·&nbsp; [Documentation](#documentation) &nbsp;·&nbsp; [Contribute](#contribute) &nbsp;·&nbsp; [npm](https://www.npmjs.com/org/pictarel)
 
-<br>
-
+<p>
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/art/wall-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="docs/art/wall-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="docs/art/wall-dark.svg">
   <img src="docs/art/wall-light.svg" width="100%" alt="A sample of the library, one ink per row: commerce and interface in emerald, development in cobalt, science and media in violet, health and daily life in raspberry, transport and outdoors in vermilion, and a last row printed in a single ink.">
 </picture>
-
-<br>
+</p>
 
 ## Install
 
@@ -29,26 +29,33 @@ npm install @pictarel/react
 ```tsx
 import { GitBranchIcon } from '@pictarel/react'
 
-<GitBranchIcon />                          // one ink: the color of the text around it
-<GitBranchIcon accent="#00a06a" />         // two inks
-<GitBranchIcon size={20} title="Branch" /> // announced by screen readers
+// One ink: the color of the text around it
+<GitBranchIcon />
+
+// Two inks
+<GitBranchIcon accent="#00a06a" />
+
+// Announced by screen readers
+<GitBranchIcon size={20} title="Branch" />
 ```
 
-| Package | Made for | Guide |
-|---|---|---|
-| `@pictarel/react` | React 18.2+ and 19, Next.js, server components | [React](packages/react/README.md) |
-| `@pictarel/vue` | Vue 3.3+, Nuxt | [Vue](packages/vue/README.md) |
-| `@pictarel/svelte` | Svelte 5, SvelteKit | [Svelte](packages/svelte/README.md) |
-| `@pictarel/svg` | SVG files, a sprite, and the metadata in JSON | [SVG](packages/svg/README.md) |
+| Package | Made for |
+|---|---|
+| [`@pictarel/react`](packages/react/README.md) | React 18.2+ and 19, Next.js, server components |
+| [`@pictarel/vue`](packages/vue/README.md) | Vue 3.3+, Nuxt |
+| [`@pictarel/svelte`](packages/svelte/README.md) | Svelte 5, SvelteKit |
+| [`@pictarel/svg`](packages/svg/README.md) | SVG files, a sprite, and the metadata in JSON |
 
 You ship only the icons you import: ten of them weigh less than 2 KB in a React or Vue bundle, minified and gzipped ([measurements](docs/frameworks.md)).
 
 ## Two inks, one prop
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/art/plates-dark.svg">
   <img src="docs/art/plates-light.svg" width="100%" alt="Three plates of the Git branch icon: the branch in the first ink, the new commit alone in the second ink, and both printed together.">
 </picture>
+</p>
 
 An icon is built like a two-color print. One plate holds the drawing; the other holds only the part that acts: the new branch, the clasp, the signal. Set its color with `accent`, or once for a whole interface:
 
@@ -62,7 +69,7 @@ Set nothing, and the icon prints whole in the color of the text.
 
 Every icon has a permanent identifier, a meaning, and keywords in both languages: *lock* and *verrou* lead to the same padlock.
 
-| | Identifier | English | Français | Also found with |
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Identifier | English | Français | Also found with |
 |:-:|---|---|---|---|
 | <img src="docs/art/icon-wallet.svg" width="40" height="40" alt=""> | `wallet` | Wallet | Portefeuille | balance, solde |
 | <img src="docs/art/icon-git-branch.svg" width="40" height="40" alt=""> | `git-branch` | Git branch | Branche Git | fork, bifurquer |
@@ -83,12 +90,9 @@ Before 1.0, the API may still change: every break is announced in the [changelog
 
 ## Documentation
 
-| Use the icons | Understand the library | Take part |
-|---|---|---|
-| [Frameworks](docs/frameworks.md) | [Architecture](docs/architecture.md) | [Contributing](CONTRIBUTING.md) |
-| [Consuming Pictarel](docs/consumers.md) | [Catalog and metadata](docs/catalog.md) | [Creating icons](docs/icon-guide.md) |
-| [Compatibility policy](docs/policies.md) | [SVG contract](docs/svg-contract.md) | [Security](SECURITY.md) |
-| [Changelog](CHANGELOG.md) | [Portal](docs/portal.md) | [Code of conduct](CODE_OF_CONDUCT.md) |
+- **Use the icons:** [frameworks](docs/frameworks.md), [consuming Pictarel](docs/consumers.md), [compatibility policy](docs/policies.md), [changelog](CHANGELOG.md)
+- **Understand the library:** [architecture](docs/architecture.md), [catalog and metadata](docs/catalog.md), [SVG contract](docs/svg-contract.md), [portal](docs/portal.md)
+- **Take part:** [contributing](CONTRIBUTING.md), [creating icons](docs/icon-guide.md), [security](SECURITY.md), [code of conduct](CODE_OF_CONDUCT.md)
 
 ## Contribute
 

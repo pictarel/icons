@@ -21,8 +21,9 @@ test('the artwork is what the generator writes from the current masters', () => 
 test('the artwork carries no script, no link, no font, and stops moving for reduced motion', () => {
   for (const [name, svg] of readmeArt()) {
     assert.doesNotMatch(svg, /<script|<foreignObject|href=|url\(|@import|font-family|<text/i, name)
-    if (svg.includes('animation')) assert.match(svg, /prefers-reduced-motion:reduce\)\{[^}]*animation:none/, name)
+    if (svg.includes('animation')) assert.match(svg, /prefers-reduced-motion:reduce\)\{\*\{animation:none/, name)
     assert.doesNotMatch(svg, /infinite/, `${name}: one entrance, never a loop`)
+    assert.doesNotMatch(svg, /opacity/, `${name}: nothing starts hidden, any frame can be the one captured`)
   }
 })
 
