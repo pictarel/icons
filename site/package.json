@@ -18,11 +18,11 @@
     "measure": "node scripts/measure.mjs"
   },
   "devDependencies": {
-    "@astrojs/markdown-remark": "7.3.10",
+    "@astrojs/markdown-remark": "7.4.0",
     "@axe-core/playwright": "4.14.1",
-    "@fontsource-variable/special-gothic": "5.3.1",
-    "@fontsource/fragment-mono": "5.3.1",
-    "@playwright/test": "1.65.2",
-    "astro": "7.4.14"
+    "@fontsource-variable/special-gothic": "6.0.0",
+    "@fontsource/fragment-mono": "6.0.0",
+    "@playwright/test": "1.66.1",
+    "astro": "7.5.4"
   }
 }
